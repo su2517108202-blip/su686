@@ -46,11 +46,12 @@ description: su686 短剧工作流，为原创、改编或已有定稿准备A/B/
 
 ### 只按当前制作步骤读公开目录
 
-心语情的编号与本技能交付模块并非一一对应：**第 1 步**影视改编用 A 目录；**第 3 步**分镜编排用 C 目录；**第 4 步**视频提示词用 D 目录（旧五步编号的第 5 步）。本技能保留现有 A/B/D 交付，不因这次接入新增页面或模型调用。
+心语情的编号与本技能交付模块并非一一对应：**第 1 步**影视改编用 A 目录；**第 2 步**资产设定用 B 目录；**第 3 步**分镜编排用 C 目录；**第 4 步**视频提示词用 D 目录（旧五步编号的第 5 步）。本技能保留现有 A/B/D 交付，不因这次接入新增页面或模型调用。
 
 | 当前步骤 | 目录入口 |
 | --- | --- |
 | 1 · 影视改编 | [改编场景目录](references/screen-adaptation-reference.md#scenario-navigation) |
+| 2 · 资产设定 | [B 目录：角色、服装、道具、场景和特效资产](references/design-reference-library.md#route-b1) |
 | 3 · 分镜编排 | [C 目录：动作、揭示、机位、转场与表演](references/design-reference-library.md#route-c1) |
 | 4 · 视频提示词 | [D 目录：执行稿、参考绑定、续镜、返修与平台](references/design-reference-library.md#route-d1) |
 
