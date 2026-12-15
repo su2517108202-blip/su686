@@ -128,6 +128,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：已定非人角色有三只或更多眼，同一近景要保住眼位并读出它在回应谁 → [多眼角色对话近景：锁眼位，再让多只眼共同看向一个对象](#many-eyes-one-eyeline)
 - **触发**：一个标志性独立部件跨不同人物佩戴；人物身份与尺寸不改，同一件有旧痕和明确过渡状态 → [标志部件换到另一个角色身上：同一件的轮廓别重做，新佩戴者也不能换长相](#transfer-signature-silhouette-part-between-cast)
 - **触发**：同一角色临时乔装，场内的人需要先认错；到原定一拍才露一处可认回真身的旧特征 → [乔装角色要让同场人短暂认错：新剪影先成立，真身只留一处能被镜头揭开的破绽](#disguise-cover-original-tell)
+- **触发**：同族角色换正侧背角度就像换了材质，且需要保住同族与个体差异 → [树皮、石纹等异形角色：让纹理沿脸到后脑连续生长](#bark-face-grain-direction)
 
 <a id="route-b2"></a>
 ### B2｜服装、饰纹和接触表情资产
@@ -169,6 +170,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：同一反光硬道具跨角度仍要认出固定缺损；环境高光不能被画成固定涂装 → [亮漆道具一换角度就像另一件：转台锁结构和旧痕，反光只随视角和环境走](#glossy-prop-turntable-fixed-marks-moving-reflections)
 - **触发**：新道具须折展且观众要看懂哪里动；原锚和缺口固定，材质未定稿 → [会折展的道具还没定稿：先用线架验固定根部和折弯位，走通中间态才包上材质](#prop-motion-proxy-before-surface)
 - **触发**：原剧情准许无脸器物自主转向；造型和朝向都要读清 → [道具要演出在看谁，却不能长五官的镜头：拿原物的正背和朝向来表演](#prop-facing-from-existing-shape)
+- **触发**：角色在戏中戏里扮此前见过的生物，观众既要认出原型也要看出是临时道具 → [讲古时临时扮怪兽：保住一个识别轮廓，同时露出拼装痕迹](#makeshift-costume-one-silhouette)
 
 <a id="route-b4"></a>
 ### B4｜场景空间、内外景和材质
@@ -193,6 +195,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：多个主体本就在同一场地；剧情明确稍后改焦点 → [同一舞台要换视觉主次：先锁站位和投影，再用三张光态图验谁先被看见](#stage-palette-light-states-retain-array)
 - **触发**：原故事有可换的假天幕；前层空间保持且可能需要看见接缝 → [地面不换、天空要显出被机关拨动的镜头：固定山脊挡住换景边，只动后层天幕](#scene-moving-sky-plate-fixed-ridge)
 - **触发**：微小主体确实要走完整条已定路线；不用于只比大小或省略赶路 → [微缩角色走向大门的镜头：先铺出整条实体脚点，再让角色逐步消耗这段距离](#miniature-route-visible-stepping-pads)
+- **触发**：初次进入祖宅、行会或公馆，原稿所述职业需要通过门厅到内室的同一动线看懂 → [首次进入行会家宅：入口认行当，内室认它还在怎么用](#entry-display-inner-work-wear)
+- **触发**：建筑必须挡住直射日光，几个机位却还要保持能解释的同一自然光路 → [极端日照场景母图：从遮热结构反推室内反光方向](#weather-constrained-bounce-shaft)
 
 <a id="route-b5"></a>
 ### B5｜特效资产和状态图
@@ -216,6 +220,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 **C｜打斗、特效、运镜、转场和表演**
 - **触发**：同一空间有明确逐件显影顺序；物件与场景布局不变 → [同一房间要从灰态恢复颜色：先给每个接收物做状态，再开放房间底色](#state-board-local-color-release-by-receivers)
 - **触发**：同一次溅起要读出主体水量、小团破开和细雾；非单纯尾波、全雾、出场遮挡 → [带重量的水浪要打成细雾：先定成团水体，再设计中团、雾点和回水](#splash-bulk-mass-to-airborne-mist)
+- **触发**：法器、交通器或大空间有同一类发光纹路，容易整场被同色糊住 → [同套能量纹同时用在饰物与大场景：只让有任务的物件照亮环境](#shared-energy-pattern-distinct-light-roles)
 
 <a id="route-c1"></a>
 ### C1｜打斗与特效设计：起手、碰点、峰值、余留
@@ -296,6 +301,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：反射盖住剧情线索，且可动机位或做授权局部返修 → [水下线索揭晓镜：只压盖住证据的一块反光，别把整池水打亮](#reflective-surface-local-glare)
 - **触发**：适用于地形挡住目标、道具/环境能提示方位、观众还要看见角色选择，而不是剧情已经指定角色被牵引或传送。现有风压章只证明一阵风从哪来，本条用于提示方位与行动路线可能不一样；也不是第一人称不断追物，人物可停下判断 → [岔路辨方向镜：环境线索只指目标，绕过去的路由角色选](#world-cue-sets-bearing-character-picks-route)
 - **触发**：只先见一个小家伙，剧情规定它引出遮挡后的同类群落，观众要理解如何找到，不只是看数量 → [发现同类群落镜：先跟一个，再借窄口把个例变成一群](#single-trace-threshold-colony-reveal)
+- **触发**：镜头要暗示旧物移开，空位的边界比台词更值得先被看见 → [柜面近景发现东西被动过：先同框给积灰和干净断口](#dust-missing-shape-discovery)
 
 <a id="route-c4"></a>
 ### C4｜机位、空间站位和竖版取舍
@@ -333,6 +339,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：载体不停，必须依次看懂两条以上实体提示；同一个识读区接不同牌，不把画内牌当浮空字 → [移动镜里要连读几块提示牌：把下一条信息送进同一个识读区，让背景仍在行进](#repeated-reading-window-moving-world)
 - **触发**：同一视点看吊物从近前升向固定出口；不用于主体从洞口探头或镜头穿出 → [固定开口中看东西越升越远的镜头：外沿保住尺寸，让物体缩小并露回一圈亮隙](#fixed-rim-depth-receding-silhouette)
 - **触发**：同镜人物眼神和线索都要看清，旁边亮道具抢注意，固定运镜和机位 → [双主体还要交代视线：压暗抢眼的背景物，不把发现者拍成发光体](#darken-distractor-keep-evidence)
+- **触发**：人物背向门内某处，分镜需要通过现有玻璃或相框看见来人，而且要交代这个看见从哪里成立 → [角色不直视却看见暗处来人：先摆出真实反射角，再决定演员停哪](#reflection-geometry-before-reveal-pan)
 
 <a id="route-c5"></a>
 ### C5｜转场、镜头交接与跨镜连续
@@ -350,6 +357,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：原状态可能从多处进入，但短插段需要固定过门且回主镜保持新结果 → [交互插段回主镜：先走到已有接点，再从同一站位交还新道具状态](#handoff-pose-keeps-state-in-next-shot)
 - **触发**：已经确认同一世界状态确实改变；大范围光气氛不足以证明变化；用一次近处已批准材质证据接回可辨宽景 → [远景光色变了还不像世界真变：插一拍材质物证，再回可辨的全景](#world-change-cutaway-material-proof-return-wide)
 - **触发**：行进载具切到出口外侧；外切要读同一出口和继续行驶的方向 → [载具冲出窄廊却不能像瞬移：切前把出口逼近，切后先让同一出口和运动去向同框](#moving-carrier-threshold-inside-to-outside)
+- **触发**：两段原有画面要跨时间连接，但没有可补拍的转场镜 → [没有专用转场素材：用现有动作接到另一个时间](#found-motion-cross-time-cut)
 
 <a id="route-c6"></a>
 ### C6｜表演、对白、群像、画内字和声音
@@ -382,6 +390,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 
 **D｜视频提示词与模型参考绑定**
 - **触发**：宽镜须兼顾群众分区活动和主角去向；已有可走通的来路与目的地 → [群像大景要同时看清来路和目的地：先分停留岛、流动带与主角接近线，别把人平均铺满](#crowd-zones-flow-avoidance-wide)
+- **触发**：演员、木偶或拟物角色五官不能改变，但一条新消息必须让观众看见反应 → [戴硬壳面具的人听见坏消息：固定脸不动，停手和头向说情绪](#rigid-mask-reaction-visible-stop)
+- **触发**：行动目标没变但人物临时退缩，观众需要看见选择本身而非听一段自述 → [准备赴约却改变主意：同一个动作重新做，第二次做不完](#preparation-gesture-choice-reversal)
 
 <a id="route-d1"></a>
 ### D1｜从已定分镜写提示词：相机、起落时间、特效证据
@@ -2112,6 +2122,71 @@ B 用原人物基准图为唯一身份锚；同机位同中性灯再留一张局
 [出处与证据边界](#source-face-surface-state-on-stable-identity)（核查用）
 
 <!-- end:face-surface-state-on-stable-identity -->
+<a id="bark-face-grain-direction"></a>
+### 树皮、石纹等异形角色：让纹理沿脸到后脑连续生长
+
+**适用**：同族角色换正侧背角度就像换了材质，且需要保住同族与个体差异。
+
+**设计**：在正侧背锁同一股主纹走向，再只改粗细、分叉和层色。脸中间留出能读眉眼的安静区。若原设定是换皮或变身，不用强行连成一体。
+
+**原创示例与验证**：石魄族的矿纹从颧骨绕到耳后再汇入后脑。同族只改分叉数；核正侧背的同一条边是否接得上，缩小后还能认出眼睛。
+
+[出处与证据边界](#source-bark-face-grain-direction)（核查用）
+
+<!-- end:bark-face-grain-direction -->
+
+<a id="makeshift-costume-one-silhouette"></a>
+### 讲古时临时扮怪兽：保住一个识别轮廓，同时露出拼装痕迹
+
+**适用**：角色在戏中戏里扮此前见过的生物，观众既要认出原型也要看出是临时道具。
+
+**设计**：只借真形一个远处也认得的轮廓或色块，别把人全包住；给手脚和转身留空间。若剧情规定要以假乱真，则不能故意露馅。
+
+**原创示例与验证**：伙计扮壁画里的灰鲤，用灰毡配两根竖竹，上侧角形相同，但留出布结、袖口和鞋尖。看缩图的人应能分别说出扮谁、怎么知道是扮的。
+
+[出处与证据边界](#source-makeshift-costume-one-silhouette)（核查用）
+
+<!-- end:makeshift-costume-one-silhouette -->
+
+<a id="entry-display-inner-work-wear"></a>
+### 首次进入行会家宅：入口认行当，内室认它还在怎么用
+
+**适用**：初次进入祖宅、行会或公馆，原稿所述职业需要通过门厅到内室的同一动线看懂。
+
+**设计**：入口放一件隔门也辨得出行业的东西，内室放一件有磨痕或占据真实工作位置的器物；两件不能只是不同大小的装饰。不能拿氛围代替必须证实的剧情。
+
+**原创示例与验证**：伞坊门厅窗下置三组裸伞骨，内室矮凳留实际压绸的沟痕，两区靠半开的门连通。静音看入口能认行当，走进屋才知道仍在做。
+
+[出处与证据边界](#source-entry-display-inner-work-wear)（核查用）
+
+<!-- end:entry-display-inner-work-wear -->
+
+<a id="weather-constrained-bounce-shaft"></a>
+### 极端日照场景母图：从遮热结构反推室内反光方向
+
+**适用**：建筑必须挡住直射日光，几个机位却还要保持能解释的同一自然光路。
+
+**设计**：先画一张有开口、接光墙和遮挡的剖面，再画机位；第一处受光面比反光处亮，地上没有凭空出现的直射亮斑。需要强日光落地或光源跟人移动时不套用。
+
+**原创示例与验证**：白盐驿站朝晒面开斜井，正午先亮井底石壁，转角工作台只收到墙面反光。用反打看一次：亮井、受光墙、较暗台面应能互相解释，不随相机换方向。
+
+[出处与证据边界](#source-weather-constrained-bounce-shaft)（核查用）
+
+<!-- end:weather-constrained-bounce-shaft -->
+
+<a id="shared-energy-pattern-distinct-light-roles"></a>
+### 同套能量纹同时用在饰物与大场景：只让有任务的物件照亮环境
+
+**适用**：法器、交通器或大空间有同一类发光纹路，容易整场被同色糊住。
+
+**设计**：保留同一纹路骨架与基本变化节奏；对每件资产先定它是照明还是自身可见，再决定投影、遮挡、反射。只有灯要承担有方向的亮面；普通饰物不默认染墙。
+
+**原创示例与验证**：驿站的塔芯照亮拱顶，袖扣只见轮廓，车轿纹路在夹层内流动。遮住塔芯后若拱顶仍被袖扣照亮，说明照明责任混了。
+
+[出处与证据边界](#source-shared-energy-pattern-distinct-light-roles)（核查用）
+
+<!-- end:shared-energy-pattern-distinct-light-roles -->
+
 
 ## C｜打斗、特效、运镜、转场和表演
 
@@ -3697,6 +3772,71 @@ D 按同版 C 编译：“同侧平视，推车经过第一扇窗时才开始向
 [出处与证据边界](#source-settled-effect-before-character-reentry)（核查用）
 
 <!-- end:settled-effect-before-character-reentry -->
+<a id="dust-missing-shape-discovery"></a>
+### 柜面近景发现东西被动过：先同框给积灰和干净断口
+
+**适用**：镜头要暗示旧物移开，空位的边界比台词更值得先被看见。
+
+**设计**：同一视野保留旧表面和一截边缘干净的遮盖印，再给人物停手；别把灰拍成附在镜头上的飘层。单靠灰痕不能断言谁动过、何时动过；如果柜刚被擦过，另找证据。
+
+**原创示例与验证**：守门人开柜，先看到横板角上积灰，镜头略偏露出干净的方印；手摸到方印边才顿住。静音核对空位与积灰是否同框、推镜时痕迹是否稳。
+
+[出处与证据边界](#source-dust-missing-shape-discovery)（核查用）
+
+<!-- end:dust-missing-shape-discovery -->
+
+<a id="reflection-geometry-before-reveal-pan"></a>
+### 角色不直视却看见暗处来人：先摆出真实反射角，再决定演员停哪
+
+**适用**：人物背向门内某处，分镜需要通过现有玻璃或相框看见来人，而且要交代这个看见从哪里成立。
+
+**设计**：先在场景俯视图对准反射面、镜头可见点与目标；再定步子停点，眼神朝反射处时才移镜。保持反射里的人和实物方位一致。若镜面本来有超自然能力，要另按已确认的叙事规则拍。
+
+**原创示例与验证**：夜店员走近柜台，直到压在柜角的旧玻璃框恰好照到侧门，脚才落住；视线偏过去后镜头跟过去交出站在门边的人。拿掉框偏转角后，应该看不见，不能透明穿墙。
+
+[出处与证据边界](#source-reflection-geometry-before-reveal-pan)（核查用）
+
+<!-- end:reflection-geometry-before-reveal-pan -->
+
+<a id="found-motion-cross-time-cut"></a>
+### 没有专用转场素材：用现有动作接到另一个时间
+
+**适用**：两段原有画面要跨时间连接，但没有可补拍的转场镜。
+
+**设计**：只找动作方向与停顿本来相合的片段，稍改裁切也要留能辨时间的环境或磨损差。若找不到合适动作就硬切，别倒放、加速有意义的动作。
+
+**原创示例与验证**：现在拧停坏留声机的手向左；过去祖父同向收起同一个转盘。切后留旧漆与新窗框的差异。让人指出哪一镜到了过去，以及想到过去是因为什么。
+
+[出处与证据边界](#source-found-motion-cross-time-cut)（核查用）
+
+<!-- end:found-motion-cross-time-cut -->
+
+<a id="rigid-mask-reaction-visible-stop"></a>
+### 戴硬壳面具的人听见坏消息：固定脸不动，停手和头向说情绪
+
+**适用**：演员、木偶或拟物角色五官不能改变，但一条新消息必须让观众看见反应。
+
+**设计**：先在同一景别给中性头向和重复动作，新信息来时动作停顿，头略偏向相关物，避免只给一张固定脸。若反应本来需要一个明确的台词或变形，这一笔不能替代。
+
+**原创示例与验证**：瓷面看门人磨钥匙时听到孩子没回来，钥匙停在半圈，面具慢慢向空凳偏。消音看头、肩、手同框，固定笑脸不变也能说出何时听懂。
+
+[出处与证据边界](#source-rigid-mask-reaction-visible-stop)（核查用）
+
+<!-- end:rigid-mask-reaction-visible-stop -->
+
+<a id="preparation-gesture-choice-reversal"></a>
+### 准备赴约却改变主意：同一个动作重新做，第二次做不完
+
+**适用**：行动目标没变但人物临时退缩，观众需要看见选择本身而非听一段自述。
+
+**设计**：第一次流畅做完动作；第二次由一个可辨理由打断；最后给能读出选择的行为。若理由不为角色或观众所知，就别假装半拍能讲明白。
+
+**原创示例与验证**：钟表匠出门前顺畅上紧要送的表，看到礼盒旧徽记只剩下徒弟那一半，再上表只转半圈，然后把礼盒放回桌面。静音看片的人要能指出他为什么停、最后走没走。
+
+[出处与证据边界](#source-preparation-gesture-choice-reversal)（核查用）
+
+<!-- end:preparation-gesture-choice-reversal -->
+
 
 ## D｜视频提示词与模型参考绑定
 
@@ -5422,3 +5562,53 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 真人惊叹近景：让眼皮与呼吸演情绪，不把眼睛写成特效
 
 **原始证据。** [火山方舟 Doubao-Seedance-2.5 系列提示词指南](https://docs.volcengine.com/docs/ark/seedance-2-5-prompt-guide?lang=zh) 的「强烈情绪描述导致瞳孔发光（示例提示词）」给同组四张参考，医院场景、两角色与一位患者，示例只披露镜头 2 末句改普通惊叹并排除发光；未公开全部采样参数。实解码[优化前](https://arkdocs.tos-cn-beijing.volces.com/videos/video-generation/sd25-v02-emotion-glow-01.mp4)、[优化后](https://arkdocs.tos-cn-beijing.volces.com/videos/video-generation/sd25-v02-emotion-glow-02.mp4) 各 145 帧、24fps／6.042 秒。约 1.5–4 秒前例双眼有明显金黄亮团；后例对应时间的眼睛仍为正常暗瞳，眼窝光线随头部表演，有白色环境反光。前例约 1 秒才切近，后例约 0.5 秒已近，手势、背景和光也随重生成改变，不能当精确同镜保真、种子因果隔离或已确认模型 bug。未核原声音色、口型或逐字对话，两片仅作学习。适用：火山方舟 Doubao-Seedance-2.5 系列／以图参考生视频／2026-12-07 核官方样本。
+
+<a id="source-bark-face-grain-direction"></a>
+### 树皮、石纹等异形角色：让纹理沿脸到后脑连续生长
+
+[Pixar《Elemental》树皮材质制作](https://research.pixar.com/docs/2023.SiggraphTalks.BTG.pdf#page=1)，图 1–3：制作者以引导曲线统一树皮与发束走向，并以着色变化保留个体差异。 只引用来源与创作取舍；未引用时码、转存素材或调用生成。
+
+<a id="source-makeshift-costume-one-silhouette"></a>
+### 讲古时临时扮怪兽：保住一个识别轮廓，同时露出拼装痕迹
+
+[Pixar《Turning Red》官方制作页](https://www.pixar.com/turning-red#sun-yee)“Sun Yee”段：向客人讲述祖先故事，段落以 Mei 穿临时红熊猫服收尾。材料和动作均为本条原创，不是片源信息。 只引用来源与创作取舍；未引用时码、转存素材或调用生成。
+
+<a id="source-entry-display-inner-work-wear"></a>
+### 首次进入行会家宅：入口认行当，内室认它还在怎么用
+
+[Netflix《ONE PIECE》制作拆解](https://www.netflix.com/tudum/articles/one-piece-live-action-behind-the-scenes)“Are there any Easter eggs hidden in the ONE PIECE sets?”下，Richard Bridgland 解释 Kaya 豪宅门厅陈列船型的设计想法，以及内室瓷器的置景理由；不是对原著补写情节。 只引用来源与创作取舍；未引用时码、转存素材或调用生成。
+
+<a id="source-weather-constrained-bounce-shaft"></a>
+### 极端日照场景母图：从遮热结构反推室内反光方向
+
+[《Dune》制作设计师 Patrice Vermette 原话](https://www.elledecor.com/life-culture/a38066050/dune-set-design/)“They Designed Like Fremen—and Architects”：他描述 Arrakeen 的厚墙及用光井反射光线、减少直射的设计。原创驿站不还原成片。 只引用来源与创作取舍；未引用时码、转存素材或调用生成。
+
+<a id="source-shared-energy-pattern-distinct-light-roles"></a>
+### 同套能量纹同时用在饰物与大场景：只让有任务的物件照亮环境
+
+[Pixar《Elio》能量材质制作论文](https://research.pixar.com/docs/2025.oooooenergy_sig2025.nonacm.pdf#page=1)第 2 节：动态纹理、环境光源、交通器内薄层承担不同视觉作用。 只引用来源与创作取舍；未引用时码、转存素材或调用生成。
+
+<a id="source-dust-missing-shape-discovery"></a>
+### 柜面近景发现东西被动过：先同框给积灰和干净断口
+
+[Pixar《Toy Story 4》古董店灰尘制作](https://research.pixar.com/docs/2019.SiggraphTalks.CL.pdf#page=1)第 1 页 §1.1–1.2：团队按遮挡、可触达性与人为清理区分积灰。空位揭晓为原创，不声明原片使用该镜。 只引用来源与创作取舍；未引用时码、转存素材或调用生成。
+
+<a id="source-reflection-geometry-before-reveal-pan"></a>
+### 角色不直视却看见暗处来人：先摆出真实反射角，再决定演员停哪
+
+[摄影指导 Sam Levy 的制作拆解](https://theasc.com/article/the-only-living-pickpocket-in-new-york-cinematography-levy/)“Engineering the Reflection Shot”：先决定相框位置和角度，再排步位、视线与摇镜；反射中的人要具备独立可读的亮度。 只引用来源与创作取舍；未引用时码、转存素材或调用生成。
+
+<a id="source-found-motion-cross-time-cut"></a>
+### 没有专用转场素材：用现有动作接到另一个时间
+
+[剪辑师 Chris Donlon 谈《The Good Half》](https://blog.adobe.com/en/publish/2023/06/08/the-good-half-workflow-with-chris-donlon)“post-production challenges”下，描述从已有画面找相近运动、重取景完成计划外的跨时匹配。 只引用来源与创作取舍；未引用时码、转存素材或调用生成。
+
+<a id="source-rigid-mask-reaction-visible-stop"></a>
+### 戴硬壳面具的人听见坏消息：固定脸不动，停手和头向说情绪
+
+[Netflix《The Electric State: Bringing Cosmo to Life》](https://www.netflix.com/tudum/videos/the-electric-state-cosmo-behind-the-scenes)原视频文字稿：Christopher Markus 谈未做脸部动画的测试，Devyn Dalton 说明固定笑脸角度改变观感。 只引用来源与创作取舍；未引用时码、转存素材或调用生成。
+
+<a id="source-preparation-gesture-choice-reversal"></a>
+### 准备赴约却改变主意：同一个动作重新做，第二次做不完
+
+[剪辑师 Jérôme Eltabet 谈《The Substance》](https://blog.adobe.com/en/publish/2025/02/13/editing-oscar-nominee-the-substance-with-premiere-pro-after-effects)“favorite scene or moment”回答：镜前梳妆从赴约期待转为无法出门，剪辑节奏是关键；原创不是原片镜头或时码。 只引用来源与创作取舍；未引用时码、转存素材或调用生成。
