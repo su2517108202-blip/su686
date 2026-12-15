@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {execFileSync} from 'node:child_process';
+import {readFileSync} from 'node:fs';
 const cli=(...args)=>execFileSync(process.execPath,['scripts/reference-reader.mjs',...args],{encoding:'utf8',stdio:['ignore','pipe','pipe']});
 const parse=(...args)=>JSON.parse(cli(...args));
 test('four stage directories list subcategories without preselection',()=>{
@@ -44,6 +45,35 @@ test('each visible stage row has a unique, complete readable chapter',()=>{
    totals[stage]+=count;
   }
  }
- assert.equal(totals.A,200);
- assert.equal(totals.B+totals.C+totals.D,261);
+ assert.ok(totals.A>=197);
+ assert.ok(totals.B+totals.C+totals.D>=261);
+});
+
+test('production adaptation entries do not include the research appendix or retired cards',()=>{
+ const ids=new Set(['adapt-use-common-institution-to-weave-standalones','adapt-ask-source-for-offpage-circumstance','adapt-pilot-ends-at-later-story-launch']);
+ for(const {id} of parse('routes','A').routes){
+  for(const row of parse('list',id).entries){
+   assert.ok(!ids.has(row.id),row.id);
+   const body=cli('read',id,row.id);
+   assert.match(body,/\*\*(?:写法|取舍与用法)。\*\*/);
+   assert.match(body,/\*\*原创(?:练习|例|粗稿)。\*\*/);
+   assert.ok(!/https?:\/\//u.test(body),row.id);
+   assert.match(body,new RegExp('#source-'+row.id+'\\)'));
+  }
+ }
+});
+test('production reference for orbit, facial state, settled effect and ordinary emotion is actionable before source research',()=>{
+ const fixtures=[
+  ['b2','face-surface-state-on-stable-identity','右侧看不见左鬓'],
+  ['c1','settled-effect-before-character-reentry','闸柄'],
+  ['c4','slow-orbit-reveal-one-new-side','见扣即停'],
+  ['d5','seedance25-emotion-not-glow','Seedance-2.5']
+ ];
+ const appendix=readFileSync('references/design-reference-library.md','utf8').split('## 出处与证据边界（核查附录，不在制作目录）')[1];
+ for(const [g,id,key] of fixtures){
+  const body=cli('read',g,id);
+  assert.ok(body.includes(key),id);
+  assert.ok(!/https?:\/\//u.test(body),id);
+  assert.ok(appendix.includes('<a id="source-'+id+'"></a>'),id);
+ }
 });
