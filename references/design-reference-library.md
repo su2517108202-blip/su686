@@ -4551,7 +4551,6 @@ D 按同版 C 编译：“同侧平视，推车经过第一扇窗时才开始向
 
 **验收。** 同坐标对照起幅接点、离地、一次后续落脚；原位线和踏板仍能认。前景湿态、远景雨况与光各自有证据；水光不悬在人物上。音轨单独处理。无标题检索：“已经拍好低机位起步，不要改人和脚落点；要成开头就下着雨但地面也得见湿亮，怎么选底片关键帧和写提示？”
 
-15:00 wake: compared Blender Studio's Rik Schutte shot planning article with the official Sprite Fright link and Commons full-film 480p decoded sample. The illustrated production excerpts in that article are sign-in/subscriber gated; the public film's 2:10-ish shoe/red-mushroom/Ellie reveal is already expressly indexed in candidate 304 at the same timestamp, so do not count it again. No verified distinct second card this wake; 309 remains 1/5, no user message or repo changes.
 
 <!-- end:aleph2-weather-keep-contact-beats -->
 
