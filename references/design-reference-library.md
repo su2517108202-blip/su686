@@ -421,6 +421,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 <a id="route-d2"></a>
 ### D2｜图/视频参考怎么分工：身份、外观、动作与机位
 
+- **触发**：手势、证据或脸在横首帧边缘，最终需竖版 → [交付竖屏却有横首帧：先分清会出横片，还是会把边缘动作裁掉](#keyframe-aspect-before-edge-cue)
 > 适用：提示词要接入人物图、白模、图板或参考视频，不确定该让哪个引用负责什么。
 > 边界：路由、上传顺序和输入能力须核对，不跨平台照搬；不是每个参考都能绑帧。
 
@@ -441,6 +442,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 <a id="route-d3"></a>
 ### D3｜续镜、续动作和已采用底片
 
+- **触发**：换了续拍入口或拼接工具，成片新旧交界重复 → [续拍拼上却重演：先分清返回是新续段还是含旧尾的合成片](#extend-output-shape-avoid-double-tail)
 > 适用：已有主镜或获认可的一条，要接下去、续对白或在受支持路由重做画质。
 > 边界：不是重新用同一首帧出一条；不把模型续拍当逐帧锁定。
 
@@ -453,6 +455,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 <a id="route-d4"></a>
 ### D4｜现有成片返修：换景、重打光、换物和画幅
 
+- **触发**：底片首尾已通过，只有中间一段获准改 → [成片只有中段要改：用时间线限定范围，提示词只写画内变化](#aleph-ranged-edit-lock-original-head-tail)
 > 适用：主镜已过，只改局部、对象、颜色、环境或新画幅，先列出哪些既有表演不能动。
 > 边界：要重建新视角和仅裁切不是一回事；平台不支持该编辑方式时先保留原片。
 
@@ -482,6 +485,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 <a id="route-d5"></a>
 ### D5｜平台限制、异常和准确输出
 
+- **触发**：用首帧图加参考图后，动作已经演完，视频最后突然出现无关静态参考 → [末帧突然闪成角色参考图：先确认是输入参考跳入，不重做整镜](#omni-frame-reference-tail-flash)
+- **触发**：已认可动作恰好在片尾完成，脚本安排接镜 → [方舟回执写五秒，不等于第五秒可以切](#ark-video-duration-receipt-not-cutpoint)
 > 适用：碰到入口能力不足、纹理错误、特效遮蔽串身份、台词/声音/字与数字要准确。
 > 边界：只借该条所核的平台、版本和入口。无匹配入口，不承诺同样效果，确值走可控后期。
 
@@ -4707,7 +4712,97 @@ D 按同版 C 编译：“同侧平视，推车经过第一扇窗时才开始向
 
 <!-- end:aleph2-background-behind-near-lens-foreground -->
 
+<a id="keyframe-aspect-before-edge-cue"></a>
+### 交付竖屏却有横首帧：先分清会出横片，还是会把边缘动作裁掉
+
+**适用。** 手势、证据或脸在横首帧边缘，最终需竖版。
+
+**最小改写。** 先确认是身份参考还是关键帧，再按目标入口用同画幅的已认可单帧，确认手和封条仍在画内。然后才写动作：“她侧身让出门缝，手把封条转向镜头，停到字能读清。”不用只加“竖屏、手不能被切掉”。
+
+**原创验收。** 1920×1080 居中裁成 9:16 时中心约保留 608 像素的宽度，x1470 处证据会消失；跟随首帧比例则可能直接出横片。空出安全边后按最终文件重看。普通身份参考不照搬裁法。
+
+[出处与证据边界](#source-keyframe-aspect-before-edge-cue)（核查用）
+
+<!-- end:keyframe-aspect-before-edge-cue -->
+
+<a id="ark-video-duration-receipt-not-cutpoint"></a>
+### 方舟回执写五秒，不等于第五秒可以切
+
+**适用。** 已认可动作恰好在片尾完成，脚本安排接镜。
+
+**最小改写。** 写“话音结束、杯底触桌且手离开后，机位保持；末尾只留静止，不增加动作”，给剪辑可裁余量。用下载文件的时轴找最后一个关键拍，再确定剪点。
+
+**原创验收。** 133 帧、24fps 实际约 5.542 秒；若接触到 5.30 秒才落稳，不能按回执 5.00 秒截。若实片五秒且落稳充分，则不用强加余量。不是计费建议。
+
+[出处与证据边界](#source-ark-video-duration-receipt-not-cutpoint)（核查用）
+
+<!-- end:ark-video-duration-receipt-not-cutpoint -->
+
+<a id="aleph-ranged-edit-lock-original-head-tail"></a>
+### 成片只有中段要改：用时间线限定范围，提示词只写画内变化
+
+**适用。** 底片首尾已通过，只有中间一段获准改。
+
+**最小改写。** 在时间线选能接回底片的出入点，选区内取能看清目标和地标的关键帧，再写局部动作。若要首尾严格不变，把通过的区段剪回原底片，不要求模型保证像素或原声。
+
+**原创验收。** 12 秒资料室镜头，首段递证件、末段翻看签名，中段只补左侧灯亮后复暗。保住两个边界的证件与桌缝和原声；如果全片只换材质则不用本卡。
+
+[出处与证据边界](#source-aleph-ranged-edit-lock-original-head-tail)（核查用）
+
+<!-- end:aleph-ranged-edit-lock-original-head-tail -->
+
+<a id="extend-output-shape-avoid-double-tail"></a>
+### 续拍拼上却重演：先分清返回是新续段还是含旧尾的合成片
+
+**适用。** 换了续拍入口或拼接工具，成片新旧交界重复。
+
+**最小改写。** 从原镜末状态写：“她右手仍贴门框，身体重量移进门内，镜头顺势跟入，暖侧光连续。”先沿视频和声音找新段，不重述此前走廊动作。只接新画面，原片完整保留。
+
+**原创验收。** 原镜 12 秒，续拍 5 秒。若文件带旧尾，先拆出真新增再接；只有新段自身也重演时才修提示。验收手碰门框一次，旧头未被误删。
+
+[出处与证据边界](#source-extend-output-shape-avoid-double-tail)（核查用）
+
+<!-- end:extend-output-shape-avoid-double-tail -->
+
+<a id="omni-frame-reference-tail-flash"></a>
+### 末帧突然闪成角色参考图：先确认是输入参考跳入，不重做整镜
+
+**适用。** 用首帧图加参考图后，动作已经演完，视频最后突然出现无关静态参考。
+
+**最小改写。** 先确认异常恰等于所上传参考图。能保住最后动作和尾音就剪掉异常帧；若必须重做且首帧已提供同一识别特征，删掉重复参考，只描述该帧之后的动作，不用加“禁止跳帧”代替改输入。
+
+**原创验收。** 定妆侧身图只用于认人，末拍应是角色转身露徽章。若只多闪一帧，剪后验徽章读得到、尾音完整；若静帧吞掉原结局或斜切已提前，不能只剪一帧假装修好。故事有意定格时不选。
+
+[出处与证据边界](#source-omni-frame-reference-tail-flash)（核查用）
+
+<!-- end:omni-frame-reference-tail-flash -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
+
+<a id="source-omni-frame-reference-tail-flash"></a>
+### 末帧突然闪成角色参考图：先确认是输入参考跳入，不重做整镜
+
+**原始证据。** [官方文档](https://help.runwayml.com/hc/en-us/articles/53031657806611-Creating-with-Gemini-Omni-Flash)：Runway 网页 Tool → Video → Gemini Omni Flash，Frame 模式 FAQ 指首帧和参考图组合时观察到末帧跳到参考图；建议剪尾或移除参考重做。无成功率承诺，不外推 Edit Video 或其他平台。 本卡未调用生成。
+
+<a id="source-extend-output-shape-avoid-double-tail"></a>
+### 续拍拼上却重演：先分清返回是新续段还是含旧尾的合成片
+
+**原始证据。** [官方文档](https://help.runwayml.com/hc/en-us/articles/53542207042323-Creating-with-Seedance-2-5)：Runway Web Seedance 2.5 Extend 的 Extending a Video 返回独立新续段；[Google Cloud Gemini Omni Extend](https://docs.cloud.google.com/gemini/platform/models/video/extend-videos?hl=en) 如 gemini-omni-1.2-flash 则可带旧尾。只适用各自入口，不外推。 本卡未调用生成。
+
+<a id="source-aleph-ranged-edit-lock-original-head-tail"></a>
+### 成片只有中段要改：用时间线限定范围，提示词只写画内变化
+
+**原始证据。** [官方文档](https://help.runwayml.com/hc/en-us/articles/51683104370451-Creating-with-Edit-Studio)：Runway 网页 Apps → Video → Edit Studio → Aleph 2.0，Single edit 的 Ranged edit 明确默认整条、可用时间线范围手柄；不外推 API。 本卡未调用生成。
+
+<a id="source-ark-video-duration-receipt-not-cutpoint"></a>
+### 方舟回执写五秒，不等于第五秒可以切
+
+**原始证据。** [官方文档](https://console.volcengine.com/ark/region:cn-beijing/docs/create-video-generation-task-api)：方舟 Video Generation API 的 duration 返回值文档及 133 帧举例；Seedance 2.5 视频编辑的 duration=-1 另按所用模式核对。 本卡未调用生成。
+
+<a id="source-keyframe-aspect-before-edge-cue"></a>
+### 交付竖屏却有横首帧：先分清会出横片，还是会把边缘动作裁掉
+
+**原始证据。** [官方文档](https://help.runwayml.com/hc/en-us/articles/54046029551379-Creating-with-Minimax-H3)：Runway 网页 Tools → Video → Minimax H3 的 Keyframes 说明关键帧决定画幅且不与参考模式组合；方舟 Seedance 的画幅例外需分别核对 [ratio 参数](https://console.volcengine.com/ark/region:cn-beijing/docs/create-video-generation-task-api) 和 [视频教程](https://console.volcengine.com/ark/region:cn-beijing/docs/video-generation-tutorial)，不外推其他渠道。 本卡未调用生成。
 
 <a id="source-adaptation-voice-or-action"></a>
 ### 改编对白：动作看得见，但承诺还需说清
