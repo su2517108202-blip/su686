@@ -1,0 +1,3909 @@
+# 第一步｜影视改编参考册
+
+只供原文到改编稿，不做资产、分镜或视频指令。按问题读取一主一辅，不通读；无可靠案例时应用下列基础写法，不强配。
+
+<a id="scenario-navigation"></a>
+## 改编：先让观众看懂
+- 每场先给人物眼前的目标或触发，再给可见的反应与后果。异常发生时，人物当下的一个眼神、停顿或手上动作可以证明他看见了；下一场接这个结果，不跳过反应。
+- 无法拍成动作的原文判断，只留会改变选择的必要信息。预测、回忆与现实要有明确边界；若一件物品提供多个假设，先说明信息是谁给的，只保留各个假设决定性的差别，别把它们拍成已经发生。
+- 已改编完成后交给下一步的是改编稿本身，不把案例、对原文删改的意见当制作卡口。
+
+**场景目录**：开场悬念与信息何时揭 → A1；删并重复、铺垫回收、跨集承接 → A2；人物关系、台词或内心改成可见行动 → A3；多线结构、时空转换、集尾 → A4。按当前场的具体问题选，不因题材相同而套用。
+
+<a id="route-a1"></a>
+### A1｜开场、悬念与揭示
+
+- **触发**：观众第一次需要跟见证者作出合理但错误的推断；第二次才能知道事件起因 → [同一件事看两遍才知道误会起因：第二遍只补当时看不见的因果](#adapt-withheld-prior-cause-not-two-facts)
+- **触发**：原著提前交代订婚对象，改编想让误以为旧爱订婚的悬念多撑一场 → [把原著已说清的消息推迟：让角色和观众一起误读，但保留纠正的条件](#adapt-delay-clarification-keep-false-reading-fair)
+- **触发**：历史传奇里真假不是后期彩蛋，观众应从开头分清呈现的故事和事实主张 → [改编的核心是不同人相信不同故事：先标明这是被讲述的版本，再让观众看见争议](#adapt-threshold-declare-story-not-document)
+- **触发**：世界观太大，一开场只有大家族历史，后半受影响的人反而没位置 → [原著后半才出现的关键人物：开头先借她的立场，让观众知道该质疑谁](#adapt-frontload-late-character-as-evaluative-frame)
+- **触发**：漫画改编有好几个同名英雄，逐个从零解释肯定乱 → [同一个经典人物有多种版本：介绍共用一套句法，每次只点此人的例外](#adapt-origin-template-distinguish-variants)
+- **触发**：反乌托邦里人人都叫编号，开头怎样让观众记得这是个具体的人又不改规则 → [条例给人物编号：第一集可以让观众私下知道本名，而体制里继续没资格用](#adapt-loss-of-real-name-first-person-recovers)
+- **触发**：古老传奇一开场只听长辈解释，年轻观众还没找到为什么要听 → [故事套故事怕观众抗拒：让框架里的听众替他们问，而且他自己被故事改变](#adapt-frame-listener-tests-genre-promise)
+- **触发**：想改古典长篇但很多人未读过，开头不做教材仍能看懂 → [现代改编要让人看见古典原型：开头点一下谱系，随即给本地人物自己的目标](#adapt-open-cultural-echo-without-viewer-homework)
+- **触发**：误入异境见到好处却第一眼就不像真的，主角留下的理由不成立 → [第一次入异境还没理由留下：先兑现一个真实愿望，再让代价现形](#adapt-attraction-before-hidden-cost)
+- **触发**：厂房、运输或造物史解释太长，主角到了真正行动的地方还没开始 → [原著起源交代太多：从主角第一次遇到可见难题开场](#adapt-drop-origin-prologue-to-shared-first-problem)
+- **触发**：素材是非虚构行业见闻或机构内幕，开篇需要让观众辨认岗位与权限 → [原著主要是工作见闻：用调查任务带观众逐个认识岗位](#adapt-documentary-domain-into-purposeful-investigation)
+- **触发**：伪纪录或在场记录装置承担叙事，观众须在第一场明白谁在记录以及为何 → [故事里有人记录这一切：开篇让角色与记录产生一次关系，再让记录退到幕后](#adapt-in-world-recording-frame-set-before-withdrawal)
+- **触发**：连续数集重复见怪，观众已经能问谁被卷入，但故事还只在复述异象 → [异象同一个问题重复太久：中段交代它与谁相关，让后半追后果](#adapt-midpoint-uncanny-reveal-with-present-consequence)
+- **触发**：开头先放一个象征或征兆，观众暂不需它才能理解行动 → [开场的征兆有气氛却没用：从人实际被事件推走的时刻切入](#adapt-delete-symbolic-prologue-when-it-pays-nothing-yet)
+- **触发**：章节开篇完整但没有主剧发动机，第一集停太早，观众不知道后面为什么看 → [第一集讲到章末还没启动：把终点挪到所有人不得不接招之处](#adapt-pilot-stop-on-new-story-engine-not-chapter-boundary)
+- **触发**：不同人物提供残缺或偏心证词，要改成观众实际能觉察的矛盾 → [小说靠不可靠叙述：让角色现在这么说，过去所见却不完全一样](#adapt-unreliable-recollection-contrast-with-present-claim)
+- **触发**：大世界技术术语过多，开场已经有一个第一次进入制度或空间的角色 → [开篇观众不懂硬科幻：跟一个初来者先承担规则的一次代价](#adapt-unfamiliar-system-through-newcomer-first-bodily-cost)
+- **触发**：框架开头是公众评说或他人讲述，主线又要观众跟随被定性的人 → [开场众人给主角下定义：尽快把视角交还给被谈论的人](#adapt-public-version-yields-to-targets-own-experience)
+- **触发**：地方神话版本众多，观众不熟所有角色，开篇要能认关系而非背设定 → [民间传说不都耳熟：让熟悉的和陌生的同处真实场合，不先立等级表](#adapt-myth-small-figure-introduced-by-familiar-one-without-ranking)
+- **触发**：匿名作者的旧身份已被书或前剧公开，续集若重复猜同一人没有张力 → [书粉早知道匿名人是谁：不拖旧谜，改让同一公开岗位落到新手里](#adapt-known-mystery-retire-old-identity-start-new-obligation)
+- **触发**：已有连续剧群像要浓缩成独立电影或短篇特别篇，不能逐人做近况回顾 → [长剧改电影，老角色太多：把大家召到同一场必须准备的事](#adapt-series-to-feature-give-ensemble-one-arrival-deadline)
+- **触发**：首章交待齐全但试播集结尾故事仍没启动，后文才出现关系引擎 → [第一集不必停在第一章：找真正让两条线开始互相影响的事件](#adapt-pilot-ends-at-later-story-launch)
+- **触发**：原著把身份当秘密，银幕一旦一直藏会压扁关系，揭晓之后仍需一个戏剧问题 → [身份早说清，悬疑挪到今天为什么这么做](#adapt-known-identity-keeps-mystery-elsewhere)
+- **触发**：主角固定从过路位置观察同一户人家或同一窗，原著有大量幻想，画面需分得清看到与猜到 → [只看到路过的两端：让观众感到中间缺口，不把猜测拍成事实](#adapt-repeated-moving-glimpse-withheld-middle)
+- **触发**：原著只暗示两人早有亲密或互助关系，影视改编须让公开对立发生后观众懂得两边的为难 → [注定要公开对立的两人：开场先让观众看见他们原来如何互相照顾](#adapt-establish-bond-before-public-opposition)
+- **触发**：绘本或小说只报害怕清单，改编开场需要让观众听懂人物如何把小意外连成大灾难 → [恐惧别只写“他很怕”：用荒唐却顺滑的后果推演来阻止他迈步](#adapt-small-worry-chain-self-blocks-first-act)
+- **触发**：合家欢冒险照打头追逐写，观众不认识最重要的一对搭档，后续也看不懂两人为何一起冒险 → [群像要从动作场开篇：先用一次搭档分歧决定怎么行动](#adapt-action-opening-prefaced-by-partner-friction)
+- **触发**：群像被困在几个地点，原著靠叙述提醒异常会重复，画面中需要先让观众认出共通规律却不泄露谁造成 → [规则悬疑不等真相解释：让不同房间里的人都能读到同一条线索](#adapt-recurring-public-rule-anchor-before-cause-reveal)
+- **触发**：时间循环的重复段堆了许多察看动作，观众不知道任何一轮找到了什么新证据 → [同一事故查三遍：每次重来先换一个要证实的问题](#adapt-repeat-investigation-changes-case-category)
+- **触发**：主角一进故事就认识关键人物，小说只用一句提到先前会面，观众看不出其后信任凭什么成立 → [原著一句“他们见过”：让两人因为同一个待解问题真正相遇](#adapt-source-meeting-rebuild-shared-open-question)
+- **触发**：科幻封闭设定要介绍很多制度，旁白或新人录入把人看累 → [封闭世界不用旁白开门：先让两人对同一项制度作不同尝试](#adapt-enter-closed-world-via-marital-disagreement)
+- **触发**：经典英雄直接平移到当代会抹掉时代和身份，仍想让旧文本具体指导新人 → [别把现代主角写成原英雄本人：让他真的读过、借过并改过书](#adapt-source-hero-becomes-book-model-not-current-identity)
+- **触发**：小说留下事件缺口，画面若给出决定性物证会把有意的不确定变成答案 → [让观众看到一个可疑物，不让画面替角色下结论](#adapt-ambiguous-object-limits-inference-by-ordinary-use)
+- **触发**：励志原著主人公后来守规矩或自立，影视第一场就写他完美，变化没有起点 → [传记开场别先授勋：先让主人公做过后来会拒绝的事](#adapt-biopic-begin-before-person-became-example)
+- **触发**：校园真人事件改编只写聪明人的手段，不写学生为什么会越线以及同学承担什么 → [校园悬疑的学霸走歪：先展示同一种失误由谁承担更高代价](#adapt-campus-thriller-show-unequal-price-before-bad-choice)
+- **触发**：校园改编要保住霸凌者有限知情，又要让观众知道听障同学生活里做了什么 → [原著限在男主视角：想补女主这场，就让同行的人真正看到了](#adapt-limited-pov-borrow-nearby-witness-not-mind)
+- **触发**：原著按童年顺写，影像开头需要先让观众知道两人今天走到多不同 → [青春恋爱先亮成年后的分岔：回旧日才有那个旧选择可追](#adapt-romance-open-on-developed-conflict-zone)
+- **触发**：小说开场孩子看到成人异常，影视要避免上帝视角先定案以及谁看到的边界不清 → [孩子偶得的记录先成为家里的难题，而非立刻查案](#adapt-child-recording-enters-story-as-family-problem)
+- **触发**：改编古典传说时人物已经有观众熟悉的资格，却看不懂他为什么执意担一件事；允许调整事件之前的身份状态 → [英雄头衔不用一出场就发：让原本属于他的资格变成眼下的愿望](#adapt-delay-expert-rank-until-choice-earned)
+
+<a id="route-a2"></a>
+### A2｜压缩、铺垫与承接
+
+- **触发**：改编多个单元章节，每一单元都有新对手却看不出主线怎样越走越紧 → [连载改成短季但每到一站都像重新开局：提前让同一条追赶线产生后果](#adapt-bring-pursuit-forward-between-local-arcs)
+- **触发**：结尾不回答外部危机来由，却不能把前面主视角人物的承诺也悬空 → [大局的答案必须留白：提前欠下一个小目标，结尾让人物真完成它](#adapt-resolve-small-goal-while-big-crisis-open)
+- **触发**：重排跨年代跨地区长篇群像；需要使当前互不相连的工作不被观众误解成独立篇章 → [人物来自不同条线却不像同一部剧：给他们共同可以核对的异常](#adapt-give-a-distant-ensemble-a-shared-investigation)
+- **触发**：心理咨询戏想删，片子里就没人问她为什么去了事发现场 → [删掉说明性的配角：让正在查事的老角色问出同一条动机证据](#adapt-delete-exposition-relocate-to-active-question)
+- **触发**：年代跨度很大，结尾想回到两人认识当天，不想只放重复素材 → [收尾要重返两人的第一天：首集先让关系成立，留一个没见过的动作作结](#adapt-save-unused-beat-of-established-day)
+- **触发**：原作许多训练和术语，删掉观众不懂为何现在不能直接问关键问题 → [专业流程不能全删：把重复步骤压成一次被质疑的必要前提](#adapt-process-montage-to-contested-why)
+- **触发**：终章两条主角线在同一处碰面但没有先前共同经历，旧版像作者硬拉到一起 → [群像线结局要重聚：先改好开篇共同经历，再给终点一个独立来由](#adapt-create-early-debt-pay-convergence)
+- **触发**：原作在解释行业影响力，影视化让人物对着大段设定讲话听不下去 → [陌生行业不先发百科：拿眼前一件东西，从上游决定追到主角手里](#adapt-genre-lecture-as-object-cause-chain)
+- **触发**：原著的中段动作都要保留，电影开头没理由做、结尾没交代做完家庭怎么办 → [薄童书的事件足够但动机太短：只在开头和事后补因果，不另写一整条大事件](#adapt-sleeve-source-middle-with-motive-and-aftermath)
+- **触发**：主角最后忽然有人来帮，前面说她人品好但没有事件证明 → [关键时刻帮忙的人不是白来的：先给他自己受益过的一件小事](#adapt-kindness-small-act-earns-later-helper)
+- **触发**：漫画每关打一回，缩成电影以后剩一串对打没人知道为什么 → [原作关卡很多：每次较量必须翻出一段关系的实际问题](#adapt-turn-bouts-into-relationship-checkpoints)
+- **触发**：加了配角旧事很催泪，但回到主线他们按原计划走，像插播番外 → [增加原作没有的配角过去：结束时要改变主角现在的一项选择](#adapt-next-lead-inherits-advice-to-test)
+- **触发**：主角失忆，时间线跳了好多次，回忆看完却不影响他眼下怎么选 → [回忆只能插在观众正想知道时：让它答当前抉择的一问，而不是重复设定](#adapt-switch-distant-flashback-position-by-active-dilemma)
+- **触发**：两条人物线重逢后列过去事件清单，实际情感进展被对账拖没了 → [久别重逢观众已经知道双方经历：略过复盘，拍当年没能做成的事](#adapt-reunion-skip-shared-recap-for-missed-act)
+- **触发**：开头只等对方批准，结尾回到拥有同一权力的谈判人，由主角先提条件并兑现 → [主角真的敢谈条件了：回到开场的交易对手，让这次换她先开价](#adapt-return-to-counterparty-with-terms)
+- **触发**：远程全程试跑不合角色资源，只需证明下一步路线或方法的前提 → [专业长流程太长：用一处缩尺试验交代下一步为何能走](#adapt-compress-full-route-into-local-proof-run)
+- **触发**：真假悬念很快能被聪明角色识破，续集需要推进情感或权力关系 → [上集意外不必拖着不解：解扣后让关系比事故更难恢复](#adapt-resolve-cliffhanger-with-relationship-move)
+- **触发**：家族或成长长篇切成几集时，单集没有明确事情完成，只靠年份或悬念结尾 → [长篇分集没有收束点：用一个角色以前做不到的实际动作倒推铺垫](#adapt-backchain-episodes-from-concrete-independence-act)
+- **触发**：原稿情节重排且有原作读者特别熟悉的道具或习惯，准备把它当可替换装饰 → [大改悬疑结构时别随手换读者认得的小东西：保锚点、重找它的位置](#adapt-protect-reader-salient-small-anchor-when-restructuring)
+- **触发**：场景重复重来而人物保留记忆，观众需要从下一动作读成长 → [循环回同一刻：醒来动作可相同，第一件想做的事要变](#adapt-loop-same-entry-different-immediate-choice)
+- **触发**：推理信息只在一句容易漏听的话里，且后续推论必需它 → [一句解释漏听整段就看不懂：换成一次实物确认和一次行动变化](#adapt-convert-one-missable-exposition-line-into-two-readable-beats)
+- **触发**：原著的大反转是观众期待点，但需要先建立日常关系或能力的好处 → [原著名场面放太早只剩刺激：保留事件，把它放到观众已在乎代价的位置](#adapt-delay-beloved-setpiece-until-genre-cost-is-earned)
+- **触发**：原著前世或旧案以碎片穿插，影视需在过去一段连续建立众人物关系 → [前史不是一堆回忆：让旧时代的人沿一条能行动的线索彼此遇上](#adapt-ancient-backstory-linked-by-actionable-quest)
+- **触发**：职业或乡土改编先解决技术可行，但成果没有到使用者手里 → [技术终于做出来了：不要把成功等同任务完成，下一拍交代谁还接不到](#adapt-successful-tech-reveal-next-real-bottleneck)
+- **触发**：舞台回环或重复段跨到很久后的续集，不能默认观众仍记得铺垫 → [舞台剧拆成上下部：上部必须先兑现一个关系变化，不靠下部才奏效](#adapt-split-stage-work-with-local-payoff-before-later-reprise)
+- **触发**：同一系列每卷换主人公，影视可调整季序，但须对前集已建立关系负责 → [改连载季序时不要按原卷排队：前季已经欠谁一次行动，下一季优先兑现](#adapt-move-next-volume-earlier-only-when-existing-debt-ripe)
+- **触发**：游戏中的关系回忆分散，电视剧需要让同一集能懂多年关系变化 → [游戏回忆散在游玩节点：改成同一纪念日的几次不同选择](#adapt-game-flashback-grouped-by-recurring-personal-date)
+- **触发**：纪实素材涉及多机构、多时段，流程结果却常被分成互不相关的信息块 → [行业危机不是讲知识：用同一事在不同责任端留下的结果串起多线](#adapt-documentary-system-problem-traced-by-separate-handoffs)
+- **触发**：原著事件很多，按章平均切会让同一角色几次出现却没有选择变化 → [长篇群像拆多集：先按人找选择，再定每集围绕的大事件](#adapt-mark-rhythm-by-pov-before-weaving)
+- **触发**：书里大段会谈很好看，但另几场已传递同样的关系、规则和决定，保留则拖时 → [名场面删之前先分账：其他场已经做到的事不要再拍一遍](#adapt-cut-setpiece-after-function-audit)
+- **触发**：不同时期的原著版本写了不同产品或做法，影视保留年代转折又要避免开历史讲座 → [原著两个版本都有人记得：并置旧物与替代品，让角色去选](#adapt-source-editions-coexist-via-useful-shop-choice)
+- **触发**：小说分季剧集数不足，但原文已有几处很好停的转折，要扩展又不平均灌水 → [一卷扩成一季：以原著已成立的集末做骨架，再补缺口](#adapt-build-out-episode-count-from-existing-endings)
+- **触发**：角色起初为送礼奔忙，主线案件却用无关道具，温情开场只剩铺垫废镜 → [给亲人的礼物要穿过后半集：想送、挣到、被迫证明同一件物](#adapt-gift-object-changes-work-and-accusation)
+- **触发**：网络小说有不同主角或多个同题材副本，改编第一季要完结一条主线却被后段设定稀释 → [系列宇宙先改一个能闭合的单元：不急着展示隔壁主角的不同玩法](#adapt-use-one-unit-do-not-import-spinoff-premise-yet)
+- **触发**：改编调查戏里配角只为递线索，主角问完抽身，关系与后果没留下 → [帮主角的人不能领一段台词就走：先让他因自己的事愿意再来](#adapt-independent-task-of-witness-gets-care-not-transaction)
+- **触发**：儿童群戏将欺负主角的人一路写为障碍，最后要交代他没走进主角得到的出口 → [刺头配角不靠挨惩罚收场：让他自己接受一个不同结果](#adapt-peer-bully-chooses-after-main-child-offer)
+- **触发**：原作有人长期隐瞒，短剧把时间并短，结果还想照搬原作的愧疚或和好 → [缩掉欺瞒持续的几年：留下认错与被欺瞒者的选择](#adapt-wrongdoing-duration-changes-repair-burden)
+- **触发**：跨地区翻拍时原证据依赖旧习惯或已退场的服务，换成新物件也必须保住发现和验明的作用 → [本土化不能只换道具：要保住人物为什么会带着它](#adapt-localize-evidence-with-same-reason-for-possessing-it)
+
+<a id="route-a3"></a>
+### A3｜对白、人物关系与可见反应
+
+- **触发**：圆桌多人都在讲话，但一个少发言的人后来失控、离场或改票，看起来像临时编的 → [群戏里沉默的人突然改变决定：倒查哪些话真的触发了她](#adapt-trace-the-silent-person-through-others-lines)
+- **触发**：小说第一人称长段里主角独处，制作需要说明看不见的判断，但不想每个动作都念一遍 → [独角戏的思考不能全当旁白：日记只交为什么做，现场必须交是否做成](#adapt-solitary-log-only-for-unseen-reasoning)
+- **触发**：改编回忆录或纪实漫画时原作者省许多家庭、冲突、愿望，但连续剧本需要人物作出可理解的具体选择 → [图像回忆录细节稀少却不能编身份：向原资料补有出处的生活选择](#adapt-ask-source-for-offpage-circumstance)
+- **触发**：原著叙述者想维护体面，改编需保刻意的自我美化而非单纯少旁白 → [不可靠的第一人称不能把心里话都当事实：让他对观众辩解，事件当场拆穿](#adapt-aside-rationalizes-action-refutes)
+- **触发**：这一集打了三局都在念规则，新观众看不懂赢输对谁重要 → [竞技原著的这场赢法太专业：每场比赛先决定它改变哪段关系](#adapt-match-narrative-stakes-not-rules)
+- **触发**：原著靠外来者认识旧世界，改编时本地人都成了景片和回答问题的工具 → [异乡访客不是唯一窗户：翻译也有自己的任务，删掉访客仍能说清她为什么在场](#adapt-translator-has-stakes-beyond-bridge)
+- **触发**：旧技术被换掉，传记人物只剩一句她很有远见，怎样用情节举证 → [传记中人物不是被新技术推着走：让她先预见影响，再决定带谁一起学](#adapt-professionals-anticipate-change-share-solution)
+- **触发**：原著全部是男人记述女主，照拍下来她只是别人讲话的对象 → [她在书里一直被别人评价：改编让评价者上场施压，由她的动作给出回答](#adapt-turn-reported-subject-into-acting-viewpoint)
+- **触发**：人物内心的坏主意变成画外解说，得给他一个会争辩的同伴又不能真有这个人 → [原著人物被错误信念驱动：让信念有一个只回应他的虚构对象](#adapt-character-belief-given-fictional-interlocutor)
+- **触发**：古典小说想现代校园化，只改衣服说法很假，关键行为动机仍读得通吗 → [把古典关系搬到现代：保留女主爱替人安排人生，换掉当时的社交工具](#adapt-retain-source-role-rehouse-social-device)
+- **触发**：主人公天天说没钱，观众却不知道为何买油后不能买另一件东西 → [角色穷不靠说穷：在每次选择旁给观众看剩余的资源](#adapt-show-depleting-resource-at-choice)
+- **触发**：儿童冒险原作散在各站，改成电影想有连续的阻力但不另造大反派 → [剪掉庞杂支线后故事不再反弹：把次要人物升成会重复阻碍主角的同一个人](#adapt-build-minor-character-into-recurring-foil)
+- **触发**：书中虚构世界写得不多，银幕不想改成客观真的有怪物 → [小说里孩子靠想象相处：把幻想拍出来，但让观众知道两个人在共享什么](#adapt-fantasy-images-derive-from-child-shared-anchor)
+- **触发**：感情戏到告白还是一问一答，女生听到之前误会解除却一点表情没有 → [一贯忍着不说的人终于听懂消息：让失守反应比告白台词先到](#adapt-private-confession-breaks-contained-performance)
+- **触发**：家族传闻需要被交代，但主角内心旁白会把传说、事实和情绪混为一谈 → [家族往事全靠主角心里讲：给它一个有立场的讲述者，再让现场验真](#adapt-family-teller-evidence-displaces-interior-summary)
+- **触发**：公开得手却有私人关系代价，众人庆贺时亲近者拒绝跟做 → [主角赢了却不是全赢：让亲近者拒绝同一个庆贺动作](#adapt-victory-relationship-refuses-shared-gesture)
+- **触发**：此前已讲过旧规则，角色先持物验出反证，之后才有人用旧说法追问 → [人物先前被告知不可能，现在拿到反证：先让他停下来验](#adapt-rule-falsified-with-handheld-proof)
+- **触发**：预算内找不到能顶替原来一人的人，要把职责拆开并用新规则当场重新分工 → [补不上原来那个人的缺口：把原著理论写成一次按新标准选人的会议](#adapt-replace-function-not-person-at-decision)
+- **触发**：群像独白过多，观众还不认识参与者就要理解一次规则突变 → [群像内心太多：先让观众跟一个人入场，看日常关系，再让新规则改写互动](#adapt-ensemble-normal-interaction-before-rule)
+- **触发**：双线同处一地且已有共同目标或媒介，但原稿只并列写相似经历 → [两条人物线只在主题上像：让他们在原已有交点相遇，完成不同的事](#adapt-echoed-burdens-link-nearby-storylines)
+- **触发**：人物改变他人的处境，但本人觉得一切正常，原稿容易只用台词解释他的自我合理化 → [人物释放了异常却不觉得自己有问题：保留一件他照做的小事作反差](#adapt-extreme-change-shown-through-unchanged-routine)
+- **触发**：被派一个表面好听的职务，观众要在行动中看懂其实难堪 → [上司的羞辱太抽象：让名义上的职权带上一件不得不公开携带的负担](#adapt-ridicule-made-visible-by-required-burden)
+- **触发**：原文已有梦境却没有形状，需让观众读出角色正在失去什么 → [小说只说做了一个梦：用现实里认识的东西呈现代价](#adapt-dream-change-one-loved-object-system)
+- **触发**：同行竞争已有不同正当资格，改编要观众同时理解两边 → [两位对手不能写成谁更坏：让他们争同一席、缺对方拥有的入场条件](#adapt-rivals-two-rightful-claims-one-seat)
+- **触发**：独处角色寡言，原著用内心描写表现他从戒备转向照料或犹豫 → [角色独处又不肯说心事：让他对活物改变一项照料动作](#adapt-silent-solitude-through-care-for-living-thing)
+- **触发**：经典里强者办一件事很自然，新主角地位低但想做相似的事 → [同一招移给小人物：笑点来自身份不够，不能靠把人写蠢](#adapt-status-dependent-copying-creates-new-comedy)
+- **触发**：恐怖改编只有角色被吓的反应，需让异象放大已经存在的家庭冲突 → [把鬼宅改成家族戏：拿掉异象，这场家人仍该有事没谈妥](#adapt-ghost-story-keep-family-consequence-without-ghost)
+- **触发**：年代改编台词书面过长，希望观众听清但人物仍有语言指纹 → [古典译腔太难演：保留人物说话的节拍和用意，不照搬旧用词](#adapt-period-dialogue-preserve-rhythm-not-archaism)
+- **触发**：原作中异类长期受排斥，要把有人首次把它当普通人写成行为而非主题宣言 → [怪物被全员贴标签：让另一个人面对同一异常先提供普通帮助](#adapt-otherness-shown-by-opposite-first-response)
+- **触发**：兄弟姊妹的认可情节重复，要让观众看懂谁被大人选中 → [子女功能重复、认可没着落：合成一人，再让无恶意的来访者获选](#adapt-collapse-siblings-and-add-unwitting-benchmark)
+- **触发**：审样有真正放行权，权威点评太长，可改成业内人懂的否决动作 → [一串批评拖慢审样：让权威用业内人认得的信号否决](#adapt-knowledgeable-room-reads-silent-veto)
+- **触发**：加了角色或新媒介后，其能力看起来能直接解决主角要面对的问题 → [新增配角太能干会抢走主线：给能力真实的边界，而不是把人写笨](#adapt-supporting-character-cannot-short-circuit-main-problem)
+- **触发**：家族几条线平行、人物很久没聚，且日期不是事实限制 → [家里几个人的线各走各的：把可挪动的两件事放到同一次到场](#adapt-align-independent-family-events-for-a-direct-choice)
+- **触发**：关系必须表现共同未来，但居所或条件还没落实，内心描述过长 → [小说只说两人相信有未来：把承诺拆成他们共同安排的不存在的日常](#adapt-hopes-played-as-furnishing-a-not-yet-home)
+- **触发**：孩子或不善亲近的人在改编中有新朋友，需要拍出逐渐主动 → [慢热角色不是突然开朗：先允许被接近，再第一次自己靠过去](#adapt-antisocial-child-accept-then-offer-contact)
+- **触发**：爱情改编主角伤过朋友，必须在恋爱兑现之外收清友情关系 → [主恋爱线要收束：别让好友的道歉和选择沦为恋爱的奖品](#adapt-side-friendship-needs-own-repair-not-romance-substitute)
+- **触发**：家中同场几人都太像依次读小说，须兼顾真实语气和一项关键信息可懂 → [小说全员礼貌轮流讲话：饭桌可以抢话，但关键那句只让一个人说完整](#adapt-family-overlap-preserve-one-spoken-pivot)
+- **触发**：作品有可辨文学叙述声，而主角的沉默必须在场被保留 → [寡言主角不该解释自己：让必要的文学声音留给叙述者](#adapt-quiet-protagonist-voice-stays-with-narrator)
+- **触发**：科学或专业剧角色受击后要重新投入，原著中间状态一笔带过 → [角色恢复行动不要只说想通了：让他把专业做法重新交给一个人](#adapt-explain-science-through-proof-of-reengagement)
+- **触发**：纪实材料有人物过多，各人承担同一长期工作，影视可用合成人物 → [真事原型不止一位：保生活难题，合并人物时不把虚构选择归给真人](#adapt-composite-true-prototypes-own-choice-with-provenance)
+- **触发**：异类或旧对手关系转变想靠一段和解对白，缺一件双方能选的共同事情 → [两个阵营要从敌对转向互信：先安排一次不合作就都做不成的任务](#adapt-enemy-bond-built-through-one-needed-cooperation)
+- **触发**：角色依赖一段互助关系，成长要体现允许对方不必再回来找自己 → [舍不得同伴却真心想他好：把自己原本掌握的许可交还给他](#adapt-love-shown-by-removing-the-other-person-dependency)
+- **触发**：历史改编使用真实素材启发虚构谜题，词条或角色简介易把剧情写成史实 → [历史背景可考，新案件是虚构：不要把两者混成真事](#adapt-history-inspired-mystery-separate-fiction-and-checkable-layer)
+- **触发**：魔幻现实题材改到画面时，容易只突出蝴蝶花朵等视觉符号而漏掉现实后果 → [魔幻元素再美也不能遮现实代价：让异常与人物正事在同一场继续](#adapt-folk-magic-does-not-pay-real-world-consequence)
+- **触发**：家族大纲越写越像年表，长辈只负责说往事，后辈感受不到权威 → [家族牵涉多代：让管理家里的人既促成事件又被别人顶撞](#adapt-family-matriarch-as-hinge-not-history-narrator)
+- **触发**：原著帮助者只是照料工具，改编要关系互惠、不将人物缩成服务职能 → [帮主角的邻居不能只负责照料：给她一件即使主角不在也要做的事](#adapt-elevate-supporting-neighbor-with-own-external-goal)
+- **触发**：纪实灾难改编要保留群像中的互依与代价，原梗概只列领队行为 → [群体求生不是只拍营救英雄：用一个仍在共同生活的人组织众人的决定](#adapt-survival-ensemble-not-just-heroic-recap)
+- **触发**：时代改革常被改编成另场大事件，而家中的婚恋或生计看不出受到什么影响 → [历史大背景不是插图：让它改变家里正在商量的一项选择](#adapt-public-transition-enters-private-choice-through-rule)
+- **触发**：原文语言统一，作品已有不同社会场合，谁和谁说话的距离可通过语言变化表达 → [小说用通用语书写：影视在人物许可的场合恢复他的自然说话方式](#adapt-switch-spoken-language-where-relationship-audience-changes)
+- **触发**：古老组织的制度没有变，但所有成员写成静止符号，需让观众看见眼下怎么维持运转 → [古老仪式不像活人参加：让当代值班动作进入不变的礼制](#adapt-ancient-ritual-with-contemporary-maintenance)
+- **触发**：日记口吻鲜明但事件容易被旁白读完，人物如何重新评价同一件事须留在戏里 → [日记改编不照念：保留主角给同一件事取不同名字的态度](#adapt-diary-voice-as-selective-naming)
+- **触发**：原著靠专业人口述生态或信仰，新观众需要在主角见到的真实工作中自己明白 → [世界观靠一笔实际付出的资源说清，不让向导上一堂课](#adapt-world-value-revealed-by-costed-routine)
+- **触发**：行业戏只写台前成果，幕后工人的准备和交接被一句做完带过，看不出他们的贡献 → [成绩在台前，主角在幕后：用当场交接证明是谁把结果做出来的](#adapt-invisible-work-handoff-to-visible-success)
+- **触发**：奇幻家庭喜剧仅一人看见异物，伴侣写成背景或不断重复询问 → [一个人看不见异象：让他照样把手上的事做对](#adapt-unseeing-partner-acts-through-shared-work)
+- **触发**：改编现成的职业搭档争执，希望感情和争工作发生在同一动作上 → [职场吵嘴转疯癫喜剧：同一人既挡职业目标，也挡私人退出](#adapt-make-job-rival-also-hold-personal-exit)
+- **触发**：儿童冒险出门前有亲子冲突、回来只报平安；中途需要让孩子体会父母没说实话的压力 → [奇幻冒险不是逃离家庭线：让孩子做回照顾人的一方](#adapt-protector-faces-what-they-withheld)
+- **触发**：儿童第一人称只看见照料者在家务或安慰，电影要补成年人的自主选择而不抢孩子的线 → [孩子眼里的妈妈不只负责安慰：补一项她独自选择的工作](#adapt-caregiver-offscreen-work-bends-familychoice)
+- **触发**：原著改编准备加入主人公现场编出的寓言，但寓言没有真实听者或听完后没有变化 → [戏中故事不是漂亮插画：先给故事里的讲述者一个眼下要照顾的人](#adapt-invented-story-changes-real-listener-behavior)
+- **触发**：成长小说一字不差照成旁白，但刚进陌生专业团体的孩子既不信任大人也不可能一次说明全部处境 → [沉默孩子不是只有内心戏：让他把不同的话留给不同处境的熟人](#adapt-quiet-child-uses-different-safe-listeners)
+- **触发**：原著先讲大段个人前史才解释为何愿接一项任务，改编可用已有两次同类选择替代通史 → [招募戏不用读简历：用两次相似冒险追问他为什么还肯做](#adapt-recruiter-asks-about-repeat-risk-not-life-story)
+- **触发**：重要身世按原著很早亮出，但听到的人此时还没关系、揭晓等于人物说明 → [身世不是先读档案：等听的人已经做过一件会受身世影响的事](#adapt-background-earned-before-disclosure)
+- **触发**：领队永远冷静，原著写他扛下负担却没有可见结果，改编不是把他突然写成不称职 → [责任不只是会开会：同一位负责人尽完职责才让人看见代价](#adapt-keeper-show-obligation-and-private-strain)
+- **触发**：科幻喜剧太想逗笑，夸张台词让一向寡言的主角突然口无遮拦 → [不合主角口气的笑点：借他爱看的戏中戏说出来再反照现实](#adapt-assign-exaggerated-lines-to-inworld-fiction)
+- **触发**：条漫主要人物出场较晚，动画要提前用群像，不能把后续变化的起点一并剪没 → [条漫压篇幅提前人物：把以后会变的那一处先保住](#adapt-comic-order-shift-but-keep-long-arc-evidence)
+- **触发**：家庭改编反复拍家常菜怀念先人，却没写新家人如何被真正接住 → [旧家常菜不是怀旧摆设：让新来的人不能照旧吃](#adapt-memory-food-needs-real-change-for-new-member)
+- **触发**：怪物共生的原著换新主角，人物同住或共享身体就被写成自动信任 → [被迫共用一处：写清两方各自先让出一件事](#adapt-incompatible-cohabitants-prove-mutual-rules)
+- **触发**：受压人物书信与心声很多，若全部删除会变成等别人主导，公开反抗又不能提前 → [女主的欲望不能只在被许可后出现：先让观众看见她能想象的自己](#adapt-let-imagined-capacity-precede-public-expression)
+- **触发**：儿童成长改编把教师、民警或照护者写成一场过后就消失的好人，孩子之后的决定没支撑 → [孩子得救不能只靠那位大人很善良：给照护者一个会回来收尾的承诺](#adapt-child-care-institution-needs-an-adult-followthrough)
+- **触发**：成长改编老用领导表扬或升职让新人得到归属，观众没看见新手原先被排除在哪儿 → [职场新人不必首集夺冠：让他第一次领到同事做的正常活](#adapt-workplace-initiation-is-equal-task-not-medal)
+- **触发**：职场爱情原著把一方写作另一方的想象或背景板，影视需要平等的相互吸引 → [恋爱写成棋逢对手：先让在书里被观看的人下班前有一仗](#adapt-supporting-lover-needs-professional-stakes-away-from-romance)
+- **触发**：体育传记靠强方言建地域，但比赛关键抉择、亲人说服和观众理解开始互相打架 → [地方体育传记的方言别淹没关键抉择：地域节奏保留，关键句让人人看懂](#adapt-dialect-signal-not-load-bearing-information)
+- **触发**：全片都是亲人或师傅领路，末段还每一步提醒，胜负读成老师的功劳 → [体育传记不让教练替运动员赢：最后一次读局交给上场的人](#adapt-biopic-climax-coach-steps-out-without-erasing-work)
+- **触发**：听障家庭或照护改编把青年写成不可替代的唯一翻译和帮手，求学离开像失责 → [离家不是抛弃：让那个最想留下的人亲眼见一次别人也接得住](#adapt-care-role-lets-leaver-test-other-support)
+- **触发**：原著排版用缺字、空白泡泡或字掉了表示没接收全，改写时加旁白等于替人物补齐 → [人物只接收到半句话：下一步写他据哪半句误解，不补全给他](#adapt-translate-perception-gap-into-turn-taking)
+- **触发**：悬疑原著两位普通人用于证明案情，改编后除了提供证言和受惊就没自己的剧情 → [推理里的证人不是会说话的物证：让证词反过来给本人出难题](#adapt-witnesses-stop-being-only-procedural-evidence)
+
+<a id="route-a4"></a>
+### A4｜结构、时间、空间与结尾
+
+- **触发**：改编里长期怀疑长辈故事的人，必须靠自己接过讲故事完成关系变化 → [故事到最后需要被质疑者亲口接续：让同一个现实起点进入他讲出的第一段](#adapt-pass-the-story-to-the-former-skeptic)
+- **触发**：主角只接到结果；若一直跟他，观众会将可解释的外部决策错当随机厄运 → [只跟主角会看懂遭遇却看不懂为何还在持续：增设有限的上游决策线](#adapt-place-a-cause-outside-the-protagonists-view)
+- **触发**：改编群像成限量集数，每一集想换主视角又怕观众看到开头以为重启故事 → [长篇群像每集换主要视点：把上一集决定的代价交给下一人](#adapt-relay-focal-character-at-cost-handoff)
+- **触发**：开放改编的短篇集共享一处生活空间，但单独的故事没有彼此后果 → [几篇独立短故事要变一部：让真实共用地点产生具体互相影响](#adapt-use-common-institution-to-weave-standalones)
+- **触发**：原作靠回忆慢慢对读者补关系，电影早段情绪却可能不知从何而来 → [观众还没见过关系就要看主角受影响：把关键过去搬到后果之前](#adapt-move-key-past-event-before-aftermath)
+- **触发**：影视化过去与现在都依赖同一感知，但字幕和颜色只告诉时间、没有帮观众分辨叙事关系 → [过去和现在都从人物心里看却分不出哪段：先换观众的知情方式，再进入新时段](#adapt-change-perception-contract-between-times)
+- **触发**：小说落在人物到话筒前，电影化担心观众以为故障式断尾，但不能替人物定唯一结局 → [原著停在尚未决定的一句话：银幕可让互斥的收尾由拍板的人否决，写清选择权](#adapt-show-veto-holder-reject-proposed-ending)
+- **触发**：后半离开熟悉空间，书里是幼童视角，拍成大人解释全貌后像换了故事 → [孩子视角遇到前后世界剧变：不升级成上帝视角，重筛孩子能懂的外界](#adapt-split-major-place-change-keep-child-filter)
+- **触发**：记忆不可靠，公寓一会儿像他的住处一会儿不像，怎样让观众知道乱是刻意的 → [舞台反复对话到了电影仍可是一处空间：让物件改位表明认知出了错](#adapt-subjective-space-alter-one-persistent-feature)
+- **触发**：长篇想拆上下集，希望上集不是等下一集才能成立的半段 → [分两集不是一半截断：找两条人物道路正式分开的位置](#adapt-split-at-irreversible-choice-not-duration)
+- **触发**：原著纪实推理靠来调查的局外人，重写想让案件之前人物就有自己的生活 → [调查员结案不是内容唯一答案：改用承担后果的人，看同一事件如何改变关系](#adapt-redraft-from-resolver-to-people-living-consequence)
+- **触发**：神话结尾不想拍角色的最终结果，但观众不能连他的决定都没看见 → [结局不拍后果可以，先把主人公这次选了什么拍明白](#adapt-leave-outcome-open-close-decision)
+- **触发**：女主常讲杂技团的故事，怎样别让几段插入插得观众不耐烦 → [看似无关的童话支线：结尾交出它就是眼前人历史的物证](#adapt-secondary-fable-reveal-real-person)
+- **触发**：跨时代改编只改服装地名，观众不信这几个后辈有权争 → [神话改到新地域：保住‘把权力交给后辈’的命题，重写谁有资格接手](#adapt-original-myth-role-through-local-rules)
+- **触发**：同一个结局写了表白、见家人和婚后，觉得三段都拍才完整 → [结局版本不是谁撒糖多：按最后要交代的关系进展选停点](#adapt-source-finale-choose-endpoint-not-extra-scene)
+- **触发**：预见未来的内容提前剧透，但主角的关键选择还没成立 → [故事提前报出坏结局：让预见服务眼下仍可做的选择](#adapt-known-future-cost-returns-to-current-choice)
+- **触发**：被调走后可能不认得故人，尾声只确认身份与牵挂，不让他回原岗 → [主角离开时可能被抹掉过去：尾声证明他还是原来的他，不提前让他归队](#adapt-confirm-identity-leave-return-open)
+- **触发**：多集使用未具名的叙述声音，最终要在画面中交代是谁在讲 → [旁白身份最后才揭晓：从第一集就限制他能知道的事](#adapt-narrator-reveal-constrain-knowledge-early)
+- **触发**：原作人物曾互相伤害，结尾有和解空间但不能把整体后果一笔勾销 → [结局要偏温暖还是苦涩：先定这集的关系最多能修到哪一步](#adapt-choose-repair-ceiling-for-ending-tone)
+- **触发**：跨年代悬疑过于围绕案件，配角在现时只有查线索或过去才出现 → [配角只在过去出现：让他在现在留下一项被年月改变的生活动作](#adapt-secondary-character-show-cost-in-two-eras)
+- **触发**：经典正传不可改，想从没被记载的小角色补一段完整支线 → [有名故事里补无名人物：先锁住正传两端，让新故事只改变他们自己](#adapt-side-quest-fit-between-two-locked-canon-events)
+- **触发**：原作跨年代详叙一生，改编篇幅有限且要保住晚年一段关系 → [跨度几十年却只有一小段片长：把漫长经历折进终点那段关系](#adapt-long-biography-start-at-one-impossible-homecoming)
+- **触发**：同一作者的不同短篇准备合编，各自保留特色但每集都要向同一问题推进 → [拼几篇短故事成一季：给同一个现场听者一个没收齐的答案](#adapt-short-story-cycle-with-active-listener-spine)
+- **触发**：家族戏跨数年，连续场只靠字幕跳时，观众误读来得太快 → [几年一跳像事情挤在一周：让已经变了的人与旧生活用品一起出现](#adapt-years-elapsed-through-child-and-room-without-recap)
+- **触发**：最大信息反转刚落下就黑场，观众无暇理解人物接下来怎样面对它 → [原著以揭底结束：给一个无解释的余拍，让人重新感觉身处的世界](#adapt-after-reveal-room-for-ordinary-world)
+- **触发**：原著去向已定，但未交代为何想到这里、为何临走舍不得 → [神话只写必须归返：让主人公在来处与此地之间有能看见的取舍](#adapt-myth-return-kept-reason-made-lived)
+- **触发**：小说换国别、年代或行业，主角与外界相逢的核心规则仍要成立 → [把幻想故事搬到新地方：改日常环境，不改遭遇赖以成立的禁制](#adapt-localize-place-not-visibility-rule)
+- **触发**：故事结尾要回答能否被接纳，不必把非典型角色改成另一种形态 → [结尾奖赏原来是变成正常人：改成决定接纳的人先放下标准](#adapt-acceptance-earned-by-observer-changing-not-outsider)
+- **触发**：幻想长线反复靠能力解决事，结尾要让主动放弃真正有代价 → [法器曾带来快乐也带来祸：结尾先让它完成一次告别，再主动放弃](#adapt-power-renounced-after-one-last-legitimate-use)
+- **触发**：历史或科幻跳数代，读者记得制度但新观众很难识别它一直在做什么 → [跨百年留不住同一群角色：让制度的同一席位反复遇到不同的人](#adapt-multi-century-institution-embodied-by-renewed-office)
+- **触发**：前作靠名字确立个人定位，续集保名字但要对称展示一种全新的关系 → [系列同一个名字不必重复解释：续集用它追问角色是否愿意承担新身份](#adapt-series-name-motif-changes-role-not-identity)
+- **触发**：移居或离别自传原作线性，在改编里用长回望但现实框架需要动机 → [自传碎片改成长回顾：从今天真的想离开的地点打开往事](#adapt-memoir-flashback-anchored-in-present-departure-decision)
+- **触发**：原著本身按几天分章却不断回忆梦见，改编不能靠年份字幕串起来 → [时间跳来跳去：以同一组按日推进的现实节点接住梦和倒叙](#adapt-numbered-days-hold-nonlinear-tangents-together)
+- **触发**：非人旁白角色在小说里反复出现，影视保住特色但不想集集解释 → [小说的非人叙述贯穿全书：集中到只有这个见证者能讲的一集](#adapt-condense-unusual-narrator-into-one-episode)
+- **触发**：两位同伴进同一行业，一人不适合原职业却不能被写成陪衬 → [同起点的两个朋友职业分岔：让失败者拿到另一种真正的工作](#adapt-two-friends-diverge-work-without-breaking-bond)
+- **触发**：游戏改编常从可选读物或短配角关系得到故事，但原玩家可完全略过 → [游戏里的可选故事可以独立成集：给它自己的结尾，再把一样东西交还主线](#adapt-game-optional-background-becomes-episode-with-gift-forward)
+- **触发**：跨年龄的传记人物在现实对话中吞回疑问，又不能让观众只看见面无表情 → [传记内心争辩：让两个年龄的自己意见相反，回来时一句话也没说](#adapt-past-selves-disagree-then-return-to-scene)
+- **触发**：带着年代标签的群像要跨地域本地化，逐人换名字后仍像旧地居民 → [跨国翻拍老屋群戏：先问哪些年代的人真可能来过这地方](#adapt-localize-history-through-place-occupants)
+- **触发**：两人分开后的尾声必须让观众看出演变与怀念，擅加对白或重逢会推翻已定结局 → [无对白的关系尾声：让旧默契还在，不把两人强凑回去](#adapt-shared-wordless-token-means-presence-without-reunion)
+- **触发**：原作事件已完结，想改成新案或新一季，不复刻名场面也希望调性相认 → [黑色喜剧续作换整起事件：保留这群人面对怪事的社会习惯](#adapt-anthology-port-social-reflex-not-event)
+- **触发**：单元改编突然跟配角，原来的主角像被编剧忘记；又不该抢去这一单元 → [焦点转给配角时：旧双主角也要在这时各有一件事在忙](#adapt-parallel-focus-preserve-displaced-leads-current-task)
+- **触发**：改编想用名画、传记或旧戏映照主角，可一出现就讲意象会像导演替观众解读 → [历史镜像别拿来硬解释：主人公先因私人兴趣关注它](#adapt-historical-mirror-start-as-honest-interest)
+- **触发**：拍到中段出现新的人情承诺，原著结尾只回早先已处理完的家族节点 → [改编新增一条可信关系：结尾改去偿还这条线，不照旧走纪念流程](#adapt-revise-ending-to-pay-specific-new-obligation)
+- **触发**：改编到原作结尾后另做续篇，不能靠翻盘抹掉回归与前季胜利 → [闯关故事已回现实：先演回归留下的缺口，再找为什么重返](#adapt-life-after-return-has-a-cost-before-sequel)
+- **触发**：改编有一条独立创作线，常被删成背景设定，期望和主线因果接轨但不能替主角出手 → [创作者小传不是插播：让他做完作品之后改变主线人物的处境](#adapt-craft-completion-precedes-quiet-causal-gift)
+- **触发**：扩写漫画世代线，正传旧角色结局已经成立，却想使旧事在新人身上产生新问题 → [漫画旧角色不是来客串：新人物第一次行动要承接前代尚未结束的负担](#adapt-canon-gap-makes-descendant-inherit-unfinished-burden)
+- **触发**：跨世代历史改编常用编年叙述，主题相同却想让当代线显示另一种可选途径 → [两代人的困境可以并剪：让相似压力换一个答案，不让后辈重演祖辈](#adapt-identity-pressure-parallel-by-asymmetric-choices)
+- **触发**：刑侦或市井改编跨南北，若只换方言服装，旧城里靠人介绍、接触的桥段在本地不可信 → [移到新城市别换招牌就完：重写大家会在哪遇到能办事的人](#adapt-district-rooted-genre-details-are-contact-opportunities)
+
+## 影视改编案例正文
+
+<a id="adapt-withheld-prior-cause-not-two-facts"></a>
+### 同一件事看两遍才知道误会起因：第二遍只补当时看不见的因果
+
+**原始证据**：[片方制作资料或主创访谈](https://www.focusfeatures.com/article/production_notes___atonement)。《赎罪》片方制作笔记 Adaptation 段，导演谈多个真相，制片明确同一事件多视点；并用后文的 Cecilia/Robbie 喷泉段定位实物和人物。不把主创描述当逐镜回放。
+
+**何时选用。** 观众第一次需要跟见证者作出合理但错误的推断；第二次才能知道事件起因。
+
+**检索辅词**：重复看现场、把那件事重放、第二次视角、重新回同一幕 / 第一遍漏掉、原先没看见、被挡住、藏着的原因
+
+**写法。** 先写两版共有的动作与物理结果，再单列第一视点合法不能知道的一拍，将它给第二视点。第二次揭露的是新证据，不是第一个镜头重播，也不是旁白声称观众被骗。
+
+**不用。** 两个口述版本仍未核实时不能写成事实；剧情只有另一种情绪、无新信息时不重演。
+
+**原创练习。** 门房先从窗里看见送件人把信抛进水桶，以为毁信。之后同一水桶、同一抛信时点，院内人看见送件人刚接到纸边火星才抛下；信仍浸湿，改的是原因，不是结果。
+
+<!-- end:adapt-withheld-prior-cause-not-two-facts -->
+
+<a id="adapt-delay-clarification-keep-false-reading-fair"></a>
+### 把原著已说清的消息推迟：让角色和观众一起误读，但保留纠正的条件
+
+**原始证据**：[Netflix Tudum 编剧 Bass 与 Winslow 对谈](https://www.netflix.com/tudum/articles/persuasion-interview-anne-fourth-wall)。采访讨论误导处：原著 Anne 到 Bath 前已知 Benwick 与 Louisa 订婚；改编推后澄清，让她误把 Louisa 的对象当成 Wentworth。
+
+**何时选用。** 原著提前交代订婚对象，改编想让误以为旧爱订婚的悬念多撑一场。
+
+**检索辅词**：误会订婚、认错对象、没说完整、合理误读 / 延迟澄清、后面核实名字、真实答案迟到、先别说明是谁
+
+**写法。** 设计一句无歧义但没说完整的话，附上角色依常理会补错的背景，然后让名册/当事人补全，不靠临时造谣。
+
+**不用。** 不要改掉已确立的人物事实；如果观众已从其他线拿到完整信息，就不是同一招。
+
+**原创练习。** 原著明确租约是姐姐续的。改编上半只让售票员说‘你家来续过’，弟弟因父亲刚来过镇误以为父亲留下；后半签名出现，观众可复盘：前面没有人说过是父亲。
+
+<!-- end:adapt-delay-clarification-keep-false-reading-fair -->
+
+<a id="adapt-threshold-declare-story-not-document"></a>
+### 改编的核心是不同人相信不同故事：先标明这是被讲述的版本，再让观众看见争议
+
+**原始证据**：[Sebastián Lelio 接受 Film Cred 专访](https://film-cred.com/interview-the-wonder-director-sebastian-lelio-the-wonder-netflix/)。采访开场，导演回应影片从现代片场进入十九世纪故事。原作 Emma Donoghue 小说；可核对的是片场框架和导演谈法，不是要求每部改编露出摄制组。
+
+**何时选用。** 历史传奇里真假不是后期彩蛋，观众应从开头分清呈现的故事和事实主张。
+
+**检索辅词**：故事不是记录、有人讲故事、谁的版本、重演不属史实 / 显示片场、显露叙述框架、先亮明是重演、可看见搭起的布景
+
+**写法。** 第一句或第一个画面交代谁在提供这个版本，再给一个年代、身份或地点的唯一稳定锚；随后安排两组人物各自如何解释证据。
+
+**不用。** 不能为题材自带宣传包装就露片场；若观众需要误把重演当真实证据，勿用。
+
+**原创练习。** 博物馆员展开一张明确标为后人重绘的河图；进入旧城那年，一边把水门开启归为祖训，另一边找到值班簿。先交代图是重绘，不提前回答谁说真话。
+
+<!-- end:adapt-threshold-declare-story-not-document -->
+
+<a id="adapt-frontload-late-character-as-evaluative-frame"></a>
+### 原著后半才出现的关键人物：开头先借她的立场，让观众知道该质疑谁
+
+**原始证据**：[洛杉矶时报 Villeneuve、Roth、Spaihts 等主创对谈](https://www.latimes.com/entertainment-arts/movies/story/2021-08-24/dune-screenwriters-adaptation-novel)。报道直接采访电影编剧，指出《沙丘》将小说后段登场的 Chani 前移并增强存在；这对前置人物的理解不等于确认每条序幕设定。
+
+**何时选用。** 世界观太大，一开场只有大家族历史，后半受影响的人反而没位置。
+
+**检索辅词**：晚出场、后半出现、后来才遇见、受损者前置 / 开场换立场、先给当地人的损失、先看受影响的人、在主角出场前提问
+
+**写法。** 选一名承担制度后果的人，让她先陈述当天实际损失/判断，主角仍在其原位置入场；保留长线两人的相遇时机。
+
+**不用。** 前置不等于让她提前认识主角或发生原著后续的事件。
+
+**原创练习。** 家族海运史先不念。未来才合作的渔村孩子开头看到岸权标志被换掉，随即进豪宅跟少爷今天的迁任；观众知道他接手的资源对谁有代价。
+
+<!-- end:adapt-frontload-late-character-as-evaluative-frame -->
+
+<a id="adapt-origin-template-distinguish-variants"></a>
+### 同一个经典人物有多种版本：介绍共用一套句法，每次只点此人的例外
+
+**原始证据**：[Sony 官方最终校版剧本](https://origin-flash.sonypictures.com/ist/awards_screenplays/SV_screenplay.pdf)。《蜘蛛侠：平行宇宙》剧本开头 SEQ.0100 用漫画页和一句重复式自述引出 Peter；后续 Peter B. 等重复句式但提供不同历史。证据为剧本。
+
+**何时选用。** 漫画改编有好几个同名英雄，逐个从零解释肯定乱。
+
+**检索辅词**：同姓同角色、同一英雄多个版本、平行世界人物、不同版本同名 / 起源句式一样、同一格式、每次展示例外、如何分清版本
+
+**写法。** 一次建立‘叫什么—怎么进来—现在有何不同’三槽；后续角色跳过已知恒量，把例外放同一槽，观众按位置比较。
+
+**不用。** 不是机械重复整段：共享规则一句后必须有此人的例外或选择。
+
+**原创练习。** 三个被冻结的气象员都用同一事故登记号做开头；一个没有醒来、一个返岗却失去航线记忆、一个早辞职却保有旧钥匙。不要三段都讲冻结科技。
+
+<!-- end:adapt-origin-template-distinguish-variants -->
+
+<a id="adapt-loss-of-real-name-first-person-recovers"></a>
+### 条例给人物编号：第一集可以让观众私下知道本名，而体制里继续没资格用
+
+**原始证据**：[TIME 对 Bruce Miller 的采访及书剧对照](https://time.com/4759957/handmaids-tale-book-vs-show-differences/)。《使女的故事》改编者 Miller 谈与原作者确认变更；对照列出小说中的名称未明定，第一集末剧版明确 June。
+
+**何时选用。** 反乌托邦里人人都叫编号，开头怎样让观众记得这是个具体的人又不改规则。
+
+**检索辅词**：编号替代姓名、被叫代号、没有资格用真名、身份公牌 / 本名只让观众知道、私下报本名、保住自己的名字、以后当众仍叫编号
+
+**写法。** 区分公开标签和私下选择的一次自称，再写一件物件怎么证明这是她自己的称呼，不用大段身份履历。
+
+**不用。** 原著若将身份保密作为核心推理答案，不可照用；除非剧情允许，不把本名当所有角色已知。
+
+**原创练习。** 厂里都叫她检票员08。下班后她把领回的儿童存包牌交给弟弟，内层印着学徒时自己划的‘荷’，下场仍有人按08叫她。
+
+<!-- end:adapt-loss-of-real-name-first-person-recovers -->
+
+<a id="adapt-frame-listener-tests-genre-promise"></a>
+### 故事套故事怕观众抗拒：让框架里的听众替他们问，而且他自己被故事改变
+
+**原始证据**：[Criterion 发行页与 Scriptnotes 386 场景对照](https://www.criterion.com/films/29368-the-princess-bride)。Criterion 确认 Goldman 改编由祖父为生病孙子讲书，孙子开始不情愿；Scriptnotes 386 对照作者原书父亲讲故事框架与电影的家庭内重排。
+
+**何时选用。** 古老传奇一开场只听长辈解释，年轻观众还没找到为什么要听。
+
+**检索辅词**：长辈讲故事、给小孩读书、故事套故事、在框架中讲故事 / 小听众提问、听的人变了、他一开始不想听、听众要求继续
+
+**写法。** 找受众最可能的一项质疑，让框架角色先表态；结尾同样由他做一个与开头相反的小动作，不让他背书式总结。
+
+**不用。** 讲述框架若不得不抢主线的重要情绪，减频；不是讲到一半就为解释停一次。
+
+**原创练习。** 小孩说港口故事全吹牛，祖父不解释历史只答应读到第一条有记载的航线。等故事结束，孩子把之前随手关掉的录音键重新打开。
+
+<!-- end:adapt-frame-listener-tests-genre-promise -->
+
+<a id="adapt-open-cultural-echo-without-viewer-homework"></a>
+### 现代改编要让人看见古典原型：开头点一下谱系，随即给本地人物自己的目标
+
+**原始证据**：[Cambridge UP 学术作者的首场核对](https://www.cambridge.org/core/books/abs/screening-the-golden-ages-of-the-classical-tradition/gilding-american-history-through-song-culture-in-o-brother-where-art-thou-2000/D54EBD4E77666A1092769AADF1EE2B18)。该章明确记载《逃狱三王》首场先以《奥德赛》开头文句标出谱系，以及电影口传音乐与史诗关系。这里引用成片位置，不称导演逐段照搬。
+
+**何时选用。** 想改古典长篇但很多人未读过，开头不做教材仍能看懂。
+
+**检索辅词**：古典母题、古典原型、观众没读过、标出渊源 / 新人物先有目标、无需读过也懂、现代角色要干什么、本地行动自立
+
+**写法。** 只用一种轻信号示意来历；紧跟当代此人到底要返何处、现在为什么回不去的可见事实。
+
+**不用。** 如果观众缺原典便不理解人物要什么，勾连失败；不要用古典片段代替信息。
+
+**原创练习。** 以民间渡歌题名提示借用了归乡母题，紧接返乡者发现改线告示，先找监护人托付的箱子。没听过歌也懂他要办什么。
+
+<!-- end:adapt-open-cultural-echo-without-viewer-homework -->
+
+<a id="adapt-bring-pursuit-forward-between-local-arcs"></a>
+### 连载改成短季但每到一站都像重新开局：提前让同一条追赶线产生后果
+
+**原始证据**：[创作者资料或片方对照](https://www.gamesradar.com/netflix-one-piece-steven-maeda-interview/)。《ONE PIECE》真人版联合主创 Steven Maeda 在采访中说明把 Garp、Koby、Helmeppo 的追赶提前，让前段不只有一站一换的对手；Netflix 官方第一季回顾另证 Koby 和 Luffy 在首集结识、随后选择不同路线。所借是结构用途，非改编授权。
+
+**何时选用。** 改编多个单元章节，每一单元都有新对手却看不出主线怎样越走越紧。
+
+**检索辅词**：换新麻烦、单元、新对手、重开、短季、每站都像重启 / 追赶、追兵、追查、追回、主线逼近、一直追着
+
+**写法。** 从后文找已经存在、目标不变的对方线，问早一集展露其动作是否让主角下一站的选择真的变窄。每次回到追赶线都必须交付新状态，不要重复报距离。
+
+**不用。** 若原作者限制重要人物出场、提前见面会破坏知情顺序，或故事要刻意保持各单元独立，不可使用；不等于给开头再加一个抢戏对手。
+
+**原创练习。** 主角每集去一个货站核对缺件，只要各自的站长危机结束就无后果。原稿后段已有封存组，可在首站结尾交代该组登记了错号，在第二站让同一编号对应的领取权限被取消；两站危机仍各自成立。
+
+<!-- end:adapt-bring-pursuit-forward-between-local-arcs -->
+
+<a id="adapt-resolve-small-goal-while-big-crisis-open"></a>
+### 大局的答案必须留白：提前欠下一个小目标，结尾让人物真完成它
+
+**原始证据**：[片方制作资料或主创访谈](https://www.netflix.com/tudum/articles/leave-the-world-behind-ending-explained)。Netflix 的 Sam Esmail 访谈 Why is Friends in Leave the World Behind? 节：原著已有追剧线，电影扩大为贯穿动机；网络中断打断追剧，Rose 最后找到实体媒介启动末集。主创说明小目标对人物完结的意义。
+
+**何时选用。** 结尾不回答外部危机来由，却不能把前面主视角人物的承诺也悬空。
+
+**检索辅词**：大灾难、大局、真相、末日、末日悬而未决、危机没回答 / 小愿望、小目标、先欠、兑现、完成一个小愿望、近处的小目标
+
+**写法。** 区分全局谜题与人物此刻可完成的承诺。把小目标在开头交代为其日常，而不是结尾临时摆一个物件；至少一次原来方式失败，最后由主角主动完成。
+
+**不用。** 不是所有悬疑都该留白；若本集承诺就是查出大局真相，小目标不能代偿。
+
+**原创练习。** 城里停电原因不揭。开头男孩答应给朋友播放录下的最后一首曲，手机没电；撤离前他从既有器材箱取出手摇播放器，终于摇出曲尾。灾难未解决，约定确实兑现。
+
+<!-- end:adapt-resolve-small-goal-while-big-crisis-open -->
+
+<a id="adapt-give-a-distant-ensemble-a-shared-investigation"></a>
+### 人物来自不同条线却不像同一部剧：给他们共同可以核对的异常
+
+**原始证据**：[片方制作资料或主创访谈](https://www.netflix.com/tudum/articles/3-body-problem-teaser-release-date)。Netflix《3 Body Problem》官方 Why are some of the characters and locations different… 段：主创列时间与人物重排、当代主要迁英国；开头梗概给一组科研人员与调查者共同应对现实异常，角色档案标 Oxford Five。不是声称小说无相同概念。
+
+**何时选用。** 重排跨年代跨地区长篇群像；需要使当前互不相连的工作不被观众误解成独立篇章。
+
+**检索辅词**：人物隔得远、分散的主角、各自一条线、群像彼此不认得 / 同一异常、共同调查、同一件证物、一条可核对线索
+
+**写法。** 先为并置人物找同一条可核证的异常，每人读到它的途径与选择可以不同。关系先使证据流动，不能让所有人直接拿到同样结论。
+
+**不用。** 擅改角色所属立场、现实事件或职业权限时不可用；若是独立故事合并只需要共享生活空间，应用共用机构卡而非强设共同案件。
+
+**原创练习。** 三条旧线：夜测员见压力曲线失常、屋管员被投诉漏水、维修生收到旧阀位单。改编先让三人从不同入口依次确认同一个阀号，不合成看见曲线的人和有钥匙的人，各自决定仍不同。
+
+<!-- end:adapt-give-a-distant-ensemble-a-shared-investigation -->
+
+<a id="adapt-delete-exposition-relocate-to-active-question"></a>
+### 删掉说明性的配角：让正在查事的老角色问出同一条动机证据
+
+**原始证据**：[Netflix Tudum 片方书剧对照](https://www.netflix.com/tudum/articles/anxious-people-book-vs-show-difference)。No therapist 节明确：剧版删 Zahra 的治疗师，把解释她为什么到公寓的必要信息放进父子警察的询问；这是一处实际改动，不是主创意图推断。
+
+**何时选用。** 心理咨询戏想删，片子里就没人问她为什么去了事发现场。
+
+**检索辅词**：配角、说明人、解释的人、删人、删咨询师、删解释角色 / 查事、问出、追问、查明、放进正在查案、由原有角色追问
+
+**写法。** 给要删除的场画下功能：让谁得知哪条因果。把同一功能移给主线已有的问答，并让回答当场修正案件判断，别只把旧台词硬塞给侦查者。
+
+**不用。** 不适用当诊疗关系本身改变她的选择；删场后仍须保留承接事实的知情人。
+
+**原创练习。** 法庭短剧删心理老师回忆；安保员问谁刷了坏门，她不得不拿出亲属的住院押金单，解释为何曾借出工卡。问题改变调查方向，不只是讲过去。
+
+<!-- end:adapt-delete-exposition-relocate-to-active-question -->
+
+<a id="adapt-save-unused-beat-of-established-day"></a>
+### 收尾要重返两人的第一天：首集先让关系成立，留一个没见过的动作作结
+
+**原始证据**：[Netflix Tudum 探访主创与剧本摘页](https://www.netflix.com/tudum/features/one-day-day-st-swithins-vennel-steps)。The script 节：作者 Nicholls、编剧 Taylor、导演 Manners 对照小说与剧集；剧版把相识大部分放到首集，保留额外对话与未见的亲吻给第14集。
+
+**何时选用。** 年代跨度很大，结尾想回到两人认识当天，不想只放重复素材。
+
+**检索辅词**：认识当天、回到初见、第一次相遇、首集那一天 / 没见过的新动作、补之前没见的一瞬、尾集给新信息、同一地点新细节
+
+**写法。** 首场写足够成立的关系因果，另外留一个会在结局重新定义关系的动作；末集用已发生的结果唤回那天，只补新证据。
+
+**不用。** 不用来隐藏会令首集选择无法理解的事实；终章不能只复播开头。
+
+**原创练习。** 首集两名新生抢着替对方交了失物，观众以为都是客套。最后一集拆迁当天回看当年，补见其中一人晚些返回又把登记本上相邻的两个名字重新写清；重复的是教室，新增的是主动留下联系的动作。
+
+<!-- end:adapt-save-unused-beat-of-established-day -->
+
+<a id="adapt-process-montage-to-contested-why"></a>
+### 专业流程不能全删：把重复步骤压成一次被质疑的必要前提
+
+**原始证据**：[《降临》编剧 Eric Heisserer 自述](https://talkhouse.com/how-i-wrote-arrival)。第一节讲把多段基础语言教学缩并进 Louise 向上校说明为何问题不能直接问的场；这是编剧对草稿修改的自述。
+
+**何时选用。** 原作许多训练和术语，删掉观众不懂为何现在不能直接问关键问题。
+
+**检索辅词**：不能跳步、为什么要先做、基础试验、先决概念 / 上司质疑、非专业者追问、把训练场压缩、拆解关键问题
+
+**写法。** 列出目标问题，挑一个没有先决概念就会误读的词，让不懂流程的决策者提出跳步要求，专家用一例纠正。
+
+**不用。** 若过程每一步产生不同悬念或代价，保留关键步骤，不是全改成课堂。
+
+**原创练习。** 维修员被催直接加热救苗，他指给镇长看同一表记代表警报或室温；必须先辨图例，否则会把温室拉进另一模式。两人达成先验一支传感器的新动作。
+
+<!-- end:adapt-process-montage-to-contested-why -->
+
+<a id="adapt-create-early-debt-pay-convergence"></a>
+### 群像线结局要重聚：先改好开篇共同经历，再给终点一个独立来由
+
+**原始证据**：[Patrick Somerville 关于 Station Eleven 的新旧故事采访](https://www.esquire.com/entertainment/tv/a38530784/station-eleven-book-to-tv-differences/)。采访及书剧事实对照：剧版让 Jeevan 从首集领 Kirsten 回家开始有共同经历；结局机场汇流再相逢。
+
+**何时选用。** 终章两条主角线在同一处碰面但没有先前共同经历，旧版像作者硬拉到一起。
+
+**检索辅词**：末尾重逢、群像线汇拢、终点遇见、重新碰面 / 开头有共同经历、各有正事去那里、抵达各有来由、不是偶遇
+
+**写法。** 分别写出两条线去终点的独立任务、首场未完成的关系职责、重遇时才可完成的事。
+
+**不用。** 终章地标本身不够，两人抵达都须有正当任务；不用强让每条支线重合。
+
+**原创练习。** 开篇停电，大叔带学徒摸到暖屋却在门外失散。若干年后一个被请去修总站发电机，一个来取社区新配额，各有来因；两人用以前约定的敲门回声相认。
+
+<!-- end:adapt-create-early-debt-pay-convergence -->
+
+<a id="adapt-genre-lecture-as-object-cause-chain"></a>
+### 陌生行业不先发百科：拿眼前一件东西，从上游决定追到主角手里
+
+**原始证据**：[Aline Brosh McKenna 谈《穿普拉达的女王》的场景创作](https://pod.wave.co/podcast/how-to-fail-with-elizabeth-day/aline-brosh-mckenna-the-rom-com-queen-who-wrote-the-devil-wears-prada)。播客 cerulean 段编剧本人说按角色和镜头台词重写这段；片中 Miranda 拿 Andy 的毛衣色为例解释行业如何影响她以为独立的选择。
+
+**何时选用。** 原作在解释行业影响力，影视化让人物对着大段设定讲话听不下去。
+
+**检索辅词**：不懂行业、职业术语一堆、讲行业百科、外行说没关系 / 手里物件追根、从上游追到手里、从产品解释行业、眼前物件的来路
+
+**写法。** 让外行先指出眼前物件无关，再给可追溯的两至三环，最后回到她手里的结果，给她修改判断的动作。
+
+**不用。** 如果物证与行业决定无可查的关系，不编造真实流程；先确认因果是片中角色的主张还是世界事实。
+
+**原创练习。** 新人说村里的红标签只图好看。老收货员让她翻今年首批订单、对仓门相同编号，最后在她手里那件红签包找到漏标的同批货，马上影响她是否放行。
+
+<!-- end:adapt-genre-lecture-as-object-cause-chain -->
+
+<a id="adapt-sleeve-source-middle-with-motive-and-aftermath"></a>
+### 薄童书的事件足够但动机太短：只在开头和事后补因果，不另写一整条大事件
+
+**原始证据**：[Wes Anderson 在《纽约客》随组报道中的直接说明](https://www.newyorker.com/magazine/2009/11/02/wild-wild-wes)。Anderson 说他和 Noah Baumbach 把原著当作第二章，补写前后两章；[耶鲁电影资料馆制作笔记](https://web.library.yale.edu/film/notes/fn00006)另证实正式结尾参考 Dahl 档案中考虑过但未出版的版本。
+
+**何时选用。** 原著的中段动作都要保留，电影开头没理由做、结尾没交代做完家庭怎么办。
+
+**检索辅词**：短原著扩写、薄童书、只够中段、不可改中段 / 前加承诺、后给日常变化、事后交代、只补骨干前后
+
+**写法。** 找原作不可拆的骨干；前补一个可违背的承诺，后补一个旧行动所改变的生活状态。
+
+**不用。** 中段并不能独立支撑改编时才另拆；不要把新扩写写成原著。
+
+**原创练习。** 原文五页写小匠取回替店里挡雨的铜片，前面补他答应妈妈不再替邻居欠货；后面铜片虽归，妈妈让他自己决定修理棚要不要接公单。
+
+<!-- end:adapt-sleeve-source-middle-with-motive-and-aftermath -->
+
+<a id="adapt-kindness-small-act-earns-later-helper"></a>
+### 关键时刻帮忙的人不是白来的：先给他自己受益过的一件小事
+
+**原始证据**：[Paddington 2 编剧 Simon Farnaby 直接访谈](https://www.denofgeek.com/movies/simon-farnaby-interview-paddington-2-yonderland-star-wars/)。Farnaby 解释狱中段如何测试人物的既有善意，及那些微小行为让旁人站到他一侧；是基于 Michael Bond 人物的续作写法，不称小说逐场对应。
+
+**何时选用。** 主角最后忽然有人来帮，前面说她人品好但没有事件证明。
+
+**检索辅词**：突然有人来帮、援手来得没理由、刚认识就救场、安排帮手 / 小善埋伏笔、以前受过照顾、曾帮过一件小事、主动回报
+
+**写法。** 给援手先受过的一次具体小帮忙，写当时没被理解或有代价；回收时用他的专业能力回应，不一定复制原行动。
+
+**不用。** 后援人必须有介入能力和来处；不是微小帮助必然回报的世界铁律。
+
+**原创练习。** 门房曾帮被笑话的清洁工保住修理用的坏钥匙。后来停电她需要叩门辨房，他用清洁车钥匙圈的形状分出紧急出口，前面的事才有回报。
+
+<!-- end:adapt-kindness-small-act-earns-later-helper -->
+
+<a id="adapt-turn-bouts-into-relationship-checkpoints"></a>
+### 原作关卡很多：每次较量必须翻出一段关系的实际问题
+
+**原始证据**：[Scott Pilgrim 原作者、改编团队 LAist 访谈](https://laist.com/news/entertainment/laist-interview-scott-pilgrim)。编剧对谈将主要对抗与 Scott、Ramona 或 Envy 的感情史联系起来，而非把动作当目的。
+
+**何时选用。** 漫画每关打一回，缩成电影以后剩一串对打没人知道为什么。
+
+**检索辅词**：竞技、关卡、比拼、较量、对打、比试太多 / 关系、疏远、失信、结盟、搭档、揭开关系误会
+
+**写法。** 每关先定谁对谁抱有错误理解，再给取胜之后关系不得不发生的一个变化。
+
+**不用。** 先确定关系动因，纯打斗动作和特效设计属于后续步骤。
+
+**原创练习。** 法术考核第一轮主角错误认定搭档不帮忙；胜后从登记名单看到搭档替他顶替了夜岗，下一场主动为搭档把误会问清。
+
+<!-- end:adapt-turn-bouts-into-relationship-checkpoints -->
+
+<a id="adapt-next-lead-inherits-advice-to-test"></a>
+### 增加原作没有的配角过去：结束时要改变主角现在的一项选择
+
+**原始证据**：[HBO 官方 The Last of Us 第3集主创解析](https://www.youtube.com/watch?v=IBnNiDHpE80)。主创介绍从游戏改编时第3集扩写 Bill 与 Frank；集尾回到 Joel/Ellie，留下信和车，副线留下行动资源与看待照护的参照。
+
+**何时选用。** 加了配角旧事很催泪，但回到主线他们按原计划走，像插播番外。
+
+**检索辅词**：配角过去讲完、回到主线、插播番外、加了小传 / 改变主角策略、留下可用物件、给下一人忠告、影响当前选择
+
+**写法。** 设计配角留下的东西一件物理可使用、一件观念可质疑；下一步让主角示范他接受或拒绝哪部分。
+
+**不用。** 如副线不能改变主角的计划、不必为说明世界而支出整集；不用把嗓音或音乐当承接。
+
+**原创练习。** 旧灯塔两人断裂前把备用镜交给过路学徒，也留下‘先找同伴再启灯’告诫。回主线她先去敲值班室，再用备用镜，而非读完信便接任。
+
+<!-- end:adapt-next-lead-inherits-advice-to-test -->
+
+<a id="adapt-switch-distant-flashback-position-by-active-dilemma"></a>
+### 回忆只能插在观众正想知道时：让它答当前抉择的一问，而不是重复设定
+
+**原始证据**：[Drew Goddard 讨论 Project Hail Mary 的剧本访谈](https://www.thewrap.com/creative-content/movies/project-hail-mary-ending-drew-goddard-interview/)。Goddard 谈如何组织 Grace 的当下与地球往昔，使后者不只是机械回忆；保留原小说核心结尾的做法；不声称实验了独家剪辑版本。
+
+**何时选用。** 主角失忆，时间线跳了好多次，回忆看完却不影响他眼下怎么选。
+
+**检索辅词**：失忆回忆、插叙太多、过去现在反复跳、闪回做传记 / 回答当前抉择、记起后改行动、眼下为什么这么选、正要做决定
+
+**写法。** 先在现在写一个会选择不同答案的问题；只取过去会改答案的那件事；返回后落在一项新行为。
+
+**不用。** 两条线独立前进且互不知道时不能强配成同一回忆；不为补齐传记节点硬插。
+
+**原创练习。** 醒来不能确认工牌是否借来的维修员正要签字承担误修；回忆见当夜把工牌借给父亲，回到现场先核对借用登记再答。
+
+<!-- end:adapt-switch-distant-flashback-position-by-active-dilemma -->
+
+<a id="adapt-trace-the-silent-person-through-others-lines"></a>
+### 群戏里沉默的人突然改变决定：倒查哪些话真的触发了她
+
+**原始证据**：[创作者资料或片方对照](https://www.wgaeast.org/onwriting/episode-106-sarah-polley-women-talking/)。Sarah Polley 在美国编剧工会东部访谈《Women Talking》，谈 Mejal 的几段：早期稿的失控显得毫无前兆；从她的视角重走会议，才知道别人的哪句话会触及她先前的经历。这是主创说明，不是逐秒镜头记录。
+
+**何时选用。** 圆桌多人都在讲话，但一个少发言的人后来失控、离场或改票，看起来像临时编的。
+
+**检索辅词**：沉默、不发言、没说话、少发言 / 投票、拒签、改票、改主意、失控
+
+**写法。** 分别写听者听见什么、联系什么既有经验、哪一个身体或手头动作先改变、最后做出什么选择。给人物私下写作草稿，只把观众可感知的因果写回主稿。
+
+**不用。** 不替沉默人物添独白、诊断或无需写明的过往；单纯需要演员安静听且没有后果时，不必为每个听者额外编转折。
+
+**原创练习。** 维修大会有人提议擦掉旧报修记录。少说话的阿临原先在纸角描编号，第二次听到将记录作废，拇指盖住编号。表决前她把纸移到桌正中，拒绝让人收回。先前她用同号找过原单，所以不用补新身世。
+
+<!-- end:adapt-trace-the-silent-person-through-others-lines -->
+
+<a id="adapt-solitary-log-only-for-unseen-reasoning"></a>
+### 独角戏的思考不能全当旁白：日记只交为什么做，现场必须交是否做成
+
+**原始证据**：[创作者资料或片方对照](https://www.denofgeek.com/tv/drew-goddard-interview-the-martian-daredevil-world-war-z/)。《火星救援》编剧 Drew Goddard 访谈，在 first-person / video diaries 的问答中说明把独处时的内在冲突可视化，并把视频日记当角色与观众沟通的通道。证据是创作者访谈，不声称所有日志都遵守本卡分工。
+
+**何时选用。** 小说第一人称长段里主角独处，制作需要说明看不见的判断，但不想每个动作都念一遍。
+
+**检索辅词**：第一人称、独处、单独、没人可说、独自一人、无人可对话 / 日记、录像、日志、自录、录像日志、口述日记
+
+**写法。** 先写现场可见的障碍与试验，再选一条现场看不懂、会改变下一步的判断放入口述。让现场状态回应、反驳或兑现那条判断，不能把完成结果只交给自述。
+
+**不用。** 世界无合理记录媒介或原稿不允许添加时不用；不等同回忆讲述进入另一个年代，也不把事后自夸当成果。
+
+**原创练习。** 塔中守门人记下回铃每响一次就少一个余位；不要对着日志描述握住什么。随后现场她掐住仍未落位的第三格卡扣，铃响时档牌自己翻到最后一格，观众看到判断支持下一步。
+
+<!-- end:adapt-solitary-log-only-for-unseen-reasoning -->
+
+<a id="adapt-ask-source-for-offpage-circumstance"></a>
+### 图像回忆录细节稀少却不能编身份：向原资料补有出处的生活选择
+
+**原始证据**：[片方制作资料或主创访谈](https://www.netflix.com/tudum/features/in-waves-adaptation)。《In Waves》片方采访第 36–37 行附近：编剧把 AJ 艺术追求和用图像处理情绪化入故事，向作者 AJ Dungo 追问书外生活、愿望与争执。证据是有来源的开发过程，不是每段成片都属真实记录。
+
+**何时选用。** 改编回忆录或纪实漫画时原作者省许多家庭、冲突、愿望，但连续剧本需要人物作出可理解的具体选择。
+
+**检索辅词**：漫画回忆录、相册式原著、图画自传、原著细节少 / 作者查证、补证访谈、家属确认、能找到出处
+
+**写法。** 把可追问的空白写成情境提问，分别标记原作、作者确认、创作合理化但尚待许可。优先只补让一项选择成立的最小条件，再写它如何可见。
+
+**不用。** 没法确认就保持悬置或把新增清楚标成合成；不拿实人故事缺白当作可任意推断隐私、诊断或事故的依据。
+
+**原创练习。** 原稿插画只说爷爷几年不寄卡。资料附信确认他没有收件地址。改编写他每季先写图再翻到空白地址栏，未来从可信回信才取得地址。不替他编出被家人惩罚。
+
+<!-- end:adapt-ask-source-for-offpage-circumstance -->
+
+<a id="adapt-aside-rationalizes-action-refutes"></a>
+### 不可靠的第一人称不能把心里话都当事实：让他对观众辩解，事件当场拆穿
+
+**原始证据**：[片方制作资料或主创访谈](https://www.netflix.com/tudum/articles/vladimir-book-to-screen-exclusive-video)。原著作者及剧集主创 Julia May Jonas 在 Netflix Vladimir 制作访谈 On having the protagonist break the fourth wall 节，说明直接对观众说也会故意误导，人物做的事不总与所说相符。
+
+**何时选用。** 原著叙述者想维护体面，改编需保刻意的自我美化而非单纯少旁白。
+
+**检索辅词**：自我辩护、解释给观众、旁白美化自己、她给自己洗白 / 行为拆穿、刚说完就违背、手上反着做、证据和话不一致
+
+**写法。** 先区分人物说给自己听的版本与可核实动作。给对白一个具体想保住的形象，同时给同场景里独立、可读且不可能被同一句覆盖的证据。
+
+**不用。** 不用于旁白需要稳定解说世界规则时；不把她说谎推断成每次都说反话，观众必须有机会分辨。
+
+**原创练习。** 编辑对观众说自己早不关心名单，下一动作却从废纸篓取回自己画过圈的卡片，抹平折角。不是她突然变心，而是第一次的自我说辞当场不成立。
+
+<!-- end:adapt-aside-rationalizes-action-refutes -->
+
+<a id="adapt-match-narrative-stakes-not-rules"></a>
+### 竞技原著的这场赢法太专业：每场比赛先决定它改变哪段关系
+
+**原始证据**：[Scott Frank 在 NPR Fresh Air 的主创访谈](https://www.kawc.org/arts-and-culture/2020-12-28/queens-gambit-co-creator-scott-frank-wanted-to-explore-the-cost-of-genius)。Frank 讲 The Queen’s Gambit 改编时如何让不会下棋的人读懂每局情感，举 Benny 谈团队表面是方法、实质是别永远独自扛。
+
+**何时选用。** 这一集打了三局都在念规则，新观众看不懂赢输对谁重要。
+
+**检索辅词**：不会下棋、不懂棋谱、不会看比赛、不懂专业规则 / 比赛的情感目标、队友情绪、今天这局关系、结果改变队友
+
+**写法。** 给同类三场的关系职责分别写一句，着重保留真正改变职责的行动或旁人的回应。
+
+**不用。** 如果判罚或作弊的具体规则就是悬疑答案，必须先给够规则。
+
+**原创练习。** 飞行测绘三次竞赛：首场徒弟赢却不交观测单；第二场有人输却把失败数据交给她；决赛她主动问队友另一种读法，分数之外，观众能看出她开始合作。
+
+<!-- end:adapt-match-narrative-stakes-not-rules -->
+
+<a id="adapt-translator-has-stakes-beyond-bridge"></a>
+### 异乡访客不是唯一窗户：翻译也有自己的任务，删掉访客仍能说清她为什么在场
+
+**原始证据**：[FX 母公司制作采访（Kondo、Marks、Clavell 等）](https://thewaltdisneycompany.com/news/behind-the-scenes-of-shogun-fxs-most-ambitious-production-in-history/)。Disney 制作说明确认《幕府将军》新版从日本角色及 Blackthorne 视点组织，Mariko 兼具家族处境和翻译角色；非逐字对白对照。
+
+**何时选用。** 原著靠外来者认识旧世界，改编时本地人都成了景片和回答问题的工具。
+
+**检索辅词**：翻译、通译、译者、本地译者、翻译员、传话人 / 她自己、独立目的、有立场、工具、翻译自己有事、当地人自己的目的
+
+**写法。** 至少给中介一句只扫陌生语言之外的目的及一项独立行动；注明何时观众可知任务、访客仍不知。
+
+**不用。** 如果本段要严格锁在外来者的误解中，不在同场全解释本地人的秘密。
+
+**原创练习。** 海商以为译员只在换货单；她散会后把被跳过的欠款更正给码头工人，先前对方不敢报出家名的动作才有意义。
+
+<!-- end:adapt-translator-has-stakes-beyond-bridge -->
+
+<a id="adapt-professionals-anticipate-change-share-solution"></a>
+### 传记中人物不是被新技术推着走：让她先预见影响，再决定带谁一起学
+
+**原始证据**：[MPA The Credits 编剧 Allison Schroeder 专访](https://www.motionpictures.org/2017/01/oscar-nominee-allison-schroeder-adapting-hidden-figures/)。《隐藏人物》问答中 Schroeder 说明 Dorothy Vaughan 早看见新技术和编程对她带领的小组意味着什么；这是创作者对人物线的定位。
+
+**何时选用。** 旧技术被换掉，传记人物只剩一句她很有远见，怎样用情节举证。
+
+**检索辅词**：看见新技术、机械替代、流程升级、专业变迁 / 提前准备、带着组员学、还没被替换、先训练同伴
+
+**写法。** 先给征兆，再让角色自行解释对一群人的影响，并在失去机会前作一项具体投入。
+
+**不用。** 改编真实人物不声称补写的场面是史实，避免无来源地发明关键功劳归属。
+
+**原创练习。** 老检修工看见工厂把新终端编号给夜班，下班后她给同组抄一份练习表，不写成管理层主动送她一个岗位。
+
+<!-- end:adapt-professionals-anticipate-change-share-solution -->
+
+<a id="adapt-turn-reported-subject-into-acting-viewpoint"></a>
+### 她在书里一直被别人评价：改编让评价者上场施压，由她的动作给出回答
+
+**原始证据**：[Tony McNamara 编剧第一人称创作回顾](https://www.latimes.com/entertainment-arts/awards/story/2024-02-14/tony-mcnamara-personal-recollections-of-scripting-poor-things)。《可怜的东西》编剧本人说明原著主要由男人讲述 Bella 的经历；电影转到她自身的经历，男人保留为试图干涉她选择的人。
+
+**何时选用。** 原著全部是男人记述女主，照拍下来她只是别人讲话的对象。
+
+**检索辅词**：别人替她讲、全是转述、旁人一直评价、被描述的女性 / 给她行动、她自己作决定、把评价者变成阻碍、看到她实际尝试
+
+**写法。** 选书中被转述的一次决定，还原她当场能选择的两条路；把旁观者偏见写成尝试阻挡她的动作。
+
+**不用。** 未经授权的真事传记，不把没有证据的内心当确定事实；保留叙述视角本身是主题时不可直接抹除。
+
+**原创练习。** 县志说女船工‘被说服留下’。改编让她先试开外港航线、拨出学徒名额，长官关掉借船登记；她选择独立筹船，不让长官用一段话定论。
+
+<!-- end:adapt-turn-reported-subject-into-acting-viewpoint -->
+
+<a id="adapt-character-belief-given-fictional-interlocutor"></a>
+### 原著人物被错误信念驱动：让信念有一个只回应他的虚构对象
+
+**原始证据**：[Taika Waititi 访谈及原作者对剧本的序言](https://www.ypradio.org/2019-10-18/director-taika-waititi-on-jojo-rabbit)。《乔乔的异想世界》导演访谈谈只有主角拥有想象同伴；原作者序言明确该同伴系改编新增，不是小说中另一真实人物。
+
+**何时选用。** 人物内心的坏主意变成画外解说，得给他一个会争辩的同伴又不能真有这个人。
+
+**检索辅词**：想象朋友、虚构同伴、脑子里有人、自我投射 / 错误信念、有人劝他做错事、旁人看不见、信念和现实拧巴
+
+**写法。** 每次它出现都对应当事人某项决策，安排现实事物当场反驳这套自欺，保留爬出错误信念的行为。
+
+**不用。** 要给旁人不回应的确认，且不把虚构同伴的陈述当客观规则。涉及宣传性内容只借叙事机制。
+
+**原创练习。** 旧冠军总幻想教练讥讽他帮新人。他先把备用计时器锁回柜，后看见新人自行画线，才反过来把钥匙留给他；其余人不看向‘教练’。
+
+<!-- end:adapt-character-belief-given-fictional-interlocutor -->
+
+<a id="adapt-retain-source-role-rehouse-social-device"></a>
+### 把古典关系搬到现代：保留女主爱替人安排人生，换掉当时的社交工具
+
+**原始证据**：[Amy Heckerling 在《洛杉矶时报》的直接访谈](https://www.latimes.com/entertainment-arts/movies/story/2020-07-31/amy-heckerling-clueless-ultimate-summer-movie-showdown)。编导确认以《爱玛》为《独领风骚》的底本，谈在真实学校收集当代青少年自己的语言；与本条对应的成片开头随后可定位到 Cher 改造新朋友 Tai 的段落。把两人行为的共性当作借鉴分析，不作为访谈转述。
+
+**何时选用。** 古典小说想现代校园化，只改衣服说法很假，关键行为动机仍读得通吗。
+
+**检索辅词**：古典小说改校园、年代搬到当代、社会工具换代、古人放进现代 / 替人安排人生、擅自改别人形象、替人说他们想要、保留关系习性
+
+**写法。** 写古今各一个能改别人身份标签的普通行动；反转必须让同一手段最终指向她自身盲点。
+
+**不用。** 原作的身份规则若成本完全变化，先重建现代阻力，不能只替换专有名词。
+
+**原创练习。** 古本女主总替乡亲写推荐帖；现代版改成替实习生润色履历，原以为是帮对方，直到实习生把她写的假目标划掉，她发现自己从没问过本人。
+
+<!-- end:adapt-retain-source-role-rehouse-social-device -->
+
+<a id="adapt-show-depleting-resource-at-choice"></a>
+### 角色穷不靠说穷：在每次选择旁给观众看剩余的资源
+
+**原始证据**：[Maid 主创 Molly Smith Metzler 专访](https://awardswatch.com/interview-maid-showrunner-molly-smith-metzler-on-adapting-stephanie-lands-memoir-working-with-a-mother-daughter-duo-and-inspiring-viewers-to-take-action/)。采访具体问到 Alex 账户减为负数，Metzler 说用视觉而非对白让人感到财务压力。
+
+**何时选用。** 主人公天天说没钱，观众却不知道为何买油后不能买另一件东西。
+
+**检索辅词**：穷、没钱、缺钱、零钱、角色说没钱、实际买不起 / 资源、花钱、所剩、买不起、剩余、余额减少
+
+**写法。** 先让观众知道两个需求，付出时展示余额的单次变化，再看她收回另一个东西。
+
+**不用。** 不需要选择的购物不显示账；数字必须与先前额度对得上。
+
+**原创练习。** 维修工先拿起回程车票和雨衣，电量押金扣除后只够前者，她把雨衣放回。
+
+<!-- end:adapt-show-depleting-resource-at-choice -->
+
+<a id="adapt-build-minor-character-into-recurring-foil"></a>
+### 剪掉庞杂支线后故事不再反弹：把次要人物升成会重复阻碍主角的同一个人
+
+**原始证据**：[John Logan 改编 Hugo 的 Smithsonian 访谈](https://www.smithsonianmag.com/arts-culture/a-precise-beautiful-machine-john-logan-on-writing-the-screenplay-for-hugo-107504379/)。Logan 讲压缩 Selznick 的图文小说，同时强化检票站 Inspector，并让他连续成为 Hugo 的对手/参照。
+
+**何时选用。** 儿童冒险原作散在各站，改成电影想有连续的阻力但不另造大反派。
+
+**检索辅词**：少配角、剪支线之后太顺、原著关卡散、删阻力 / 同一人多次阻挡、反复碰到一个人、次要人成对手、阻碍反复出现
+
+**写法。** 先锁主角一直想在哪做什么；把零散关卡集中给以本职工作打断他的人，多次回合改变后者所知的信息。
+
+**不用。** 不把所有缺点硬装在一个人身上；对手也有一贯的现实职责。
+
+**原创练习。** 港口孩子总想借用旧风向标，管理员先因门卡拦他，后来因他帮忙归还救生衣改变处理，最后把风向记录交给他。
+
+<!-- end:adapt-build-minor-character-into-recurring-foil -->
+
+<a id="adapt-fantasy-images-derive-from-child-shared-anchor"></a>
+### 小说里孩子靠想象相处：把幻想拍出来，但让观众知道两个人在共享什么
+
+**原始证据**：[David Paterson 的 Bridge to Terabithia 编剧采访](https://www.moviemaker.com/bridging-the-gap-2857/)。Paterson 谈 Katherine Paterson 小说向银幕改编，给两个孩子的想象王国可见性；不代表想象生物在客观世界真实存在。
+
+**何时选用。** 书中虚构世界写得不多，银幕不想改成客观真的有怪物。
+
+**检索辅词**：儿童想象世界、两孩子共建幻想、脑补王国、拍想象 / 现实一件小东西、返回现实还是原物、同一材料两种样子、明确不是真的魔法
+
+**写法。** 先给两人看见同一普通东西，其中一人改称呼和用途，之后才显现想象的样貌；返回现实后保留原物。
+
+**不用。** 如果是真魔法世界，勿把客观干预写成主观投射。
+
+**原创练习。** 两人把桥下铁桶当值班信号器，现实先敲出声；奇幻段变为钟楼，再回现实只有桶凹痕和两人的约定有变化。
+
+<!-- end:adapt-fantasy-images-derive-from-child-shared-anchor -->
+
+<a id="adapt-private-confession-breaks-contained-performance"></a>
+### 一贯忍着不说的人终于听懂消息：让失守反应比告白台词先到
+
+**原始证据**：[BAFTA/BFI Emma Thompson 公开讲座](https://www.bafta.org/media-centre/press-releases/screenwriters-lecture-emma-thompson/)。Thompson 讲《理智与情感》Elinor 与 Edward 最后一场及她为 Edward 写的告白；核对成片片段和讲座，Elinor 得知误解澄清时强烈失守。
+
+**何时选用。** 感情戏到告白还是一问一答，女生听到之前误会解除却一点表情没有。
+
+**检索辅词**：克制、绷不住、忍住、失守、一直压着情绪、平时不哭 / 告白、说爱、告知、摊牌、听清消息后失守、解除误会时反应
+
+**写法。** 短暂让话落地，人物先出现一项平时压得住的动作失控，再听其余话；他人的动作跟着改。
+
+**不用。** 需有前一幕压住反应的对照；不能把无关大哭当深入表演。
+
+**原创练习。** 她得知店里没有卖她母亲的琴，捏着的除尘布落进杯里；同事停住复述，递回原来琴柜的挂牌。
+
+<!-- end:adapt-private-confession-breaks-contained-performance -->
+
+<a id="adapt-pass-the-story-to-the-former-skeptic"></a>
+### 故事到最后需要被质疑者亲口接续：让同一个现实起点进入他讲出的第一段
+
+**原始证据**：[创作者资料或片方对照](https://johnaugust.com/downloads_ripley/big-fish.pdf#page=115)。《大鱼》编剧 John August 公布稿，第 112–115 页（PDF 第 115–118 页）；医院现实中父亲问儿子自己将怎么离去，儿子没听过那段，先问故事怎样开始，再从两人都在的病房讲下去。剧本标出故事版和现实版，证明是接述而非客观复原。
+
+**何时选用。** 改编里长期怀疑长辈故事的人，必须靠自己接过讲故事完成关系变化。
+
+**检索辅词**：纠正、怀疑、质疑、不信、质疑父亲、不信老故事 / 讲完、接着讲、接过、替他讲、接过讲述、接着讲完
+
+**写法。** 先把讲述为何不能由原讲者完成立起来；新讲者要先承认所知有限，再借双方共享的一个现实动作开讲。观众要看见接述本身如何回应关系，不听结尾解释二人已经和解。
+
+**不用。** 不适用于作品将讲述当客观证据时；不能把人物虚构转成历史事实，也不是保留原结局再加一套外层赢家。
+
+**原创练习。** 女儿一直不信祖父的潮屋故事。祖父将旧手电放到她手里却说不出下一句；她以此刻二人都看见的窗缝开讲，下一段出现她说出的海面；回现实，祖父仍没起身，只把手指从开关移开。
+
+<!-- end:adapt-pass-the-story-to-the-former-skeptic -->
+
+<a id="adapt-place-a-cause-outside-the-protagonists-view"></a>
+### 只跟主角会看懂遭遇却看不懂为何还在持续：增设有限的上游决策线
+
+**原始证据**：[创作者资料或片方对照](https://www.netflix.com/tudum/articles/all-quiet-on-the-western-front-true-story-book-movie-history)。Netflix 片方对照《西线无战事》2022 与 Remarque 小说，How does the book differ from the movie? 节：片中增加小说没有的 Erzberger 及代表团谈判线，片方解释是为主要人物所经历的一切提供背景。此处不复写战事，也不声称原著有此角。
+
+**何时选用。** 主角只接到结果；若一直跟他，观众会将可解释的外部决策错当随机厄运。
+
+**检索辅词**：主角只看得、只看结果、离开主角、只能看、上游决定、委员会下令 / 上游、决策、幕后、高层、主角知情有限、被影响却不知道
+
+**写法。** 选一个外层决定，外层说清是谁能改变条件、现在为什么没改变，回到内层马上看到决定落实为一个限制；不要把上游决策人写成主角的同观众。
+
+**不用。** 若原叙事只允许主角视角或翻案依赖观众也误判上游，不可添加；和持续追赶线不同，此处交代的是制度或关系为何令行动条件不变。
+
+**原创练习。** 修船工在维修台收到第二次延期，但他不知原因。另场原有的签发办公室拒绝交付延期前的验印；随后修船工收到只有半个印的单据，明白今天仍拿不到备件，转去拆旧机检修。
+
+<!-- end:adapt-place-a-cause-outside-the-protagonists-view -->
+
+<a id="adapt-relay-focal-character-at-cost-handoff"></a>
+### 长篇群像每集换主要视点：把上一集决定的代价交给下一人
+
+**原始证据**：[片方制作资料或主创访谈](https://www.netflix.com/tudum/features/lord-of-the-flies-adaptation)。Jack Thorne 在 Netflix 主创访谈说明《蝇王》四集依次由 Piggy、Jack、Simon、Ralph 接棒；这证实视角结构，不假称片中每集有某一固定转场。
+
+**何时选用。** 改编群像成限量集数，每一集想换主视角又怕观众看到开头以为重启故事。
+
+**检索辅词**：每集换主角、视点接班、轮流成为主角、群像接棒 / 继承代价、替人收后果、承担上一集、接过烂摊子
+
+**写法。** 写交棒表：本集旧主角决定了什么、谁直接承受其结果、下一集前两拍新主角先看到什么并要干什么。保持共用钟表和未解问题，不为对齐视角把旧场戏重演。
+
+**不用。** 角色只更换发言者或原书必须用同一意识隐瞒时不用；与系列跨集继续同一主角不同。
+
+**原创练习。** 第一集从守仓员看他决定锁住货门；第二集让来的医学生成为主视角，首拍她到货门看到同一把锁，第二拍去找仍在门外的送件人求证。这次不是给锁仓员再介绍背景。
+
+<!-- end:adapt-relay-focal-character-at-cost-handoff -->
+
+<a id="adapt-use-common-institution-to-weave-standalones"></a>
+### 几篇独立短故事要变一部：让真实共用地点产生具体互相影响
+
+**原始证据**：[片方制作资料或主创访谈](https://www.netflix.com/tudum/articles/unaccustomed-earth-jhumpa-lahiri-series-cast-photos)。《Unaccustomed Earth》主创 Madhuri Shekar 在 Netflix What’s … about? 段说明先想到来自不同短篇的人能坐同一餐桌，结合原书共有的 Cambridge 地点将他们变为有联系的人。材料写于上线前，只验证主创方案，不称看过该餐桌场。
+
+**何时选用。** 开放改编的短篇集共享一处生活空间，但单独的故事没有彼此后果。
+
+**检索辅词**：独立短篇、若干短故事、拼成群像、并列原稿 / 同一服务点、共享场所、同所学校、交叉影响、常去一处
+
+**写法。** 先画原关系及共用约束，选一个合理互遇的机构；与主线无关的精彩客串可留在原篇，进入合并稿的角色必须改变对方一个决定。
+
+**不用。** 不能仅为省演员把不同关系合成人，不能把原事件移给无资格的角色；若原文本应把文化空间的陌生感保持到末尾，别提前做熟人。
+
+**原创练习。** 街市三篇分别是钥匙失物、夜班交接、陪读；开放合并版用唯一现存的茶摊登记本，让夜班交班人填写的钥匙标记改变陪读母亲的取物决定。三条故事原过失与责任不换人。
+
+<!-- end:adapt-use-common-institution-to-weave-standalones -->
+
+<a id="adapt-move-key-past-event-before-aftermath"></a>
+### 观众还没见过关系就要看主角受影响：把关键过去搬到后果之前
+
+**原始证据**：[片方制作资料或主创访谈](https://www.criterion.com/current/posts/7608-ryusuke-hamaguchi-this-is-how-we-live-our-lives)。Criterion 发行专文提及滨口龙介向村上春树报的改编方案：将闪回提前变为顺序叙述、扩大 Yusuke/Oto 婚姻，且借 Uncle Vanya；该文按这段婚姻、死亡、两年后赴任列出前后结构。
+
+**何时选用。** 原作靠回忆慢慢对读者补关系，电影早段情绪却可能不知从何而来。
+
+**检索辅词**：过去先给、回忆前置、把前史移到开头、先讲那场往事 / 没经历就看后果、不明白为何难过、关系还没建立、不知道为什么在意
+
+**写法。** 选出没有它后面行动就没有原因的一个时段，只把必要部分移前；别把后面才应理解的证据也一并提前。保留后果发生多久之后的标志。
+
+**不用。** 若反转明确靠起因晚揭，或事实本就应该未知，不应顺排整个故事。区别用同地点记忆渐回现实，本卡是场序而非转场。
+
+**原创练习。** 旧稿先写三年后店主不接受新匾，末尾才插老师曾把涨裂旧匾托给他。改编先交教师委托与仍未履行的承诺，再切三年后看店主挡住换匾，保留老师为何委托尚不揭开。
+
+<!-- end:adapt-move-key-past-event-before-aftermath -->
+
+<a id="adapt-change-perception-contract-between-times"></a>
+### 过去和现在都从人物心里看却分不出哪段：先换观众的知情方式，再进入新时段
+
+**原始证据**：[片方制作资料或主创访谈](https://www.wgaeast.org/onwriting/episode-122-challengers-the-nickel-boys-and-wicked-at-the-2025-and-the-nominees-are-panel/)。《Nickel Boys》编导 RaMell Ross 在 WGA East 2025 联合座谈末段，回答过去第一人称、当代部分介于第一和第三人称的问题，说明制作团队曾因两时段观看语言太像而改。只借感知结构，不处方摄影装置。
+
+**何时选用。** 影视化过去与现在都依赖同一感知，但字幕和颜色只告诉时间、没有帮观众分辨叙事关系。
+
+**检索辅词**：两个年代、两段时间、今昔时空、不止一条时间线 / 观看规则变、知道的范围变、视点切到身外、感知方式改变
+
+**写法。** 编剧先列各时段允许观众知道的事。旧段只随人物取得证据；晚段允许观察他如何回看或保存证据。用行为定义改变，摄影另定，不拿旁白替代时段分辨。
+
+**不用。** 只需时序快切时不把选择升格到抽象主观；如果当代角色身份本要晚揭，不能借变化提前交身份。
+
+**原创练习。** 少年在井台只看到锁眼内一点光，观众也不知道另一边。多年后返乡看的是他如何将儿时画的锁眼描图交给接收者，图稿代替童年眼睛，但没凭空增加过去看到的事实。
+
+<!-- end:adapt-change-perception-contract-between-times -->
+
+<a id="adapt-show-veto-holder-reject-proposed-ending"></a>
+### 原著停在尚未决定的一句话：银幕可让互斥的收尾由拍板的人否决，写清选择权
+
+**原始证据**：[Cord Jefferson TIFF 现场访谈](https://eulaliemagazine.com/2023/10/a-conversation-with-american-fiction-director-cord-jefferson-tiff-2023/)。A Conversation with 段落记录 Jefferson 说明原著 Erasure 结束于 Monk 走到话筒前；电影保留这一候选并设置多个提议，访谈区分各版本如何被讨论。
+
+**何时选用。** 小说落在人物到话筒前，电影化担心观众以为故障式断尾，但不能替人物定唯一结局。
+
+**检索辅词**：保留几种片尾、试讲结尾、互斥结论、候选尾声 / 有权否决、最终谁拍板、讲述者不能定、被要求另写
+
+**写法。** 留原著停止的位置为一个拟议版本，不把试讲当世界已发生；安排真正有决定权的人对版本作出一个有代价的回应，写明其后果。
+
+**不用。** 无讲述层时不要连放互斥版本；正片要让观众知道哪层真的发生，不可用多选逃避交代。
+
+**原创练习。** 短篇停在记者准备揭开假名单。电影先在剪辑室明示两个片尾提议，最后年迈线人不让交付其中任何一个，要求把名字换成可公开的证据清单，真实结果是节目延期。
+
+<!-- end:adapt-show-veto-holder-reject-proposed-ending -->
+
+<a id="adapt-split-major-place-change-keep-child-filter"></a>
+### 孩子视角遇到前后世界剧变：不升级成上帝视角，重筛孩子能懂的外界
+
+**原始证据**：[原著者与编剧 Emma Donoghue 访谈](https://quillandquire.com/book-culture/2015/09/15/qa-emma-donoghue-on-writing-the-film-adaptation-for-room/)。Donoghue 区分《房间》电影后半改动较多与保持 Jack 每场在场的叙事约束。
+
+**何时选用。** 后半离开熟悉空间，书里是幼童视角，拍成大人解释全貌后像换了故事。
+
+**检索辅词**：孩子所知、只有孩子知道的、视角不比孩子多、幼童看世界 / 后半进城、从封闭到外面、离开熟悉屋子、前后环境剧变
+
+**写法。** 给前后半各一件他熟悉/错误理解的事情；新信息按对他的选择有无影响依次进入。
+
+**不用。** 别禁止画面中有成人行动；限制的是用无人能见、孩童不知的解释硬切断感受。
+
+**原创练习。** 从山谷进入城市，孩子曾以为蜂鸣就是放饭；到救护站听到同声，先摸出小碗，护士移动椅子而不是讲城市历史，让她开始修正信号含义。
+
+<!-- end:adapt-split-major-place-change-keep-child-filter -->
+
+<a id="adapt-subjective-space-alter-one-persistent-feature"></a>
+### 舞台反复对话到了电影仍可是一处空间：让物件改位表明认知出了错
+
+**原始证据**：[Florian Zeller 与 Christopher Hampton 直接对谈](https://www.screendaily.com/features/in-conversation-ma-raineys-black-bottom-one-night-in-miami-the-father-writers-on-adapting-stageplays-into-films/5157227.article)。The Father 段两位改编者说明保留小公寓与逐渐让观众知道在 Anthony 认知内的取舍；补证：设计师 Peter Francis 谈不同空间用同一套结构做小改动。
+
+**何时选用。** 记忆不可靠，公寓一会儿像他的住处一会儿不像，怎样让观众知道乱是刻意的。
+
+**检索辅词**：门窗一致、同一小屋、空间没换、还是那个房间 / 房内摆设变、误认家里、主观认错、同一墙上的物品动了
+
+**写法。** 明示第一场稳定事实；下一次回同类构图，只动一个有功能的物件，并给角色试图按旧习惯使用它的反应。
+
+**不用。** 普通连续性镜头不适用；需要客观还原案件时必须给可辨别的真值。
+
+**原创练习。** 女主人开头常拉右墙的铃。下一场相同门窗，右墙却是病历夹，门外有人递来铃铛，她仍下意识摸墙，观众知道她在错认而不是道具突然漏了。
+
+<!-- end:adapt-subjective-space-alter-one-persistent-feature -->
+
+<a id="adapt-split-at-irreversible-choice-not-duration"></a>
+### 分两集不是一半截断：找两条人物道路正式分开的位置
+
+**原始证据**：[《魔法坏女巫》编剧 Holzman、Fox 与导演 Chu 采访](https://www.latimes.com/entertainment-arts/movies/story/2024-11-22/wicked-explained-part-one)。主创核实分在音乐剧幕间位置，同时按两部各可成立的电影来写；第一部分停在 Elphaba 的公开选择。
+
+**何时选用。** 长篇想拆上下集，希望上集不是等下一集才能成立的半段。
+
+**检索辅词**：拆成两集、切成两部、上半结束、原作幕间 / 已作选择、分道扬镳、退回身份、不能撤销的站队
+
+**写法。** 分别写上集回答与下集新问题；让上集最后动作本身宣告一项不能轻易撤销的立场。
+
+**不用。** 原作幕间不必照搬；人物尚未选择且只是过了时长，不能硬切。
+
+**原创练习。** 上集终点，女孩在典礼当面退回家族牌，不停在轮到她开口；下集从没有牌后谁还肯让她上工开始。
+
+<!-- end:adapt-split-at-irreversible-choice-not-duration -->
+
+<a id="adapt-redraft-from-resolver-to-people-living-consequence"></a>
+### 调查员结案不是内容唯一答案：改用承担后果的人，看同一事件如何改变关系
+
+**原始证据**：[BFI Sight and Sound 对 Martin Scorsese 的直接访问](https://www.bfi.org.uk/sight-and-sound/interviews/martin-scorsese-killers-flower-moon)。Scorsese 说早期与 Eric Roth 顺着调查解开线写，改编《花月杀手》转向住在当地的 Mollie 与 Ernest 的关系；采访还讨论两人在静听雨的一餐。
+
+**何时选用。** 原著纪实推理靠来调查的局外人，重写想让案件之前人物就有自己的生活。
+
+**检索辅词**：案件调查员、破案主线、外部办案人、原来都是追证据 / 承担案件后果、先写受害前生活、在地人关系、证据改变亲近关系
+
+**写法。** 办案进场以前先给一场生活承诺；让同一后来证据不仅给调查员新信息，还让当事人不得不改变和身边人的关系。
+
+**不用。** 悬疑类型若承诺明确推理谜面，保留合适的证据链，别把侧重变化等同于撤掉因果。
+
+**原创练习。** 乡镇登记册造假成案前，住户先答应替姐夫照看店门；到后来发现签名被冒用，改变的不只是查账方向，还有她把门钥匙交回给谁。
+
+<!-- end:adapt-redraft-from-resolver-to-people-living-consequence -->
+
+<a id="adapt-leave-outcome-open-close-decision"></a>
+### 结局不拍后果可以，先把主人公这次选了什么拍明白
+
+**原始证据**：[The Green Knight 导演 Lowery 对成片与未采用结尾的比较](https://www.vanityfair.com/hollywood/2021/07/green-knight-ending-explained-does-he-die-gawain-dev-patel)。访问区分已拍较确定版本和采用的较开放结果；现代改编源自《高文爵士与绿骑士》。目录借的是决定与结果分层，不是照搬动作。
+
+**何时选用。** 神话结尾不想拍角色的最终结果，但观众不能连他的决定都没看见。
+
+**检索辅词**：不交代、留白、开放、没写完、结果不交代、开放尾巴 / 选了什么、所选、选边、决定、选择说清、决定不再逃
+
+**写法。** 决策必须能由人物取消保障、承担代价、放弃退路中的一项看见；剪掉的是最终判词，不是决定瞬间。
+
+**不用。** 若后果正是悬疑承诺的答案，不能用开放性逃避；先证明选择与以前不同。
+
+**原创练习。** 承包人一直推说表格遗失；结尾他把未签的自保声明退回，换上自己签名的验收不实告知单。至于是否获原谅不用交代。
+
+<!-- end:adapt-leave-outcome-open-close-decision -->
+
+<a id="adapt-secondary-fable-reveal-real-person"></a>
+### 看似无关的童话支线：结尾交出它就是眼前人历史的物证
+
+**原始证据**：[Dennis Kelly、Matthew Warchus 等直接回忆创作](https://app.standard.co.uk/culture/theatre/the-oral-history-of-matilda-the-musical-tim-minchin-dennis-kelly-matthew-warchus-b965412.html)。创作口述专门谈原著外新增的杂技演员故事在后段成为主线。证据主要是舞台改编，[Netflix 官方剧情](https://media.netflix.com/en/only-on-netflix/80993016)确认电影也保留 Miss Honey 鼓励她构思幻想故事；本条关键改编证词为初次音乐剧阶段，不将采访冒充电影实测。
+
+**何时选用。** 女主常讲杂技团的故事，怎样别让几段插入插得观众不耐烦。
+
+**检索辅词**：讲一段像无关的故事、插入童话、幻想故事支线、反复讲传说 / 后来证实是身世、眼前人真实往事、物件认出那人、亲属身份揭开
+
+**写法。** 副故事每次只推进一项易记细节，其中一项稍后成为现实时空才能核对的东西。
+
+**不用。** 副故事没自己的小目标或与真正身世证据无法复盘，就不反复插。
+
+**原创练习。** 小妹每回讲木偶故事都提手腕绳结；后来木偶师帮邻居拿药，旧钥匙上正是那种绳结，孩子据此问出当年关系。
+
+<!-- end:adapt-secondary-fable-reveal-real-person -->
+
+<a id="adapt-original-myth-role-through-local-rules"></a>
+### 神话改到新地域：保住‘把权力交给后辈’的命题，重写谁有资格接手
+
+**原始证据**：[Kurosawa 关于 Ran 的公开记者会整理](https://academic.oup.com/kentucky-scholarship-online/book/56556/chapter-abstract/453186731)。原始采访摘要确认《乱》将李尔王式长辈的三女换为三子，同时黑泽明另以毛利故事为入口；此处不声称更换仅有单一原因。
+
+**何时选用。** 跨时代改编只改服装地名，观众不信这几个后辈有权争。
+
+**检索辅词**：神话移植、换朝代和地区、经典叙事本地化、照搬古典不合逻辑 / 继承资格、接手的规则、谁有权管理、候选人的合法性
+
+**写法。** 保留争夺职责的核心问题；在本地制度中给每个候选可辨的资格和不能通过的现实门槛。
+
+**不用。** 不要把任何时代或社会的制度当普遍真理；区分创作安排与史实。
+
+**原创练习。** 公社印章交接不再按王位血缘，三名候选分别拿到会计证、公开委托书和仅有效于早班的授权。争的还是谁接手，却有当下规则。
+
+<!-- end:adapt-original-myth-role-through-local-rules -->
+
+<a id="adapt-source-finale-choose-endpoint-not-extra-scene"></a>
+### 结局版本不是谁撒糖多：按最后要交代的关系进展选停点
+
+**原始证据**：[Joe Wright 对 Pride & Prejudice 发行版本的访谈](https://www.vanityfair.com/hollywood/story/pride-and-prejudice-20th-anniversary-director-joe-wright-interview)。2005 年改编导演比较英美版不同末尾；美版留婚后私会作为额外的关系确认，英国版不留。采用可比版本，不将任一剪法称铁律。
+
+**何时选用。** 同一个结局写了表白、见家人和婚后，觉得三段都拍才完整。
+
+**检索辅词**：结局有好几场、表白婚礼婚后都写了、尾声太多、结尾停哪一幕 / 最后一条新信息、重复确认关系、不同版末尾、在什么改变上结束
+
+**写法。** 给几个拟停点各写观众最后能复述的事实；若两个停点回答同一问题就选更贴近所需关系的新事实。
+
+**不用。** 若下一集开端必须由婚后事实推动则保留必要一拍；同一关系被重复确认删去。
+
+**原创练习。** 他们修好广播后的承诺已回答是否和好。如果目标是社区信不信两人，就最后留住邻居首次交来线路钥匙，而非再接第二个拥抱。
+
+<!-- end:adapt-source-finale-choose-endpoint-not-extra-scene -->
+
+<a id="adapt-attraction-before-hidden-cost"></a>
+### 第一次入异境还没理由留下：先兑现一个真实愿望，再让代价现形
+
+**原始证据。** [《鬼妈妈》编导 Henry Selick 回答如何改编原著](https://discussingfilm.net/2024/09/20/coraline-henry-selick-interview/)：他把原著较早流露的警惕感往后移，影片先令另一位母亲近乎理想，再借已经付过代价的孩子逐步揭开危险。这是编导说明；不同于旧总册寻井时引入邻居的镜头。
+
+**何时选用。** 误入异境见到好处却第一眼就不像真的，主角留下的理由不成立。
+
+**检索辅词**：诱人的异境、好得不真实、看着特别完美、想留下 / 隐形代价、后来发现陷阱、之后才知道有条件、危险不能一眼看破
+
+**写法。** 写清主角在现实里缺什么；进新空间先实际得到它，而不是只被承诺。保留一种暂时无害但会重复出现的异常。揭晓时让同样的异常指向具体代价，角色随后改掉一个行动。
+
+**不用。** 剧情要求观众早就看懂危险、只等主角追上时，不改成谜底反转；不用新增假设覆盖原作实锤。
+
+**原创练习。** 想修好录音机的修表匠走进夜间修理站，旧机马上恢复父亲的声音。柜上每次找零都只吐一枚无字牌。第二次取机时她看见前客用无字牌兑走的是自己的一段记忆，才把已伸出的手收回。
+
+<!-- end:adapt-attraction-before-hidden-cost -->
+
+<a id="adapt-reunion-skip-shared-recap-for-missed-act"></a>
+### 久别重逢观众已经知道双方经历：略过复盘，拍当年没能做成的事
+
+**原始证据。** [《第十一站》第十集后主创 Patrick Somerville 的访谈](https://www.tvline.com/news/station-eleven-recap-episode-10-finale-kirsten-jeevan-reunion-1234778104/)中追问重逢后为何没复盘各自遭遇：他解释该轮交流可以发生在画外，观众已看过；镜头给两人此前没机会好好告别的事。此条讲重逢之后选什么戏，不是旧卡两线如何从首集汇到机场。
+
+**何时选用。** 两条人物线重逢后列过去事件清单，实际情感进展被对账拖没了。
+
+**检索辅词**：久别重逢、老友见面、分别多年、终于碰见 / 回顾各自经历、两个人讲以前的事、观众都看过、补上上次没做的事
+
+**写法。** 分开写「角色不知道」和「观众不知道」。前者若不改变当前选择可跳过，后者中的必要信息留一句；重逢高潮写两人这次实际补上的一个动作。
+
+**不用。** 若两人的经历各有一个拼起来才成立的谜底，不能省掉拼证据的现场；不强制每次重逢都写告别。
+
+**原创练习。** 双胞胎终于回到码头，两人遭遇各已拍过。删掉自述多年经历，直接写姐姐找到当年未交回的半张车票，弟弟用订书机接上另半张，再一人一份拿走。
+
+<!-- end:adapt-reunion-skip-shared-recap-for-missed-act -->
+
+<a id="adapt-family-teller-evidence-displaces-interior-summary"></a>
+### 家族往事全靠主角心里讲：给它一个有立场的讲述者，再让现场验真
+
+**原始证据。** [《别有洞天》导演 Andrew Davis 与原作者兼编剧 Louis Sachar 问答](https://www.phase9.tv/holes-2003-q-and-a-interview-with-director-andrew-davis-and-screenwriter-author-louis-sacher/)。开头讨论如何处理 Stanley 的内在声音，Davis 说明影片新增祖父承担一部分讲述；Sachar 在紧接的简化问题里解释不想抹掉原作拼图。下面的物证安排是原创应用，不是原片的逐镜复述。
+
+**何时选用。** 家族传闻需要被交代，但主角内心旁白会把传说、事实和情绪混为一谈。
+
+**检索辅词**：家族传闻、祖辈旧事、几代人的故事、祖辈的秘密 / 由谁来讲、家里长辈讲、主角一直在心里讲、传闻需要验证
+
+**写法。** 先选择一个有资格也有偏见的讲述者，让他说一条影响当前判断的传闻。主角到现场实际发现一处印证、一处不合，带着它决定接下来做什么；不把讲述者当全知答案。
+
+**不用。** 世界观不容添人时从已有角色选；纯独处没有可信的第二声源时优先让动作和物证自己说话。
+
+**原创练习。** 老姨说旧铺失火那夜无人进门。学徒找到闩上的焦痕支持「门没开」，却看到地窖盖上的手印方向朝内，改去问当年管下水道的人。
+
+<!-- end:adapt-family-teller-evidence-displaces-interior-summary -->
+
+<a id="adapt-known-future-cost-returns-to-current-choice"></a>
+### 故事提前报出坏结局：让预见服务眼下仍可做的选择
+
+**原始证据。** [《降临》编剧 Eric Heisserer 的改编访谈](https://www.creativescreenwriting.com/cswcms/arrival/)中讨论将 Ted Chiang 的设定变成 Louise 知道女儿未来仍作选择的情感问题。证据是编剧所述的改编取向；不同于旧卡《降临》如何压缩语言教学。
+
+**何时选用。** 预见未来的内容提前剧透，但主角的关键选择还没成立。
+
+**检索辅词**：提前看见结局、预知代价、先知道未来坏事、提前知道结果 / 眼下仍要选、知道代价后仍然选择、能不能不去、还有选择权、仍有选择权
+
+**写法。** 区分未来片段给了哪条新信息、当前真的能做哪一步、选择以后由谁承担代价。写角色收到预见后的可见迟疑或行动调整，再回到当下拍他的决定；若预见只是某条分支，不要写成已经发生。
+
+**不用。** 原文明确没有选择权时不要发明出口；如果关键卖点就是未来揭晓，不提前泄露答案。
+
+**原创练习。** 凌晨车站的玻璃映出尚未出发那辆车的报废牌号。乘务员先把自己的一只空行李箱拖回来，再用它替一个孩子占座；往前一步是她此时能做的决定，车祸还没发生。
+
+<!-- end:adapt-known-future-cost-returns-to-current-choice -->
+
+<a id="adapt-drop-origin-prologue-to-shared-first-problem"></a>
+### 原著起源交代太多：从主角第一次遇到可见难题开场
+
+**原始证据。** [《荒野机器人》编导 Chris Sanders 访谈的 Writing the Story 段](https://www.creativescreenwriting.com/cswcms/chris-sanders-tells-an-entertaining-story-of-kindness-and-belonging-in-the-wild-robot/)：早期草稿交代工厂制造，后在缩减第一幕时让观众从 Roz 的起点随她发现；同段说明暴风雨、船与事故不必全部正拍。这是开场的信息边界，不同于旧总册罗兹在岛上观察并学会动物说话。
+
+**何时选用。** 厂房、运输或造物史解释太长，主角到了真正行动的地方还没开始。
+
+**检索辅词**：制造背景先讲、起源讲很久、工厂序章、运输来历铺太长 / 主角醒来才开始、主角与观众一起学、开场没有行动、第一次遇到麻烦
+
+**写法。** 标出观众离开第一场前非懂不可的两件事。可由现场痕迹判断的起源不做序章；让主角醒来即碰到一个会影响他下一步的难题。后续只有在起源会改变抉择时，再由物证或互动交出所缺内容。
+
+**不用。** 若制造者许下的承诺或原始事故原因本来就是首场必须成立的因果，只压缩不删；不让启动声代替所有信息。
+
+**原创练习。** 不拍地底修桥工厂流水线。巡桥小车只剩半侧轮，醒来时试踩的桥板塌下一格。它先拆箱盖铺出落脚面，直到稍后看到盖内标记才知道自己原来属于被冲走的上游队伍。
+
+<!-- end:adapt-drop-origin-prologue-to-shared-first-problem -->
+
+<a id="adapt-confirm-identity-leave-return-open"></a>
+### 主角离开时可能被抹掉过去：尾声证明他还是原来的他，不提前让他归队
+
+**原始证据。** [环球公布的 Chris Sanders《荒野机器人》剧本](https://universalpicturesawards.com/the-wild-robot/screenplay/The_Wild_Robot.pdf#page=96)，剧本印页 95–97 的 SQ3100 先让 Roz 决定离岛，并让 Brightbill 明说担心她被夺走记忆；SQ3200 印页 98–99（PDF 第 99–100 页）另到穹顶城，画面先呈现一台外表崭新的同型机器人，人类离开后，Brightbill 从下颏一小处磨损认出她，Roz 也亲自回应并拥抱他。重点看外观不足以确认 → 小线索使一方认出 → 另一方主动回认，不是让两人回岛。[原作者 Peter Brown 关于改结局的访谈](https://www.comingsoon.net/movies/features/1871587-interview-the-wild-robot-author-peter-brown)确认第一本结尾较悬而未决，电影让两人碰面，未来仍未知；[编导 Chris Sanders 访谈](https://gizmodo.com/the-wild-robots-creators-reveal-the-secret-behind-the-films-best-scene-2000516184)确认保留返大陆，新增相见是为了确认 Roz 仍是同一个她。仅核公开制作剧本和主创访谈，不把下颏细节当成已核画面，不写动态秒数、不复制对白。资料可读，不是可改工程或模型输入许可。
+
+**何时选用。** 角色主动留下、离开或被收回以保护别人；本集的观众担心经过改编中明确的失忆、替换、洗去身份后，原来那段关系是否还在。归还自由、完全复职或回家仍该留给下一集。
+
+**检索辅词**：清空记忆、被调走、被押回远处、离队、出走、替代品 / 认不认得、认出他、保留彼此的暗号、还有旧习惯、身份未变、过去还在
+
+**写法。** 先拆两个问句：他还认不认得对方？他能不能回去？原著里离开的事实保留，只给前一个问句一项新的、可见的证据。两种写法：① 从队列中用早先建立的细微习惯找到他，再给主动回认；② 若隔绝条件不允许会面，用只有当事人会选择的旧做法传递暗号并给到收件人反应。优先①，因为识别和回应都能在场；②只在已设立合法通道、不会让角色凭空越过封锁时用。别重放全段回忆，也别让救援队顺手把人带回。
+
+**不用。** 身份有没有被抹去本身是下一集明确保留的谜底，不能先证；若两人肯定彼此记得但重逢后想删聊天复盘，改用“久别重逢观众已经知道双方经历”；若只是开放地保留判决结果而要交代主人公已做选择，用“结局不拍后果可以”。此处不是普通的余韵或多一段团聚。
+
+**原创练习。** 山城报时工为保学徒免受牵连，自请调往远站，城规规定调出后不能返原岗。前文他总把坏报时铃的旧弹簧用旧报纸包一圈再收进盒子，曾让学徒帮忙折过。尾声学徒在远站柜外听见均匀铃声，透过窗见新装的工人逐个清桌，只有一人把坏弹簧按旧次序折进同样的纸包。她把备用旧纸从递件槽推过去，那工人不抬头，把包好的旧弹簧沿槽递到她手里。收在手接住纸包、柜门仍关：认出来了，不能回原岗的代价仍在。保留原已确认的调任原因与下一集任务，不新增逃回情节。
+
+**自查。** 遮掉字幕与解释，仍能指出哪个动作只属于两人的过去吗？两人究竟解决了识别、还是已经被送回原处？后者未经安排不要偷写。
+
+<!-- end:adapt-confirm-identity-leave-return-open -->
+
+<a id="adapt-victory-relationship-refuses-shared-gesture"></a>
+### 主角赢了却不是全赢：让亲近者拒绝同一个庆贺动作
+
+**一手来源与位置。** 《沙丘：第二部》，Denis Villeneuve / Jon Spaihts 公开定稿 https://d2bu9v0mnky9ur.cloudfront.net/academy2024/scripts/dune_part_two.pdf ，印页 100 的同场对照为 Stilgar 表态、Chani 沉默；场 135 印页 116 写众人跪下，Chani 和 Irulan 都没有跪；接着写 Paul 看向 Chani、她离开。场 136–137 印页 117 先交代公共后果，再回 Chani 独自到了沙丘。CNN 2024-12-02 节目访谈（https://transcripts.cnn.com/show/cnc/date/2024-12-02/segment/06 ，关于改变 Chani 视角的问答）中，Villeneuve 明确说改编给她自己的立场，借两人的政治分歧和关系破裂让观众与 Paul 保持距离。公开剧本和本人访谈供学习；未核正片秒数，不凭剧本声称成片镜头、角色站位细节或源素材可复用。不要把 Irulan 的站立解释成和 Chani 同样的立场；稿子给出了不同的行动。
+
+**触发。** 原稿主角取得公开胜利；观众必须同时看到这场胜利对一段已建立关系的代价，但篇幅不够再插一场争辩。
+**检索辅词**：领奖、封赏、庆贺、全场同意、一起表态、公开得手 / 收起、不做其他人、拒绝跟做、没有跟上、拒绝加入、没一起
+**取舍与用法。** 不删胜利，不把同伴的不同意见另写成演说。在前一场已建立她为何愿意与主角合作或曾有何界线。胜利场先用一个共同动作表示多数人的承认，再让这个关系里的人面对同一个动作而选择不做；主角看见，下一次原本理所当然的两人同行被取消。这是把公开结果与私人断裂放进同一拍的创作归纳，并不要求模仿下跪、沙漠或动作。与库里 Part One 的「提前给后半关键人视角」不同；也不同于把整部交给承担后果的人、或到尾声开放主角将来的归期。
+**不用。** 如果此前没有可信的立场分歧，不拿一张冷脸凭空宣告反目；如果原文已锁定当事人的认可或同行，不改成拒绝。表情、沉默和拒绝的动作必须有同一场可读的对象。
+**原创粗稿。** 两名巡检员原先约好，修复就复位、不改署名。主角保住供电线路，但接受会把搭档姓名从档案抹掉的独家表彰。会场上其余人都把副章压到主章旁；搭档的副章停在印泥上方，收回原套，顺手把本来为主角留的那把椅子推回桌下。主角确认供电标志已亮，转头才看到空位。场内不加解释对白，下一场沿用两人没有并肩离开这一结果；不是要求另拍椅子特写。
+**自查。** 不看导演备注，能否各说清谁赢得什么、哪个人没做哪一动作、关系为何从这刻不同？不能只靠配乐表达。用删掉重复恭贺的空间放这次停手，不把这条变成最低时长或制作校验。
+
+<!-- end:adapt-victory-relationship-refuses-shared-gesture -->
+
+<a id="adapt-rule-falsified-with-handheld-proof"></a>
+### 人物先前被告知不可能，现在拿到反证：先让他停下来验
+
+**一手证据。** David Koepp 编剧本人档案索引 https://davidkoepp.com/script-archive/jurassic-park/ 证明该片基于 Michael Crichton 小说，并公开其工作稿和拍摄稿。另核 [1992-12-11 continuity 稿转存](https://www.trescom.org/hosted/scallenger/jurassictime/jtfiles/research/scripts/JURASSIC%20PARK%2012-11-1992%20%28Koepp%29.pdf#page=103)：早段孵育室，印页 31–32，工作人员先明确馆方的管控规则；场 97，印页 101–102，孩子仍在闲谈，Grant 已经在树根停下、蹲看掌中东西；两人顺势来瞧，剧本才给见空巢和已孵化的蛋壳，又写他拿起较大的一片。Tim 接过同一片，用前面学到的规则质疑；Grant 随后给一段解释。从 [LEGO 获 Universal/Amblin 授权的场景对照手册](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6284588.pdf#page=4) 可交叉核实成片存在 “Grant 拿壳、林地发现孵化” 场景；右边积木图的绿幼崽不是成片演出证据。12 月 11 日稿此段未写脚印，不纳入案例必需动作；未全看片，不标成片时码。方法只谈叙事证据，不采纳虚构设定为科学事实，不提供复用原画许可。
+
+**何时选用。** 上游已经讲过一条禁制、承诺或常识；当前拍点是这个人从实物确认规则被打破，而不是旁白又讲一次世界观。现场已有能验出与旧解释冲突的残留或对照物。
+**检索辅词**：只能从内开、先前定过规矩、此前约定、不应发生、旧规则、原先说不可能 / 断销、残件、拿起来验、物证、验出反证、点出冲突
+
+**写法。** 从原来的事继续：仍在走、仍在吵或仍在搬东西。让最有识别能力的那个人先停下，对既定物证做一个具体确认动作，把同一件物件递给或亮给同伴后，让后者用旧说法反问。证据先落地，再留一条判断，只有后续选择确实需要时才用一句说明其原因；原稿锁了对白则不删关键原话。这里归纳的短集压缩不是声称 Koepp 这一稿没有解释，他其实写了较完整的答话。
+
+**不用。** 证据只能支持“有异常”时，不提前宣布已经查明原因；如果观众尚未得知规矩，不能让同伴凭空兑换反转。原戏不需要同伴追问时用人物手势或停下的行动，不新增人物解释。不同于旧册「家族传闻由有立场的人说再验真」中的叙述者策略，也不是重复观看同一个物的微变、非上下游行业链。
+
+**原创粗稿。** 架空车站早说封存侧门只允许从里往外开。巡检员本来和学徒在点数，鞋尖踩到一块带门号的断销。他蹲下捡起断销，让断口贴到原门锁的外侧缺位，正好吻合；学徒停下点数，抬眼看那扇理应只能内开的门。巡检员收回原本要交的“封存完好”木牌。只证门曾从不该开的地方有过动作；不说是谁动门，也不另拍闯入闪回。
+
+**审查。** 先拿掉解释对白，观众是否仍看得出角色为什么停、拿哪件东西在核对、原打算为何变了？留一个没有被证实的问题给后面，不把证据写成结论。
+
+<!-- end:adapt-rule-falsified-with-handheld-proof -->
+
+<a id="adapt-return-to-counterparty-with-terms"></a>
+### 主角真的敢谈条件了：回到开场的交易对手，让这次换她先开价
+
+**原始证据。** [《小妇人》编导 Greta Gerwig 的 Scriptnotes 433 期完整访谈](https://johnaugust.com/2020/scriptnotes-ep-433-the-one-with-greta-gerwig)，以开场想先写出版商的谈判、剧本末尾的 “fiction?” 讨论及之后听读开场定位。Gerwig 说明，她让乔一开场就面对出版商，问题是对方肯不肯买、为了成交必须改什么；她又说要把奥尔科特保留版权的现实经历与原著结尾交织，最终让观众落到乔的书。[Gerwig 的 Film Comment 专访](https://www.filmcomment.com/article/lifes-work/) 互证把出版经历放进电影结尾的理由。旧总册收录并核过 [Sony 版权摘录 My Own Book](https://www.youtube.com/watch?v=25wcjXVp6JM) 的后段及 [MPA 对同一交易的说明](https://www.motionpictures.org/2020/04/let-jo-march-help-you-celebrate-world-intellectual-property-day/)；它不是全片开场，不能把这段的时码拿来证明开头，也不判断片尾哪一层必然真实。此卡新取「开场谈判→尾声谈判」的对照，不使用正片时间码；已有摘录只学习，不复制或送进模型。
+
+**何时用。** 原著用评价或时间跳跃说主角成长，新版想在极少篇幅内让观众看出她争取了什么，而不是只看出她更有气场。前面已有交易、批准、交换或简单许可，结尾还能面对原来那位有资格答应的人。
+
+**检索辅词**：别人开的价、开头要对方点头、等对方批准、开场等批准、第一次让步、原本只能点头 / 同一位审批者、同一人、自己先提出、先提条件、署谁、尾声开价
+
+**写法。** 开场只留一次代价清楚的交易：谁先定条件、主角为达成什么接受了哪一条。中间保留一件让主角有资格或理由改口的事，不用补第二场讲成长。尾声回同一有权限的对手，反转的不是音量，而是谁先提一个具体条件、对方是否接受；最后给实际兑现的物件或动作。先写原有对手，不因模板临时新增人物。这个前后对照不要求双层叙事、同机位、同桌、相同台词或新增正负两版结局。
+
+**不用。** 如果要解决的是原结局与新增作者目标的两层归属，用既有“原著结局保留镜”；如果重复人物的作用是保住删掉支线留下的层层阻力，用“次要人成对手”。如果主角没有同对手议价的依据，别让对方无故认输，改做同一交易下主角拒绝签字这一可兑现选择。原著或用户确认对新结果有限制时不改最终权利归属。
+
+**原创练习。** 小城夜校的制图员递一张河图，老板只许在合订本页脚留工钱编号，她急着让船工用图，先同意。后段事故按原剧情被修正版避开；临收尾她带同一卷图再来，不谈多拿钱，只把旧图右下折开，请把测绘者记在修正版上。老板没夸她，直接把已经放好的空白名牌挪到右下。下一镜船工摊开新图，那个位置实际出现署名。短集可把两场各压成一次递图、一次挪牌；不要新增事故或修改已确认条款。验收：不听内心独白也能指出前后谁先定条件、具体什么兑现了。只有同桌复刻而没有交易结果，不算使用本条。
+
+<!-- end:adapt-return-to-counterparty-with-terms -->
+
+<a id="adapt-replace-function-not-person-at-decision"></a>
+### 补不上原来那个人的缺口：把原著理论写成一次按新标准选人的会议
+
+**原始证据。** [Sony 的《点球成金》改编说明](https://www.sonypictures.com/corp/press_releases/2009/12_09/12072009_MONEYBALL.html) 和 [W. W. Norton 的 Michael Lewis 原书资料](https://wwnorton.co.uk/books/9780393324815-moneyball) 核实改编关系与低预算选人的问题；[Steven Zaillian、Aaron Sorkin 的公开剧本扫描，印页 45–48（PDF 从第 47 页起）](https://assets.scriptslug.com/local/pdf/scripts/moneyball-2011.pdf?v=1729114956#page=47) 写球探先推荐具体球员，Billy 不接受按一个人的外形或位置找替身；他让 Peter 算出合计目标，然后写三个名字走向板面。[Scriptnotes 660 的桌读和讨论](https://johnaugust.com/2024/scriptnotes-episode-660-moneyball-transcript) 同时提醒早期一段鸡汤比喻与播出版不完全一样。本条引用的场次位置是剧本，不是成片时间码；出版方材料不用于断言原书对话逐字相同，也不把剧情会议当作历史记录。只借结构，不复制剧本、人物台词或画面。
+
+**何时选用。** 小说解释一套专业理论，主角接着要在资源受限时弥补某个人、资源或设备的缺口；直接讲理论会拖节奏，但删光解释又让后来的选择像拍脑袋。
+
+**检索辅词**：退岗、顶班找不到、找不到同样的人、原来一人、替代品买不起、预算内找不到 / 三人分担、拆成几栏、重新分工、用新标准选人、拆成几项能力、把职责拆开
+
+**写法。** 先让对手提出按旧标准能选出的一个好候选；主角不否定其才能，而是改变问题：这次真正不能少的是哪项可观察的结果？在原有资源里拆出两三项能合在一起交付的功能，让熟悉旧标准的人指出一个真正会吃亏的地方，最后把新标准兑现为当场圈选、分岗或撤回旧名单。少讲一个术语，留一次看得懂的比较；如果保留原作具体数字，必须能够复核它们且真改变决定。
+
+**不用。** 这个人不可替代的正是身份、通行权或信任，不能用功能相加把剧情硬改通；原稿已经锁死最终人选，就只改观众理解该选项的顺序，不另造赢家。与「既有专业流程压缩」不同：不是把几道手续挤成一两拍，而是换决策依据，再让选择当场改变。
+
+**原创练习。** 冬夜泵站的班长退场，仓管举着只够雇一名替工的钱袋，提议找另一个懂全套的人。领班不接名册，把排班板上原班长的一张牌翻成三栏：盯水位、抄数、认急停铃。现有三个工友各在自己能负责的格子压一枚木牌，仓管指出夜里有人离岗吃饭会断一栏，于是两人先在板上调出一段重叠的班次，再签当晚排班。保留原有缺人、固定预算与停岗限制，不把这场戏拍成成功运行的保证。自查：不听专业名词，观众能否指出旧方案缺什么、谁承担哪件事、为何最后敢签？
+
+<!-- end:adapt-replace-function-not-person-at-decision -->
+
+<a id="adapt-ensemble-normal-interaction-before-rule"></a>
+### 群像内心太多：先让观众跟一个人入场，看日常关系，再让新规则改写互动
+
+**原始证据。** [《睡魔》S1E5 原作者 Neil Gaiman 与剧集主创 Allan Heinberg 访谈](https://www.netflix.com/tudum/articles/the-sandman-24-hour-diner-explained-neil-gaiman)。Gaiman 解释漫画有手段直接交代 Bette 的希望，而影视没有沿用那种叙述结构；Heinberg 说让观众跟 John 进餐馆，在日常互动中认识众人，再经历关系变质。
+
+**何时选用。** 群像独白过多，观众还不认识参与者就要理解一次规则突变。
+
+**检索辅词**：群像、群戏、陌生人、好几桌、几位客人 / 不能说谎、失去伪装、规则突变、互动变样、秘密浮出
+
+**写法。** 选一个能接触所有相关人的入场者，把两三段内心说明变成可见的日常交易、礼貌遮掩或不同答复。规则变化后只复用一两种交易，看人怎样答不出原先的客套，从前后反差读规则。
+
+**不用。** 入场者看不到某条秘密，就别把它交给他的视点提前公开。不套漫画页数、用餐场景或原作情节，也不要求全场同秒触发。
+
+**原创练习。** 新志愿者进旧物修理站，看三位邻居都在认领同一张长椅的修复功劳。公开认领规则改成先指出上一位修理者后，平常最爱抢着填表的人把表推给了不吭声的女工。
+
+**自查。** 隐去规则解释，观众能否从同一关系的两次表现认出变化？
+
+<!-- end:adapt-ensemble-normal-interaction-before-rule -->
+
+<a id="adapt-narrator-reveal-constrain-knowledge-early"></a>
+### 旁白身份最后才揭晓：从第一集就限制他能知道的事
+
+**原始证据。** [《鹿角男孩》第三季结局，主创 Jim Mickle 访谈](https://www.netflix.com/tudum/articles/sweet-tooth-season-3-ending-explained)“Who is the Narrator?”段。主创说明漫画只有最后一期由老年 Gus 说故事，剧版把这个框架前置贯穿，并约束旁白只讲 Gus 能知道的内容；结尾把现场讲故事接到长大后的讲述者。
+
+**何时选用。** 多集使用未具名的叙述声音，最终要在画面中交代是谁在讲。
+
+**检索辅词**：匿名旁白、叙述声音、声音的主人、一直有旁白、叙述者 / 尾声揭晓、最后认出、晚年、讲给后人、身份揭开
+
+**写法。** 定好此人亲历、后来听说和不能得知的三层信息。前集只用前两层，不靠神秘口吻掩饰越界；结尾用讲述对象、现场物件或同一句未完的话明确身份，不把全剧重演一遍。
+
+**不用。** 不强加旁白；真实叙述者身份已公开，或叙述者没有获得信息的来源，不强造反转或全知。
+
+**原创练习。** 旧站每集开头有人按年份记一处更新，但从不评论闭门会议。拆站尾声，退休女工在新人交接时读完最后一条，前几集的声音和手中传下的维修簿对上。
+
+**自查。** 任抽一条旁白，这人当时或后来有渠道知道吗？揭晓后有没有穿帮？
+
+<!-- end:adapt-narrator-reveal-constrain-knowledge-early -->
+
+<a id="adapt-echoed-burdens-link-nearby-storylines"></a>
+### 两条人物线只在主题上像：让他们在原已有交点相遇，完成不同的事
+
+**原始证据。** [《所有我们看不见的光》主创谈原著改动](https://www.netflix.com/tudum/articles/all-the-light-we-cannot-see-ending-explained)“What other changes”段。导演 Shawn Levy 说明编剧 Steven Knight 为剧版建立 Étienne 与 Werner 的关系，两人分别背负不同战争创伤，原有故事地点也允许相遇；Knight 解释观众已认识双方才有这次见面的价值。
+
+**何时选用。** 双线同处一地且已有共同目标或媒介，但原稿只并列写相似经历。
+
+**检索辅词**：两条人物线、双线、同一座城、两代人、两位角色 / 相似经历、相同负担、一直错过、已有交点、共同任务
+
+**写法。** 先问两线是否已共享地点、媒介或人物。让两人带各自未完成的事务进入这个交点，由其中一人延迟、交接或中止另一人的行动，共同经验从选择浮出来，不安排两段镜像独白。
+
+**不用。** 若原著明确禁止提前见面，或相遇只是编剧巧合，不采用。保留原有的焦点人物与时间门槛。
+
+**原创练习。** 年轻气象员改用电子阵列，退休巡山员只带纸图；风暴前两人都要借唯一能通村的报话器。年轻人停住播报，让老巡山员先报出机器地图未录的断桥位置。
+
+**自查。** 去掉两人的背景介绍，这次相遇是否仍各有行动理由？它改变了哪件原本要做的事？
+
+<!-- end:adapt-echoed-burdens-link-nearby-storylines -->
+
+<a id="adapt-documentary-domain-into-purposeful-investigation"></a>
+### 原著主要是工作见闻：用调查任务带观众逐个认识岗位
+
+**原始证据。** [《白宫杀人事件》片方制作报道](https://www.netflix.com/tudum/shonda-rhimes-uzo-aduba-the-residence) 与 [项目公告](https://about.netflix.com/en/news/new-shondaland-murder-mystery-drama-the-residence-ordered-to-series)。片方区分 Kate Andersen Brower 非虚构著作对机构生活的观察与 Paul William Davies 编写的新虚构调查情节；被访的工作人员及其世界提供戏剧活动场所，不是原书真实案件。
+
+**何时选用。** 素材是非虚构行业见闻或机构内幕，开篇需要让观众辨认岗位与权限。
+
+**检索辅词**：岗位见闻、后台工作、行业纪实、机构内幕、平时怎么运转 / 定位责任、走访岗位、问人、查清来龙去脉、逐个调查
+
+**写法。** 对可自由改编的素材，给一条短目标迫使人物找两三个真正不同的岗位。每次换人都回答一项目前问题，再因其管辖边界产生下一个询问，而不是轮流介绍职称。
+
+**不用。** 未授权虚构的原著事件或真实人物纪实不能添加虚假行为；如果只需一次辨认负责人员，不扩成调查剧，也不必使用犯罪事件。
+
+**原创练习。** 楼里一整车展板没到。新馆员看门卫的进门登记只证明车来过，找布展员才确认升降台另排时段，最后由档案员指出实行旧尺寸表的是另一批展板。
+
+**自查。** 每个岗位是否给出只有那个岗位能给的答案；删掉任何一站，下一步还能凭空成立吗？
+
+<!-- end:adapt-documentary-domain-into-purposeful-investigation -->
+
+<a id="adapt-choose-repair-ceiling-for-ending-tone"></a>
+### 结局要偏温暖还是苦涩：先定这集的关系最多能修到哪一步
+
+**原始证据。** [《怪物少女妮莫娜》原作者 ND Stevenson 与漫画家 Sara Varon 对谈](https://www.publishersweekly.com/pw/by-topic/authors/interviews/article/94530-in-conversation-nd-stevenson-and-sara-varon.html)。Stevenson 指出漫画结局里 Nimona 与 Ballister 的关系不能完全修好，但留下打破循环与日后疗愈的希望；电影对这一关系采取更乐观的基调。他谈的是基调，不拿访谈当具体画面或剪辑证据。
+
+**何时选用。** 原作人物曾互相伤害，结尾有和解空间但不能把整体后果一笔勾销。
+
+**检索辅词**：关系伤过、互不信任、破裂关系、曾经背叛、裂痕 / 回暖、重新相信、留一点希望、和解分寸、尾声修复
+
+**写法。** 写前区分停止伤害、接受一次接触、恢复全面信任三个程度。按已确认结局选到其中一级；用接不接受一个过去会拒绝的动作表达选择，仍留未解决的一件事。
+
+**不用。** 若原著已锁定彻底修复或彻底决裂，不暗改。不是“小物件证实身份”或不交代案件结果。
+
+**原创练习。** 因旧冤离开合唱团的领唱，不回到原位，只把同伴递来的备份谱夹接进来；对方仍没有获得登门的许可。保留拒绝复团这一已确认事实。
+
+**自查。** 观众能说出修复到什么程度，又不能误读为何已彻底原谅吗？
+
+<!-- end:adapt-choose-repair-ceiling-for-ending-tone -->
+
+<a id="adapt-extreme-change-shown-through-unchanged-routine"></a>
+### 人物释放了异常却不觉得自己有问题：保留一件他照做的小事作反差
+
+**原始证据。** [《睡魔》S1E5 Neil Gaiman、Allan Heinberg 谈 John Dee](https://www.netflix.com/tudum/articles/the-sandman-24-hour-diner-explained-neil-gaiman)。“What was your inspiration”后段，Gaiman 举 John 在异常中去拿冰激凌、回去进食的行动；Heinberg 另解释改编给了此角色自认为正当的目标。这里只借行为反差，不借剧中伤害。
+
+**何时选用。** 人物改变他人的处境，但本人觉得一切正常，原稿容易只用台词解释他的自我合理化。
+
+**检索辅词**：浑然不觉、自认是帮忙、自以为有理、把变化当正常、旁人惊慌 / 照常做事、继续小动作、如常、日常小事、若无其事
+
+**写法。** 选一件符合角色既有习惯的小事，让他在他者反应已变化时仍按原节奏完成。剧作焦点是双方为何对局面读法不同，别把日常动作当搞笑过场。
+
+**不用。** 不能改变角色事先已确认的内疚、惊恐或知情程度；如果人人都知道其影响而要解决规则成因，应改用可查验证据。
+
+**原创练习。** 执事取消轮值休息，以为大家因此能早回家。庭院里一排人都没接午餐牌，执事照旧把自己的饭盒放进暖柜，替下一班留好位置。
+
+**自查。** 那件小事是否本可在平常发生？别人此时为何已经不能像平常那样做？
+
+<!-- end:adapt-extreme-change-shown-through-unchanged-routine -->
+
+<a id="adapt-compress-full-route-into-local-proof-run"></a>
+### 专业长流程太长：用一处缩尺试验交代下一步为何能走
+
+**原始证据。** [《长安的荔枝》剧版导演曹盾与原作者马伯庸对谈](https://www.thepaper.cn/newsDetail_forward_30972706)第 01 节“小东门跑马试验”。曹盾说主角没有现实条件试完整线路，剧版改做围城模拟，用附近条件代表路线里的山路水等变量，以便重复检验。
+
+**何时选用。** 远程全程试跑不合角色资源，只需证明下一步路线或方法的前提。
+
+**检索辅词**：长距离、远程路线、跑完全程、跨山过水、路线长 / 模拟试验、缩尺验证、找替代地形、试跑、在附近试
+
+**写法。** 核对原文需要观众知道的三个点：要验证哪种失败、附近替代物能复现哪一部分、测出什么足够作下一决定。只写会改变决定的那次试验，用条件与结果替代过程旁白；模拟的结果不等于已经证明全线路安全。
+
+**不用。** 原文关键事件发生在行程中，或只有现场可复现，不能拿试验省掉；相同路线后文发生意外，不提前让本场结论盖过它。
+
+**原创练习。** 去岛上的过夜设备太重。送气工在岸边坡道用旧横杆模拟抬过窄口，背带先从肩滑落；他固定接力点而不是宣称能一口气上岛。
+
+**自查。** 试验结果改变哪一项下一步安排？能指出结果的有效边界吗？
+
+<!-- end:adapt-compress-full-route-into-local-proof-run -->
+
+<a id="adapt-ridicule-made-visible-by-required-burden"></a>
+### 上司的羞辱太抽象：让名义上的职权带上一件不得不公开携带的负担
+
+**原始证据。** [《长安的荔枝》曹盾与马伯庸对谈](https://www.thepaper.cn/newsDetail_forward_30972706)第 01 节“巨大的荔枝监牌”。曹盾说设计超大牌子是让任务重压和地方官的羞辱可以在扛着走这一动作里成立，兼有滑稽与辛酸；同节另记李善德仍扛牌带村民做事。
+
+**何时选用。** 被派一个表面好听的职务，观众要在行动中看懂其实难堪。
+
+**检索辅词**：虚衔、强派差事、受辱、名义职权、被刁难 / 非得带着、公开扛着、实物负担、标识太扎眼、当众亮出来
+
+**写法。** 先让观众知道负担是任务规定，不是主角自找的。第一次携带给外人的反应而不靠人物诉苦；如原文允许，后一场保留同一负担，却让主角用它发起正事，承担和反抗可以并存。
+
+**不用。** 反派施压是秘密、风险来自不可见制度，或道具在题材里无法自然存在，不凭空造大牌。别抄原剧物件。
+
+**原创练习。** 新来的检修员被借调去收故障报告，前台要求她全天推着写满未清事项的移动车。起初同事看字不看人，后来她用这台车把散在三层楼的缺件一次收齐。
+
+**自查。** 屏蔽台词后，观众还能分辨负担从谁那来、主人公怎样把它转成自己的行动吗？
+
+<!-- end:adapt-ridicule-made-visible-by-required-burden -->
+
+<a id="adapt-dream-change-one-loved-object-system"></a>
+### 小说只说做了一个梦：用现实里认识的东西呈现代价
+
+**原始证据。** [编导陈思诚谈《解密》的十个梦](https://www.peopleweekly.cn/html/2024/rmrm_0730/219189.html)，两段问答“为什么强调梦”和“游乐场梦境”；他说小说没细描梦，电影把角色最温暖的棋子、钢笔、茶具等放在想象空间里，由中心变化表现破译对他内心的损耗。这里仅借象征物与行动关系，不分析真实密码。
+
+**何时选用。** 原文已有梦境却没有形状，需让观众读出角色正在失去什么。
+
+**检索辅词**：做梦、梦境、潜意识、梦中见到、梦境没细写 / 心里最珍视、代价、纯真、原来喜欢、温暖的旧物
+
+**写法。** 从现实段取一件已经属于此人的东西，确定梦里的哪处变化能代表现有冲突，再写这个变化迫使他作什么短动作。梦回来后需要承接时，留一个能印证心理代价而非证明梦里事实的现实动作。
+
+**不用。** 梦承担线索时必须尊重作品明定的感知边界，不能凭梦新证实案件；原文不允许新增梦时不用。
+
+**原创练习。** 戏班学徒为保住演出撤掉旧曲。梦里那只一直替她起拍的旧沙锤忽然摇不出声；醒后她在新演出名单上又一次划过老师的名字，没写下去。
+
+**自查。** 把梦境换成任意奇观，人物选择还能一样吗？如果能，则目前的梦没有叙事作用。
+
+<!-- end:adapt-dream-change-one-loved-object-system -->
+
+<a id="adapt-secondary-character-show-cost-in-two-eras"></a>
+### 配角只在过去出现：让他在现在留下一项被年月改变的生活动作
+
+**原始证据。** [《漫长的季节》导演辛爽专访](https://www.thepaper.cn/newsDetail_forward_23098815)第 1 节。辛爽描述早期《凛冬之刃》以王响查事为重，配角功能化；班宇提议把只在过去的李巧云带到现时，后来更多人物跨两条时间线，主题从案情扩大到时间对人的改变。不是根据同名未发表小说改编之意。
+
+**何时选用。** 跨年代悬疑过于围绕案件，配角在现时只有查线索或过去才出现。
+
+**检索辅词**：跨年代、旧事重查、过去和现在、两条时间线、二十年前 / 配角只在过去、现在线没有他、辅助找真相、年月留下痕迹、如今的生活
+
+**写法。** 为本来只是旁证的配角先找他过去已有的工作、关系或承诺，再在现时给一项能体现改变的实际决定。案件只负责让两次出现发生联系，不替他完成自己的情节。
+
+**不用。** 如果此人的去向本就是留到后面的谜，不提前写；只为补背景资料不加一场，现时变化应有独立可读的行为。
+
+**原创练习。** 以前爱给所有旅客补登记的值班员，如今遇到寻找旧站名的人，先把有身份页的档案推回防潮柜，只在桌上摊开公开线路图。她不是提供内部答案的工具，还在守后来学到的边界。
+
+**自查。** 去掉案件，观众能否讲出这人被时间改变了什么？
+
+<!-- end:adapt-secondary-character-show-cost-in-two-eras -->
+
+<a id="adapt-resolve-cliffhanger-with-relationship-move"></a>
+### 上集意外不必拖着不解：解扣后让关系比事故更难恢复
+
+**原始证据。** [原作者猫腻与编剧王倦讨论《庆余年》两季改编](https://www.thepaper.cn/newsDetail_forward_27645208)首个问答“关于第一季假死的结局”；在 [南方周末王倦专访](https://www.infzm.com/contents/272542)“这一季，找自己”公开段，他谈该断点把第一季矛盾推高；前一访谈王倦明确说续季解扣重在推进范闲与庆帝的情感和关系。
+
+**何时选用。** 真假悬念很快能被聪明角色识破，续集需要推进情感或权力关系。
+
+**检索辅词**：上集假死、诈死、假消息、真假悬念、上季断点 / 解扣、恢复关系、谁先不信、后果不是死亡、关系被改写
+
+**写法。** 先按角色手头证据让他识破该识破的假象，不把已有能力压低来续悬念。真假明朗后保留一次明确不复原的关系动作，比如谁撤回旧许可，谁不再递交本来共享的信息。
+
+**不用。** 答案是本集真正要展开的谜，而且前文没有给关键线索，不能为了赶节奏直接揭底；不擅改原设成假死。
+
+**原创练习。** 上集合作社传来领队辞职的消息，续集里老会计看签名便知那不是正式呈请。他没公开质问，却把一直代管的表决卡退还给领队：误报查清，默契不再恢复。
+
+**自查。** 真相说明删去后关系动作会变得费解吗？能否把假象和它真实造成的后果各说一句？
+
+<!-- end:adapt-resolve-cliffhanger-with-relationship-move -->
+
+<a id="adapt-rivals-two-rightful-claims-one-seat"></a>
+### 两位对手不能写成谁更坏：让他们争同一席、缺对方拥有的入场条件
+
+**原始证据。** [东京国际电影节山田洋次与李相日公开对谈](https://2025.tiff-jp.net/news/ja/?p=67566)谈《国宝》的二人结构；李相日把这条创意归给原作者吉田修一，二人构成血统与技艺的对立轴。[李相日另一场访谈](https://www.cinematoday.jp/news/N0149190)写明喜久雄渴望血统而俊介渴望才能，不声称电影才发明这一对立。
+
+**何时选用。** 同行竞争已有不同正当资格，改编要观众同时理解两边。
+
+**检索辅词**：两位同行、两个弟子、竞争接班、两名候选、同场竞争 / 传承与本事、血统与能力、不同资格、出生资格、各有所缺
+
+**写法。** 写清楚两个当事人各能提供什么、各不能自行获得什么，再把一次已有的选择摆在同一规则下。观众应看出制度正是让双方相欠，不必发明一个明面上的坏人替制度背锅。
+
+**不用。** 若其中一人的资格明确伪造，或原著已定为单向欺压，不为“复杂”硬做平衡。不是两人单纯性格有反差。
+
+**原创练习。** 码头评一名船长，一人会辨风向却从未被允许在领航册签字；另一人拥有家族印证却把航图拿倒。考官要求只有一人提交路线，两人第一次不得不同时把各自的东西摆到同一张桌上。
+
+**自查。** 换掉两人的性格标签，还能说出为什么他们都觉得自己该上、又都缺什么吗？
+
+<!-- end:adapt-rivals-two-rightful-claims-one-seat -->
+
+<a id="adapt-silent-solitude-through-care-for-living-thing"></a>
+### 角色独处又不肯说心事：让他对活物改变一项照料动作
+
+**原始证据。** [新华社专访《凡人修仙传》真人剧总编剧王裕仁](https://www3.xinhuanet.com/ent/20250812/e5c49ff0a3fa4ef2900833604f93039d/c.html)谈“平平无奇”的韩立一段。王裕仁说减少台词、利用韩立独处时和灵宠、草木发生的无声互动外化内心。只据访谈说明策略，不替动画和真人正片编具体镜头。
+
+**何时选用。** 独处角色寡言，原著用内心描写表现他从戒备转向照料或犹豫。
+
+**检索辅词**：角色独处、没人听他说、寡言、不爱说话、一个人待着 / 灵宠、照料草木、给活物留位置、改了喂养、习惯性照看
+
+**写法。** 先找本场情绪会改变哪项既有生活安排。让人物面对已建立的灵宠或草木，收回第一反应或多留一份原想取走的供给。活物反馈只证动作被接住，不替角色说话，不让物件突然通灵。
+
+**不用。** 情节关键信息只有主角能说清时仍保留必要对白；一个从未被安排过的灵宠不该为一个情绪点被新增。
+
+**原创练习。** 独行采药客本想把最后一团棉絮塞入行囊，碰到伤翅雀还在压着翅膀站。他把棉絮留在原石窝，系紧空布袋上路。雀不叫，人也没说要养它。
+
+**自查。** 不听心声，观众能否说出他本来打算做什么、后来为谁改了什么？
+
+<!-- end:adapt-silent-solitude-through-care-for-living-thing -->
+
+<a id="adapt-side-quest-fit-between-two-locked-canon-events"></a>
+### 有名故事里补无名人物：先锁住正传两端，让新故事只改变他们自己
+
+**原始证据。** [导演於水与监制陈廖宇谈《浪浪山小妖怪》](https://static.nfnews.com/content/202508/10/c11605825.html)第 1 节。他们区分短片和电影是各自创作的平行故事，小猪妖并非原著人物；电影末段给原著的孙悟空照常抵达，小人物做过的事不需改变正传因果。
+
+**何时选用。** 经典正传不可改，想从没被记载的小角色补一段完整支线。
+
+**检索辅词**：正传不可动、经典留下空白、无名角色、原著没写过、补小人物 / 两端接回、不能影响结局、剧情缝隙、原作大事照常、补写
+
+**写法。** 写出两个正传事实：缝隙前哪件事已经成立，缝隙后谁按原样到达。再在中间给无名角色一个只改变其生计、承诺或身边人处境的目标和结尾。只在新戏内部兑现，许可范围外不改名人身份和事迹。
+
+**不用。** 新支线会改变已确认的关键道具去向、原主角知情或技能归属，或原作者授权并非可另写平行线，不采用。
+
+**原创练习。** 正史在船闸开前说“守闸人已撤”，下一章舰队照常通过。支线写留下的清污工在关门之前带同事送出失物账本；舰队不知这事，账本改变的只是他们自己的归处。
+
+**自查。** 主线读者只读缝隙两端，会发现原有因果被改了吗？支线观众又确实收到了自己的结果吗？
+
+<!-- end:adapt-side-quest-fit-between-two-locked-canon-events -->
+
+<a id="adapt-status-dependent-copying-creates-new-comedy"></a>
+### 同一招移给小人物：笑点来自身份不够，不能靠把人写蠢
+
+**原始证据。** [《浪浪山小妖怪》於水、陈廖宇访谈](https://static.nfnews.com/content/202508/10/c11605825.html)第 1 节“现在的故事怎么构思出来的”。於水说借用黄眉怪尝试取经这个前提，把它交给不自带同等资源的草根角色，由行动和身份的落差生出喜剧。
+
+**何时选用。** 经典里强者办一件事很自然，新主角地位低但想做相似的事。
+
+**检索辅词**：身份不够、底层、小人物学大人物、冒身份、越级 / 同一招、照做、想学着做、按同一标准、照大人物的方式
+
+**写法。** 保留两边动作的共同目标，只挑一项原主人物有、新人物没有的资源或社会凭据。让新人物拿自己真正有的手艺顶上，问题因此变形，不靠别人嘲笑或角色无故降智。重点是同一动作换身份产生不同压力，不是补正传的空白。
+
+**不用。** 若改写要复制已受保护的人物或剧情，不承诺使用权；观众还不知道高位者的正常做法，先用一句或一个同类事实建立反差。
+
+**原创练习。** 大管事报出店号便借到搬运车，见习木匠也要借，却只有自己刻的零件小样。他把小样嵌进坏把手，当场修好，人家才让他推车；后面街道太窄仍要他自己解决。
+
+**自查。** 换成高位角色，笑点是否随身份优势消失，而不是谁来都一样尴尬？
+
+<!-- end:adapt-status-dependent-copying-creates-new-comedy -->
+
+<a id="adapt-long-biography-start-at-one-impossible-homecoming"></a>
+### 跨度几十年却只有一小段片长：把漫长经历折进终点那段关系
+
+**原始证据。** [张艺谋谈《归来》改编《陆犯焉识》](https://www.chinanews.com/yl/2014/04-30/6123475.shtml)，记者问“只是把结尾部分改编成电影”，张艺谋说明把长篇收在归来后的关系；另谈反复动作可放大守候。这里不推断删掉前史的全部原因，不套用失忆。
+
+**何时选用。** 原作跨年代详叙一生，改编篇幅有限且要保住晚年一段关系。
+
+**检索辅词**：一生、几十年、跨度数十年、从少年写到老、漫长的传记 / 返家、重逢未成、回去却不认、最后一段、晚年相见
+
+**写法。** 从原作末段选一个迟到的行动，让开场就在尝试它；前史只通过当前的人与物证明，必须读懂的前提按它改变眼下决定的时机给。保留眼下关系没有解决的难题，别靠时间字幕替代。
+
+**不用。** 若成长每一阶段是观众理解能力和选择的必要链条，或委托要完整改编传记，不单取末段；谈不上谁的行动时也不强行缩成守候。
+
+**原创练习。** 退休邮递员想把旧居民证交还给搬迁后的主人。开场他拿着三封退回的信在新楼按门铃；观众后来从对方始终保留的旧门牌和迟迟不接的袋子懂两人各自经历，不加三段灾后回忆。
+
+**自查。** 保留的每一条过去是否改变归来时的行动？是否看得出“回来”和“重新被接纳”不是一回事？
+
+<!-- end:adapt-long-biography-start-at-one-impossible-homecoming -->
+
+<a id="adapt-in-world-recording-frame-set-before-withdrawal"></a>
+### 故事里有人记录这一切：开篇让角色与记录产生一次关系，再让记录退到幕后
+
+**原始证据。** [新浪电影对话《宇宙探索编辑部》导演孔大山](https://cj.sina.com.cn/articles/view/1623886424/60ca8a5802700yilh)谈伪纪录的问答。他说开头先确立摄影机的存在，再让角色和情节取代它，日食时角色遮挡并重新打开，提醒观众记录的存在。此片借鉴《西游记》的探寻结构而非逐段改编，见[孔大山访谈](https://news.bjd.com.cn/2023/04/03/10386434.shtml)。
+
+**何时选用。** 伪纪录或在场记录装置承担叙事，观众须在第一场明白谁在记录以及为何。
+
+**检索辅词**：伪纪录、随行记录员、记录装置、片内摄影机、有人在记录 / 开头交代镜头存在、人物对着镜头、先确定谁在拍、把记录退后、结尾重返记录
+
+**写法。** 用一项场内行动交代谁允许、拒绝或修正记录。中段只让记录能力和取材视角保持一致，不每逢转折都插对镜告白；等记录被质疑或当事人改口时再让它被看见。
+
+**不用。** 普通叙事不应为了“真实”把摄影机写进故事。证据镜头若本来拍不到，不借形式偷给观众全知视角。
+
+**原创练习。** 摊主先从记录员手里调转登记镜头，不让它拍到欠款簿。后续一直跟摊主清空铺面，结尾他亲手把可以公开的那一页转向镜头。
+
+**自查。** 最后一回主动接纳记录和开头为何不同？记录装置没有越过既有位置和权限吗？
+
+<!-- end:adapt-in-world-recording-frame-set-before-withdrawal -->
+
+<a id="adapt-backchain-episodes-from-concrete-independence-act"></a>
+### 长篇分集没有收束点：用一个角色以前做不到的实际动作倒推铺垫
+
+**原始证据。** [美国编剧工会 WGA East 对话《柏青哥》主创 Soo Hugh](https://www.wgaeast.org/onwriting/episode-124-soo-hugh-pachinko-in-conversation-with-lynn-nottage/)谈如何决定角色去留。她说确定双时间线后先选各季的收尾行为，再倒推，第一季例是孙慈首次到市场卖泡菜。本条借规划动作，不声称这就是尾声最后一个镜头。
+
+**何时选用。** 家族或成长长篇切成几集时，单集没有明确事情完成，只靠年份或悬念结尾。
+
+**检索辅词**：长篇分集、家族长篇、切成几集、成长连载、选季末 / 倒推铺垫、第一次自立、行动收束、以前做不到、季末行动
+
+**写法。** 用可以表演的动词确定本集迈出的第一步，再倒查要成立必须先看到的有限准备与代价。能删的先删同功能重复事件，不把书中的所有年份各切一集。剩余压力交给下一集。
+
+**不用。** 若单集功能是把已经完成的行动后果演到底，不再插一个象征性新开始；保障原先环扣的关系，不能为了一句分集总结擅改结局。
+
+**原创练习。** 预定结尾是女儿第一次以本人名字公开签维修回执。向前只保留别人代签、她自己寻到供货端、店主递出章这三个条件，不另拍所有学习年月。
+
+**自查。** 把结尾台词全删，签下名字是否仍然完成了这一集此前欠的事？
+
+<!-- end:adapt-backchain-episodes-from-concrete-independence-act -->
+
+<a id="adapt-ghost-story-keep-family-consequence-without-ghost"></a>
+### 把鬼宅改成家族戏：拿掉异象，这场家人仍该有事没谈妥
+
+**原始证据。** [《鬼入侵》编导 Mike Flanagan 的创作访谈](https://www.creativescreenwriting.com/cswcms/editing-is-the-battleground-screenwriter-mike-flanagan-talks-the-haunting-of-hill-house-doctor-sleep/)开头：剧组以抽掉恐怖成分仍能建立一部家庭戏为准。[制作方 Amblin 的原著和剧集对照](https://amblin.com/tv/haunting-of-hill-house/)说明原著为研究者来查鬼宅，剧版主线改成曾住在宅里的 Crain 家庭。
+
+**何时选用。** 恐怖改编只有角色被吓的反应，需让异象放大已经存在的家庭冲突。
+
+**检索辅词**：鬼宅、恐怖、异象、闹鬼、旧屋怪事 / 家人不和、家庭裂缝、旧怨、亲人不信、家族争执
+
+**写法。** 先写场内两个人已经在争的一件事，以及谁能拒绝谁的要求。异象出现后让这个选择加重、暴露或变得无法回避，不让数人只是一起尖叫；关键反应应是至少一人做了会被他人记住的选择。
+
+**不用。** 独行求生或法则实验需要的是外界信息而非亲缘戏，不写任意陈年旧怨；不改角色确实看见了什么。
+
+**原创练习。** 兄妹因谁搬走父亲录音机在旧室争执。关电后录音机仍回放一次。妹妹不先追查声源，而是把一直捏在手中的旧钥匙交给哥哥，要求两个人一起开柜。
+
+**自查。** 将录音的异常替换成实际可核的一次打断，两人的争执与选择仍成立吗？
+
+<!-- end:adapt-ghost-story-keep-family-consequence-without-ghost -->
+
+<a id="adapt-midpoint-uncanny-reveal-with-present-consequence"></a>
+### 异象同一个问题重复太久：中段交代它与谁相关，让后半追后果
+
+**原始证据。** [Mike Flanagan 谈《鬼入侵》“Weaving Storylines Together”](https://www.creativescreenwriting.com/cswcms/editing-is-the-battleground-screenwriter-mike-flanagan-talks-the-haunting-of-hill-house-doctor-sleep/)说明先构建成年手足现时线，Nell 与异象的线早就定为核心，相关反转有意置于全十集中段而非拖到末尾。
+
+**何时选用。** 连续数集重复见怪，观众已经能问谁被卷入，但故事还只在复述异象。
+
+**检索辅词**：连续几集闹鬼、反复出现的异象、越演越像、揭晓中段、悬疑拖太久 / 异象和谁相关、转向后果、人物当下要付什么、后半处理后果、改追选择
+
+**写法。** 先分尚未揭晓的关联与揭晓后尚未解决的代价。关联可中段用一件已有物证或重复动作交付；下一场直接让当事人改掉一项原定选择。写前预设一个消息如果观众前一集就猜到、后半仍有戏的版本。
+
+**不用。** 单集只讲一次异常、或原著锁定身份末尾揭露，不强行取中点；不默认异象来自同一人的未来。
+
+**原创练习。** 走廊灯第三次只在女管理员走过时亮，前面只知它会追随旧铃声，本集看见铃是她替离任者保管的。后半不再数亮灯次数，改看她是否把铃交回去。
+
+**自查。** 中段说清关联后，下一集是否还有行动后果可追，而非只剩再讲一遍相同谜？
+
+<!-- end:adapt-midpoint-uncanny-reveal-with-present-consequence -->
+
+<a id="adapt-short-story-cycle-with-active-listener-spine"></a>
+### 拼几篇短故事成一季：给同一个现场听者一个没收齐的答案
+
+**原始证据。** [Netflix《厄舍府的崩塌》改编公告](https://about.netflix.com/en/news/netflix-and-intrepid-pictures-announce-new-limited-series-the-fall-of-the-house-of-usher)说明来源不止坡的一篇作品。[片方首集回顾](https://www.netflix.com/tudum/articles/the-fall-of-the-house-of-usher-episode-1-recap)写明 Roderick 把 Dupin 约到旧宅交代调查要找的内容，[片方逐集目录](https://www.netflix.com/tudum/the-fall-of-the-house-of-usher)显示多个独立篇名和同一家庭的后果。
+
+**何时选用。** 同一作者的不同短篇准备合编，各自保留特色但每集都要向同一问题推进。
+
+**检索辅词**：短篇合编、多个独立故事、故事集改连续剧、选集拼季、各篇主角不同 / 同一个听者、主线问答、一件事还没问完、统一追问、逐集补账
+
+**写法。** 让框架中的听者有自始至终的一件事要问明，不能只负责听故事。各篇各答一类主线问题或使提问变得更难，结尾只收一项资料。下一集听者应用前集刚得到的资料去改发问，保留前后累积。
+
+**不用。** 原项目本来是独立放映的选集，不为了连续性堆框架；同一校园或家族背景并不自然等于同一追问。
+
+**原创练习。** 三篇失物故事改为小城口述录。听者只找当年误关仓一事的交接链；第一篇排除钥匙去向，第二篇确认谁代班，第三篇才有人交出登记，框架不评价每篇主人公。
+
+**自查。** 删掉任一篇后，听者下一次的问题是否还能原样提出？若能，该篇未承担推进。
+
+<!-- end:adapt-short-story-cycle-with-active-listener-spine -->
+
+<a id="adapt-period-dialogue-preserve-rhythm-not-archaism"></a>
+### 古典译腔太难演：保留人物说话的节拍和用意，不照搬旧用词
+
+**原始证据。** [Guillermo del Toro 谈《弗兰肯斯坦》改编](https://www.netflix.com/tudum/articles/frankenstein-book-adaptation-guillermo-del-toro)结尾两段说，他在对白中转译 Mary Shelley 特有的节律而非追求古奥。没有公开改稿对照可证明某句如何改，不把原创正常化示例冒充实际电影台词。
+
+**何时选用。** 年代改编台词书面过长，希望观众听清但人物仍有语言指纹。
+
+**检索辅词**：古典台词、书面语、过于文绉绉、历史口吻、古典译腔 / 保留节拍、保留说话方式、好演、不要照搬用词、活人口语
+
+**写法。** 先标人物如何用话改变场上关系，例如先退让再下命令、故意绕开名字、等别人追问才改口。非锁定对白按该节奏和主谓顺序改成可说的一两拍，只保留必要年代词。
+
+**不用。** 著名原句或用户锁定台词不重写；讽刺是否成立取决于术语精确时，优先守住用词。
+
+**原创练习。** 老掌柜习惯先客客气气问候，再从敬称忽然切到叫全名。删掉长套话，但留两拍之间的一次停口，观众就能听出他已经决定不借钱。
+
+**自查。** 拿掉生僻词之后，是否仍能不看人就分辨谁在服软、谁才有最后决定？
+
+<!-- end:adapt-period-dialogue-preserve-rhythm-not-archaism -->
+
+<a id="adapt-otherness-shown-by-opposite-first-response"></a>
+### 怪物被全员贴标签：让另一个人面对同一异常先提供普通帮助
+
+**原始证据。** [演员 Mia Goth 谈《弗兰肯斯坦》的 Elizabeth](https://www.netflix.com/tudum/articles/mia-goth-frankenstein-elizabeth-claire-interview)在讲双角色的篇章里具体比较 Victor 排斥造物，与 Elizabeth 初遇时对造物的善意。本条归纳的是行为对照，不声称善意镜头采用哪一件物品。
+
+**何时选用。** 原作中异类长期受排斥，要把有人首次把它当普通人写成行为而非主题宣言。
+
+**检索辅词**：异类、怪物、所有人排斥、与常人不同、吓退别人 / 第一次善意、提供普通帮助、主动照料、不把他当怪物、同一遭遇换个回应
+
+**写法。** 保持异常特征不变，由不同人物面对它作相反的选择。一项行为先让观看者辨差异，例如一人收回本来递出的东西，另一人把日常用品留下；被对待者须有可读回应，不先演一段善恶解释。
+
+**不用。** 同情不等同于取消危险和前文伤害；原文锁定此人没有见过或信任异类时不改。
+
+**原创练习。** 拿着发不出人声的旧门铃来办借书证的访客被挡在入口；新值班员不要求他先开口，把签字板从高柜移到矮桌。访客没有忽然开口，只把门铃放在自己看得见的原位。
+
+**自查。** 保持异类形态不动，观众是否能从对方选择而不是人物外观判断改变？
+
+<!-- end:adapt-otherness-shown-by-opposite-first-response -->
+
+<a id="adapt-collapse-siblings-and-add-unwitting-benchmark"></a>
+### 子女功能重复、认可没着落：合成一人，再让无恶意的来访者获选
+
+**出处与定位。** [Wes Anderson 在 Fresh Air 的原访谈](https://freshairarchive.org/segments/wes-anderson-covers-new-ground-mr-fox)，后半段讨论狐狸儿子、随后介绍 Whackbat 音频的两段。编导明确说原著四个孩子改成一个儿子，另有来访表亲，使儿子想证明自己却被比下去。主持人定位教练要换谁上场；此处核文字稿和节目定位，不报镜头时码。
+
+**何时选用。** 多个子女共担“想被看见”而不各负不同的关键决定；需要一个明白可演的认可结果。
+
+**检索辅词**：合并亲属角色、几个孩子作用相同、子女功能重复、兄弟姊妹 / 同辈无意抢走位置、被忽视、具体名额、被大人选中
+
+**写法。** 合并重复期待。让礼貌的来访者有自己的来意，却自然与主角落在同一个可比较的位置。由掌握名额的人递出唯一一件允许上场的物品；先交代谁被选，再让原本准备好的人处理落空的下一步，不旁白解释尴尬。
+
+**不用。** 各人承担不可合并的独立因果，或对手必须有意羞辱，不挪用此法。
+
+**原创例。** 一名学徒先擦亮话筒、写好播报第一句；送线路图的志愿者顺手调平噪声。负责人把唯一耳麦递给志愿者，学徒翻过提示卡继续帮忙接线。保留来访者并非有意抢位。
+
+**自查。** 谁掌握名额、他把名额给了谁、原来在等的人怎样反应？三件事能否不靠解释看清？
+
+<!-- end:adapt-collapse-siblings-and-add-unwitting-benchmark -->
+
+<a id="adapt-knowledgeable-room-reads-silent-veto"></a>
+### 一串批评拖慢审样：让权威用业内人认得的信号否决
+
+**出处与定位。** [BAFTA 编剧讲座：Aline Brosh McKenna](https://www.bafta.org/media-centre/press-releases/screenwriters-lecture-aline-brosh-mckenna/)，访谈谈《穿普拉达的女王》试装走秀改写。编剧说明原来边看边批评，后来改成一个抿嘴信号；[John August 公布剧本](https://johnaugust.com/Assets/DEVIL_WEARS_PRADA_Full_Script.pdf#page=53)第 83–84 场，印页 52–53，先用眼镜动作作假信号，再写真正否决和事后新手询问。不是说整场没有对白，也不是同片蓝毛衣一条。
+
+**何时选用。** 需要揭示谁掌握放行权，且同行能从动作立即转入下一项工作。
+
+**检索辅词**：审样、点评过长、过审、样品放行、上级审阅 / 无声否决、撤回动作、没人宣布、知道没通过、旁人停止处理
+
+**写法。** 让业内人先等同一信号，新手可短暂误读；真正的否决必须伴随另一人的操作改变。必要时让外行迟一步询问，不让权威给每件样品长篇理由。
+
+**不用。** 正式拒绝必须口头宣布，或没有别人因此改变工作时不强套，尤其保留锁定关键对白。
+
+**原创例。** 小徒把站长擦表盘当同意，站长以手背把待出库齿轮推回，老师傅立即收出库纸，将它交回检修工位。小徒下场如必须懂原因才问。
+
+**自查。** 剪掉解释以后，观众还能看出这件样品没放行，而不是审看者心情不好吗？
+
+<!-- end:adapt-knowledgeable-room-reads-silent-veto -->
+
+<a id="adapt-protect-reader-salient-small-anchor-when-restructuring"></a>
+### 大改悬疑结构时别随手换读者认得的小东西：保锚点、重找它的位置
+
+**出处与定位。** [美国编剧工会东部 OnWriting 63：Erica Saleh 谈《我们有人在撒谎》](https://www.wgaeast.org/onwriting/episode-63-erica-saleh-one-of-us-is-lying/)，原作者 Karen McManus 参与改编的问答，紧接写作室段。Saleh 举出曾考虑把 Nate 的宠物换掉，作者指出那个小角色深受读者喜爱；作者另整理读者常标记的段落供筛选，剧组不能全部塞入。没有声称用标记数据替代故事决策，也不把后续受欢迎当成可保证结果。
+
+**何时选用。** 改编确实会改原著事件顺序或去掉段落，但已有证据说明一个具体小细节承担熟悉感、角色认同或随后回收；团队却把它当装饰。
+
+**检索辅词**：原读者熟悉、读者反复标记、书粉认得、原作招牌、反复提到的小细节 / 想换掉、情节重排、换个外观、改写结构、保这一个
+
+**写法。** 标出不可同换的识别部分和可以移动的出场位置。先确认它原来让读者认识谁、知道什么，再把它放进改后仍存在的一项日常行动，没后续作用的同类名场面不全保。
+
+**不用。** 只有个人偏好、缺乏作者或读者证据时不装成共识；若当下授权锁定的角色行动和此细节冲突，不擅改角色选择来救彩蛋。
+
+**原创例。** 舞台改编删了邮差一家出游的两场，却保住作者说读者一直记得的旧补丁零钱袋。让他在现有值班场从袋里找回一枚记号扣，解释了为什么总把散落东西留到失主回来，不增出游回忆。
+
+**自查。** 去掉这个细节只损失彩蛋，还是使观众少认出一项真实的角色习惯？留下后是否抢了本场信息？
+
+<!-- end:adapt-protect-reader-salient-small-anchor-when-restructuring -->
+
+<a id="adapt-supporting-character-cannot-short-circuit-main-problem"></a>
+### 新增配角太能干会抢走主线：给能力真实的边界，而不是把人写笨
+
+**原始证据。** [《开端》原作者兼编剧祈祷君访谈](https://www.chinawriter.com.cn/n1/2022/0223/c404024-32358299.html)谈车上人物：她指出新增主播和健身教练会让原创调查及主人公选择失去必要性，剧中修改部分功能和在场状态；她事后认为不应只让人“下线”，应给可信的人物背景与用途。两者区分。
+
+**何时选用。** 加了角色或新媒介后，其能力看起来能直接解决主角要面对的问题。
+
+**检索辅词**：增设配角、加入角色、新角色、新增旁人、换到新媒介 / 直接解决主线、抢走主角任务、能力太强、为什么不找他、漏洞
+
+**写法。** 模拟新角色在第一刻能知道、做到、愿意做到的事。若他轻易替主角解决了关键问题，调整进入场合的真实权限或事务，并给他一个能产生结果的小行动，而不是随时耳背。若某能力本身应解决问题，就改主角需要解决的那一环。
+
+**不用。** 不借这个原则为已锁定的关键动作找借口；新增角色完全可删除且无作用，应先删。
+
+**原创例。** 办事大厅新设懂系统的维修员。她能修窗口却不负责审核身份，于是只恢复读卡器；持证人仍要凭旧单上的个人签字证明来意。
+
+**自查。** 此人在哪一步帮到了，在哪一步即使想帮也不能取代主角？
+
+<!-- end:adapt-supporting-character-cannot-short-circuit-main-problem -->
+
+<a id="adapt-loop-same-entry-different-immediate-choice"></a>
+### 循环回同一刻：醒来动作可相同，第一件想做的事要变
+
+**原始证据。** [《开端》饰演肖鹤云的白敬亭自述整理](https://k.sina.cn/article_5737990122_15602c7ea01900wrhw.html)第 26–30、58–65 行附近：同一醒来动作按前次经历与剧情发展换状态，拍前会回想上一轮。此卡把表演证词转作第一步选择写法，不称具体哪一轮采用了原创动作。
+
+**何时选用。** 场景重复重来而人物保留记忆，观众需要从下一动作读成长。
+
+**检索辅词**：时间循环、复位、回到同一刻、再次醒来、上一轮 / 第一件事、记得上回、换选择、刚醒就做、目标变了
+
+**写法。** 保留一个观众认识的复位状态，标出本轮人物多知道了哪一项。把信息换成醒来后的第一个不同动作：原先抢门现在先护住门边的人。只在这一改有后续因果时重播，不把同一套交代轮轮复述。
+
+**不用。** 原作设定所有人都失忆时不能赋予记忆。若只为证明规则、第一次复位，允许至少一次重现既定相同行为。
+
+**原创例。** 每回厂牌从桌边滑落。首轮他捡厂牌就跑，次轮回手先按住会被叠住的旧收据，拖住原本认错账簿的人。
+
+**自查。** 画面重来不变的是什么？哪个动作证明人没有回到原来的心理状态？
+
+<!-- end:adapt-loop-same-entry-different-immediate-choice -->
+
+<a id="adapt-align-independent-family-events-for-a-direct-choice"></a>
+### 家里几个人的线各走各的：把可挪动的两件事放到同一次到场
+
+**原始证据。** [《乔家的儿女》原作者兼编剧未夕专访](https://cinehello.com/stream/immerse/144958)“后半段所有人物故事线怎样不打架”。原著二强遭遇与王一丁上门不在同一天，剧版放在一起，新到场者立即把自己当家人来承担事，关系靠现场选择显示。仅借事件合场，不搬冲突或对白。
+
+**何时选用。** 家族几条线平行、人物很久没聚，且日期不是事实限制。
+
+**检索辅词**：家族线平行、兄弟姐妹分开、很久没碰面、各走各的、支线并排 / 同天、同一次到场、两件事碰上、让人当场选择、聚到一处
+
+**写法。** 找到两个允许调整先后的小事件，让来者处置非为他准备的事，以选择显示他现在站哪边。两线各保关键结果，用一个发生地和一组动作省掉事后传话。
+
+**不用。** 日期影响因果、孩子身份或真实历史时不移。两件事相遇没有导致行动不同，仍不如分开。
+
+**原创例。** 姑娘带搭档第一次来拜访父亲，与姐姐刚要搬父亲的旧车同天。搭档先推掉自己的预约去替父亲登记归还，见面从礼节变成被家人观察到的承担。
+
+**自查。** 同天除了省场，还看得见一项分开时不会有的选择吗？
+
+<!-- end:adapt-align-independent-family-events-for-a-direct-choice -->
+
+<a id="adapt-years-elapsed-through-child-and-room-without-recap"></a>
+### 几年一跳像事情挤在一周：让已经变了的人与旧生活用品一起出现
+
+**原始证据。** [未夕谈《乔家的儿女》跨度](https://cinehello.com/stream/immerse/144958)第 93–95 行附近举观众误认刚结婚就有孩子的例：实际孩子已经八岁，剧集试图用造型、置景、道具及年代事件提示变化。这里不声称该方法在所有观众处都有效。
+
+**何时选用。** 家族戏跨数年，连续场只靠字幕跳时，观众误读来得太快。
+
+**检索辅词**：几年以后、跳年、跨好几年、年头变了、时间被压缩 / 孩子已经长大、物件换了用途、屋里变了、生活熟悉、观众以为连着发生
+
+**写法。** 给跳后第一场一个旧生活习惯和一个可直接读的变化；让角色实际使用变了的东西，顺便显示代际或处境。如观众仍无法判断年差，又确属因果必要，补最低限度的年份标识。
+
+**不用。** 同一事件不同视角只换认知，不应被包装成过了几年；孩子年龄不明就不用虚构数字。
+
+**原创例。** 开场母亲踮脚给幼子系围巾，跳年后同一衣帽钩上挂着改短的小围巾；孩子从她头顶伸手拿下长围巾替她围好。两人的使用位置一换，不用再写上学经历。
+
+**自查。** 观众至少能辨“几年后而非第二天”，并知道两人的日常是谁在照料谁吗？
+
+<!-- end:adapt-years-elapsed-through-child-and-room-without-recap -->
+
+<a id="adapt-delete-symbolic-prologue-when-it-pays-nothing-yet"></a>
+### 开场的征兆有气氛却没用：从人实际被事件推走的时刻切入
+
+**原始证据。** [《秘密会议》编剧 Peter Straughan 在 WGA East](https://www.wgaeast.org/onwriting/episode-121-peter-straughan-zach-baylin/)谈开篇分歧。他说曾写住所玻璃无故裂、接到消息，后认定开头多余，成片从角色已经在往梵蒂冈走切入；被删方案不是成片证据。
+
+**何时选用。** 开头先放一个象征或征兆，观众暂不需它才能理解行动。
+
+**检索辅词**：梦兆开场、象征开头、先出现征兆、开场异状、神秘提示 / 没有后续、前戏太多、从首次行动开始、赶到事情发生地、能删却还留
+
+**写法。** 对开场每个异状问两句：它是否改变人物收到消息后的反应，观众是否靠它识别本集要问什么？两者都否则先从第一件不可跳过的行动进去，把象征留待它真参与人物的解释时。
+
+**不用。** 征兆本身是原文后续因果、或角色必须亲眼见才行动时不可先砍。
+
+**原创例。** 原开头是未被任何人看见的水面逆流，之后值夜人应召处理一枚继承章。改从值夜人拿灯将错进印模的章抽出来开始；若逆流不产生作用便不补拍。
+
+**自查。** 去掉异状，观众仍知道为什么他此刻必须行动，而且不是被无关炫目画面打断吗？
+
+<!-- end:adapt-delete-symbolic-prologue-when-it-pays-nothing-yet -->
+
+<a id="adapt-after-reveal-room-for-ordinary-world"></a>
+### 原著以揭底结束：给一个无解释的余拍，让人重新感觉身处的世界
+
+**原始证据。** [Peter Straughan 在 WGA East 谈《秘密会议》结尾版本](https://www.wgaeast.org/onwriting/episode-121-peter-straughan-zach-baylin/)后半段：小说较接近直接结束于揭示，电影保留后段空气让消息沉下来。只据本人访谈摘写作意图，不指定成片某帧或某种解读。
+
+**何时选用。** 最大信息反转刚落下就黑场，观众无暇理解人物接下来怎样面对它。
+
+**检索辅词**：结尾揭晓、最大反转、刚揭底、硬切结束、尾声没空间 / 给一点空气、尘埃落定、回到日常、不要补解释、后面静一拍
+
+**写法。** 沿用已经在作品里的日常景物或做法，写角色看、听或短暂停下，而非介绍新事实。揭露的问题已明确交付，余拍只让原来习以为常的世界与新理解同在。
+
+**不用。** 悬念本季刻意保留未揭，不在余拍泄露；悬念已揭但需解释会改变下一集的动作，先说必要动作而非只留空镜。
+
+**原创例。** 她刚读到寄信者竟是几年前调走的班主任。窗外仍传来放学铃，她没有追问旧新闻，只把已经塞进回收桶的那册联系簿拿出来。
+
+**自查。** 余拍是让原信息落地，而不是又额外宣布了一个反转吗？
+
+<!-- end:adapt-after-reveal-room-for-ordinary-world -->
+
+<a id="adapt-convert-one-missable-exposition-line-into-two-readable-beats"></a>
+### 一句解释漏听整段就看不懂：换成一次实物确认和一次行动变化
+
+**原始证据。** [《流人》主创 Will Smith 的 Bullseye 访谈](https://maximumfun.org/transcripts/bullseye-with-jesse-thorn/transcript-bullseye-with-jesse-thorn-slow-horses-creator-and-showrunner-will-smith/)谈 plotting 段。他说只用一行自以为能说清的台词，观众漏听就失去前提，需要进一步把它安排成人物正在经历的戏。谈到解释可以先多备再删，数字不是固定公式。
+
+**何时选用。** 推理信息只在一句容易漏听的话里，且后续推论必需它。
+
+**检索辅词**：一句解释、容易漏听、错过一句、靠对白交代、观众跟不上 / 实物确认、影响下一动作、补一处可见证据、关键前提、证明不是白说
+
+**写法。** 只对“漏掉会失去下一动作理由”的信息改写，使用一项原已有的物、介面或他人反应；若必须保留一句话，把它放到与已发生行为相互验证的位置。
+
+**不用。** 不为每句重复另拍一段；角色隐瞒的信息还不能交给观众时，不给可直接解开的特写。
+
+**原创例。** “保管人换了”在原稿只是一句耳语。交件人习惯把票塞进旧槽却被推回，他从收执上的章看到跟昨日不同，改向新交接桌。
+
+**自查。** 遮掉这句，观众仍能复述必要前提吗？没有多造谁调任的解释？
+
+<!-- end:adapt-convert-one-missable-exposition-line-into-two-readable-beats -->
+
+<a id="adapt-hopes-played-as-furnishing-a-not-yet-home"></a>
+### 小说只说两人相信有未来：把承诺拆成他们共同安排的不存在的日常
+
+**原始证据。** [Barry Jenkins 在 WGA East 谈《假如比尔街可以作证》](https://www.wgaeast.org/onwriting/barry-jenkins-if-beale-street-could-talk/)节目尾声：原书已有找房一场的内核，他说勘景后增加两人想象床、沙发位置与搬冰箱的笑料，使尚不可能落实的承诺成为可见的信任。
+
+**何时选用。** 关系必须表现共同未来，但居所或条件还没落实，内心描述过长。
+
+**检索辅词**：还没住进去、找住处、空屋、租不到、未来没兑现 / 摆家具、共同打算、一起想象、两人相信未来、把承诺演出来
+
+**写法。** 保留已确定的实际阻碍，先让一人安排一件普通的事，另一人用更具体的生活想象接上并作一个小动作。将被允许的希望表现出来，不改成虚假的已经成功。
+
+**不用。** 后面原文要证明是借口或单方妄想时，不为温情添加对手认可；已有真实住所时不是此问题。
+
+**原创例。** 临时工没有获准开店，搭档却在空铺外用两块纸比对柜台距离。他把近门那一块往回移，说以后可给推车让路，两人仍在门外。
+
+**自查。** 不真正给他们钥匙，观众还能看出这不是一方自说自话吗？
+
+<!-- end:adapt-hopes-played-as-furnishing-a-not-yet-home -->
+
+<a id="adapt-pilot-stop-on-new-story-engine-not-chapter-boundary"></a>
+### 第一集讲到章末还没启动：把终点挪到所有人不得不接招之处
+
+**原始证据。** [Liz Tigelaar 在 WGA East 谈《星星之火》](https://www.wgaeast.org/onwriting/liz-tigelaar-little-fires-everywhere/)谈如何拆小说的问答。她先选试播集终点，位置比预想更靠后并重谈少数事件前后；随后分别拆人物节点，找可围绕写一集的关键事。不是把一章硬当一集。
+
+**何时选用。** 章节开篇完整但没有主剧发动机，第一集停太早，观众不知道后面为什么看。
+
+**检索辅词**：第一集、首集、开篇、试播集、章末 / 停太早、关系还没撞上、下一集不得不做、入口弱、主线没启动
+
+**写法。** 定“下一集必然发生的第一件事”，倒回找令动作不可回避的决定。只借必要前段上下文把决定推到第一集尾，不提前发出本应是后集悬念的答案。
+
+**不用。** 首章结尾已完成一次改变，不为了更刺激跨越关键角色动机；与整季落到一个自立动作的规划不同。
+
+**原创例。** 第一章只介绍街坊互嫌。试播集写到失物记录被发给两家共同签收：两家要查的东西撞到一张单子，下一集不能各自走掉。不是提前说失物为何重复。
+
+**自查。** 此集末哪里第一次改变了下一集会发生什么？没看过原作的人能说出来吗？
+
+<!-- end:adapt-pilot-stop-on-new-story-engine-not-chapter-boundary -->
+
+<a id="adapt-unreliable-recollection-contrast-with-present-claim"></a>
+### 小说靠不可靠叙述：让角色现在这么说，过去所见却不完全一样
+
+**原始证据。** [Erica Saleh 在 WGA East 讲《我们有人在撒谎》](https://www.wgaeast.org/onwriting/episode-63-erica-saleh-one-of-us-is-lying/)“changes from the book”后段。编剧说明原书从四个嫌疑人的叙述逐步给有限信息；剧版用闪回来形成说一件事、看到另一件事的冲突。此条不用作者另谈的小宠物保留规则。
+
+**何时选用。** 不同人物提供残缺或偏心证词，要改成观众实际能觉察的矛盾。
+
+**检索辅词**：不可靠叙述、不同证词、各说各话、当事人隐瞒、不肯说全 / 回想与嘴上不符、看见的是另一回事、两种说法冲突、表述与行动对照、同一人对不上
+
+**写法。** 先定当前这句话声称什么，再挑一个此前真实但可以多种解释的可见动作，给予观众不一致，而不直接证明整段证词为假。其他已确认事实在两处都保持。
+
+**不用。** 若作品已约定闪回是某人的假想，不称其为客观证据；若没有表现的必要，只留迟疑或不完整回应便够。
+
+**原创例。** 班长说自己没碰失物架；闪回只给他把架旁挡路的推车向外拉。观众发现他至少在那里，仍不知道他碰没碰失物。
+
+**自查。** 观众清楚哪一项断言与画面冲突，又没被迫当场得知真相了吗？
+
+<!-- end:adapt-unreliable-recollection-contrast-with-present-claim -->
+
+<a id="adapt-myth-return-kept-reason-made-lived"></a>
+### 神话只写必须归返：让主人公在来处与此地之间有能看见的取舍
+
+**原始证据。** [高畑勋在 RTÉ 的《辉夜姬物语》专访](https://www.rte.ie/entertainment/2015/0324/689287-interview-princess-kaguya-director-isao-takahata/)谈地球与月亮对比；[发行方 press kit 第 5 页高畑本人的文稿](https://frenetic.ch/media/films/956/pro/kaguya-presskit-it.pdf#page=5)列原故事为什么来、缘何返回的空白。导演说以有生息的地球解释吸引，不是凭空让辉夜留下。
+
+**何时选用。** 原著去向已定，但未交代为何想到这里、为何临走舍不得。
+
+**检索辅词**：神话归返、被召回、必须返乡、离开尘世、原著不交代原因 / 为什么来、为什么舍不得、两个地方的生活、解释归返、一去一留
+
+**写法。** 用两处生活里相同目的、不同体验的动作立对照，例如一个地方允许种子自然变化，另一个收纳后便不能再长。角色实际在此失去或拥有一次选择，让返程仍照原作发生，但观众知道他在舍什么。
+
+**不用。** 离开原因本身是下一集要揭的秘密时只给舍不得，不替原故事说出原因。
+
+**原创例。** 云城学徒受召必须回塔。城里落下的种子由管事即刻扫走；他曾在山站等一粒果核发芽，临走把小苗种进邻人的窗盆，仍按约进塔。
+
+**自查。** 用动作就能讲出两处差别吗？结局有没有被偷换成“留下”？
+
+<!-- end:adapt-myth-return-kept-reason-made-lived -->
+
+<a id="adapt-antisocial-child-accept-then-offer-contact"></a>
+### 慢热角色不是突然开朗：先允许被接近，再第一次自己靠过去
+
+**原始证据。** [米林宏昌在《电影旬报》采访的授权英译](https://www.japanpolicyforum.jp/culture/pt201502250800054781.html)谈《回忆中的玛妮》树后藏身处两人第一次靠近，以及后来一直被引导的安娜开始想帮玛妮。导演强调变化可能小到终于能和别人对视，但对安娜很大。
+
+**何时选用。** 孩子或不善亲近的人在改编中有新朋友，需要拍出逐渐主动。
+
+**检索辅词**：慢热、不信任别人、回避接触、戒备的小孩、交到朋友 / 被动接受、主动接近、第一次伸手、第一次敢直视、想帮回去
+
+**写法。** 前段让角色暂不逃开一次主动靠近，后段等对方先显露需要，以同类但角色主动的身体动作或物件交接回应。首尾相似让观众自己读出内部变化，别用旁人宣布她脱胎换骨。
+
+**不用。** 原作明确不再见面，不硬添重复动作；人物仍在保守的信任阶段，不强加亲密或倾诉。
+
+**原创例。** 换站初日，她坐在门边，对方拍旁边的木凳，她只是没走。下一次对方手里抱着书不知是否坐，她把凳子拖向自己的灯下。
+
+**自查。** 两次谁发出邀请？后来那次有没有真实改变另一人的处境？
+
+<!-- end:adapt-antisocial-child-accept-then-offer-contact -->
+
+<a id="adapt-localize-place-not-visibility-rule"></a>
+### 把幻想故事搬到新地方：改日常环境，不改遭遇赖以成立的禁制
+
+**原始证据。** [吉卜力《借东西的小人阿莉埃蒂》公开合作公告](https://www.ghibli.jp/info/006181/)明确作品从 1950 年代英国移到现代日本，却仍保留小人不能给人看见，以及阿莉埃蒂在此禁令下遇见翔。只据官方梗概概括，不推断拍法。
+
+**何时选用。** 小说换国别、年代或行业，主角与外界相逢的核心规则仍要成立。
+
+**检索辅词**：搬到别的国家、改到当代、地点本地化、换地域改编、改时代 / 不能被看见、保留禁制、规则不动、相遇要有代价、不能公开相见
+
+**写法。** 写一张短对照：可替换的日常物、地理与求生手段；不可替换的是观众读懂后续代价的冲突规则。用新地方一个真实存在的日常安排制造接近与失手；角色为什么怕对方看见，仍受原规则控制。
+
+**不用。** 项目明确要求重新解释法则时以授权改动为准；换地方没有实际影响就不必强列新文化符号。
+
+**原创例。** 小生灵从旧木宅改住现代图书室。它只在闭馆后借一段纸胶带，归还时听见自动点名装置转回入口，仍面临被人看见就要搬走的约束。
+
+**自查。** 观众看到的是新环境里的旧危险，还是环境一换就莫名免除了原有风险？
+
+<!-- end:adapt-localize-place-not-visibility-rule -->
+
+<a id="adapt-acceptance-earned-by-observer-changing-not-outsider"></a>
+### 结尾奖赏原来是变成正常人：改成决定接纳的人先放下标准
+
+**原始证据。** [Netflix 对 Guillermo del Toro 的《吉尔莫·德尔·托罗的匹诺曹》结尾采访](https://www.netflix.com/tudum/articles/pinocchio-ending-explained)中他说明木偶没有被改造成人来赢得爱，反而是开头执意想找完美松果的 Geppetto 在结尾接受原样的孩子。
+
+**何时选用。** 故事结尾要回答能否被接纳，不必把非典型角色改成另一种形态。
+
+**检索辅词**：变成正常人、原来需变身才获认可、非典型主角、做自己、缺点不想抹去 / 改标准、接纳、家长先改变、让对方承认、保原形
+
+**写法。** 分开谁应变与怎样算获接纳。先让有决定权的人用一项旧标准拒绝，最后让他改变与同一人相处的动作；外来者仍保住其本来的身体、说话或选择。
+
+**不用。** 用户已锁定变形是能力兑现或故事后续依赖它，不能改成拒绝变形；仍守原故事后果。
+
+**原创例。** 合唱团开头要手持呼吸器的少年放下自己的器具才让上台。尾声领队收起原统一装备袋，替其原呼吸器挪出侧台位置，没有让他突然痊愈。
+
+**自查。** 以后需要改变的是谁？原来被拒的特征还清清楚楚在吗？
+
+<!-- end:adapt-acceptance-earned-by-observer-changing-not-outsider -->
+
+<a id="adapt-side-friendship-needs-own-repair-not-romance-substitute"></a>
+### 主恋爱线要收束：别让好友的道歉和选择沦为恋爱的奖品
+
+**原始证据。** [Focus Features 整理《爱玛》导演 Autumn de Wilde 的取舍](https://www.focusfeatures.com/article/autumn-de-wilde_emma_women-history-month)详列她和编剧 Eleanor Catton 重视 Emma 与 Harriet 的友情，同时保留 Emma 不讨喜与犯错，并未取消书中恋爱主线。本条是从这两个判断推导的改编设计，不声称报道记载下列具体戏。
+
+**何时选用。** 爱情改编主角伤过朋友，必须在恋爱兑现之外收清友情关系。
+
+**检索辅词**：恋爱线、婚恋结尾、主配关系、爱上主角、主恋情 / 友情道歉、配角不是奖品、闺蜜也要决定、朋友自己选择、独立善后
+
+**写法。** 找到恋情解决不了的那件旧伤，给朋友拒绝、重新开出条件或自行完成选择的一拍。主角只为自己的做法道歉，不由恋人证她是好人，也不要求朋友立刻恢复原亲密。
+
+**不用。** 友情未受伤或只是实现原目标，不在尾声为了均衡强加裂痕；原作关系走向若明确不可改，则守已定结局。
+
+**原创例。** 女主与舞伴在晚会后和好，却曾替闺蜜拒绝一份正式邀约。她另把邀请函交还给本人，闺蜜自己回信，只答应和她下周再谈见面。
+
+**自查。** 删去恋爱场后，这段道歉与决定是否依然自己成立？
+
+<!-- end:adapt-side-friendship-needs-own-repair-not-romance-substitute -->
+
+<a id="adapt-family-overlap-preserve-one-spoken-pivot"></a>
+### 小说全员礼貌轮流讲话：饭桌可以抢话，但关键那句只让一个人说完整
+
+**原始证据。** [Focus Features《傲慢与偏见》制作资料：Deborah Moggach 和 Joe Wright](https://www.focusfeatures.com/article/pride___prejudice__the_production)中两人分别描述保留读者熟悉的部分对白、现实家庭像会抢话和接别人的后半句，于是让 Bennet 一家谈话叠在一起。
+
+**何时选用。** 家中同场几人都太像依次读小说，须兼顾真实语气和一项关键信息可懂。
+
+**检索辅词**：全家轮流说、饭桌讲话、大家一本正经、小说对白太整齐、家庭聚餐 / 抢话、接完半句、互相插话、同时开口、保住一句重点
+
+**写法。** 用交叠表达熟人已经知道的日常内容和同一件事的争先；当某人的短话改变下一行动时给完整口头位置，紧跟听者停手或改口。要保住可听性，不是所有人从头到尾一起说。
+
+**不用。** 合同条文、事先批准的原话或原作刻意讲究仪式顺序的场，不能以生活化理由改说话归属或打乱听清。
+
+**原创例。** 兄妹争谁去接车，一人替别人说完地点，两人抢着说自己没空。桌尾奶奶说她已不打算去医院，余人都停下，下一句话才转到为什么。
+
+**自查。** 观众能分辨日常噪声、独自完整说出的变局信息、其后反应？
+
+<!-- end:adapt-family-overlap-preserve-one-spoken-pivot -->
+
+<a id="adapt-quiet-protagonist-voice-stays-with-narrator"></a>
+### 寡言主角不该解释自己：让必要的文学声音留给叙述者
+
+**原始证据。** [Clint Bentley 与 Joel Edgerton 谈《火车梦》](https://www.netflix.com/tudum/features/train-dreams-joel-edgerton-the-lineup)有关 Will Patton 旁白段：Bentley 早期就想留 Denis Johnson 的声音，也不愿突然让寡言的 Robert 当面对人讲感受。对话证的是取舍，不是所有片段都用了旁白。
+
+**何时选用。** 作品有可辨文学叙述声，而主角的沉默必须在场被保留。
+
+**检索辅词**：沉默的主角、从不谈感受、性格寡言、他不会解释、保住小说声音 / 叙述者、第三人旁白、不要让本人开口、语言气息、保留叙事声音
+
+**写法。** 把已有文学声与人物口头表达分清；场内动作继续承担谁做了什么。旁白只在无法看见、不能让主人公失真的一条理解上工作，不同时解释屏幕同一个动作或替角色说出未授权愿望。
+
+**不用。** 原流程不需旁白、自带有意义的第一人称告白、或文本人物不具此特质，不套第三人旁白。
+
+**原创例。** 老水厂员最后一天给灯罩套上干布，没向同事告别。叙述声音仅带出他以前习惯湿着手一起帮伙伴停灯，布和他的离开由动作自己交付。
+
+**自查。** 旁白能去掉而不看不懂现场事件吗？留下的部分是否只是这个人物不会说出口的一层？
+
+<!-- end:adapt-quiet-protagonist-voice-stays-with-narrator -->
+
+<a id="adapt-power-renounced-after-one-last-legitimate-use"></a>
+### 法器曾带来快乐也带来祸：结尾先让它完成一次告别，再主动放弃
+
+**原始证据。** [《致命钥匙》主创 Meredith Averill 与 Carlton Cuse 谈剧终](https://www.netflix.com/tudum/articles/locke-key-season-3-ending-explainer)说明剧版有别于漫画：家人在舍弃钥匙前用原已存在的能力与亡父见最后一面，返回后亲自毁掉自己还可以留用的工具，把家族的哀伤与奇幻代价收在一起。
+
+**何时选用。** 幻想长线反复靠能力解决事，结尾要让主动放弃真正有代价。
+
+**检索辅词**：放弃法器、不要再用能力、魔法代价、主动弃用、永久失去 / 告别、最后用一次、家人遗憾、舍掉能力、放下旧依赖
+
+**写法。** 只用一次已经可用的能力兑现未完的私人愿望，不改过去事实；随即由同一伙人主动割舍。旧能力的良善价值要先可见，放弃才能不是出故障或失手，也不需要一人宣讲主题。
+
+**不用。** 下集明确需要这项能力，或结局本来不是告别，不擅自让它永远失效。
+
+**原创例。** 纸船铺最后一次借潮声回听外婆叫门，全家把只能留声的青瓶放入原先封存库，今后再也不能提取旧声。
+
+**自查。** 若换成工具自己坏了，结尾情感是不是变弱？弱在哪里？
+
+<!-- end:adapt-power-renounced-after-one-last-legitimate-use -->
+
+<a id="adapt-delay-beloved-setpiece-until-genre-cost-is-earned"></a>
+### 原著名场面放太早只剩刺激：保留事件，把它放到观众已在乎代价的位置
+
+**原始证据。** [《致命钥匙》主创谈 Bode 转变](https://www.netflix.com/tudum/articles/locke-key-season-3-bode-dodge-possession-jackson-robert-scott)说明被取代是最想保留的漫画情节之一，但因其黑暗程度留到剧的后段，让家人逐步理解钥匙的负面作用。
+
+**何时选用。** 原著的大反转是观众期待点，但需要先建立日常关系或能力的好处。
+
+**检索辅词**：原著名场面、书迷等的一场、强烈反转、惊人场面、最黑暗一幕 / 先认识人物、放晚一点、先惯用能力、建立好处、展示副作用才痛
+
+**写法。** 列出这个事件本身不该改的结果，和它要让观众心痛的前提。先用普通互动证明谁会受损，之前的异常只留必要一件；当同一能力翻面，给曾享受它的人作不同的决定。
+
+**不用。** 名场面本身是必须尽早交代的主因，不能为存悬念把前半写空；不拆成与原因果不符的铺垫。
+
+**原创例。** 原著摆渡人被镜柜换走。前三场让家人仰赖他借镜传递归家的时刻，家人第一次在固定时辰听见一个只会照本宣科的人，才决定不用原柜。
+
+**自查。** 此场往前挪会损失什么已经建立的关系或共同习惯？
+
+<!-- end:adapt-delay-beloved-setpiece-until-genre-cost-is-earned -->
+
+<a id="adapt-multi-century-institution-embodied-by-renewed-office"></a>
+### 跨百年留不住同一群角色：让制度的同一席位反复遇到不同的人
+
+**原始证据。** [《基地》David S. Goyer 本人 Ask Goyer](https://www.davidsgoyer.com/ask-goyer-1/)解释电视改编跨世纪时仍让某些角色以合理方式反复出现；[PlayStation 访谈](https://blog.playstation.com/?p=354046)谈用原作没有的遗传王朝把帝国拒绝变化写成角色共同承担的制度。
+
+**何时选用。** 历史或科幻跳数代，读者记得制度但新观众很难识别它一直在做什么。
+
+**检索辅词**：跨百年、几代人、换代、时代断开、人物不能一直在 / 同一职位、制度重复、统治惯性、席位轮替、换人不换规则
+
+**写法。** 先找哪项制度一直留着，再给继任者一项可辨的仪式或义务。在新的年代重复同一职责，但让继任者做一个不同的小决定；又认得，又能看出他不是前一人。机制只在既有世界观允许时设计。
+
+**不用。** 同姓、同脸不等于人格延续；历史纪实不造遗传设定，原文已规定各代毫不相干时不强接。
+
+**原创例。** 三代山站值守人都要把封条贴在同一个承认缺货的栏位，第一人从不翻开，第二人首次把封条贴回给上级，制度惯例和抵抗都看得出。
+
+**自查。** 不解释族谱，观众还看得到谁变了、哪条惯例没变吗？
+
+<!-- end:adapt-multi-century-institution-embodied-by-renewed-office -->
+
+<a id="adapt-unfamiliar-system-through-newcomer-first-bodily-cost"></a>
+### 开篇观众不懂硬科幻：跟一个初来者先承担规则的一次代价
+
+**原始证据。** [David S. Goyer 谈改编《基地》](https://blog.playstation.com/?p=354046)“creative breakthrough”问答：他说沿用 Gaal 的新来者视角，并先考虑第一次上船、失重与空间折叠对当事人有什么感受，观众不必先懂背景术语。
+
+**何时选用。** 大世界技术术语过多，开场已经有一个第一次进入制度或空间的角色。
+
+**检索辅词**：硬科幻术语、新世界第一站、第一次进入、初来者、第一次经历异象 / 身体不适、先亲身遇到、支付一个代价、一次失败后才懂、别讲完百科
+
+**写法。** 给新人一个具体要完成的简易行动，让规则第一次阻碍它，再让当事人发现一个暂能继续的做法。科学或魔法名称可以后置，不增加并不存在的规则；先用一个体验建立情绪和因果，而非用灾难挂钩。
+
+**不用。** 观众已经知道这条规则，或角色不是第一次遇见，不假装无知。与开篇故意引诱后揭总代价的案例不同，此处只为看懂使用条件。
+
+**原创例。** 换重力训练舱先不讲参数，来搬餐的女孩手一松，原应滑进袋里的夹子挂到右壁，她抓扶索调整方向，让袋口先贴近。
+
+**自查。** 只留动作，观众可以简述“来人为何第一次没做成”吗？
+
+<!-- end:adapt-unfamiliar-system-through-newcomer-first-bodily-cost -->
+
+<a id="adapt-ancient-backstory-linked-by-actionable-quest"></a>
+### 前史不是一堆回忆：让旧时代的人沿一条能行动的线索彼此遇上
+
+**原始证据。** [《陈情令》总制片与编剧杨夏访谈](https://m.thepaper.cn/newsDetail_forward_4111169)表示剧集难照搬小说的分散插叙，另加前段寻找阴铁的行动主线；[界面专访](https://www.jiemian.com/article/3308950.html)区分剧集仍有回看框架、但用时间较连续的前段展示具体人物关系。
+
+**何时选用。** 原著前世或旧案以碎片穿插，影视需在过去一段连续建立众人物关系。
+
+**检索辅词**：前史碎片、前世插叙、少年篇、旧时代多段回忆、往事拼贴 / 串成连续、找一件旧物、旧时目标、关系看不懂、贯穿任务
+
+**写法。** 先选必须在过去被看懂的两段关系，给当时人一项能共同推进却立场不同的旧事，让披露随着取舍产生，不为凑章而新造宝物。回现时必须结清过去留下的一项变化。
+
+**不用。** 若原有插叙的缺片才维持本集视点和悬念，不能全部顺序化。新增追寻不得改变锁定的责任和身份。
+
+**原创例。** 老街重建史散见三户回忆。过去段令三人同日尝试换回遗失的门牌登记簿，争议变成“先还哪一页”，今天重新分配的房号才有来源。
+
+**自查。** 跳过一段前史，新需要的现时选择有哪一项失去理由？
+
+<!-- end:adapt-ancient-backstory-linked-by-actionable-quest -->
+
+<a id="adapt-explain-science-through-proof-of-reengagement"></a>
+### 角色恢复行动不要只说想通了：让他把专业做法重新交给一个人
+
+**原始证据。** [腾讯版《三体》导演杨磊接受新京报访问](https://m.bjnews.com.cn/detail/1675223671168081.html)谈第五集汪淼受史强鼓励后剧版增加陪女儿去讲座、为孩子讲两个铁球何以落地。此为剧本把转变补进现时行为的例，不等于所有现代科技术语都需科普。
+
+**何时选用。** 科学或专业剧角色受击后要重新投入，原著中间状态一笔带过。
+
+**检索辅词**：科学家失去信心、专业人退缩、停止实验、挫折不解释、情绪转向 / 重新做实验、重返课堂、给新人演示、恢复行动、证明想通了
+
+**写法。** 给先前退开的专业角色一项不涉猜谜的普通技能，让他教学、归还工具或处理一个别人等着的简单问题。动作做完整代表重新参与，而非已破解大困局。
+
+**不用。** 原文仍在失能阶段，不写成能做以前全部事情；不允许通过教学偷塞新发明。
+
+**原创例。** 工程师从维修室关门出来三天，看到实习生无从辨认两只电表，就打开记录柜让对方跟着做一次旧表读数。重大事故调查全未结。
+
+**自查。** 外在改变是恢复一件行为，还是字幕写“重新振作”？
+
+<!-- end:adapt-explain-science-through-proof-of-reengagement -->
+
+<a id="adapt-composite-true-prototypes-own-choice-with-provenance"></a>
+### 真事原型不止一位：保生活难题，合并人物时不把虚构选择归给真人
+
+**原始证据。** [《山海情》孔笙专访](https://m.sohu.com/a/447852413_162758/)谈真实故事与人物原型；[杨筱艳专访](https://i.ifeng.com/c/84qWeJJWQKK)谈多项采风材料转进剧本；[孔笙关于马得福多位原型的陈述](https://www.wenweipo.com/epaper/view/newsDetail/1355941141689798656.html)明确剧中人物并非机械等于某一真人。
+
+**何时选用。** 纪实材料有人物过多，各人承担同一长期工作，影视可用合成人物。
+
+**检索辅词**：纪实改编、多位原型、合成人物、田野访谈、几个真实经历 / 区分虚构、不可错归、代表角色、合并人物、保一个生活难题
+
+**写法。** 分清原型个人事迹、跨人共有处境和原创桥段。合成角色承担一项可以向观众交待的选择，但标明拟作中哪些为真实背景、哪些不对应某位真人。台词和具体争议不跨原型移植给真实姓名。
+
+**不用。** 用户要求非虚构逐人传记或未经同意的敏感私人经历，保留可证范围，不拼角色。
+
+**原创例。** 修河口访谈三位看闸员，合成角色亲自按暂停轮班表，以便重复出现的“替病人过水”冲突可演；不在宣传里称真实某人因此被免职。
+
+**自查。** 收看者误以为某位原型真实说过虚构台词的风险被解除了没有？
+
+<!-- end:adapt-composite-true-prototypes-own-choice-with-provenance -->
+
+<a id="adapt-successful-tech-reveal-next-real-bottleneck"></a>
+### 技术终于做出来了：不要把成功等同任务完成，下一拍交代谁还接不到
+
+**原始证据。** [《山海情》原型林占熺及助手受访](https://m.thepaper.cn/newsDetail_forward_11094937)谈种植技术以外的销售与协调；林占熺说明曾回应农户市场疑虑，助理强调现实更难，不把电视剧整段等同史实。另有[导演孔笙关于真事与多工种的访谈](https://m.sohu.com/a/447852413_162758/)。
+
+**何时选用。** 职业或乡土改编先解决技术可行，但成果没有到使用者手里。
+
+**检索辅词**：技术做出来、生产成功、做出来就结束、试种成功、第一关过了 / 后面接不到、卖不出去、交付堵住、运输挂空、使用者还没收到
+
+**写法。** 让技术产出先可见地成立；随即拍一个验证目的是否达成的接口，没人来接、原载具装不下、接收窗口旧规未变。第二步人物从技术解决者转成协调者或把任务真正交给下一个人。
+
+**不用。** 原文已完成交付，不凭空追加失败；现实原型只证明一道瓶颈，不把其他阻碍归给当事人。
+
+**原创例。** 镇里打印出第一批合格公交卡，柜台却仍认旧档案编号。原维护员带着一张测试卡找到真正负责核验的人，而不是回维修室改颜色。
+
+**自查。** 观众能分清“成果已能工作”和“任务对用户真正生效”？
+
+<!-- end:adapt-successful-tech-reveal-next-real-bottleneck -->
+
+<a id="adapt-enemy-bond-built-through-one-needed-cooperation"></a>
+### 两个阵营要从敌对转向互信：先安排一次不合作就都做不成的任务
+
+**原始证据。** [《驯龙高手》Dean DeBlois 谈第一部重构](https://www.animationscoop.com/interview-writer-director-dean-deblois-on-how-to-train-your-dragon-and-beyond/)回忆原著中的小型会说话龙，而电影改成双方原先互为对手，受伤的龙和小嗝嗝通过协力飞行接近；[两位编导访谈](https://www.comingsoon.net/dvd/features/70744-deblois-and-sanders-on-how-to-train-your-dragon)另证组装后尾和建立信任的段落允许无对白。
+
+**何时选用。** 异类或旧对手关系转变想靠一段和解对白，缺一件双方能选的共同事情。
+
+**检索辅词**：敌对阵营、异类伙伴、第一次信任、收服变成互信、彼此提防 / 共同任务、需要协作、彼此有缺口、对方能补、两者缺一不可
+
+**写法。** 两边各给一个自愿动作，一方提供控制、另一方有判断空间，最好第一个配合不立即成功。和好从相互承担的风险出现，不靠一方驯服到完全听令。
+
+**不用。** 对方没有选择权或动作只是技术试验，不冒称互信；不新增原文没有的关系和工具能力。
+
+**原创例。** 巡夜人与会读潮的灵鸟搭手开闸，人仅能把旧轮握稳，鸟却能看见何时水面放心。先轮空一次，第二次鸟用原叫声示停，人真的停了。
+
+**自查。** 谁能说“不”，而最终仍选择给对方一个可以做事的机会？
+
+<!-- end:adapt-enemy-bond-built-through-one-needed-cooperation -->
+
+<a id="adapt-love-shown-by-removing-the-other-person-dependency"></a>
+### 舍不得同伴却真心想他好：把自己原本掌握的许可交还给他
+
+**原始证据。** [Dean DeBlois 谈《驯龙高手 3》](https://www.awn.com/animationworld/where-have-all-dragons-gone-dean-deblois-concludes-his-spectacular-trilogy-hidden)讨论新尾部让 Toothless 无需依赖小嗝嗝飞行。导演将此举看作一次给独立能力的爱护，也让主角担忧对方不再回来。不同于第一部通过合作建立互信。
+
+**何时选用。** 角色依赖一段互助关系，成长要体现允许对方不必再回来找自己。
+
+**检索辅词**：同伴离开、留恋、依赖关系、怕他不回来、伙伴分开 / 给他自由、无需帮忙、自己走、还给他许可、主动不再控制
+
+**写法。** 开头交代旧互助为什么必要。中后段把第一步选择交到对方手里，有意保留旧伙伴可以离开的现实；用随后真的短暂离开检验前者不是假装大方。
+
+**不用。** 如果角色本就能离开，主角动作不应被写成赐予基本权利；不凭此把原作永久告别改为团聚。
+
+**原创例。** 山地跑线伙伴一直只能借队长的章查看地图。队长把地图的独立领用证记到伙伴自己名下，站在原处看对方第一次独走。
+
+**自查。** 变化发生在对方能自主做哪件事，而非主角说了哪句好听话？
+
+<!-- end:adapt-love-shown-by-removing-the-other-person-dependency -->
+
+<a id="adapt-history-inspired-mystery-separate-fiction-and-checkable-layer"></a>
+### 历史背景可考，新案件是虚构：不要把两者混成真事
+
+**原始证据。** [《福尔摩斯小姐 3》编剧 Jack Thorne 访谈](https://www.netflix.com/tudum/articles/enola-holmes-3-true-story-explained)区分中央案件借鉴的历史背景与为影片虚构的具体事件，也区分另一场人物谈话引用的可核史实。仅借事实分层，不复述冲突行动。
+
+**何时选用。** 历史改编使用真实素材启发虚构谜题，词条或角色简介易把剧情写成史实。
+
+**检索辅词**：历史启发、真事背景、改编虚构案件、时代史实、历史事实 / 不要冒充历史、明示虚构、哪部分可查、证据不同层、不能说都是真的
+
+**写法。** 把历史背景、虚构行动和角色的看法做三列，在剧内让人物所见支持其下一步；剧外明确哪件不是史实。不将真人传记、地点铭牌或机构记录为虚构事件背书。
+
+**不用。** 项目要求纪实，不能用“受启发”暗藏关键虚构；若作品全然架空，也无需人为贴某一场真实事件。
+
+**原创例。** 从已公开的旧商业禁令年代借环境，用无真实归属的“白栈账册”编两家虚构店纠纷。作家注只指出市场制度，不声称白栈存在。
+
+**自查。** 同一个词负责的历史事实和戏剧动作各用什么材料证实？
+
+<!-- end:adapt-history-inspired-mystery-separate-fiction-and-checkable-layer -->
+
+<a id="adapt-series-name-motif-changes-role-not-identity"></a>
+### 系列同一个名字不必重复解释：续集用它追问角色是否愿意承担新身份
+
+**原始证据。** [《福尔摩斯小姐 3》片方对编剧 Jack Thorne 关于名字的访谈](https://www.netflix.com/tudum/articles/enola-holmes-3-ending-explained)。前作介绍 Enola 名字所带的孤独意涵，第三部开头让她面对婚姻与自己是否仍以 Holmes 身份行动；编剧将这次的主题对应到姓氏。这是系列改编写法，不主张改原著姓名。
+
+**何时选用。** 前作靠名字确立个人定位，续集保名字但要对称展示一种全新的关系。
+
+**检索辅词**：名字寓意、系列续作、先前的名字、家族姓氏、角色原来身份 / 是否接手身份、换成责任、愿不愿继承、名字的新含义、用行动认领
+
+**写法。** 唤回一次观众熟知的称呼，但不给前集释义复盘。让称呼本集关联一项要亲自决定的责任，例如是否签自己的名，是否接过公章，而不是改个外号算角色成长。
+
+**不用。** 前集称呼本无叙事功能，别硬凑复现；新身份不是人物愿望时不擅自写接受。
+
+**原创例。** 前一卷少年用“阿泉”躲开家里档案，后一次以原姓签下愿意对老井工程负责的存档回执，不讲一遍童年名字怎么来的。
+
+**自查。** 观众记住的是旧名字相同，还是同名如今意味一件不同、实际的事？
+
+<!-- end:adapt-series-name-motif-changes-role-not-identity -->
+
+<a id="adapt-folk-magic-does-not-pay-real-world-consequence"></a>
+### 魔幻元素再美也不能遮现实代价：让异常与人物正事在同一场继续
+
+**原始证据。** [《百年孤独》编剧 Camila Brugés 访谈“On the pitfalls of magical realism”](https://www.netflix.com/tudum/features/on-adapting-one-hundred-years-of-solitude)。她说流行印象常记住蝴蝶、花等，而原书的严酷现实与魔法并存。此条把主创判断变成写法，不假称某个具体剪切点已看片。
+
+**何时选用。** 魔幻现实题材改到画面时，容易只突出蝴蝶花朵等视觉符号而漏掉现实后果。
+
+**检索辅词**：魔幻现实、民间异象、奇景、妖异童话、奇观很美 / 现实代价、不因异象停下、生活难题、日常困境、看得见的后果
+
+**写法。** 先写人物今天要完成的工作和没有解决的阻碍；奇观只能与它并存或改变一个可说清的感受。奇观后仍须用同一事物或人物结果兑现生活代价，不让发光替角色做完事。
+
+**不用。** 超自然本身明确改变了任务结果，仍应写清能力与代价的作用；不能为“魔幻现实”四字让角色看不见危险。
+
+**原创例。** 夜路那株去年被烧的杏树开花，旧庄户走过时只提灯看了一眼，随后仍把退来的货单交给搬走的邻居，无人因此收回搬迁决定。
+
+**自查。** 把异常拿掉，因果还在？放回来，奇异感是否没有抵销现实损失？
+
+<!-- end:adapt-folk-magic-does-not-pay-real-world-consequence -->
+
+<a id="adapt-family-matriarch-as-hinge-not-history-narrator"></a>
+### 家族牵涉多代：让管理家里的人既促成事件又被别人顶撞
+
+**原始证据。** [Camila Brugés 说《百年孤独》改编时写 Úrsula](https://www.netflix.com/tudum/features/on-adapting-one-hundred-years-of-solitude)“women of the novel”段：将 Úrsula 写成结构与行动的支点，其她女性也在关系里反抗她的权威。区别于同一人物跨百年不变，此条写现时的制衡。
+
+**何时选用。** 家族大纲越写越像年表，长辈只负责说往事，后辈感受不到权威。
+
+**检索辅词**：家族年表、多代家人、主家长辈、家族大事、女主人 / 处理家事、说了算也被顶撞、调动亲属、充当家中支点、下一代不同意
+
+**写法。** 每次长辈出场给她一项分配、居住或照料的正事；后辈不必另场抱怨，可用不同方式处理她分配的这一件。这样人物关系由事件编号而不是年龄表标出。
+
+**不用。** 本集原定家中无人有中心权威，不硬造一位；长辈退场后当集不再让她决定当时的事。
+
+**原创例。** 奶奶把一屋藏书交给三名孙辈分别存放，两个照做，一个当场把自己负责的那盒捐入公库。谁说了算和谁不再听都见于去向。
+
+**自查。** 删去她讲家史的句子，还是能看出谁在布置这个家、谁在顶撞？
+
+<!-- end:adapt-family-matriarch-as-hinge-not-history-narrator -->
+
+<a id="adapt-split-stage-work-with-local-payoff-before-later-reprise"></a>
+### 舞台剧拆成上下部：上部必须先兑现一个关系变化，不靠下部才奏效
+
+**原始证据。** [《魔法坏女巫》编剧 Dana Fox 的 WGA East 122 期访谈](https://www.wgaeast.org/onwriting/episode-122-challengers-the-nickel-boys-and-wicked-at-the-2025-and-the-nominees-are-panel/)谈改成两部，舞台原框架在第一部没有闭合、歌曲会隔过很久才复现，因此同时问每部能否自成体验及是否需要当部收束。
+
+**何时选用。** 舞台回环或重复段跨到很久后的续集，不能默认观众仍记得铺垫。
+
+**检索辅词**：拆成上下部、舞台剧、跨部重现、两部间隔、后面才重复 / 上部要成立、先结一次、局部兑现、到续集再押韵、间隔后观众记不清
+
+**写法。** 为前篇定一个已成立的关系变化或选择，在前篇就交付；后篇再用同一符号改变含义，重新建立观众需要记住的版本。重复不是第一次欠下的交代。
+
+**不用。** 同晚一体放映与间隔连载不是一回事，不硬拆一首歌或加新篇。下一篇已被取消时不用排依赖。
+
+**原创例。** 上篇二人一定要各自决定是否参加培训，先写她们分别选了不同门；下篇再用旧口令表示愿意回来合作，不让旧口令承担看完整个系列才可理解的资格。
+
+**自查。** 如果观众只看第一部，有一个人物选择确实到手了吗？
+
+<!-- end:adapt-split-stage-work-with-local-payoff-before-later-reprise -->
+
+<a id="adapt-public-version-yields-to-targets-own-experience"></a>
+### 开场众人给主角下定义：尽快把视角交还给被谈论的人
+
+**原始证据。** [Dana Fox 在 WGA East 讲《魔法坏女巫》开篇](https://www.wgaeast.org/onwriting/episode-122-challengers-the-nickel-boys-and-wicked-at-the-2025-and-the-nominees-are-panel/)后半段：先 Glinda 以未来的有限讲法引出 Elphaba，回到过去后要让电影真正随 Elphaba 的情绪变化而动。不是逐条判定讲述真假。
+
+**何时选用。** 框架开头是公众评说或他人讲述，主线又要观众跟随被定性的人。
+
+**检索辅词**：公众评说、人人看法、开场被定性、他人讲述、客体化 / 被谈论的人、切回本人、换成自己的经历、把视角还给她、主角接管
+
+**写法。** 公开说法只给观众当前必要的问题。进入本人的一场时用她当下所求、没被别人注意到的细节、第一次选择取得视角；之后公众版本不继续代她解释感受。
+
+**不用。** 原作结尾才允许体验此人真实动机，不在开头偷走谜底；也不要求公开讲述人一定说谎。
+
+**原创例。** 市集说老修鞋匠从不赊账。下一场跟他回店，一位前顾客仍在欠条上写字，他把这张纸翻到背面当成记脚长的便签交给孩子。
+
+**自查。** 离开公共评说后，观众第一次为何从他的位置看事情？
+
+<!-- end:adapt-public-version-yields-to-targets-own-experience -->
+
+<a id="adapt-memoir-flashback-anchored-in-present-departure-decision"></a>
+### 自传碎片改成长回顾：从今天真的想离开的地点打开往事
+
+**原始证据。** [Sony Pictures Classics《我在伊朗长大》press kit](https://www.sonyclassics.com/persepolis/presskit/Persepolis.pdf)Paronnaud 回答 “Unlike the books, the film is a long flashback” 问题：Satrapi 讲过在机场犹豫是否离开，他们将经历选成开口，用来传达离乡的距离。
+
+**何时选用。** 移居或离别自传原作线性，在改编里用长回望但现实框架需要动机。
+
+**检索辅词**：自传往事、长闪回、移居、离开故地、散碎人生 / 站在出发地、离开决定、返乡犹豫、现在的选择、现实框架
+
+**写法。** 先在现在给一个能走也能留下的具体局面，其选择必须有分量。过去段不是回放流水账，只留能改变这个现实决心的片段；收尾回到如何处理当下动作。
+
+**不用。** 不是所有自传都需要倒叙，原著明定某次离开已无法更改时不要伪造自由。
+
+**原创例。** 车站的屏幕在检票，装箱工手里是寄回旧地址的材料。过去段只收他搬家时没拆下旧门牌的生活。回来他诚实改了收件人，没有改写那年到底是否离开。
+
+**自查。** 换一个任意房间回忆会不会等效？如果会，现代框架尚无真实作用。
+
+<!-- end:adapt-memoir-flashback-anchored-in-present-departure-decision -->
+
+<a id="adapt-numbered-days-hold-nonlinear-tangents-together"></a>
+### 时间跳来跳去：以同一组按日推进的现实节点接住梦和倒叙
+
+**原始证据。** [Sony Pictures Classics《梅子鸡之味》press kit](https://www.sonyclassics.com/chickenwithplums/chickenwithplums_presskit.pdf)“Interview with Vincent Paronnaud”首问：原漫画的按日骨架与跳时、离题、梦并存，他认为两者合起来提供改编的节奏和可操作空间。不复制原作敏感设定。
+
+**何时选用。** 原著本身按几天分章却不断回忆梦见，改编不能靠年份字幕串起来。
+
+**检索辅词**：按日或按天、倒计几日、梦和回忆交叉、非线性跳时、碎片化 / 今天仍有进度、日期锚点、回到同一程、每日现实任务、短期固定框架
+
+**写法。** 给每个“今日”段一件有进展的手头工作，离开该日之前留一个未完成动作，过去的段落增加理解后，回到今天用状态变化接上。日期辅助，而不是代替发生。
+
+**不用。** 原作倒计时误导是有意悬念，不能先交代准确数；日与日没差异则合并。
+
+**原创例。** 搬运库连续三日清走墙上挂钟。每回回来时一次取下一只，三段记忆只解释对应的使用者，最后清的是一直被工作人员留下的一只。
+
+**自查。** 遮挡标签仍能知道今天比昨天走过哪一步？
+
+<!-- end:adapt-numbered-days-hold-nonlinear-tangents-together -->
+
+<a id="adapt-condense-unusual-narrator-into-one-episode"></a>
+### 小说的非人叙述贯穿全书：集中到只有这个见证者能讲的一集
+
+**原始证据。** [《化学课》主创 Lee Eisenberg 访谈](https://awardsradar.com/2024/06/09/interview-lessons-in-chemistry/)谈 additions and omissions：书里狗视角更多，剧版有意集中到第三集哀伤的留白，问一个非预料见证者如何承受失去。与《鹿角男孩》反方向，后者把一次声音延及全篇。
+
+**何时选用。** 非人旁白角色在小说里反复出现，影视保住特色但不想集集解释。
+
+**检索辅词**：非人叙述、宠物视角、狗在讲、物件视角、另类旁白 / 集中一集、不必集集、只有他见过、哀伤转折、特殊见证人
+
+**写法。** 找一集人类视角无法给出的生活缺口，让已有的特殊见证者看见一两个感知变化，不越过它应拥有的知识范围。其它集回常态，保留这个观察者的既定身份不任意追加语言。
+
+**不用。** 原作设定其沉默是情节必要，不给正常对话。只有俏皮旁白、无独家视角的场面不占一集。
+
+**原创例。** 饭桌旁一直等待的鸽子只在追踪改路一集获得观察段，认得投食时间与一只纸袋，却讲不出主人另一个城市工作的缘由。
+
+**自查。** 同样的空缺是否确实不能由主角的解释说得更好？这视角有独家观测吗？
+
+<!-- end:adapt-condense-unusual-narrator-into-one-episode -->
+
+<a id="adapt-elevate-supporting-neighbor-with-own-external-goal"></a>
+### 帮主角的邻居不能只负责照料：给她一件即使主角不在也要做的事
+
+**原始证据。** [Lee Eisenberg 在 Awards Radar 谈《化学课》Harriet](https://awardsradar.com/2024/06/09/interview-lessons-in-chemistry/)解释将她从书里偏照料的作用改为同样在面对不公平、会保护自己社区的角色，主角之间友谊由不同处境成为互助。
+
+**何时选用。** 原著帮助者只是照料工具，改编要关系互惠、不将人物缩成服务职能。
+
+**检索辅词**：邻居帮主角、照料角色、帮手边缘、工具人保姆、只是帮忙 / 自己的事、外部目标、自己的社区、互相承担、主角不在也会做
+
+**写法。** 给原帮助者一个即使主角缺席仍会执行的目标，第一次帮忙不要消灭她自己的任务；后一次让主角在有能力范围内为她承接一个动作，留下未替她解决的部分。
+
+**不用。** 不能挪真实受害人的斗争给虚构主角当功绩，也不为表现“独立”移除已确认的照料选择。
+
+**原创例。** 邻居帮她看半小时店铺，但晚上仍去登记整条街的漏雨房间。女主下次替她把公开表贴到门面并陪她收一回反馈，邻居自己主持说明。
+
+**自查。** 若主角缺席，她的这条线还会向前一步吗？
+
+<!-- end:adapt-elevate-supporting-neighbor-with-own-external-goal -->
+
+<a id="adapt-myth-small-figure-introduced-by-familiar-one-without-ranking"></a>
+### 民间传说不都耳熟：让熟悉的和陌生的同处真实场合，不先立等级表
+
+**原始证据。** [巴西 UNIFAL-MG 对《隐形城市》创作者 Carlos Saldanha 的访谈](https://jornal.unifal-mg.edu.br/em-conversa-sobre-cidade-invisivel-o-cineasta-carlos-saldanha-conta-como-o-folclore-brasileiro-inspirou-a-serie/)“seleção das entidades”问答：组合熟悉的民俗形象和较少见的形象，并从多个采录版本挑适合此故事的特点，不声称唯一诠释。
+
+**何时选用。** 地方神话版本众多，观众不熟所有角色，开篇要能认关系而非背设定。
+
+**检索辅词**：民间传说、地方版本、山精地祇、神怪群像、角色没听过 / 混熟悉和陌生、版本不是唯一、现代身份、别列等级、先有人情用途
+
+**写法。** 以目标相近但选择不同的两个人进入同一处具有人间用途的场所；熟悉角色只负责让人辨识入口，不替陌生角色讲出百科。用陌生角色愿意帮什么、拒绝什么分配权责。
+
+**不用。** 不假设地域传说随意混用；牵涉现实文化和祭祀事实时说清源版本，不把虚构功能当当地共识。
+
+**原创例。** 新修井路上大家认识河婆，却没见过把旧船缝回去的木牙灵。河婆把湿账本交给他，请他只修纸缝，不替任何人认笔迹。
+
+**自查。** 不列姓名百科，观众能分辨陌生者解决哪一个具体问题、又明确不负责哪一个？
+
+<!-- end:adapt-myth-small-figure-introduced-by-familiar-one-without-ranking -->
+
+<a id="adapt-survival-ensemble-not-just-heroic-recap"></a>
+### 群体求生不是只拍营救英雄：用一个仍在共同生活的人组织众人的决定
+
+**原始证据。** [Bayona 与受访参与者谈《绝境盟约》](https://www.netflix.com/tudum/es/articulos/sociedad-de-la-nieve-fecha-estreno-noticias)明载来源是 Pablo Vierci 的书、和亲历者及亲属的沟通，以 Numa Turcatti 为主要视点；导演说原书里的不安与愧疚使它不同于传统凯旋故事。此例不用冲击细节，也不替真人编动机。
+
+**何时选用。** 纪实灾难改编要保留群像中的互依与代价，原梗概只列领队行为。
+
+**检索辅词**：灾难纪实、共同求生、互相依靠、群体被困、救援故事 / 并非英雄一人、留下来的人、分配选择、日常责任、谁照看谁
+
+**写法。** 选第一个能让观众同时见到两三种不同贡献的场合，安排众人做出彼此会承担的选择。允许一人作为观察入口，不把其他人的功劳全部移给他。真实项目中的选择须有明确出处。
+
+**不用。** 原文是单人独行、自救经验纪录，或认识不到其他人时不假加全知群像。
+
+**原创例。** 演习场一晚无电，取钥匙的人没离开前，负责电池的人把自己保留的一份放回桌，电工留在原位照看名单。恢复配电的决定让不同贡献一起发挥效果。
+
+**自查。** 观众能说出除了领队以外谁的决定使下一步可行吗？
+
+<!-- end:adapt-survival-ensemble-not-just-heroic-recap -->
+
+<a id="adapt-public-transition-enters-private-choice-through-rule"></a>
+### 历史大背景不是插图：让它改变家里正在商量的一项选择
+
+**原始证据。** [《如意郎君》导演 Mira Nair 谈改编](https://m.thewire.in/article/culture/mira-nair-interview-a-suitable-boy-tiff-netflix)，“what made this fun”问答：把 Andrew Davies 版从八小时进一步压到六集时，仍要把政治和私人生活织在一起，让 Lata 的选择不只是婚配谜底。另见[导演的《纽约客》访谈](https://www.newyorker.com/culture/the-new-yorker-interview/how-mira-nair-made-her-own-suitable-boy)。
+
+**何时选用。** 时代改革常被改编成另场大事件，而家中的婚恋或生计看不出受到什么影响。
+
+**检索辅词**：时代大背景、社会制度调整、公共变动、时代改编、政策冲击 / 家里商量、婚恋选择、生计决定、一条现实规则、个人不能照旧
+
+**写法。** 找一个进入家庭的外在要求，并指出它改变家里可选的哪一项；不设独立旁白说明整段时代背景。让人物先选择，再看此选择在家庭关系里的代价。
+
+**不用。** 史实尚未发生、角色当时不可能知道时不能提前；不是每段爱情都要负担社会寓言。
+
+**原创例。** 老店夕会原在商量接不接外地学徒；新条款让学籍与住址相连，原本支持的姐夫先问能否代为办临时住宿，而不是突然谈时代大义。
+
+**自查。** 家庭选择和那项背景变化之间有直接、可说清的联系吗？
+
+<!-- end:adapt-public-transition-enters-private-choice-through-rule -->
+
+<a id="adapt-switch-spoken-language-where-relationship-audience-changes"></a>
+### 小说用通用语书写：影视在人物许可的场合恢复他的自然说话方式
+
+**原始证据。** [《如意郎君》Mira Nair 在 The Wire 的语言问答](https://m.thewire.in/article/culture/mira-nair-interview-a-suitable-boy-tiff-netflix)说明英文小说改成带 Urdu、Awadhi、Hindustani 与英语的影视语境，并问一个用乌尔都语唱歌的人为何不会这样说话；原作者支持。这里仅学场合与人物真实习惯，不概括群体发言。
+
+**何时选用。** 原文语言统一，作品已有不同社会场合，谁和谁说话的距离可通过语言变化表达。
+
+**检索辅词**：小说全用一种语言、当地人不同语言、统一书面语、年代多语、地方口语 / 改回自然说话、看听者换语言、关系远近、谁听得懂、唱和说连贯
+
+**写法。** 保住对白事实和发声归属，先问在场两人能否听懂、角色想与谁建立近距离。改变语言或语域必须产生一个可读的反应；观众该懂的关键信息由动作或翻译补齐。
+
+**不用。** 指定语言/台词已锁定，或方言未有真实使用证据，不乱写口音；不拿方言作低智笑料。
+
+**原创例。** 同一买菜人用正式国语和来访者核对价目，听见隔壁老同事喊班口，回一句旧行话并把两个熟客的袋口分开处理。别把意思写成来了神秘新人。
+
+**自查。** 换语前后改变了谁能理解、谁感觉被拉近，而非纯换音色？
+
+<!-- end:adapt-switch-spoken-language-where-relationship-audience-changes -->
+
+<a id="adapt-two-friends-diverge-work-without-breaking-bond"></a>
+### 同起点的两个朋友职业分岔：让失败者拿到另一种真正的工作
+
+**原始证据。** [《舞伎家的料理人》片方梗概](https://media.netflix.com/en/only-on-netflix/81325501)明确改编自小山爱子漫画：Kiyo 与 Sumire 一起到京都，一人不适合做舞伎，厨艺被发掘并留下做饭，另一人仍成长为舞伎。片方证的是改编后的故事线，不声称这种分岔是剧版自创。
+
+**何时选用。** 两位同伴进同一行业，一人不适合原职业却不能被写成陪衬。
+
+**检索辅词**：同起点、两位朋友同行、报同个班、同去学、没被选上 / 找到另一份工作、不同手艺、另一种贡献、职业分岔、没有翻脸
+
+**写法。** 写清原选拔的标准、此人实际能做的能力和它在哪方面被人用得上。新工作须有人等待它的结果，不把失败遮成下一镜就逆袭。老朋友的行业进入另一条线，两人仍可从不同职位互相看懂。
+
+**不用。** 原故事中二人注定互相争夺同一名额，不为温情改竞争；未许可不增职业。
+
+**原创例。** 两人一块学制琴，一位听音准不合格，打出一套让大家不再刮坏琴角的包装工具，在工坊领料位做事；另一位按原路径继续学调音。
+
+**自查。** 不靠好友鼓励，新职业何处证明真的需要她？
+
+<!-- end:adapt-two-friends-diverge-work-without-breaking-bond -->
+
+<a id="adapt-known-mystery-retire-old-identity-start-new-obligation"></a>
+### 书粉早知道匿名人是谁：不拖旧谜，改让同一公开岗位落到新手里
+
+**原始证据。** [《布里杰顿家族》主创 Jess Brownell 谈第四季](https://www.netflix.com/tudum/articles/who-is-the-new-lady-whistledown-bridgerton)：原书揭了旧作者，不宜长拖旧身份猜测，剧版让同一署名另起未知的负责人。访谈未揭新身份，本条不猜。
+
+**何时选用。** 匿名作者的旧身份已被书或前剧公开，续集若重复猜同一人没有张力。
+
+**检索辅词**：观众早知道、原著身份公开、匿名作者、旧谜几乎明牌、粉丝能搜到 / 换继任者、新的匿名人、旧岗位有新人、保留旧功能、观众预期变了
+
+**写法。** 先公开旧谜已经解决的部分，保留公众认识的岗位、署名、职责，再由一次行为差异说明继任者不是简单复刻。让悬念从“原来是谁”转成“现在谁在承担什么”，不给旧人假消息。
+
+**不用。** 用户改编要求现实身份严格不变，或原书身份尚未到揭晓时，不提前清谜；同一名称不自动意味着同一演员。
+
+**原创例。** 城报旧匿名核对员已经公开离岗。新的核对人沿用旧墨印，却第一次把被压下的街区来信放上首栏，读者知道岗位换了人但尚不知姓氏。
+
+**自查。** 新悬念是否不依赖“大家假装没看到旧答案”才成立？
+
+<!-- end:adapt-known-mystery-retire-old-identity-start-new-obligation -->
+
+<a id="adapt-move-next-volume-earlier-only-when-existing-debt-ripe"></a>
+### 改连载季序时不要按原卷排队：前季已经欠谁一次行动，下一季优先兑现
+
+**原始证据。** [Netflix 第三季片方公告](https://www.netflix.com/tudum/articles/bridgerton-season-3-confirmed-penelope-colin-lead-characters)说明先拍原书第四卷 Penelope/Colin；[主创与主演说明交接点](https://www.netflix.com/tudum/articles/where-did-penelope-colin-bridgerton-leave-off-season-3)列前两季已有友谊，以及前季末关系破裂与知情差。判定哪时“成熟”是本参考的归纳，不称片方明说唯一原因。
+
+**何时选用。** 同一系列每卷换主人公，影视可调整季序，但须对前集已建立关系负责。
+
+**检索辅词**：调整季序、提前改第四卷、原著各卷、换主角季、换卷顺序 / 前季已经欠下、现有关系成熟、兑现前情、不能乱换、后面一卷先演
+
+**写法。** 从前季已经观察到的承诺或冲突出发，检查要提前的卷能否从现在继续行动。把尚未建立的背景放回必要起点，无法补齐则不要调。不要借换季消除旧冲突。
+
+**不用。** 调序会失去不可重建的出场逻辑、人物知情或固定篇章，此时顺原卷。
+
+**原创例。** 小镇连载原本先讲两位学徒。影视前集已给管理员扣下配电钥匙又答应来日归还，下集先做管理员主动交还；学徒线继续照原章所需的入场条件。
+
+**自查。** 前季已经发生的哪一拍，使新安排既必要又不靠复述旧关系？
+
+<!-- end:adapt-move-next-volume-earlier-only-when-existing-debt-ripe -->
+
+<a id="adapt-game-optional-background-becomes-episode-with-gift-forward"></a>
+### 游戏里的可选故事可以独立成集：给它自己的结尾，再把一样东西交还主线
+
+**原始证据。** [HBO 官方播客《最后生还者》S1E3](https://www.youtube.com/watch?v=cYCccmiSSWo)节目说明主创 Craig Mazin 和 Neil Druckmann 谈剧版单独展开 Bill 与 Frank、以及回到原游戏的元素；[Druckmann 访谈](https://metacast.app/podcast/strictly-business/H03Ut6gC/the-last-of-us-creator-neil-druckmann-talks-adapting-games-for-tv-and-film-clicking-with-craig-mazin/iLsmBtF7)以这段说明为电视偏离素材的理由。交接物是原创写作建议，不在此复用受保护文稿。
+
+**何时选用。** 游戏改编常从可选读物或短配角关系得到故事，但原玩家可完全略过。
+
+**检索辅词**：游戏改编、可选背景、可以不读的支线、辅助人物、游戏日志 / 单独一集、独立事件、主线回收、留一个交接物、再交给主角
+
+**写法。** 给辅助故事一个无主角在场也能成立的具体愿望与结尾，返回主线时只留下一个可被后来者使用的结果；它才值得占一集。取舍先看主题与下一行动，不直接把玩法通关流程搬上来。
+
+**不用。** 独立戏会提前解开后面保留的谜底、或全剧对配角只有数秒额度时，不加完整生平。
+
+**原创例。** 游戏背景只列两位护林人经营灯塔。剧版可以保留他们决定让灯继续亮的一次结果，下一集由主角第一次按灯位找对急件，不让二人在台词里传授整个世界的历史。
+
+**自查。** 辅助戏本身和它交回给主线的作用各是什么？
+
+<!-- end:adapt-game-optional-background-becomes-episode-with-gift-forward -->
+
+<a id="adapt-game-flashback-grouped-by-recurring-personal-date"></a>
+### 游戏回忆散在游玩节点：改成同一纪念日的几次不同选择
+
+**原始证据。** [HBO《最后生还者》官方播客 S2E6 节目说明](https://podcasts.apple.com/us/podcast/hbos-the-last-of-us-podcast/id1660320068)记 Craig Mazin、Neil Druckmann、Halley Gross 讨论用 Ellie 几次生日组织 The Price，并特意保留原游戏某一体验。此处不编音轨时间码。
+
+**何时选用。** 游戏中的关系回忆分散，电视剧需要让同一集能懂多年关系变化。
+
+**检索辅词**：游戏关系回忆、散在关卡、游戏里分几段、好多年回忆、曾经一起庆祝 / 同一个生日、纪念日重复、同日不同选择、集中一集、关系随年份变
+
+**写法。** 找原稿已经出现的共同时刻，选能改变关系的少数年份，各年用一个当时人物当真选择相连接。不把其它所有旧事都放到纪念日，重演也可只保一个建立原作承诺的段落。
+
+**不用。** 纪念日并非事件真实日期、原作特定日期不可挪或人物不可能同场时，不改因果去凑形式。
+
+**原创例。** 三次开张纪念日：师傅第一次替学徒挂门牌，第二次把钥匙当作合约，第三次学徒没把旧牌挂上却把桌子推到师傅一侧。一次关系变化只占一个必要动作。
+
+**自查。** 记住日子仍能辨出每一年不同的选择，还是只拍到道具更新？
+
+<!-- end:adapt-game-flashback-grouped-by-recurring-personal-date -->
+
+<a id="adapt-series-to-feature-give-ensemble-one-arrival-deadline"></a>
+### 长剧改电影，老角色太多：把大家召到同一场必须准备的事
+
+**原始证据。** [Focus Features《唐顿庄园》电影介绍](https://www.focusfeatures.com/downton-abbey-movie)和[片方五周年回顾](https://www.focusfeatures.com/article/Downton-Abbey_5-year-anniversary)直接确认剧版创作者 Fellowes 回来写电影，王室到访把庄园家族与工作人员置于一次共同准备活动中。本条不声称这是只有一个情节。
+
+**何时选用。** 已有连续剧群像要浓缩成独立电影或短篇特别篇，不能逐人做近况回顾。
+
+**检索辅词**：连续剧改电影、特别篇、旧群像很多、不能人人交代、熟悉的旧班底 / 共同到期、有人到访、必须准备、一起迎接、同一场大日子
+
+**写法。** 选两个不同职位面对同一截止点会做的不同事情，先看共同行动，再由动作显示各人的近况。不是给每位角色一个“好久不见你怎样”的问候场。
+
+**不用。** 只有熟客能懂的前事不得成为新观众理解任务的先决条件；如果事件只给群像一次露面但无人真正负责，不要硬加。
+
+**原创例。** 多集社区印刷社做成短特别篇，消防演习展示重新开放时刻：社长去移出通道，两个老学徒分头找图纸和核对名单，各人的变化从所做之事读出来。
+
+**自查。** 退掉任何一个近况对白，新观众还可在共同事件中认识那个人吗？
+
+<!-- end:adapt-series-to-feature-give-ensemble-one-arrival-deadline -->
+
+<a id="adapt-documentary-system-problem-traced-by-separate-handoffs"></a>
+### 行业危机不是讲知识：用同一事在不同责任端留下的结果串起多线
+
+**原始证据。** [《成瘾剂量》创作者 Danny Strong 在 WGA East](https://www.wgaeast.org/onwriting/episode-60-danny-strong-dopesick/)前段谈如何从真实材料发现几个调查者及公司内部这类平行入口：按实际发生的工作与发现推进能让观众看到问题而不靠更长说明。这里只用叙事组织经验，不给处方或判断责任建议。
+
+**何时选用。** 纪实素材涉及多机构、多时段，流程结果却常被分成互不相关的信息块。
+
+**检索辅词**：纪实行业危机、多机构、报告改编、跨证据的调查、责任链 / 不同责任端、跟交接、层层传递、追结果、出现同一规则的后果
+
+**写法。** 从原证据抽一项可追的制度决定。每条线给一个当场能被记录的人或后来要核对的结果；下一场不是重播名词，而是不同责任端因此得到或失去一项权限。保持证据边界。
+
+**不用。** 不把同一行业的两个事件拼成一件真实案件；没有原始联系时不补“幕后都是同一家”。
+
+**原创例。** 维修投诉改成三端：仓库接到新签收口令，住户拿旧码领取失败，查账人最后只能从登记中证明换口令，不推断动机。
+
+**自查。** 跨线前后发生了什么传递？观众能分“同期”和“同一事导致”吗？
+
+<!-- end:adapt-documentary-system-problem-traced-by-separate-handoffs -->
+
+<a id="adapt-ancient-ritual-with-contemporary-maintenance"></a>
+### 古老仪式不像活人参加：让当代值班动作进入不变的礼制
+
+**原始证据。** WGA East《Conclave》编剧 Peter Straughan 专访 https://www.wgaeast.org/onwriting/episode-121-peter-straughan-zach-baylin/ ，谈实地取材后的现代细节：小说罕见地提及现代媒体节奏；编剧用与礼制并存的当代习惯写出反差，而不是换掉礼制。
+
+**何时选用。** 古老组织的制度没有变，但所有成员写成静止符号，需让观众看见眼下怎么维持运转。
+
+**检索辅词**：古老仪式、旧礼制、古老组织 / 手机、公关、值班、现代日常
+
+**写法。** 留一个观众必须认出的老规矩，插进从业者确实要做的当代事务，让事务催促规则、规则反过来限定事务，两者在同一人物动作里发生。
+
+**不用。** 技术本来不存在或会破坏信息封闭设定时，不为了反差硬贴现代工具。
+
+**原创例。** 山寺转交密封宗谱仍须双手接托。新书记先把预定群发公告取消，等师叔手离开印盒才按发送。仪式未变，当代的工作压力已经在场。
+
+**自查。** 拿掉现代动作是否失去一层压力，而不是只少一个笑点？
+
+<!-- end:adapt-ancient-ritual-with-contemporary-maintenance -->
+
+<a id="adapt-pilot-ends-at-later-story-launch"></a>
+### 第一集不必停在第一章：找真正让两条线开始互相影响的事件
+
+**原始证据。** Liz Tigelaar 在 WGA East《Little Fires Everywhere》 https://www.wgaeast.org/onwriting/liz-tigelaar-little-fires-everywhere/ 的改编方法段先定试播集终点，位置比想象中更靠后，再调整部分事件的发生时间；此后才按角色逐个拆小说节拍。
+
+**何时选用。** 首章交待齐全但试播集结尾故事仍没启动，后文才出现关系引擎。
+
+**检索辅词**：首集、试播集、第一章、小说开头 / 提前、启动故事、两条线、末场
+
+**写法。** 给第一集尾点做因果测试：此事后双方是否必须回应对方？有则向前折叠到本集，只提前它的最低必要前因。逐人检查原本在中间建立的理由，缺谁补谁的一个可见行为。
+
+**不用。** 不把事实时间线钉死的事件或全季的谜底搬来，只为了第一集响一声。
+
+**原创例。** 小说第三章社区业主才发现修屋的人也是新租客。试播集结尾提前到她在停工单上认出住址，回填听见楼上漏水和自己签约两个动作。
+
+**自查。** 本集结尾之后，两人下一次联系是不是人物自己造成的？
+
+<!-- end:adapt-pilot-ends-at-later-story-launch -->
+
+<a id="adapt-mark-rhythm-by-pov-before-weaving"></a>
+### 长篇群像拆多集：先按人找选择，再定每集围绕的大事件
+
+**原始证据。** Liz Tigelaar 在同一 WGA East《Little Fires Everywhere》访谈 https://www.wgaeast.org/onwriting/liz-tigelaar-little-fires-everywhere/ ，试播集之后的写作室分解段，说明先把书里角色各自的节拍挂墙，再挑适合撑起一整集的大事件。
+
+**何时选用。** 原著事件很多，按章平均切会让同一角色几次出现却没有选择变化。
+
+**检索辅词**：大群像、按章拆、多集拆分、均分章节 / 按角色、转折事件、角色节拍、跨集
+
+**写法。** 先以每人一栏只记选择、他人受影响与之后的新选择。挑能让两三栏同时改变的一件事做本集主轴；不能改变主轴的支线也给独立结果，否则留下一集。
+
+**不用。** 单一视角短篇不必强拉无关人物，只为凑齐节拍表。
+
+**原创例。** 集市故事一集围绕停租通知：摊主签字、女儿撤出学费垫付、竞争摊主首次帮她存货；其余三段同行回忆往后放。
+
+**自查。** 逐人复述本集，能不能各说出一个具体改变？
+
+<!-- end:adapt-mark-rhythm-by-pov-before-weaving -->
+
+<a id="adapt-diary-voice-as-selective-naming"></a>
+### 日记改编不照念：保留主角给同一件事取不同名字的态度
+
+**原始证据。** Lena Dunham 在 WGA East《Catherine Called Birdy》 https://www.wgaeast.org/onwriting/episode-96-lena-dunham-catherine-called-birdy/ 谈改编重点时，把保住日记体中的 Birdy 声音与其他书必须保护的情节反转对照；下面把这种优先级转成短剧写法，不声称是电影的同一场。
+
+**何时选用。** 日记口吻鲜明但事件容易被旁白读完，人物如何重新评价同一件事须留在戏里。
+
+**检索辅词**：日记体、第一人称手记、日记旁白 / 口吻、称呼、评价、改口
+
+**写法。** 把叙述口吻中最有角色性的偏见、绰号或辩解放到角色行动所需的文字、便条或一句回答。让情势逼她自己改用另一个称呼；其余事实靠场中人和物证明。
+
+**不用。** 法庭证词或本人不可靠是谜底时，不能为了好听改掉原话或洗没不可靠。
+
+**原创例。** 少女头天在物品盒贴上“讨厌鬼寄来的票”，第二天却亲手把标签反过来，补上“留给你的位置”，没对观众讲一段她被打动。
+
+**自查。** 观众能看懂发生什么，同时只凭措辞知道是谁会这么叫吗？
+
+<!-- end:adapt-diary-voice-as-selective-naming -->
+
+<a id="adapt-known-identity-keeps-mystery-elsewhere"></a>
+### 身份早说清，悬疑挪到今天为什么这么做
+
+**原始证据。** Erica Saleh 在 WGA East《One of Us Is Lying》 https://www.wgaeast.org/onwriting/episode-63-erica-saleh-one-of-us-is-lying/ ，编剧室前已定改动段，提到提早让观众明白 Cooper 的性取向会让关系有充分空间，还会让观众追问他另外为什么表现异常。
+
+**何时选用。** 原著把身份当秘密，银幕一旦一直藏会压扁关系，揭晓之后仍需一个戏剧问题。
+
+**检索辅词**：身份明说、出柜、身份秘密、身份透明 / 新悬疑、隐藏动机、伙伴、关系压力
+
+**写法。** 先把不应只当机关的身份信息落实在真实关系里，再保留一件与身份不是同义词的行为异样；后续用目的、时序或承诺去解答，不能将身份本身当证据。
+
+**不用。** 若身份是契约中必须保密至末场的谜底，只可借用换追问的思路，不能擅改锁定揭秘顺序。
+
+**原创例。** 车厢小工直接说明自己受委托找失物，接下来仍让他拒开收到委托的那只箱。悬念是他答应替谁保管，而不是他究竟是不是小工。
+
+**自查。** 观众已知道他的身份时，是否仍能准确提出剩下的一个问题？
+
+<!-- end:adapt-known-identity-keeps-mystery-elsewhere -->
+
+<a id="adapt-past-selves-disagree-then-return-to-scene"></a>
+### 传记内心争辩：让两个年龄的自己意见相反，回来时一句话也没说
+
+**原始证据。** Julie Taymor 在 WGA East《The Glorias》 https://www.wgaeast.org/onwriting/episode-38-julie-taymor-the-glorias/ 的探望母亲与超时序巴士段，叙述年轻与年长 Gloria 在内在空间互相答问，回病房后现场不断、未出口的疑问构成最后的神态。
+
+**何时选用。** 跨年龄的传记人物在现实对话中吞回疑问，又不能让观众只看见面无表情。
+
+**检索辅词**：不同年龄、过去的自己、传记、今昔自己 / 内心争辩、没问出口、回到现场、不同回答
+
+**写法。** 保留一个现实中不能随便问出口的问题；让过去和现在的自己因经历差异给出两种真正不同的答案。回原对谈，不让对方回答没听到的话，仅让主角换下一项动作。
+
+**不用。** 事实需要由证人确认时，两个人格或两个年龄的自己不能代替证词。
+
+**原创例。** 成年女修本要质问师父为何从不让她远行，少年自己坚持“他怕丢脸”，成年自己想起被退还的三封介绍信。回现场，她把第一封重新推给师父，请他这一回一起拆。
+
+**自查。** 回到现场后的行为，是否让观众明白争辩改变了她的当下选择？
+
+<!-- end:adapt-past-selves-disagree-then-return-to-scene -->
+
+<a id="adapt-cut-setpiece-after-function-audit"></a>
+### 名场面删之前先分账：其他场已经做到的事不要再拍一遍
+
+**原始证据。** Jon Spaihts 在 WGA East《Dune》 https://www.wgaeast.org/onwriting/episode-62-jon-spaihts-and-denis-villeneuve-dune/ 的压缩讨论中，举例试过缩短宴会、调整表演状态等，最终删去宴会，因为其中要做的叙事工作已在其他场更紧凑地发生。
+
+**何时选用。** 书里大段会谈很好看，但另几场已传递同样的关系、规则和决定，保留则拖时。
+
+**检索辅词**：名场面、大段会谈、宴会戏、篇幅不够 / 审计作用、信息重复、转移功能、删前核对
+
+**写法。** 把候选删场功能分成认人、知道规则、察觉关系、产生决定四栏，每个不可缺功能标出观众在哪一个其他动作真的能读到。仅一个功能无去处，则转移该动作，别拆整场成解说。
+
+**不用。** 唯一公开承诺、唯一揭出证据或只在这里发生的关系逆转不能当“信息重复”一刀删。
+
+**原创例。** 门派晚宴原本解释规矩和授戒。门口拒放佩刀已说明规矩，试炼前填名已说明参加意愿；只有师妹拒接掌门递来的印还没发生，把这动作转到出发门口。
+
+**自查。** 被删戏中每个必须信息能指向一个替代场的具体动作吗？
+
+<!-- end:adapt-cut-setpiece-after-function-audit -->
+
+<a id="adapt-world-value-revealed-by-costed-routine"></a>
+### 世界观靠一笔实际付出的资源说清，不让向导上一堂课
+
+**原始证据。** Denis Villeneuve 与 Jon Spaihts 在 WGA East《Dune》 https://www.wgaeast.org/onwriting/episode-62-jon-spaihts-and-denis-villeneuve-dune/ 的园丁／温室段，说明把部分原著分散叙事转成 Paul 自己发现园丁养护棕榈树，短场同时传达水资源处境与居民对植被的珍视。
+
+**何时选用。** 原著靠专业人口述生态或信仰，新观众需要在主角见到的真实工作中自己明白。
+
+**检索辅词**：世界观、生态、信仰、向导讲解 / 真实消耗、日常维护、主角好奇、世界规则
+
+**写法。** 先让主角依旧习惯估错一项普通工作，再让执行者消耗观众记得稀缺的东西，且让附近的人敬重或争执这笔消耗。没有行动成本的设定在本场不讲。
+
+**不用。** 不靠日常展示改变既有规则，不能把角色还不知晓的隐秘因果一次说完。
+
+**原创例。** 新来的弟子见库丁把最后一瓢净水倒给枯藤，伸手去拦。排队领水的人都退了半步，把钵先让给藤；库丁重新给弟子分出半杯。
+
+**自查。** 不出台词解释设定，观众能看懂这里为什么甘愿做这笔特殊支出吗？
+
+<!-- end:adapt-world-value-revealed-by-costed-routine -->
+
+<a id="adapt-repeated-moving-glimpse-withheld-middle"></a>
+### 只看到路过的两端：让观众感到中间缺口，不把猜测拍成事实
+
+**原始证据。** Erin Cressida Wilson 在 WGA East《The Girl on the Train》 https://www.wgaeast.org/onwriting/erin-cressida-wilson-the-girl-on-the-train/ 的外部资料与影片概括两问，说明她关心的是隔窗观察让人在安全距离中给别人编故事，并把电影概括为移动着的后窗。下面的缺口写法是由该观察条件推演，不称为片中原段。
+
+**何时选用。** 主角固定从过路位置观察同一户人家或同一窗，原著有大量幻想，画面需分得清看到与猜到。
+
+**检索辅词**：车窗、通勤观察、路过、隔窗、路上重见 / 缺口、投射、幻想、没看见、反常
+
+**写法。** 先用一次通勤建立每次能看到的有限时段。第二次让同一处少一个人、少一件物或位置变了；叙事写出主人公如何误读缺口，真正原因须用之后能确认的新证据回答。
+
+**不用。** 若人物有足够时间全程看清，不能让观众凭空承担观察盲区。
+
+**原创例。** 晨班司机每次都看见修伞师傅往外搬红凳。隔天凳子反扣，司机直觉店被收走；他下班步行折回，才在门背后认出昨天留给自己手套的挂钩落了水。
+
+**自查。** 复查开头时，观众能圈出哪一项真正被看到、哪一项是主人公猜的吗？
+
+<!-- end:adapt-repeated-moving-glimpse-withheld-middle -->
+
+<a id="adapt-invisible-work-handoff-to-visible-success"></a>
+### 成绩在台前，主角在幕后：用当场交接证明是谁把结果做出来的
+
+**原始证据。** [《装台》原著作者陈彦的改编访谈](https://www.chinawriter.com.cn/n1/2020/1207/c405057-31958207.html)，关于选择题材、劳动者及电视剧表现的三问。陈彦说开幕后装台工从视野消失，却是此前搭起舞台的人；他认可电视剧努力贴近真实。以下把“人退出、劳动结果仍在”改为短剧的一次交接，不是原片镜头描述。
+
+**何时选用。** 行业戏只写台前成果，幕后工人的准备和交接被一句做完带过，看不出他们的贡献。
+
+**检索辅词**：幕后劳动、幕后工人、准备工作、无人看见 / 台前成果、交接、谁的贡献、正式开场
+
+**写法。** 先安排一个观众看得见、台前使用者看不见的具体差错和解决动作；后段换到交接的另一端，同一个部件、信号或使用状态成为识别点。观众凭它认出成绩的来源，不靠主角自己宣讲。
+
+**不用。** 行业流程未经核对不虚构专业因果；劳动者本来就在台前主导时不刻意抹去可见身份。
+
+**原创例。** 修衣员在试穿前把袖口拆了半寸，抬手试完才交衣。稍后讲台上的孩子顺利举手接奖，手背没有再被那道紧缝勒红。台上没提这位修衣员。
+
+**自查。** 去掉第一场，第二场的顺利还是同样可解释吗？如果是，后台动作尚未接上结果。
+
+<!-- end:adapt-invisible-work-handoff-to-visible-success -->
+
+<a id="adapt-establish-bond-before-public-opposition"></a>
+### 注定要公开对立的两人：开场先让观众看见他们原来如何互相照顾
+
+**原始证据。** [《怪物少女妮莫娜》原作者 ND Stevenson 的 NPR 专访](https://laist.com/news/npr-news/nimona-was-nd-stevensons-power-fantasy-now-the-comic-is-a-netflix-animated-film)，Ballister 与 Ambrosius 的关系一问。Stevenson 说电影在开头明确两人相爱，为的是让后面的公开对立与复合目标都能成立；原漫画较为含蓄。以下互助动作是原创写法，并非电影镜头。
+
+**何时选用。** 原著只暗示两人早有亲密或互助关系，影视改编须让公开对立发生后观众懂得两边的为难。
+
+**检索辅词**：已有亲密、隐含关系、曾互相照顾、原来一条心 / 被迫对立、公开站队、不同阵营、私情与职责
+
+**写法。** 挑一项只属于两个人的互助行为，在分边之前实际发生一次。阵营冲突后以近似动作让回应被克制、拒绝或延迟，双方在乎什么由这次差别说清，公开决策仍由原故事的压力驱动。
+
+**不用。** 两人关系本身须留到末集揭晓时不提前明确；题材要求公开选择绝不因私情改变时，只呈现感受，不偷改选择。
+
+**原创例。** 同一支救援队时，阿乔一抬头，岑北就替她把面罩扣好。调令让两人各守一侧后，她再次仰头，他下意识抬手，却转为按住自己这边的门。
+
+**自查。** 静音看前后两段，能不能懂得后一次停手失去的是哪种默契？
+
+<!-- end:adapt-establish-bond-before-public-opposition -->
+
+<a id="adapt-localize-history-through-place-occupants"></a>
+### 跨国翻拍老屋群戏：先问哪些年代的人真可能来过这地方
+
+**原始证据。** 美版《Ghosts》主创 Joe Port 和 Joe Wiseman 对 TheWrap https://www.thewrap.com/cbs-ghosts-us-adapted-uk/ 的英美角色差异段：编剧从当地历史与候选地点重新列角色；有时保留笑点职能、改掉原版社会身份。
+
+**何时选用。** 带着年代标签的群像要跨地域本地化，逐人换名字后仍像旧地居民。
+
+**检索辅词**：跨国翻拍、群像、本地化、旧屋 / 年代、历史住客、地域原型、当地职业
+
+**写法。** 先钉地理与建筑用途，各年代列谁会因此进入；再定这个人给如今家务带来哪种误读或帮助。同样好笑的功能可保留，但它在当地发生的理由重写。
+
+**不用。** 已有历史人物、正史传记或固定地域梗不可当可替换人物。
+
+**原创例。** 外国旧矿场的钟楼看守换到本地渡口，成为习惯用潮线计时的守渡人。后人想按日历挑宴席日，他按涨水线划掉那天，两种习惯都来自旧址。
+
+**自查。** 随便挪一座宅子或换一行职业名，这幕还能原封不动吗？能就没真正本地化。
+
+<!-- end:adapt-localize-history-through-place-occupants -->
+
+<a id="adapt-unseeing-partner-acts-through-shared-work"></a>
+### 一个人看不见异象：让他照样把手上的事做对
+
+**原始证据。** 美国电视学院《Ghosts Is Full of Kindred Spirits》 https://www.televisionacademy.com/features/news/features/ghosts 的 Living: Jay Arondekar 段，演员 Utkarsh Ambudkar 说 Jay 看不见也听不见鬼，却从现实伴侣视角给出反应并继续支持 Sam；主创亦说明二人使超现实群像落地。
+
+**何时选用。** 奇幻家庭喜剧仅一人看见异物，伴侣写成背景或不断重复询问。
+
+**检索辅词**：只有一人能见、看不见、感知差、异象 / 伴侣、共同行动、家庭喜剧、听得到人
+
+**写法。** 先写两人要完成同一件现实小事；看得见的人必须按异象要求改变一项操作，看不见的人只根据可感知的伴侣举止处理真实后果，不代念观众已知信息。
+
+**不用。** 若不可见性本身还要到集末验证，别在同场提前用客观视点盖章。
+
+**原创例。** 妻子为看不见的旧主人留第三张椅。丈夫不打招呼也不追问来历，只把烤盘挪开为她腾地方；整场两人仍要给客人上菜。
+
+**自查。** 看不见的人有没有做普通人能做且改变这场的一件事？
+
+<!-- end:adapt-unseeing-partner-acts-through-shared-work -->
+
+<a id="adapt-make-job-rival-also-hold-personal-exit"></a>
+### 职场吵嘴转疯癫喜剧：同一人既挡职业目标，也挡私人退出
+
+**原始证据。** Howard Hawks 回忆《His Girl Friday》改编起点见口述《Hawks on Hawks》 https://www.jstor.org/stable/j.ctt4cgsgb 的 Hildy 换角提问；AFI 影片目录 https://catalog.afi.com/Catalog/moviedetails/4331 的故事梗概验证改编后她既是争抢中的专业记者，也是主编想挽留的前妻。
+
+**何时选用。** 改编现成的职业搭档争执，希望感情和争工作发生在同一动作上。
+
+**检索辅词**：职场搭档、职业较量、职业群戏、斗嘴 / 私人关系、退出、前任、双重关系
+
+**写法。** 选一项对方只能靠你的职业动作；让是否接下这件事同时改变隐含的私人退出计划。人物专业能力保留，感情不另靠解释段塞进来。
+
+**不用。** 不把同事都改成恋人或前任；任何确有前史的私下承诺都可以承担第二条线。
+
+**原创例。** 女策展人取辞职资料时，前合伙人把撤展通知递给她签。她看完撤展原因，先划掉自己名字，又拿起手机打给唯一能补位的藏家。
+
+**自查。** 同一动作是否既保住职业主动权，也让退出变得更难或真正成为选择？
+
+<!-- end:adapt-make-job-rival-also-hold-personal-exit -->
+
+<a id="adapt-shared-wordless-token-means-presence-without-reunion"></a>
+### 无对白的关系尾声：让旧默契还在，不把两人强凑回去
+
+**原始证据。** Pablo Berger 在 BFI《Robot Dreams》 https://www.bfi.org.uk/interviews/robot-dreams-how-we-made-our-animated-love-letter-1980s-new-york 的音乐提问段，解释漫画已有两角色的共同音乐但只能画音符；电影为共同记忆给出一首真能认出的歌。原作者在 https://www.latimes.com/entertainment-arts/movies/story/2024-06-06/robot-dreams-animation-pablo-berger-interview 的结局讨论中确认结局没有被改写成更常规的团圆。
+
+**何时选用。** 两人分开后的尾声必须让观众看出演变与怀念，擅加对白或重逢会推翻已定结局。
+
+**检索辅词**：无对白、无言动画、分离后、未重逢 / 旧默契、共同动作、回忆、音乐暗号
+
+**写法。** 先建立一个只有两人共享的可辨行为；盛时作为习惯，不另外解释。尾段让一方在新生活中仍保有它，并以新的做法结束动作，观众据此读到记得而非复合。声音的具体设计交给下步。
+
+**不用。** 原作明确他们已经遗忘此人时，不替角色创造恢复记忆。
+
+**原创例。** 旧搭档离别前练过两短一长的桌面叩击。许久后他进新工作室，敲到最后一拍停下来，再把那张位置留给新同伴。
+
+**自查。** 拿掉对白还能区分记得对方与要恢复原关系吗？
+
+<!-- end:adapt-shared-wordless-token-means-presence-without-reunion -->
+
+<a id="adapt-protector-faces-what-they-withheld"></a>
+### 奇幻冒险不是逃离家庭线：让孩子做回照顾人的一方
+
+**原始证据。** Nora Twomey 在 RogerEbert.com https://www.rogerebert.com/interviews/nora-twomey-interview 谈照料、控制与安全感的段落说，Elmer 在岛上也尝试让同伴免于害怕；这段关系帮助他理解母亲为何难以跟他说实话。BFI https://www.bfi.org.uk/interviews/cartoon-saloon-nora-twomey-my-fathers-dragon 的剧情段交代这趟冒险由母子矛盾起步。
+
+**何时选用。** 儿童冒险出门前有亲子冲突、回来只报平安；中途需要让孩子体会父母没说实话的压力。
+
+**检索辅词**：亲子冲突、儿童冒险、出门、回家 / 隐瞒难处、保护者、换位照顾、不敢告诉
+
+**写法。** 设定同一条难以告知的坏消息在家庭和冒险中的不同载体；前段只让孩子承担被保护后的误读，中段让他在同伴面前碰到隐瞒的代价，回家时由孩子先改一次说法、行动或听法。
+
+**不用。** 若主题是揭露故意欺骗，不强行把骗人的人洗成保护者。
+
+**原创例。** 妈妈不告诉小孩店铺欠费；冒险中小孩也不敢告诉伙伴洞里积水封了归路，伙伴因此继续往里找出口。回来后孩子不再追问“你为什么骗我”，把账单摆开问“哪笔先付”。
+
+**自查。** 没有冒险中那次换位，结尾的变化还合理吗？
+
+<!-- end:adapt-protector-faces-what-they-withheld -->
+
+<a id="adapt-small-worry-chain-self-blocks-first-act"></a>
+### 恐惧别只写“他很怕”：用荒唐却顺滑的后果推演来阻止他迈步
+
+**原始证据。** Sean Charmatz 在 TheWrap《Orion and the Dark》 https://www.thewrap.com/orion-and-the-dark-charlie-kaufman-director-interview/ 解释自己读到 Kaufman 改编剧本的哪处马上认同：Orion 从一个小冲突跳想到不可收拾的极端后果。此为导演对改编稿中具体段落的说明。
+
+**何时选用。** 绘本或小说只报害怕清单，改编开场需要让观众听懂人物如何把小意外连成大灾难。
+
+**检索辅词**：焦虑、害怕、怕黑、绘本、儿童喜剧 / 小事想太多、连锁后果、想象、迈不开步
+
+**写法。** 只选一个当前诱因，让角色的推演最多转两三次，关键是这串后果让他当下不敢做一个别人会做的动作。之后可让现实证明第一转就没发生。
+
+**不用。** 对实际重大危险或严重创伤不要把恐惧草率处理成搞笑错误。
+
+**原创例。** 小值日生不敢把雨伞放公用筐，怕另一人拿错、出了门才发现不防雨、再以为他故意换伞。结果整班都走了，他还抱着伞守在门口。
+
+**自查。** 推演最后是否落实为一个可见阻滞，而非一句自嘲？
+
+<!-- end:adapt-small-worry-chain-self-blocks-first-act -->
+
+<a id="adapt-anthology-port-social-reflex-not-event"></a>
+### 黑色喜剧续作换整起事件：保留这群人面对怪事的社会习惯
+
+**原始证据。** Peabody《Regarding Fargo》主创访谈及页内说明 https://peabodyawards.com/stories/fargo-interview-noah-hawley-warren-littlefield-john-cameron/ ，区分重拍电影情节与重构新故事、维持原作体验；其举出的社会反应是镇民执拗地回到一种冬日常态。这里借反应结构，不借任何案件做法。
+
+**何时选用。** 原作事件已完结，想改成新案或新一季，不复刻名场面也希望调性相认。
+
+**检索辅词**：黑色喜剧、新案、电影改剧、选集剧 / 小镇礼貌、恢复日常、社会习惯、重新编案
+
+**写法。** 定“这些人把异常当成什么日常麻烦”：以他们的礼貌、职业口头禅或恢复秩序的动作决定新案场景；另写新目标和新下场，不能仅换人复刻。
+
+**不用。** 要续写原团队未完成选择时，不任意另造主角发动选集剧。
+
+**原创例。** 老建筑门口出现一台谁也没订的钢琴，几家住户第一反应不是报警，是把交接本翻到最后一页，争论谁在交过公共走廊保洁费。直到一户人发现钢琴其实挡住了他刚租出去的储物间。
+
+**自查。** 去掉复古陈设，还能从人物处理怪事的方法看出原作精神吗？
+
+<!-- end:adapt-anthology-port-social-reflex-not-event -->
+
+<a id="adapt-caregiver-offscreen-work-bends-familychoice"></a>
+### 孩子眼里的妈妈不只负责安慰：补一项她独自选择的工作
+
+**原始证据。** Kelly Fremon Craig 在《Boston Globe》对谈 https://www.bostonglobe.com/2023/04/20/arts/page-screen-with-big-assist-judy-blume/ 和主创共同访谈 https://www.latimes.com/entertainment-arts/books/story/2023-04-26/how-judy-blume-james-l-brooks-kelly-fremon-craig-turned-margaret-book-into-movie 的 Barbara 扩写段，说明原著从孩子看母亲，只留少量线索；电影建立母亲自己如何在职业与照料之间选择。
+
+**何时选用。** 儿童第一人称只看见照料者在家务或安慰，电影要补成年人的自主选择而不抢孩子的线。
+
+**检索辅词**：孩子视角、家长只是妈妈、照料者、母亲原著 / 独立工作、职业愿望、家务、独自选择
+
+**写法。** 在孩子原本就要进入的现实问题旁，给照料者一件不是为了教育孩子的小目标。让两人需求撞到同一时间、桌面或承诺，写出对方选择给孩子的可见后果。
+
+**不用。** 不另加整条成年人传记；如果唯一价值是“她也不容易”，不如省去。
+
+**原创例。** 女儿约好让妈妈陪她交模型。妈正在赶同一时点截止的装帧样件，她先把自己的工作台挪进门厅，递给女儿钥匙，让她先去。女儿首次独立交件。
+
+**自查。** 关掉孩子这条线，照料者是否仍有明确要完成的事？
+
+<!-- end:adapt-caregiver-offscreen-work-bends-familychoice -->
+
+<a id="adapt-source-editions-coexist-via-useful-shop-choice"></a>
+### 原著两个版本都有人记得：并置旧物与替代品，让角色去选
+
+**原始证据。** Kelly Fremon Craig 在 Observer https://observer.com/2023/04/kelly-fremon-craig-on-adapting-judy-blume-our-mission-was-to-be-as-truthful-as-possible/ 的用品改版专问，说明 Blume 初版与次年修订的用品不同；成片用商店里旧新品并陈承接不同时期读者所记的版本。
+
+**何时选用。** 不同时期的原著版本写了不同产品或做法，影视保留年代转折又要避免开历史讲座。
+
+**检索辅词**：两个版本、初版、修订版、时代更替 / 老物件、换代、并置、选择、商品
+
+**写法。** 核实故事时间里新旧是否共存；给主角一件此时就必须办完的采购或借用任务，在做选择中看出前版／后版差别，避免说明书式段落。
+
+**不用。** 若新旧在当时不能同时出现，不为致敬而伪造历史，把另一版本留给说明材料。
+
+**原创例。** 老小说的首版与新版各写换证盖章与换证贴签。改编定位过渡期，主角在站上看见相邻两窗，按自己要赶的末班车选一个窗口。
+
+**自查。** 即使不知道出版史，观众是否能看懂为什么要选这一边？
+
+<!-- end:adapt-source-editions-coexist-via-useful-shop-choice -->
+
+<a id="adapt-build-out-episode-count-from-existing-endings"></a>
+### 一卷扩成一季：以原著已成立的集末做骨架，再补缺口
+
+**原始证据。** 《Slow Horses》第三季主创 Will Smith 在 Radio Times https://www.radiotimes.com/tv/drama/slow-horses-creator-book-changes-exclusive-newsupdate/ 的原著修改段，说明通常能从原著先得到约四集与几个很有力的结尾，再从这些节点向外搭建，而不是直接整季改头换面。
+
+**何时选用。** 小说分季剧集数不足，但原文已有几处很好停的转折，要扩展又不平均灌水。
+
+**检索辅词**：一卷一季、集数不够、长篇扩写、改成剧集 / 保留集末、强结束、扩桥、集间缺口
+
+**写法。** 先标能让下一集问题改变的现成落点；从每个落点往前逆推，找哪一个选择或关系变化目前被原文一句带过。新增段首先补这种缺前因的地方，而非把每章加到同样长度。
+
+**不用。** 已有足够节拍并受固定集数限制时，无须为了沿用公式人为扩季。
+
+**原创例。** 书中四处可停，第二处是组里有人退出。新增的半集不是重复争论，而是补她争取到借用名额却须另一人共同签字，退出才成她清醒承担的结果。
+
+**自查。** 拿掉新增段，会让哪个原有结尾失去必要动机？答不出来就是灌水。
+
+<!-- end:adapt-build-out-episode-count-from-existing-endings -->
+
+<a id="adapt-invented-story-changes-real-listener-behavior"></a>
+### 戏中故事不是漂亮插画：先给故事里的讲述者一个眼下要照顾的人
+
+**原始证据。** [《养家之人》导演 Nora Twomey 访谈](https://screenmayhem.com/nora-twomey-interview-the-breadwinner-director-talks-animation-storytelling-and-cartoon-saloon/)，谈父辈传承与 Parvana 给弟弟讲的故事处。Twomey 解释那并非改用真实民间传说，而是 Parvana 当场为安抚弟弟创造的故事；后续讲述扩大到其它人并变得切身。以下的动作效果是原创短剧应用。
+
+**何时选用。** 原著改编准备加入主人公现场编出的寓言，但寓言没有真实听者或听完后没有变化。
+
+**检索辅词**：现场编故事、戏中故事、即兴寓言、临时故事 / 安抚、听者、度过眼前、讲给弟妹
+
+**写法。** 先写一个眼下需要被安抚、说服或留住的听者；第一段寓言只做这件事。回到现实时写听者做了什么不同的动作；第二次讲述才把讲述者自己的困境放进去。听者反应不成立，就缩短或删寓言。
+
+**不用。** 寓言实际需要被当作史实、本集谜面或真实规则时不把它改成虚构表达；没有听者也没叙述者行动变化时不要照套。
+
+**原创例。** 风停不了，弟弟不敢从门缝递草药。姐姐讲一只胆小晚归的鹤如何数门栓，弟弟听着自己数到第三下，趁姐姐搭手时把药推出。
+
+**自查。** 不看寓言画面，只看开讲前后，听者做了什么原先不做的事？
+
+<!-- end:adapt-invented-story-changes-real-listener-behavior -->
+
+<a id="adapt-action-opening-prefaced-by-partner-friction"></a>
+### 群像要从动作场开篇：先用一次搭档分歧决定怎么行动
+
+**原始证据。** [《坏蛋联盟》导演 Pierre Perifel 与制片人 Rebecca Huntley、Damon Ross 访谈](https://www.animationscoop.com/interview-a-good-time-with-the-bad-guys-team/)，第二问讨论开场。Huntley 和 Ross 说早版由追逐起步，后来在前面增加餐馆双人对谈，先让观众认识两位友人，再介绍整个队伍。下文是将该排序压进短剧的方法，不要求照搬长对话。
+
+**何时选用。** 合家欢冒险照打头追逐写，观众不认识最重要的一对搭档，后续也看不懂两人为何一起冒险。
+
+**检索辅词**：追逐开场、开场动作戏、行动群像、冒险群像 / 搭档分歧、双人关系、先交两人、听懂默契
+
+**写法。** 不加人物小传。挑一项两个人现在意见不同、却必须立刻一起处理的小事。让他们通过一次不同意和一次互补做完；接下来的大行动让其中一个习惯造成真正的后果，群像随后进入。
+
+**不用。** 只有一个人物或原本的悬念依赖开场不认识对方时不先拆谜。短分歧若与接下来的行动无关，就是拖慢。
+
+**原创例。** 应急竞速开场前，两位搭档为要不要把沉重工具箱带上车只争一句。一人边卸箱边把里面的备用手套塞给对方，等两人都摸不得发烫的阀门时，观众知道手套来自谁。
+
+**自查。** 主行动开始前，观众能不能说出这两人哪里不一样、怎么仍能配合？
+
+<!-- end:adapt-action-opening-prefaced-by-partner-friction -->
+
+<a id="adapt-quiet-child-uses-different-safe-listeners"></a>
+### 沉默孩子不是只有内心戏：让他把不同的话留给不同处境的熟人
+
+**原始证据。** [《主角》张嘉益、李少飞对谈](https://www.chinawriter.com.cn/n1/2026/0528/c419388-40728934.html)“磨剧本”中关于影视载体的回答。李少飞说原本少交流的小来弟有大量内心活动，电视剧新增小白鞋等三名人物使她有倾诉对象，也丰富了剧团生态。以下按听者分配信息是原创短剧压缩，不声称三人各负责一种具体台词。
+
+**何时选用。** 成长小说一字不差照成旁白，但刚进陌生专业团体的孩子既不信任大人也不可能一次说明全部处境。
+
+**检索辅词**：沉默孩子、刚进剧团、陌生集体、内心独白 / 倾诉对象、熟悉的人、不同场合、慢慢开口
+
+**写法。** 找当前场里不同权限、不同关系的已有两个人。孩子向一个人只试探能不能留下，向另一个做出一次非语言求助；谁看见哪一层要有理由。让两次回应影响下一场孩子愿意主动做什么。
+
+**不用。** 不是让配角轮流采访。原作只有独处、不能新增见证人时，改用物件和实际求助动作，不添加知道一切的朋友。
+
+**原创例。** 新进乐班的孩子问领班能否再借一晚练习房，却只把磨穿的鼓槌悄悄递给夜班清洁工。清洁工把备用槌放回她那条长凳，次日她第一次坐在队伍里等排练。
+
+**自查。** 交换听者，孩子仍会说同一句、做同一件事吗？如果会，这两段像同一份独白拆开。
+
+<!-- end:adapt-quiet-child-uses-different-safe-listeners -->
+
+<a id="adapt-recruiter-asks-about-repeat-risk-not-life-story"></a>
+### 招募戏不用读简历：用两次相似冒险追问他为什么还肯做
+
+**原始证据。** [BBC公开《夜班经理》第二集剧本](https://downloads.bbc.co.uk/writersroom/scripts/The-Night-Manager-ep2-final.pdf#page=13)，第11场餐厅。Burr不从完整履历问起，而对照 Pine 在开罗和此地两次甘冒职业风险的行为，再追问哪段过去对他眼下的选择有用。下面是在既有素材内缩写招募的做法。
+
+**何时选用。** 原著先讲大段个人前史才解释为何愿接一项任务，改编可用已有两次同类选择替代通史。
+
+**检索辅词**：招募、前史简历、交待来历、说服接任务 / 两次选择、再次冒险、旧代价、为什么肯做
+
+**写法。** 先让招募者点出两次已经发生且彼此照应的选择。说清每次对方本可不做什么，为什么这一次对方知道他是有意而非碰巧。在他会因此接受、拒绝或重新谈条件的那一拍才交一条过去。
+
+**不用。** 原文只给一次选择就不虚构第二次；再次做的是被强迫或受骗，不能硬当主动承诺的证据。
+
+**原创例。** 存档员两次错过班车：一次把临期药柜钥匙等到交接，另一次看见了积压求助仍留下。急缺夜班同伴的邻居只问：你没车回家还留第二次，为什么？她把旧日退回的那张值班票推了过去。
+
+**自查。** 拿掉整段身世解释，看得到聘请或信任发生的已知理由吗？
+
+<!-- end:adapt-recruiter-asks-about-repeat-risk-not-life-story -->
+
+<a id="adapt-recurring-public-rule-anchor-before-cause-reveal"></a>
+### 规则悬疑不等真相解释：让不同房间里的人都能读到同一条线索
+
+**原始证据。** [BBC《无人生还》媒体手册](https://downloads.bbc.co.uk/mediacentre/attwn-media-pack.pdf#page=3)引言。三集改编保留原小说的重复童谣，将其置于不同房间，后续事件与其逐步相合。这里借用同一可读提示跨局部场合复现的结构，不复述原剧行为。
+
+**何时选用。** 群像被困在几个地点，原著靠叙述提醒异常会重复，画面中需要先让观众认出共通规律却不泄露谁造成。
+
+**检索辅词**：被困群像、密闭谜题、重复异常、分房间 / 共同规则、反复线索、从何确认、原因留白
+
+**写法。** 让一个人物能在第一处接触原有的共同提示，第二处出现时由另一人把它和已见结果连起来。角色据此更改眼下动作，却还不知道规律由谁设定、是否总成立；每次重复只交一个新增信息。
+
+**不用。** 偶然相似、实际不共用同一机制时不提前当必然规则。若叙事要求观众到末场才认出关联，前面只留下可辨物证，不让人物先说明。
+
+**原创例。** 玻璃温室各舱门都有同一组褪色编号；第一声报号之后一个舱的水泵停了。第二人从另一玻璃隔间认出提示、改用手扶住将要下沉的苗盘，但不知道是谁在广播。
+
+**自查。** 观众能说出他们凭什么推测下一次会发生什么，却仍不能凭这一拍解开是谁吗？
+
+<!-- end:adapt-recurring-public-rule-anchor-before-cause-reveal -->
+
+<a id="adapt-repeat-investigation-changes-case-category"></a>
+### 同一事故查三遍：每次重来先换一个要证实的问题
+
+**原始证据。** 《开端》作者兼编剧祈祷君，中国作家网转录的澎湃访谈 https://www.chinawriter.com.cn/n1/2022/0130/c405057-32343641.html ，谈悬疑层次，由交通事故一路推进到另有原因、确定对象和发现背后隐情，而非一直追同一个问题。只借叙事结构，不借案件细节。
+
+**何时选用。** 时间循环的重复段堆了许多察看动作，观众不知道任何一轮找到了什么新证据。
+
+**检索辅词**：时间循环、重复一日、事故、反复排查 / 新问题、案件性质、重新假设、缩小对象、新的问题、每次排查
+
+**写法。** 每轮列出“进场前以为”“这回看见”“出场后改查”，同一点不重复证明；各轮抢剩余时间的动作可按新目标压缩。
+
+**不用。** 一轮重来只负责让人物改变处事态度时，不硬添新嫌疑。
+
+**原创例。** 岸边货灯每晚熄两次。第一回确认不是停电；第二回发现相邻船灯未熄后改查自家插闩；第三回问停灯是在给谁让航。
+
+**自查。** 对照各轮末尾，下一次的第一件事是否发生了变化？
+
+<!-- end:adapt-repeat-investigation-changes-case-category -->
+
+<a id="adapt-background-earned-before-disclosure"></a>
+### 身世不是先读档案：等听的人已经做过一件会受身世影响的事
+
+**原始证据。** 《异人之下》导演许宏宇在澎湃 https://www.thepaper.cn/newsDetail_forward_30045017 中比较两季改编时称，原著较早交代冯宝宝身世，剧版先让她和张楚岚的关系积累，再讲以获得足够的情感力量。
+
+**何时选用。** 重要身世按原著很早亮出，但听到的人此时还没关系、揭晓等于人物说明。
+
+**检索辅词**：身世、身份旧事、早交代、漫画前段、很快说 / 信任、关系积累、推迟透露、听者选择、听的人、真正有过
+
+**写法。** 保留早期立即影响行动的最低事实；延后完整故事，直到听者为眼前人付过一个可见代价。揭晓后不要只剩恍然大悟，让新信息重估那项代价。
+
+**不用。** 观众若必须早知道谁有资格做某事，不能把必要事实连身世一同藏起。
+
+**原创例。** 钟楼少女曾无缘无故替陌生师弟抄了整夜罚册，师弟后来知道她当年也被人抹过姓名。他停下准备销毁的册子，先把她那页补回去。
+
+**自查。** 同一段往事放回第一场时，是否确实会少一层可以感到的后果？
+
+<!-- end:adapt-background-earned-before-disclosure -->
+
+<a id="adapt-parallel-focus-preserve-displaced-leads-current-task"></a>
+### 焦点转给配角时：旧双主角也要在这时各有一件事在忙
+
+**原始证据。** 许宏宇在澎湃《幻想题材的根系，在传统文化土壤中》 https://www.thepaper.cn/newsDetail_forward_30045017 的原作单元与剧版叙事节点段，说明改编切换到王也主叙事时，须先确定张楚岚、冯宝宝这时在经历什么。
+
+**何时选用。** 单元改编突然跟配角，原来的主角像被编剧忘记；又不该抢去这一单元。
+
+**检索辅词**：视角交棒、单元切换、配角主线、主角消失、同期 / 同步任务、交会、旧主角、另一条线、同期
+
+**写法。** 先给新主角独立要解决的问题，再给旧主角同时间的短行动和一个后果出口；只能在共享事件发生时交会，不轮流平均讲。
+
+**不用。** 单元本就承诺完全换故事和地点，且不需交还原主线时，不为观众熟悉硬加旧人。
+
+**原创例。** 门卫单元围绕寻回丢失的巡夜牌；旧主角在同一夜试着替他保住名额，仅在名单封闭前递来一张划过的表，没代替他找牌。
+
+**自查。** 本集只跟新主角也成立？回到旧主线时，旧主角的处境是否确实在前进？
+
+<!-- end:adapt-parallel-focus-preserve-displaced-leads-current-task -->
+
+<a id="adapt-source-meeting-rebuild-shared-open-question"></a>
+### 原著一句“他们见过”：让两人因为同一个待解问题真正相遇
+
+**原始证据。** Graham Yost 在 Creative Screenwriting《Let's Go Deeper》 https://www.creativescreenwriting.com/cswcms/lets-go-deeper-graham-yost-on-silo/ 的首季拆分段，透露把原著轻带的 Juliette 因查 George 而认识警长的接触写成实际剧情支点。
+
+**何时选用。** 主角一进故事就认识关键人物，小说只用一句提到先前会面，观众看不出其后信任凭什么成立。
+
+**检索辅词**：先前认识、原著一笔、早就见过、过去会面、以前见过 / 共同调查、未解问题、承诺凭据、来由、信任彼此
+
+**写法。** 保留会面时两人尚不知道的同一件事；让一方拿到可核实的部分，另一方要付一点信任成本才回应，形成之后来找他的具体缘由。
+
+**不用。** 若两人的陌生是谜底，不能把早期见面改成双方都清楚认得。
+
+**原创例。** 抄表员看到自己没写过的签名，档案员只有半份底联。他让她带着底联出去但只许明天还；后来她有完整签名时不是随机找人，而是回来交底联。
+
+**自查。** 下次她直接来找这个人，是否有不靠对白说明也能想起的理由？
+
+<!-- end:adapt-source-meeting-rebuild-shared-open-question -->
+
+<a id="adapt-enter-closed-world-via-marital-disagreement"></a>
+### 封闭世界不用旁白开门：先让两人对同一项制度作不同尝试
+
+**原始证据。** 《Silo》主创 Graham Yost 在 Awards Radar https://awardsradar.com/2024/06/20/interview-graham-yost-on-silo-rebecca-ferguson-and-more/ 解释 Holston 与 Allison 开局：他们的故事能通过“到底发生了什么”的推动自然建立世界，不用直接讲解一切。
+
+**何时选用。** 科幻封闭设定要介绍很多制度，旁白或新人录入把人看累。
+
+**检索辅词**：封闭世界、科幻避难所、制度说明、开场设定、开篇 / 夫妻分歧、不同尝试、生活规则、主动探查、两个家人
+
+**写法。** 让两位本地人共享一个小目标，但一人按惯例申请、一人因亲身观察改试另一途径；围绕结果落地一条制度，不一次铺完楼层和官名。
+
+**不用。** 不为借此法在本无关系分歧的角色间编造裂痕。
+
+**原创例。** 夫妻想把暖箱往隔壁推。丈夫已填好旧表，妻子指出同一张表只在地面漆线内生效；她先拉开隔道，窗口人员立刻按下物归属的标记。
+
+**自查。** 拿掉所有设定名词，观众还能看出这地方允许谁做什么吗？
+
+<!-- end:adapt-enter-closed-world-via-marital-disagreement -->
+
+<a id="adapt-keeper-show-obligation-and-private-strain"></a>
+### 责任不只是会开会：同一位负责人尽完职责才让人看见代价
+
+**原始证据。** 《Murderbot》联合主创 Paul Weitz 在 Ars Technica https://arstechnica.com/culture/2025/05/the-making-of-apple-tvs-murderbot/ 的改写配角段，说明将负重尽责的 Mensah 写得也会恐慌，与原作者 Martha Wells 讨论获认可。下面不是将特定症状当通用模板。
+
+**何时选用。** 领队永远冷静，原著写他扛下负担却没有可见结果，改编不是把他突然写成不称职。
+
+**检索辅词**：领队、负责人、照拂全队、尽责、安抚全队 / 私下代价、撑住、慌张、交接后、独处后
+
+**写法。** 先把职责动作写完成，留触发、延迟和安全的私下应对；安排可信的接手人，而非让一个身体反应平白解决危机。
+
+**不用。** 不凭压力把历史人物或原作角色诊断成特定疾病；不把困境固定拍成某种症状。
+
+**原创例。** 工棚临时漏水了，班组长确认大家轮班撤到店门外，交清登记才发现自己一直握着忘盖的钢笔，交给副手、去坐片刻。
+
+**自查。** 保住能力的证据与付出代价的证据都有，并且不是互相抵消吗？
+
+<!-- end:adapt-keeper-show-obligation-and-private-strain -->
+
+<a id="adapt-assign-exaggerated-lines-to-inworld-fiction"></a>
+### 不合主角口气的笑点：借他爱看的戏中戏说出来再反照现实
+
+**原始证据。** 《Murderbot》主创在 Ars Technica https://arstechnica.com/culture/2025/05/the-making-of-apple-tvs-murderbot/ 的 Sanctuary Moon 问答，说明把原书一带而过的肥皂剧拍成片段，把不宜给主剧人物的夸张句交给剧中剧。
+
+**何时选用。** 科幻喜剧太想逗笑，夸张台词让一向寡言的主角突然口无遮拦。
+
+**检索辅词**：科幻喜剧、寡言主角、夸张台词、剧中剧 / 爱看节目、反差、借句、口吻、看的节目
+
+**写法。** 让夸张段一入场就有明确媒介和看的人；主角之后遇见类似选择时用反着做或断然关掉它来回应，笑点同时给角色加一笔，不侵占主线。
+
+**不用。** 无证据显示角色会看这类东西，不硬加电视；要传关键世界观时不把剧中剧未经标注当作真实历史。
+
+**原创例。** 管家在午休看仿古广播，剧中侍从迎着风对主人宣誓。回现实有人夸他忠心，他把对方空杯推到水龙头前：“你自己接。”
+
+**自查。** 去掉夸张段后是否少了一层理解这个人的反差，而不是单纯少个包袱？
+
+<!-- end:adapt-assign-exaggerated-lines-to-inworld-fiction -->
+
+<a id="adapt-gift-object-changes-work-and-accusation"></a>
+### 给亲人的礼物要穿过后半集：想送、挣到、被迫证明同一件物
+
+**原始证据。** 《Paddington 2》导演 Paul King 在 Time Out 的六件图稿访谈 https://www.timeout.com/film/paddington-2-the-making-of-the-best-reviewed-film-ever 的立体书段，讲述把给 Lucy 姨妈的礼物与同一本书被盗、Paddington 被错认关联；英国文化协会片目 https://filmsandfestivals.britishcouncil.org/projects/paddington-2 可核对。
+
+**何时选用。** 角色起初为送礼奔忙，主线案件却用无关道具，温情开场只剩铺垫废镜。
+
+**检索辅词**：礼物、为亲人买、挣工钱、心意、给亲人 / 失窃、误会、所有权、同一物、争论所有权、同一件物
+
+**写法。** 前段先写礼物有非买不可的私人理由，再写为它做过可指认的行动；出事时由同一行动造成让外人误会的外观，让后段证明真相时也要把当初动机讲通。
+
+**不用。** 动机没有可见代价时，不要盲目让道具关联所有现象。
+
+**原创例。** 学徒想买一盒不能替换色号的片给师母，替店主擦试色板攒钱，大家都见他常去。盒子不见后他要找到晚班登记证明去过不等于拿走。
+
+**自查。** 若把礼物换成任意一件东西，开场、错认与最后解决会不会同时变松？
+
+<!-- end:adapt-gift-object-changes-work-and-accusation -->
+
+<a id="adapt-historical-mirror-start-as-honest-interest"></a>
+### 历史镜像别拿来硬解释：主人公先因私人兴趣关注它
+
+**原始证据。** 《Ripley》编导 Steven Zaillian 在 Netflix Tudum 结尾讨论 https://www.netflix.com/tudum/articles/ripley-ending-explained ，讲他先写主角对画作之美的兴趣，后来才进入 Caravaggio 生平及其与新故事的对照。
+
+**何时选用。** 改编想用名画、传记或旧戏映照主角，可一出现就讲意象会像导演替观众解读。
+
+**检索辅词**：名画、历史人物、旧戏、镜像人物 / 私人兴趣、先出现、晚互照、意义改变、看中
+
+**写法。** 第一次出现让它正好完成现实爱好或选择，不讲寓意；第二次因故事造成新问题，再让人物在同一事物前做不同动作。历史人物只映出局部，不能为现实角色动机结案。
+
+**不用。** 高强度悬疑本集没有空间建立爱好时，不额外塞漫长名人故事。
+
+**原创例。** 老书匠攒钱去看先贤来信展，头回只想模仿落款。后来发现传抄签名被冒认，他重新回来对着那页认真核对，才发现摹写是否署名才是他的决定。
+
+**自查。** 首次出现不用观众懂典故也成立吗？
+
+<!-- end:adapt-historical-mirror-start-as-honest-interest -->
+
+<a id="adapt-comic-order-shift-but-keep-long-arc-evidence"></a>
+### 条漫压篇幅提前人物：把以后会变的那一处先保住
+
+**原始证据。** 《大理寺日志》导演槐佳佳专访 https://www.sohu.com/a/397061180_482993 的漫改通读与人物变化段强调不能只看当下段落，须理解人物此后变化；结合尚游受访 https://www.jiemian.com/article/4667595.html 的顺序和氛围讨论确认动画确调整事件顺序。
+
+**何时选用。** 条漫主要人物出场较晚，动画要提前用群像，不能把后续变化的起点一并剪没。
+
+**检索辅词**：条漫改动画、人物提前、出场顺序、压铺垫、提前了 / 后续变化、初始立场、后果、角色特征
+
+**写法。** 要提前登场，只迁移此角色那一刻的核心态度与一个以后可对照的动作。先不迁移后期才有的亲近、权力或答案；在新场他仍按旧立场实际做一次选择。
+
+**不用。** 若角色不早出现正是叙事悬念，不为群像齐全破坏出场策略。
+
+**原创例。** 把第五章才登场的书吏提到首集出纳席；他照旧把钥匙收回、让主角出具凭票。后续允许主角自己拿钥匙时才看得出信任发生。
+
+**自查。** 新版前半、后半能否指认互相对照的具体动作？
+
+<!-- end:adapt-comic-order-shift-but-keep-long-arc-evidence -->
+
+<a id="adapt-use-one-unit-do-not-import-spinoff-premise-yet"></a>
+### 系列宇宙先改一个能闭合的单元：不急着展示隔壁主角的不同玩法
+
+**原始证据。** 祈祷君在澎湃访谈中国作家网版本 https://www.chinawriter.com.cn/n1/2022/0130/c405057-32343641.html 的剧版改编范围段，说明剧版截取原著中的一个单元，后段原有另一位不同玩法的主角。
+
+**何时选用。** 网络小说有不同主角或多个同题材副本，改编第一季要完结一条主线却被后段设定稀释。
+
+**检索辅词**：世界观单元、不同主角、小说宇宙、一季只改一部分 / 同题材副本、另一个玩法、闭合、延后新线、闭合一个单元、往后延
+
+**写法。** 比较两个单元的主问题和结束条件；只取当前单元必要规则，把另一单元不同触发、成长与解决方式完整留到它的入口，不在本集给观众做额外教学。
+
+**不用。** 若两个主角本来下一场必须互相造成后果，不能只以“更独立”为由切断因果。
+
+**原创例。** 第一卷的回环只围绕修复一次错送的信，下一卷的铃铛能打开不同路口。本季先完成归还原信和双方认领，不用硬让铃铛出现解释三种路线。
+
+**自查。** 不看下一单元，观众有没有已经看懂并见证这一个问题解决？
+
+<!-- end:adapt-use-one-unit-do-not-import-spinoff-premise-yet -->
+
+<a id="adapt-memory-food-needs-real-change-for-new-member"></a>
+### 旧家常菜不是怀旧摆设：让新来的人不能照旧吃
+
+**原始证据。** 是枝裕和在《海街日记》Vodzilla 访谈 https://vodzilla.co/interviews/interview-hirokazu-koreeda-on-our-little-sister/ 的食物与丧礼对照段解释，由死亡开场后要让生活回到画面；访问具体提到姐妹答应给铃另做不含酒精的梅子饮。另一直接访谈 https://www.villagevoice.com/a-qa-with-our-little-sister-director-hirokazu-kore-eda-on-his-latest-family-drama/ 的食物段确认梅酒连着外婆的记忆。
+
+**何时选用。** 家庭改编反复拍家常菜怀念先人，却没写新家人如何被真正接住。
+
+**检索辅词**：家常菜、故人手艺、家宴、旧食谱 / 新家人、不能吃、重新做、失落与日常
+
+**写法。** 先让家中人照原习惯做一遍，再让新人因具体缘故用不上它；年长者不讲团结，主动改一道工序且留下能辨认的旧痕迹。
+
+**不用。** 饭菜只是背景，没有要交代的接纳变化，不需要给它硬安排完整过程。
+
+**原创例。** 新徒弟伤了手，早茶大家照旧各剥一颗蒸蛋。师傅先让他拿勺，第二天把蛋蒸成一碗，仍撒奶奶留下的同一罐细盐。
+
+**自查。** 能看出新人加入改变了家中人的做法，而不只是坐进画面吗？
+
+<!-- end:adapt-memory-food-needs-real-change-for-new-member -->
+
+<a id="adapt-revise-ending-to-pay-specific-new-obligation"></a>
+### 改编新增一条可信关系：结尾改去偿还这条线，不照旧走纪念流程
+
+**原始证据。** 是枝裕和在 Hobonichi https://www.1101.com/voices/hirokazu_koreeda/04.html 的候诊室、食堂和最后丧礼三问，细说演员演出远比初稿更熟的关系，遂增姐妹赴食堂段；这段使他能把首稿照搬漫画的父亲周年回访，改成成片收尾。
+
+**何时选用。** 拍到中段出现新的人情承诺，原著结尾只回早先已处理完的家族节点。
+
+**检索辅词**：新增关系、人情承诺、结尾、收尾 / 回礼、旧结尾、责任落点、周年
+
+**写法。** 给新增关系一个此前确实已经发生的被照顾、被承诺或欠情事件，问终局谁最需要为它出现；若与作品主轴相容，用露面或完成承诺替换无新增信息的原仪式。
+
+**不用。** 原结尾履行的是必须交付的案情、承诺或历史事件，不可因演员有化学反应而丢掉。
+
+**原创例。** 原稿在厂门口庆祝投产，改编前段补进厂门不再开后老传达员每天给学徒收信。结尾改到他搬家前，学徒把已经整理好的信盒送还，不用又拍一轮初次投产。
+
+**自查。** 结尾改点是否真正兑现改编里发生过的一件事？
+
+<!-- end:adapt-revise-ending-to-pay-specific-new-obligation -->
+
+<a id="adapt-incompatible-cohabitants-prove-mutual-rules"></a>
+### 被迫共用一处：写清两方各自先让出一件事
+
+**原始证据。** 延尚昊在 TVBS 独家专访 https://news.tvbs.com.tw/entertainment/2446427 的共存主题段，说《寄生兽：灰色部队》把原著共存命题落到新人物秀仁与海蒂从彼此不同到学会理解的关系；Netflix 制作公告 https://about.netflix.com/zh_cn/news/parasyte-the-grey-production-confirmed-on-netflix-legendary-comic-book 确认原漫画与改编关系。
+
+**何时选用。** 怪物共生的原著换新主角，人物同住或共享身体就被写成自动信任。
+
+**检索辅词**：共生、共用身体、异类共存、不能分开 / 互让、保护边界、共处、不同需要
+
+**写法。** 写清两方在同一资源上有什么不同需求，先让一方主动放弃一项可以继续占用的便利，另一方下一次改变回报，而不是宣称达成共生就互信。
+
+**不用。** 原作设定其中一方不能理解人的行动时，不擅加对等主动性。
+
+**原创例。** 借住旧戏台的纸偶每天要独占灯才能醒，缝纫师也需要灯赶工。停电前两小时，纸偶主动把最后一截电池留给缝纫机旁的灯；隔天缝纫师先把一扇遮光门打开给它。
+
+**自查。** 在同一资源上的互让能不能被画出来，不靠一句交朋友？
+
+<!-- end:adapt-incompatible-cohabitants-prove-mutual-rules -->
+
+<a id="adapt-let-imagined-capacity-precede-public-expression"></a>
+### 女主的欲望不能只在被许可后出现：先让观众看见她能想象的自己
+
+**原始证据。** 《紫色》导演 Blitz Bazawule 在 Screen 访谈 https://www.screendaily.com/features/blitz-bazawule-on-directing-a-radical-reimagination-of-the-colour-purple/ 的主创提案段，谈以 Celie 的想象段反衬固化日常；Marcus Gardley 与 Bazawule 的直接谈话见 Time https://time.com/6549154/the-color-purple-adaptations-movie-musical/ 从原著找回 Celie 内心及留声机场景段。
+
+**何时选用。** 受压人物书信与心声很多，若全部删除会变成等别人主导，公开反抗又不能提前。
+
+**检索辅词**：书信改编、女主受压、欲望、想象 / 不公开、内在主动、主观段、允许表达
+
+**写法。** 先区分女主敢在脑中做的、敢在同伴面前做的、敢公开做的。主观段只试一次尚未有条件的动作，回到现实保留跨越还未完成；再次同题时用一个小但真的决定往前移。
+
+**不用。** 想象不能替代实际 consent 或决策结果，也不当成已发生的经历供其他人引用。
+
+**原创例。** 学徒想象把自己名字印在招贴正中央；回现实没夺印，只从筐里捡回那枚说要扔掉的名字铅块，留作次日提交。
+
+**自查。** 观众同时知道她想要什么，以及她尚未能做什么吗？
+
+<!-- end:adapt-let-imagined-capacity-precede-public-expression -->
+
+<a id="adapt-source-hero-becomes-book-model-not-current-identity"></a>
+### 别把现代主角写成原英雄本人：让他真的读过、借过并改过书
+
+**原始证据。** George Kay 在 Radio Times https://www.radiotimes.com/tv/drama/lupin-release-date-netflix/ 的原作来源段、Vanity Fair https://www.vanityfair.com/hollywood/2021/01/lupin-netflix-secrets 的原作彩蛋段，区分当代 Assane 和书中的 Arsène；Netflix 官方页 https://www.netflix.com/title/80994082 以旧人物为灵感明确列出新主角。
+
+**何时选用。** 经典英雄直接平移到当代会抹掉时代和身份，仍想让旧文本具体指导新人。
+
+**检索辅词**：经典英雄、旧文本、现代剧、原型 / 书中指南、读过、借用方法、不照抄
+
+**写法。** 让书由与主角关系紧密的人交到他手里，并确立新人现实中的独立问题。旧书只教他一种思考方式，给新处境一处可见的偏离，表明是借用、不是转世或复制。
+
+**不用。** 要求忠实同人或正式经典重拍且主角身份锁定时，不私自改成读者。
+
+**原创例。** 海边女检票员留着祖父给的江湖侠探集，只借书中“先问钥匙本来交给谁”的思路找归还记录，而非假扮书里同名侠客。
+
+**自查。** 没看过经典的人是否也能说清新主角为什么有资格在这儿、为何现在用这个方法？
+
+<!-- end:adapt-source-hero-becomes-book-model-not-current-identity -->
+
+<a id="adapt-independent-task-of-witness-gets-care-not-transaction"></a>
+### 帮主角的人不能领一段台词就走：先让他因自己的事愿意再来
+
+**原始证据。** George Kay 在 Vanity Fair 对谈 https://www.vanityfair.com/hollywood/2021/01/lupin-netflix-secrets 的 Assane 与记者 Fabienne 段，谈他希望两人有非爱情的连接，重点之一是 Assane 重新唤起她作为记者的行动，而不只是使用她知道的东西。
+
+**何时选用。** 改编调查戏里配角只为递线索，主角问完抽身，关系与后果没留下。
+
+**检索辅词**：递线索、证人、调查配角、资料人 / 独立需要、先付出、伙伴、回到场内
+
+**写法。** 证人先有一个与主案相关却非同义的目标；主角若要其举证，必须先给对方一项能恢复其自主工作的行动或空间。对方下一场回来由其自己的决定发起。
+
+**不用。** 纯信息登记窗口不必扩成长线；只转档一秒的事务不套关系戏。
+
+**原创例。** 小报编辑手里有停运名单却不想卷进争执。主角先把原来没送到的稿费账目带给她以便复核，她随后主动提出替那篇仍署自己名的旧稿做一条更正。
+
+**自查。** 如果删掉主人公的问话，递材料的人仍有什么愿意完成的事？
+
+<!-- end:adapt-independent-task-of-witness-gets-care-not-transaction -->
+
+<a id="adapt-child-care-institution-needs-an-adult-followthrough"></a>
+### 孩子得救不能只靠那位大人很善良：给照护者一个会回来收尾的承诺
+
+**原始证据。** 《西葫芦的生活》BFI Southbank 资料 https://bfidatadigipres.github.io/stop%20motion%3Cbr%3Ecelebrating%20handmade%20animation%20on%20the%20big%20screen/2024/09/15/my-life-as-a-courgette/ 引用编剧 Céline Sciamma 与导演 Claude Barras 的创作访谈，谈刻意给社会工作者以分量，警员的关怀会长期改变孩子的处境，并不只处理初遇事务。
+
+**何时选用。** 儿童成长改编把教师、民警或照护者写成一场过后就消失的好人，孩子之后的决定没支撑。
+
+**检索辅词**：儿童成长、福利照护、社会工作者、老师 / 小承诺、回访、可信大人、复现
+
+**写法。** 初次相遇只立一个大人能履行的小承诺，孩子暂且不必信；后段让其在没有监督、没有大场面的时刻真的回来做到，随后孩子自己提出下一步。
+
+**不用。** 不为制造温暖擅改历史上的失责、不保留必要组织边界。
+
+**原创例。** 社工离开前说周三取走坏掉的手机，只要孩子把它放窗台。到周三她不催问孩子过去的事，只把修好试听响给他；以后孩子自己提出给哥哥打电话。
+
+**自查。** 不是剧情救兵，而是一个已经履约的人吗？
+
+<!-- end:adapt-child-care-institution-needs-an-adult-followthrough -->
+
+<a id="adapt-peer-bully-chooses-after-main-child-offer"></a>
+### 刺头配角不靠挨惩罚收场：让他自己接受一个不同结果
+
+**原始证据。** 《西葫芦的生活》同一 BFI Southbank 资料 https://bfidatadigipres.github.io/stop%20motion%3Cbr%3Ecelebrating%20handmade%20animation%20on%20the%20big%20screen/2024/09/15/my-life-as-a-courgette/ 主创访问与 Simon 段指出，欺负人的 Simon 在结尾有清楚的独自承认与接受，不是只作主角的衬托；小说作者访谈见 https://ww2.ac-poitiers.fr/dsden16-pedagogie/sites/dsden16-pedagogie/IMG/pdf/fichier_pedagogique_courgette-dossier.pdf 第8页。
+
+**何时选用。** 儿童群戏将欺负主角的人一路写为障碍，最后要交代他没走进主角得到的出口。
+
+**检索辅词**：刺头、孩子群像、欺负、成人照料 / 主配不同结果、接受、留在原地、独立收尾
+
+**写法。** 不给两人安排同一种奖赏。用前段他一直想保住的那一件小物或位置，让他在主角要走的一刻选择给、拒给或重新安排；由此可读出不再只是对抗。
+
+**不用。** 不能让一个道别动作自动抹销欺凌事实或要求另一人原谅。
+
+**原创例。** 一直霸占窗边座的孩子知道新伙伴要转学，没跟着走，把椅子搬回共享角，再把贴自己名字的纸小心揭下保存。
+
+**自查。** 这场戏去掉主角的成功结果，配角的选择本身还有含义吗？
+
+<!-- end:adapt-peer-bully-chooses-after-main-child-offer -->
+
+<a id="adapt-wrongdoing-duration-changes-repair-burden"></a>
+### 缩掉欺瞒持续的几年：留下认错与被欺瞒者的选择
+
+**原始证据。** 《乔乔的异想世界》创作者 Taika Waititi 在 Screen 访谈 https://www.screendaily.com/features/taika-waititi-on-the-eight-year-journey-behind-awards-contender-jojo-rabbit/5145367.article 谈只取原小说关系主轴及改写时间跨度；可用 https://www.cambridge.org/core/books/abs/race-nation-and-cultural-power-in-film-adaptation/conclusion/ABA0171BC58D12BCF0159EB98F2AA792 第220–223页对照两版欺瞒时长差异。本条不讨论想象同伴。
+
+**何时选用。** 原作有人长期隐瞒，短剧把时间并短，结果还想照搬原作的愧疚或和好。
+
+**检索辅词**：欺瞒、缩年数、骗局多久、原著时间跨度 / 承担责任、揭穿、认错、对方选择
+
+**写法。** 时间合并后巩固一条仍然真实的伤害后果；以“知道要承认什么、怎么把事实还给对方、对方能自己做什么”重排收束。时长缩短，不意味着损失自动缩到零。
+
+**不用。** 责任持续时间是历史事实或既定审判结果时，不缩写成几天。
+
+**原创例。** 改编把错误扣留室友的录取信从几个月压到一晚。还是让他在第二天亲手交出信，室友当场自己联系接收单位，而不是一句玩笑盖过耽误的车。
+
+**自查。** 我们缩的是时间，还是偷偷改掉了被欺瞒者应有的选择权？
+
+<!-- end:adapt-wrongdoing-duration-changes-repair-burden -->
+
+<a id="adapt-life-after-return-has-a-cost-before-sequel"></a>
+### 闯关故事已回现实：先演回归留下的缺口，再找为什么重返
+
+**原始证据。** Netflix 媒体中心 https://media.netflix.com/en/only-on-netflix/80200575 第三季概要与 Netflix Tudum https://www.netflix.com/tudum/articles/alice-in-borderland-season-3-release-date-news 的前季与开局段，明确《弥留之国的爱丽丝》剧版前季回归已完成，新季先有结婚后的现实生活及仍在困扰两人的经历残余，再令角色因新的事件回返。
+
+**何时选用。** 改编到原作结尾后另做续篇，不能靠翻盘抹掉回归与前季胜利。
+
+**检索辅词**：闯关回归、原著结束、续季、新篇 / 现实缺口、旧世界回返、梦中余波、新动机
+
+**写法。** 开头先证实原结局在现实里留下至少一个真实收获，再给一项没有被结局自动解决的负担。在新目标出现之前，不宣布旧出口无效。
+
+**不用。** 原著明文说双方彻底切断且续作不可相认，就重选冲突而不是加余波。
+
+**原创例。** 逃出纸城后两人真的开始经营报摊。两人每收到无日期包裹还是不敢单独拆；新来者指出寄件处有失散亲友留下的号码，他们才决定调查。
+
+**自查。** 本季新冲突是否因为生活往前走了才成立，而不是把进度清零？
+
+<!-- end:adapt-life-after-return-has-a-cost-before-sequel -->
+
+<a id="adapt-localize-evidence-with-same-reason-for-possessing-it"></a>
+### 本土化不能只换道具：要保住人物为什么会带着它
+
+**原始证据。** [《嫌疑人X的献身》导演苏有朋专访](https://www.thepaper.cn/newsDetail_forward_1653216)“本土化的过程中”第2处具体说明。导演举纸质票根与本地携带习惯不合，改用影院小册子的例，又提到受理习惯会改变旧道具的叙事可行性。以下为道具功能本土化，不用影片中的案情操作。
+
+**何时选用。** 跨地区翻拍时原证据依赖旧习惯或已退场的服务，换成新物件也必须保住发现和验明的作用。
+
+**检索辅词**：本土化、异地翻拍、证据道具、旧习惯 / 为什么带着、用途相同、证明作用、原线索
+
+**写法。** 先写旧物的证据职能：谁有理由获得和保留它、后来谁能凭它确认什么。选新地方本来就会进入人物生活的载体：若只能解释前半或后半，不是等价替换。正文保留物件首次进入这一段的理由。
+
+**不用。** 时代限定的真物证或正传不可变的专属物不换。不要把仅能证明接触某物的线索说成能证明人物做过更广泛的事。
+
+**原创例。** 原稿的纪念船票在新年代已收回。让船长将每个愿意代领年刊的人姓名写在签领卡上，少女隔日能认出叔父确实接过年刊，不推出叔父此后去了哪里。
+
+**自查。** 本地观众能解释此物为何在此人手中、哪些结论它并不能证明吗？
+
+<!-- end:adapt-localize-evidence-with-same-reason-for-possessing-it -->
+
+<a id="adapt-ambiguous-object-limits-inference-by-ordinary-use"></a>
+### 让观众看到一个可疑物，不让画面替角色下结论
+
+**原始证据。** [戛纳公开《燃烧》英文资料册](https://cdn.festival-cannes.com/media/uploads/2023/03/59296.pdf#page=5)“A Dance That Seeks Meaning of Life”，李沧东与编剧吴政美谈原著谷仓换为当地常见、半透明又带污迹的塑料棚，并说明事件链缺口不得被影像一次填平。以下为该视线和推理边界的短集应用，不重构原片谜案。
+
+**何时选用。** 小说留下事件缺口，画面若给出决定性物证会把有意的不确定变成答案。
+
+**检索辅词**：事件缺口、暧昧悬疑、可疑物、真相未定 / 能看到但不能证实、日常用途、人物推断、保留不确定
+
+**写法。** 挑一项观察者有理由怀疑、但同时能有普通用途的现象。正文先写角色实际看到的外部状况，再写他基于这一点的选择；解释只归给作出猜测的人。后段可以改变怀疑，不能追认故事从未给的证据。
+
+**不用。** 付费短集承诺当集解答的关键谜面，不要用“也许”跑路。原文有明确验证动作应保留，而非降成误会。
+
+**原创例。** 公寓楼的信箱里总留着一把伞。旧住户以为邻人常在夜里返家，去敲门却才看到伞旁贴着免费共用的纸条；他于是只去问今天是谁值班，不把自己猜测说成真。
+
+**自查。** 能分别复述“他确实看到的”和“他因此相信的”两件事吗？
+
+<!-- end:adapt-ambiguous-object-limits-inference-by-ordinary-use -->
+
+<a id="adapt-craft-completion-precedes-quiet-causal-gift"></a>
+### 创作者小传不是插播：让他做完作品之后改变主线人物的处境
+
+**原始证据。** [《第十一号站》主创 Patrick Somerville 的结局对谈](https://www.tvline.com/news/station-eleven-recap-episode-10-finale-kirsten-jeevan-reunion-1234778104/)谈 Miranda 通话一问。主创说明书里没有这次通话；剧版让她完成作品之后做一次对主线众人有因果影响的行动。文学作品与本人行动须分别呈现。这不是首集加两人同行、结局汇合的方法。
+
+**何时选用。** 改编有一条独立创作线，常被删成背景设定，期望和主线因果接轨但不能替主角出手。
+
+**检索辅词**：创作者支线、作家小传、做完作品、艺术工作 / 改变他人处境、因果接轨、未见面、迟到的因果
+
+**写法。** 先写创作这件事给此人什么判断、习惯或已建立的联络，再让她用这一点做一次发生在现实中的小行动。下一场只交主线人物收到的实在结果，允许他暂时不知道谁帮忙；别让艺术品自动变成万能工具。
+
+**不用。** 原作明确不许更改主线因果时只保住既有小支线，不能把关键功劳从原角色移走。人物可无名不等于可以凭空出现。
+
+**原创例。** 一位画展设计师交付完老厂地图才发现当天出入口封了一处。她认出展册上的备用门其实仍有钥匙，给值台的人打一通电话；下一集搬布景的主角从荫处过门，尚不知道是谁提前开了门。
+
+**自查。** 去掉这段创作线，后场人物的哪项实际处境会不同？
+
+<!-- end:adapt-craft-completion-precedes-quiet-causal-gift -->
+
+<a id="adapt-canon-gap-makes-descendant-inherit-unfinished-burden"></a>
+### 漫画旧角色不是来客串：新人物第一次行动要承接前代尚未结束的负担
+
+**原始证据。** [《守望者》剧集主创 Damon Lindelof 谈第6集](https://www.gamesradar.com/watchmen-episode-6-damon-lindelof-interview-hooded-justice/)，末段谈在不改既有正传下为既有身份填叙事缺口，以及人物如何继承父祖的经历与压力。下文为架空创作归纳，非真实事件拆解。
+
+**何时选用。** 扩写漫画世代线，正传旧角色结局已经成立，却想使旧事在新人身上产生新问题。
+
+**检索辅词**：漫画延展、正传之后、旧角色历史、前代、漫画延展 / 继承负担、后代、今天的选择、旧事后果、新人的选择
+
+**写法。** 分开三件事：旧作已经拍板的一条事实、未解释又可以扩写的空白，以及今天新人必须自己选的事。一个旧手势或承诺留到后人被要求遵守时出现，留下的是责任而不只是标志，不替后人作最终选择。
+
+**不用。** 旧作已经解释的事实不能为反转推翻。前辈没实际留下关系或制度，不凭一个同款服装硬认传承。
+
+**原创例。** 老城纪念册说上一任站长关停了外站，未解释谁还代领津贴。新站长第一次接班发现，每次签领仍代表替一批人守住福利。她面对现实的越权风险，不是复制父辈的最后决定。
+
+**自查。** 新人自己的选择即使不靠旧角色露面，也必须面对那个旧动作留下的实际后果吗？
+
+<!-- end:adapt-canon-gap-makes-descendant-inherit-unfinished-burden -->
+
+<a id="adapt-identity-pressure-parallel-by-asymmetric-choices"></a>
+### 两代人的困境可以并剪：让相似压力换一个答案，不让后辈重演祖辈
+
+**原始证据。** [电视学院采访《弹子球游戏》编剧 Soo Hugh](https://www.televisionacademy.com/features/news/mix/soo-hughs-journey-pachinko)中段。采访记述她把小说的顺叙改为过去与未来并排，突出异地生活中寻求身份与接纳的共同问题；以下是不复刻原剧片段的按场补写方法。
+
+**何时选用。** 跨世代历史改编常用编年叙述，主题相同却想让当代线显示另一种可选途径。
+
+**检索辅词**：两代人、跨世代、多年代、以前与现在 / 相似压力、不同答案、被接纳、身份选择
+
+**写法。** 两条年代线各先把当下的目标讲明，再让同一种关系压力分别到达两人手上。给两代不同资源和可以拒绝的程度；交切点是两人各自作出决定，不是两个相同动作。
+
+**不用。** 后段认人或年代信息仍要保密时避免过早并排；若决定互不呼应或只是相同道具出现，各自顺写更清楚。
+
+**原创例。** 旧城手艺人答应亲手抄掉自己姓名才能上工；数十年后孙女拿到只印公司名字的订单，手里的合同已允许署名，于是没把笔递回去。
+
+**自查。** 后辈的机会、代价和前人哪里不同？看一遍就能指出那次决定吗？
+
+<!-- end:adapt-identity-pressure-parallel-by-asymmetric-choices -->
+
+<a id="adapt-workplace-initiation-is-equal-task-not-medal"></a>
+### 职场新人不必首集夺冠：让他第一次领到同事做的正常活
+
+**原始证据。** 吕行在澎湃《平凡的荣耀》专访 https://www.thepaper.cn/newsDetail_forward_9303612 ，谈自身入职感受、孙弈秋希望做跟大家一样的事；人民网专访 https://ent.people.com.cn/n1/2020/0914/c1012-31859639.html 说明该版以新人和师徒日常为职场戏中心。
+
+**何时选用。** 成长改编老用领导表扬或升职让新人得到归属，观众没看见新手原先被排除在哪儿。
+
+**检索辅词**：职场新人、入职焦虑、融入团队、菜鸟 / 同样的工作、正式交接、资格、边缘
+
+**写法。** 前段让新人做同一任务的外围工作，知道他不能参与哪个动作；后段只给他一份正常份额，他按约把它交给下一人。认可表现为交接兑现而非夸天才。
+
+**不用。** 若原著此处本来需要拦住无资质操作，不能用同情抹去明示执业门槛。
+
+**原创例。** 新实习生前两天只给师兄贴记录。第三天夜班把一盆待核样真正交到他接收区，登记单第一次不用他写别人的姓名。
+
+**自查。** 观众能说清他此前没资格做哪一步，以及为什么今天能做了吗？
+
+<!-- end:adapt-workplace-initiation-is-equal-task-not-medal -->
+
+<a id="adapt-supporting-lover-needs-professional-stakes-away-from-romance"></a>
+### 恋爱写成棋逢对手：先让在书里被观看的人下班前有一仗
+
+**原始证据。** 《装腔启示录》导演李漠谈话 https://www.thepaper.cn/newsDetail_forward_24557056 的原著心理独白与男主投行线段：为让两人真正棋逢对手，影视给小说中相对背景化的许子诠加了独立的投行故事。
+
+**何时选用。** 职场爱情原著把一方写作另一方的想象或背景板，影视需要平等的相互吸引。
+
+**检索辅词**：职场爱情、棋逢对手、男主背景板、单方心理 / 独立职场线、职业代价、会面理由、摸底
+
+**写法。** 先在不露脸给恋爱对象看的场里写一处自己必须完成的专业目标和代价。第二次见面时，对方识破他的做派或看懂他的难处，而不是直接夸他厉害。
+
+**不用。** 不为两个角色一人配一个行业；没有独立行动与得失的职业名片没作用。
+
+**原创例。** 咖啡店女顾问以为男谈判员永远轻松。影片先演他独自退回一份能提成但风险未明的单子；见面时她看他反复确认盖章页才明白他在怕什么。
+
+**自查。** 把恋爱对象拔掉，这条专业小戏还能说出清楚的输赢吗？
+
+<!-- end:adapt-supporting-lover-needs-professional-stakes-away-from-romance -->
+
+<a id="adapt-dialect-signal-not-load-bearing-information"></a>
+### 地方体育传记的方言别淹没关键抉择：地域节奏保留，关键句让人人看懂
+
+**原始证据。** 《摔跤吧！爸爸》四位编剧在 Economic Times 专访 https://brandequity.economictimes.indiatimes.com/amp/news/research/advertising/be-exclusive-a-candid-chat-with-dangals-fantastic-four-writers/56084737 的 Haryanvi Script in Hindi 段说明用印地语承载大部信息，保留 Haryana 韵律和部分词形，避免关键情绪被生词挡住。
+
+**何时选用。** 体育传记靠强方言建地域，但比赛关键抉择、亲人说服和观众理解开始互相打架。
+
+**检索辅词**：方言改编、体育传记、地方口音、跨区观众 / 抉择台词、可懂、语法节拍、关键信息
+
+**写法。** 方言浓处留在亲昵、责备或家里惯常叫法上，下场规则与选择句用同一人物能说出的通行表达或动作再落一次，避免额外解释。
+
+**不用。** 如果语言误解本来就是必须兑现的剧情，不能擅自互译抹平。
+
+**原创例。** 教练出场拿方言逗孩子，说到赛前规则忽然只问“这局你要自己报吗”，同时把号码牌推到孩子面前，家乡味与选择都在。
+
+**自查。** 不懂方言的观众能复述关键规则；懂方言的观众仍能认出此人的来处吗？
+
+<!-- end:adapt-dialect-signal-not-load-bearing-information -->
+
+<a id="adapt-biopic-climax-coach-steps-out-without-erasing-work"></a>
+### 体育传记不让教练替运动员赢：最后一次读局交给上场的人
+
+**原始证据。** 《摔跤吧！爸爸》主演兼制作参与人 Aamir Khan 在 Telegraph India https://www.telegraphindia.com/entertainment/aamir-on-nbsp-dangal/cid/1422861 的高潮本人不在场与真实教练争议两问，说明影片有意让教练角色不在主要高潮。IOC https://www.olympics.com/ioc/news/dangal-movie-biopic-phogat-sisters-bollywood-film-cast-aamir-khan-wrestling 核对传记来源与真实运动员身份；不把片中改写当现实赛况。
+
+**何时选用。** 全片都是亲人或师傅领路，末段还每一步提醒，胜负读成老师的功劳。
+
+**检索辅词**：体育传记、师父指导、父亲教练、决赛 / 自己读局、离开场边、最终选择、教与学
+
+**写法。** 提前演一次教练训练的观察方法，不是在场替答；高潮让她遇到足以决定结果的新情形，并独自选择；事后可用一个不抢成绩的互动承认长期关系。
+
+**不用。** 不因追求戏剧把真实竞争者或教练未经证实写成反派；只借虚构结构，不篡改赛事实录。
+
+**原创例。** 飞盘校队教练训练时让队长先认清队友站位；决胜时队长没等手势就把指挥牌递给刚换上来的同学，自己跑到空位接盘。
+
+**自查。** 若现场教练不叫口令，观众知道这一次确实是谁做了决定吗？
+
+<!-- end:adapt-biopic-climax-coach-steps-out-without-erasing-work -->
+
+<a id="adapt-biopic-begin-before-person-became-example"></a>
+### 传记开场别先授勋：先让主人公做过后来会拒绝的事
+
+**原始证据。** 《12th Fail》导演编剧 Vidhu Vinod Chopra 在 Indian Express https://indianexpress.com/article/entertainment/bollywood/rajkumar-hirani-had-principally-agreed-to-direct-12th-fail-before-vidhu-vinod-chopra-took-over-raju-said-sir-this-story-is-a-movie-9143548/lite/ 讲参与改编与试镜时，指出成片开头正是后来主人公尚在作弊的姿态。New Indian Express https://www.newindianexpress.com/entertainment/hindi/2023/Oct/28/interview-i-work-with-actors-not-stars-saysdirector-producer-vidhu-vinod-chopra-2627260.html 确认书本来源。
+
+**何时选用。** 励志原著主人公后来守规矩或自立，影视第一场就写他完美，变化没有起点。
+
+**检索辅词**：教育传记、励志、好学生、成长开场 / 曾经同流、价值起点、后来拒绝、考试
+
+**写法。** 在后来的信念剧烈生效之前，先让人物享受一次跟随旧规的方便；逼他接受清楚后果后再亲自选择不同做法。不给作弊过程细节，仅表现归属、代价和选择。
+
+**不用。** 无出处的真实人物错误不能硬按戏剧公式安到本人头上。
+
+**原创例。** 后来坚持如实写工时的新工头开场也随手替前班多人画同一个勾；受影响的工友下一场拿出工资单，他才意识到自己抹去谁的夜班。
+
+**自查。** 结尾若保持原习惯是否会省事，且观众知道为何他不肯省了？
+
+<!-- end:adapt-biopic-begin-before-person-became-example -->
+
+<a id="adapt-campus-thriller-show-unequal-price-before-bad-choice"></a>
+### 校园悬疑的学霸走歪：先展示同一种失误由谁承担更高代价
+
+**原始证据。** 泰国《天才枪手》导演 Nattawut Poonpiriya 与主演在 NYAFF 期间的采访 https://screenanarchy.com/2017/07/new-york-asian-2017-interview-bad-genius-stars-and-director-on-running-a-school-for-scandal.html 围绕社会冲突与道德抉择，影展主办方 https://www.nyaff.org/nyaff17/films/bad-genius 的影片引介具体描述奖学金变化如何扳动 Bank 的判断；TIFF https://www.youtube.com/watch?v=-uWVj6Yt-70 确认真实事件仅为宽松灵感。
+
+**何时选用。** 校园真人事件改编只写聪明人的手段，不写学生为什么会越线以及同学承担什么。
+
+**检索辅词**：校园悬疑、真实校园事件、学霸、奖学金 / 阶层差距、机会成本、选择偏移、失败价格
+
+**写法。** 先给同样一次校内失误，让一位学生能重新报名、另一位失去仅有的名额；再写后者接到不该接的提议。不展示任何作弊方法或可复用过程。
+
+**不用。** 保留学生主体性，不将贫穷直接等同于不诚信。
+
+**原创例。** 两人同晚误交实验报告，一人的家长能替他重新报班，另一个失去免缴名额；后者面对违规代签的请求，把本来要归还的登记笔握得更紧。
+
+**自查。** 不是仅靠一句“他穷”，而是演明白了这一个机会怎么没有的吗？
+
+<!-- end:adapt-campus-thriller-show-unequal-price-before-bad-choice -->
+
+<a id="adapt-care-role-lets-leaver-test-other-support"></a>
+### 离家不是抛弃：让那个最想留下的人亲眼见一次别人也接得住
+
+**原始证据。** Siân Heder 在 Creative Screenwriting《CODA》 https://www.creativescreenwriting.com/cswcms/not-a-film-about-deafness-sian-heder-talks-coda/ 的 Family Conflict 段，谈家中确有实际需求，但 Ruby 也因承担关键角色而主动不肯松手；哥哥提醒家人可另找办法，不只是让她走。AFI https://www.afi.com/news/afi-alumni-sian-heder-and-paula-huidobro-on-their-sundance-award-winning-film-coda/ 确认源自法国影片。
+
+**何时选用。** 听障家庭或照护改编把青年写成不可替代的唯一翻译和帮手，求学离开像失责。
+
+**检索辅词**：听障家庭、照护、翻译、离家求学 / 不可替代、接班、家人选择、允许离开
+
+**写法。** 写一项她原先代办的任务，这一次由原当事人自己选帮手、媒介或办法，将任务交还本人。离开者目睹的是一次小小的接手成功，不是假装从此什么问题都没有。
+
+**不用。** 不编造无障碍措施已一概存在，也别把所有家庭写成同种经历。
+
+**原创例。** 女儿原先代父亲给渔行确认订单。父亲这次自己选择短信，向买家按重量回了两条，她看完把常用联系人递还给他。
+
+**自查。** 离开以前有一件事不再必须由她做了吗？
+
+<!-- end:adapt-care-role-lets-leaver-test-other-support -->
+
+<a id="adapt-limited-pov-borrow-nearby-witness-not-mind"></a>
+### 原著限在男主视角：想补女主这场，就让同行的人真正看到了
+
+**原始证据。** 山田尚子谈《声之形》见 All the Anime https://blog.alltheanime.com/naoko-yamada-friends/ 关于与大今良时商定视角那段：基本不任意给将也无法理解的东西，但必要处借由结弦、母亲或祖母；原作者在 Kodansha https://kodansha.us/2016/06/08/interview-yoshitoki-oima-on-a-silent-voice/ 区分漫画不同人可感知的信息。
+
+**何时选用。** 校园改编要保住霸凌者有限知情，又要让观众知道听障同学生活里做了什么。
+
+**检索辅词**：校园、局限视角、听障同学、霸凌者 / 亲友见证、不是全知、缺掉的场、旁观者
+
+**写法。** 补的场从确会在场、会看见一个后果的亲友进入；只写其能作证的动作，不能读出对方内心。回男主时这信息仍不自动属于他。
+
+**不用。** 不把任何一名听障人士的感知设定成所有人的通例，核对项目人物的具体交流方式。
+
+**原创例。** 转校男孩以为搭档仍把申请表放在抽屉。下一场从妹妹进门取挂历开始，看到搭档主动把表投进邮槽，但无权解释她为何改主意。
+
+**自查。** 观众知道了新事，而主角仍只知道自己可能知道的事吗？
+
+<!-- end:adapt-limited-pov-borrow-nearby-witness-not-mind -->
+
+<a id="adapt-translate-perception-gap-into-turn-taking"></a>
+### 人物只接收到半句话：下一步写他据哪半句误解，不补全给他
+
+**原始证据。** 大今良时 Kodansha 作者访谈 https://kodansha.us/2016/06/08/interview-yoshitoki-oima-on-a-silent-voice/ 的打叉脸与半淡文字专问，解释半缺字气泡只为显示硝子的现实感知；日本文化厅影展 https://www.bunka.go.jp/j-mediaarts-festival/en/award/single/a-silent-voice/index-2.html 确认动画改编聚焦交流艰难。下面是将漫画原理转写成动作，不声称电影逐字同招。
+
+**何时选用。** 原著排版用缺字、空白泡泡或字掉了表示没接收全，改写时加旁白等于替人物补齐。
+
+**检索辅词**：缺半句话、文字残缺、对话漏听、不同感知 / 误解、反应差、字幕信息、换发言
+
+**写法。** 编写者先记角色实际接到什么，再让他根据已接到的内容做一个可回溯的错动作；由真实说话人、文字或复述纠正，不用全知说明替他填洞。
+
+**不用。** 障碍与设备没建立时不恶意丢关键信息；若全句广播明确人人可接，另找误解来源。
+
+**原创例。** 电台通话断续，只听到“北架”和“别动”，助手停在北架前。值班者随后把原指令“别动旧卷，拿新卷”写在卡上，助手才换手。
+
+**自查。** 知道全文与只接到半句的两方，有没有真的采取不同动作？
+
+<!-- end:adapt-translate-perception-gap-into-turn-taking -->
+
+<a id="adapt-romance-open-on-developed-conflict-zone"></a>
+### 青春恋爱先亮成年后的分岔：回旧日才有那个旧选择可追
+
+**原始证据。** 越南导演 Victor Vũ 与 VnExpress 谈《Mắt biếc》 https://vnexpress.net/victor-vu-toi-tung-yeu-ma-khong-dam-mo-loi-4033245.html 的改编差异问，明确把两人城市段放在前头，因为这一阶段矛盾更集中，并非按原有时间从头照演。
+
+**何时选用。** 原著按童年顺写，影像开头需要先让观众知道两人今天走到多不同。
+
+**检索辅词**：青春小说、童年到成年、单恋、线性原著 / 开场移位、城市冲突、旧选择、回到童年
+
+**写法。** 开场截一处双方已有不同生活节奏的行动，不把完整答案交出；回过去补一个现在差异正依赖的早选择，再有意义地返回现实。
+
+**不用。** 拿到观众面前的必须是原著已有或允许调序的冲突，不虚构激烈争吵来硬钩留存。
+
+**原创例。** 开头两人同时进镇等船，但一人带回乡归档的册子，一人抱上城求学的箱。回少年时两人曾在报名桌留下不同地址，重返港口才继续。
+
+**自查。** 回过去补了为什么会这样，而不是重拍一遍“曾经相爱”吗？
+
+<!-- end:adapt-romance-open-on-developed-conflict-zone -->
+
+<a id="adapt-witnesses-stop-being-only-procedural-evidence"></a>
+### 推理里的证人不是会说话的物证：让证词反过来给本人出难题
+
+**原始证据。** 吕行、齐康在影视工业网《无证之罪》访谈 https://cinehello.com/articles/21 的原著保留点、郭羽与朱慧如扩写段，区分双雄和主要线索不可移动；普通见证人原来功能近于证据，改编将他们及其选择发展为完整人物线。
+
+**何时选用。** 悬疑原著两位普通人用于证明案情，改编后除了提供证言和受惊就没自己的剧情。
+
+**检索辅词**：普通人证人、在场者、证词、悬疑 / 作证后果、关系受影响、未作证、选择证据
+
+**写法。** 锁住原证词不能更改的“看到多少”，再给普通人当下联结和风险；作证之后让其处理一个真实发生的关系或工作后果，先不替警察推进五步。
+
+**不用。** 硬证据角色一出场只有十秒，不必扩写为围案主角，也不能为了戏剧改动固定事实。
+
+**原创例。** 修车学徒见到货单被调换，却不能证明谁干的；他拒在空白材料上多签一句，当晚必须跟把他推荐进厂的人解释门禁为什么不再对他开。
+
+**自查。** 普通人的选择有没有回过头影响自己，而不是只替案件供一段台词？
+
+<!-- end:adapt-witnesses-stop-being-only-procedural-evidence -->
+
+<a id="adapt-district-rooted-genre-details-are-contact-opportunities"></a>
+### 移到新城市别换招牌就完：重写大家会在哪遇到能办事的人
+
+**原始证据。** 吕行在 https://cinehello.com/articles/21 的哈尔滨风土段、界面新闻直接专访 https://www.jiemian.com/article/1666757.html 关于剧本新增本地社会人物段，说明《无证之罪》迁到东北后以当地人际与人物细节重新扎根，基础悬疑骨架仍保留。
+
+**何时选用。** 刑侦或市井改编跨南北，若只换方言服装，旧城里靠人介绍、接触的桥段在本地不可信。
+
+**检索辅词**：南北换城、街区、市井悬疑、剧版移地 / 接触机会、风土人情、关系路径、碰见谁
+
+**写法。** 列主角在原城要解决的实际问题、原来借谁的场合；新城另找一个一直存在、有进场理由的社会接点，让主角先去做自己的正事，再察觉可问某人。
+
+**不用。** 不能单凭方言和衣着给地区贴固定犯罪形象；这里借地理和社会网络。
+
+**原创例。** 旧稿主角在夜市问旧商号，新城货车只在早晨集中交班，改成他来给矿队修行车牌，恰好逐个看到不同号签。仍不能靠偶遇自动解决。
+
+**自查。** 这个人为什么此时在此地，是否确由新地点的工作和生活决定？
+
+<!-- end:adapt-district-rooted-genre-details-are-contact-opportunities -->
+
+<a id="adapt-child-recording-enters-story-as-family-problem"></a>
+### 孩子偶得的记录先成为家里的难题，而非立刻查案
+
+**原始证据。** 辛爽在南方+ 原创采访 https://static.nfnews.com/content/202007/05/c3728330.html 的原著前提与家庭关系段，说明《隐秘的角落》吸引他的是小孩相机拍到意外和原著已搭好的家庭关系；新京报 https://m.bjnews.com.cn/detail/159279241315419.html 同一主创谈儿童视角、成人配合。
+
+**何时选用。** 小说开场孩子看到成人异常，影视要避免上帝视角先定案以及谁看到的边界不清。
+
+**检索辅词**：孩子视角、暑假、偶然记录、家庭悬疑 / 证据小孩、家里处理、成人世界、知道多少
+
+**写法。** 先写孩子为什么开记录，再分辨他现场能看懂什么、复查时谁一起在场；第一反应从现实约束来，如要不要交给大人或一开口事出有因，不默认孩子懂专业查案。
+
+**不用。** 原著关键证据明确来自另一条已定信息链，不让孩子提前拍到造成全局穿帮。
+
+**原创例。** 小孩录活动作业不小心拍到隔壁大人丢弃一张名单。放学重看，他第一件事是给同桌确认自己能不能把片段发给班主任，因为录像本不应该对着办公室。
+
+**自查。** 删去全知镜头之后，观众知道孩子知道什么、猜什么、为何没有按成人思路做吗？
+
+<!-- end:adapt-child-recording-enters-story-as-family-problem -->
+
+<a id="adapt-delay-expert-rank-until-choice-earned"></a>
+### 英雄头衔不用一出场就发：让原本属于他的资格变成眼下的愿望
+
+**原始证据。** [《绿衣骑士》编导 David Lowery 访谈](https://nerdist.com/article/green-knight-david-lowery-interview-gawain-arthurian-legend-dev-patel/)第一问谈主角动机，并可对照[《名利场》同导演访谈](https://www.vanityfair.com/hollywood/2021/07/green-knight-ending-explained-does-he-die-gawain-dev-patel)非骑士一问。他保留高文与亚瑟的亲属身份，但把已经是骑士改为争取能成为骑士，把古代荣誉感转成眼前事。不同于保留末场做选择、不给后果。
+
+**何时选用。** 改编古典传说时人物已经有观众熟悉的资格，却看不懂他为什么执意担一件事；允许调整事件之前的身份状态。
+
+**检索辅词**：传奇英雄、古典传说、头衔、骑士资格 / 尚未取得、身份愿望、承担承诺、先有行动
+
+**写法。** 让观众先看见他进不了哪一道门或不能承担哪项由正式成员完成的事，再让他因眼下有机会担同一种责任而选择坚持。不是仅删除称呼；身份变更必须能在行动权限和后续结果上找到对应。
+
+**不用。** 原作或项目锁定主角已经具某资格，不降低他的身份显幼稚；可把本集新增权限放在原身份之上而不改前情。
+
+**原创例。** 筑坝传说里的老测量师若被改成随行学员，开头他只获准读桩号，不能对改道签字；第二天有人撤班，他带齐旧记录主动接下实地复核，不让同伴假签。
+
+**自查。** 去掉头衔对白，观众能不能看出他愿意承担本来进不了的那一步？
+
+<!-- end:adapt-delay-expert-rank-until-choice-earned -->

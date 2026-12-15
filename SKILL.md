@@ -44,6 +44,18 @@ description: su686 短剧工作流，为原创、改编或已有定稿准备A/B/
 | B：统一美术、角色与服装版本、场景空间参考、关键物品 | [资产](references/art.md) |
 | D：一份完整分镜提示词→直接生3×3九格→挂载后用同一稿生视频 | [分镜](references/director.md) |
 
+### 只按当前制作步骤读公开目录
+
+心语情的编号与本技能交付模块并非一一对应：**第 1 步**影视改编用 A 目录；**第 3 步**分镜编排用 C 目录；**第 4 步**视频提示词用 D 目录（旧五步编号的第 5 步）。本技能保留现有 A/B/D 交付，不因这次接入新增页面或模型调用。
+
+| 当前步骤 | 目录入口 |
+| --- | --- |
+| 1 · 影视改编 | [改编场景目录](references/screen-adaptation-reference.md#scenario-navigation) |
+| 3 · 分镜编排 | [C 目录：动作、揭示、机位、转场与表演](references/design-reference-library.md#route-c1) |
+| 4 · 视频提示词 | [D 目录：执行稿、参考绑定、续镜、返修与平台](references/design-reference-library.md#route-d1) |
+
+本地有仓库时优先用相对路径；未安装可从[公开 GitHub su686](https://github.com/su2517108202-blip/su686/tree/main/references)读同一目录，不需要心语情源码、GitHub 登录或私有令牌。只把当前阶段的目录范围当入口，按这场的问题挑一条主方法、确需时再看辅条，读到该条结束标记再应用。不要把整本参考塞入模型，不跨步发送。如果没有匹配，照原剧情和既定素材继续。
+
 ### 进入分镜的条件
 
 开始本集D的动作、摄影和镜头设计前，只核对本集、本场相关的三项文字准备：
