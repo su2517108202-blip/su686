@@ -13,6 +13,7 @@
 <a id="route-a1"></a>
 ### A1｜开场、悬念与揭示
 
+- **触发**：当时的信息足够理解受影响者的决定，另一人的已知前情可以延后 → [先让被辜负的人作决定：对方的苦衷晚到，只改变观众的判断](#adapt-injured-party-acts-before-late-motive)
 - **触发**：观众第一次需要跟见证者作出合理但错误的推断；第二次才能知道事件起因 → [同一件事看两遍才知道误会起因：第二遍只补当时看不见的因果](#adapt-withheld-prior-cause-not-two-facts)
 - **触发**：原著提前交代订婚对象，改编想让误以为旧爱订婚的悬念多撑一场 → [把原著已说清的消息推迟：让角色和观众一起误读，但保留纠正的条件](#adapt-delay-clarification-keep-false-reading-fair)
 - **触发**：历史传奇里真假不是后期彩蛋，观众应从开头分清呈现的故事和事实主张 → [改编的核心是不同人相信不同故事：先标明这是被讲述的版本，再让观众看见争议](#adapt-threshold-declare-story-not-document)
@@ -97,6 +98,9 @@
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
 
+- **触发**：原作明确人物知道旁边仍发生某事却选择忽略，镜头不能离开他的日常 → [不写“他假装没听见”：让他只对一个更小的日常声音有反应](#adapt-audible-contradiction-selective-reaction)
+- **触发**：放行只是过场，删去又会丢原因；原文容许主角作知情选择 → [原文一句“获准上路”：把放行写成主角能阻止却决定推动的选择](#adapt-permission-hinge-makes-lead-complicit)
+- **触发**：原作已有公开宣读、表演或仪式，双方有理由不能当众谈私事 → [当众不能直说的对质：借必须说的台词，写出一个有限的关系变化](#adapt-public-lines-carry-private-choice)
 - **触发**：圆桌多人都在讲话，但一个少发言的人后来失控、离场或改票，看起来像临时编的 → [群戏里沉默的人突然改变决定：倒查哪些话真的触发了她](#adapt-trace-the-silent-person-through-others-lines)
 - **触发**：小说第一人称长段里主角独处，制作需要说明看不见的判断，但不想每个动作都念一遍 → [独角戏的思考不能全当旁白：日记只交为什么做，现场必须交是否做成](#adapt-solitary-log-only-for-unseen-reasoning)
 - **触发**：原著叙述者想维护体面，改编需保刻意的自我美化而非单纯少旁白 → [不可靠的第一人称不能把心里话都当事实：让他对观众辩解，事件当场拆穿](#adapt-aside-rationalizes-action-refutes)
@@ -175,6 +179,7 @@
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
 
+- **触发**：结局已被看懂，原作结尾只评述命运；开场动作可建立人物公开身份 → [结尾不用再评判人物：把开场同一动作反过来做](#adapt-reverse-opening-gesture-to-close)
 - **触发**：改编里长期怀疑长辈故事的人，必须靠自己接过讲故事完成关系变化 → [故事到最后需要被质疑者亲口接续：让同一个现实起点进入他讲出的第一段](#adapt-pass-the-story-to-the-former-skeptic)
 - **触发**：主角只接到结果；若一直跟他，观众会将可解释的外部决策错当随机厄运 → [只跟主角会看懂遭遇却看不懂为何还在持续：增设有限的上游决策线](#adapt-place-a-cause-outside-the-protagonists-view)
 - **触发**：改编群像成限量集数，每一集想换主视角又怕观众看到开头以为重启故事 → [长篇群像每集换主要视点：把上一集决定的代价交给下一人](#adapt-relay-focal-character-at-cost-handoff)
@@ -3465,6 +3470,81 @@
 
 <!-- end:adapt-delay-expert-rank-until-choice-earned -->
 
+<a id="adapt-injured-party-acts-before-late-motive"></a>
+### 先让被辜负的人作决定：对方的苦衷晚到，只改变观众的判断
+
+**何时选用。** 当时的信息足够理解受影响者的决定，另一人的已知前情可以延后。
+
+**写法。** 先写发现、反应和选择；之后再让原文确认的前情独立成场，改变观众的理解，不重写当时谁知道什么。
+
+**不用。** 如果她正因为知道内情才作决定，不得把内情留到事后；也不要用苦衷抹去后果。
+
+**原创练习。** 她看见搭档亲手划掉自己的名字，归还钥匙；后来才知道搭档害怕名单牵连别人。检查观众先懂她为何走，晚到的理由不会让钥匙凭空回到手上。
+
+[出处与证据边界](#source-adapt-injured-party-acts-before-late-motive)（核查用）
+
+<!-- end:adapt-injured-party-acts-before-late-motive -->
+
+<a id="adapt-public-lines-carry-private-choice"></a>
+### 当众不能直说的对质：借必须说的台词，写出一个有限的关系变化
+
+**何时选用。** 原作已有公开宣读、表演或仪式，双方有理由不能当众谈私事。
+
+**写法。** 找一句在公开程序里成立、又能自然说给对方的话；用对方随后采取的新行动兑现结果，不追加自白。
+
+**不用。** 两人已能独处直谈，或观众还不知道私事时，不靠双关蒙混；不为用本法补一场仪式。
+
+**原创练习。** 兄妹公开宣读名单，她按流程提醒“尚未确认的人请留下”，哥哥散场后仍坐着。观众只应看懂他愿意谈，不能误读为已经和解。
+
+[出处与证据边界](#source-adapt-public-lines-carry-private-choice)（核查用）
+
+<!-- end:adapt-public-lines-carry-private-choice -->
+
+<a id="adapt-reverse-opening-gesture-to-close"></a>
+### 结尾不用再评判人物：把开场同一动作反过来做
+
+**何时选用。** 结局已被看懂，原作结尾只评述命运；开场动作可建立人物公开身份。
+
+**写法。** 保留可辨认的同一物和具体步骤；开头用它获得或维持身份，结尾用逆操作写结局后的关系。
+
+**不用。** 原评语包含未交代的案情、身份反转或行动原因时，不要用一个象征动作替代。
+
+**原创练习。** 开场守门人照镜扣好徽章；暂停职务已经交代，结尾他按住磨亮的旧扣，将徽章解下放入归还盒。能看出身份交回，不能借此推断指控已查明。
+
+[出处与证据边界](#source-adapt-reverse-opening-gesture-to-close)（核查用）
+
+<!-- end:adapt-reverse-opening-gesture-to-close -->
+
+<a id="adapt-permission-hinge-makes-lead-complicit"></a>
+### 原文一句“获准上路”：把放行写成主角能阻止却决定推动的选择
+
+**何时选用。** 放行只是过场，删去又会丢原因；原文容许主角作知情选择。
+
+**写法。** 先让掌权者的顾虑可见，再给主角一个足以影响放行的纠正机会。选不选择由剧本人物决定，不添无源罪责。
+
+**不用。** 主角确实不知道、无法发言或决定早已作出时，不用一个小动作伪造他的责任。
+
+**原创练习。** 管理员只准借不影响生产的旧件。同事说下午用不到；管理员转头核实时，明知排产的临时工折起载有排产的纸，签了名。观众应能说明为何放行、谁促成。
+
+[出处与证据边界](#source-adapt-permission-hinge-makes-lead-complicit)（核查用）
+
+<!-- end:adapt-permission-hinge-makes-lead-complicit -->
+
+<a id="adapt-audible-contradiction-selective-reaction"></a>
+### 不写“他假装没听见”：让他只对一个更小的日常声音有反应
+
+**何时选用。** 原作明确人物知道旁边仍发生某事却选择忽略，镜头不能离开他的日常。
+
+**写法。** 先建立画外声的来源和含义；关键声响起时让角色继续手头事，另让他自然响应同处的一次小声响。让这两个选择的差异代替解释。
+
+**不用。** 确实听不见、首次发现或原文必须闻声后行动，不适用；模糊环境声也不能当定案证据。
+
+**原创练习。** 值班员盖了停机章。侧门后响起前段已让观众认出的启动节律，他照常叠纸；同桌杯碟轻碰，他立刻扶杯。观众看出他不愿理会矛盾，但不应猜出是谁开了机器。
+
+[出处与证据边界](#source-adapt-audible-contradiction-selective-reaction)（核查用）
+
+<!-- end:adapt-audible-contradiction-selective-reaction -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -4451,6 +4531,31 @@
 ### 英雄头衔不用一出场就发：让原本属于他的资格变成眼下的愿望
 
 **原始证据。** [《绿衣骑士》编导 David Lowery 访谈](https://nerdist.com/article/green-knight-david-lowery-interview-gawain-arthurian-legend-dev-patel/)第一问谈主角动机，并可对照[《名利场》同导演访谈](https://www.vanityfair.com/hollywood/2021/07/green-knight-ending-explained-does-he-die-gawain-dev-patel)非骑士一问。他保留高文与亚瑟的亲属身份，但把已经是骑士改为争取能成为骑士，把古代荣誉感转成眼前事。不同于保留末场做选择、不给后果。
+
+<a id="source-adapt-injured-party-acts-before-late-motive"></a>
+### 先让被辜负的人作决定：对方的苦衷晚到，只改变观众的判断
+
+**原始证据**：[主创访谈](https://theplaylist.net/pachinko-showrunner-soo-hugh-breaks-down-her-historical-asian-epic-on-appletv-interview-20220614/)。《柏青哥》主创 Soo Hugh 谈事件落在第七集而非紧跟第三集，以及人物并不知道前情。取舍出自访谈，不把它当逐镜验收。
+
+<a id="source-adapt-public-lines-carry-private-choice"></a>
+### 当众不能直说的对质：借必须说的台词，写出一个有限的关系变化
+
+**原始证据**：[主创访谈](https://www.thewrap.com/station-eleven-episode-10-finale-explained-patrick-somerville/)。《第十一站》主创 Patrick Somerville 谈第十集机场《哈姆雷特》表演中角色所说的文本与观众体会的关系不同。
+
+<a id="source-adapt-reverse-opening-gesture-to-close"></a>
+### 结尾不用再评判人物：把开场同一动作反过来做
+
+**原始证据**：[主创访谈](https://www.bafta.org/media-centre/press-releases/screenwriters-lecture-christopher-hampton-cbe/)。《危险关系》编剧 Christopher Hampton 在 BAFTA 讲座解释放弃结尾引文、用上妆和卸妆形成首尾逆动作。
+
+<a id="source-adapt-permission-hinge-makes-lead-complicit"></a>
+### 原文一句“获准上路”：把放行写成主角能阻止却决定推动的选择
+
+**原始证据**：[主创访谈](https://www.bafta.org/media-centre/press-releases/bafta-bfi-screenwriters-lecture-series-nick-hornby/)。《成长教育》编剧 Nick Hornby 在看片前讲获准去 Oxford 的场次，早稿过顺，后来用女孩知情却顺势的行动写出她怎样参与结果。
+
+<a id="source-adapt-audible-contradiction-selective-reaction"></a>
+### 不写“他假装没听见”：让他只对一个更小的日常声音有反应
+
+**原始证据**：[主创访谈](https://www.motionpictures.org/2024/01/the-zone-of-interest-sound-designer-johnnie-burn-on-creating-the-soundscape-from-hell/)。《利益区域》声音设计师 Johnnie Burn 解释避免把关键画外声对齐人物反应，并举人物只回应室内小声的反差；只借叙事方法，不使用原素材。
 
 ## 退库存档（不参与选用）
 
