@@ -174,6 +174,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：新道具须折展且观众要看懂哪里动；原锚和缺口固定，材质未定稿 → [会折展的道具还没定稿：先用线架验固定根部和折弯位，走通中间态才包上材质](#prop-motion-proxy-before-surface)
 - **触发**：原剧情准许无脸器物自主转向；造型和朝向都要读清 → [道具要演出在看谁，却不能长五官的镜头：拿原物的正背和朝向来表演](#prop-facing-from-existing-shape)
 - **触发**：角色在戏中戏里扮此前见过的生物，观众既要认出原型也要看出是临时道具 → [讲古时临时扮怪兽：保住一个识别轮廓，同时露出拼装痕迹](#makeshift-costume-one-silhouette)
+- **触发**：角色自己攒成一台交通工具、移动工作台或故事道具，资产既要承载实际动作，也要让观众读到「谁做的」 → [角色亲手拼的载具太像工厂新品：给能用的结构与只为喜欢的装饰各一处证据](#handmade-vehicle-maker-signature)
 
 <a id="route-b4"></a>
 ### B4｜场景空间、内外景和材质
@@ -202,6 +203,10 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：建筑必须挡住直射日光，几个机位却还要保持能解释的同一自然光路 → [极端日照场景母图：从遮热结构反推室内反光方向](#weather-constrained-bounce-shaft)
 - **触发**：设定明确有早期居民和后来的人群，单张场景母图需要展示共同设施而不把各群体画成同一种装饰 → [同一座城要看出谁先建、谁后来住进来：先设计共用主路，再设计各群体如何接入](#founder-network-and-later-crossing)
 - **触发**：狭长服务店的工作点需要面向等候者，方便街坊自然参与对话 → [狭长服务店需要像街坊会客厅：转朝向，不靠堆装饰](#service-shop-seating-faces-waiting-area)
+- **触发**：改编已确定某群体长期重塑地貌或修建纪念物，建立镜应让人隐约认出文化同源 → [幻想地貌要隐约暴露是谁建的：借本族轮廓的比例，不把整座山画成脸](#built-landscape-inherited-silhouette)
+- **触发**：载具化的房屋、快要搬走的店铺、从原址起身的塔楼等同一资产会改用途和外轮廓，但观众必须认得它仍是原物 → [同一座房子要跟角色上路：先定旧家识别点，再做移动状态](#mobile-house-repeat-familiar-identifiers)
+- **触发**：小型演出、试演、说书或排练场所，表演和熟客反应必须在同一空间随时交接，场地过大就会把两场戏拆散 → [小场地要同时拍演出和桌边反应：用真实容量定尺寸，不放大成演唱会](#small-venue-audience-sightline)
+- **触发**：科幻或奇幻场景表面舒适，服务布局却让居民越来越少亲自做决定 → [庇护地悄悄替居民作决定：先设计默认便捷动线，再给一次主动选择留出口](#comfort-default-route-and-exit)
 
 <a id="route-b5"></a>
 ### B5｜特效资产和状态图
@@ -308,6 +313,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：适用于地形挡住目标、道具/环境能提示方位、观众还要看见角色选择，而不是剧情已经指定角色被牵引或传送。现有风压章只证明一阵风从哪来，本条用于提示方位与行动路线可能不一样；也不是第一人称不断追物，人物可停下判断 → [岔路辨方向镜：环境线索只指目标，绕过去的路由角色选](#world-cue-sets-bearing-character-picks-route)
 - **触发**：只先见一个小家伙，剧情规定它引出遮挡后的同类群落，观众要理解如何找到，不只是看数量 → [发现同类群落镜：先跟一个，再借窄口把个例变成一群](#single-trace-threshold-colony-reveal)
 - **触发**：镜头要暗示旧物移开，空位的边界比台词更值得先被看见 → [柜面近景发现东西被动过：先同框给积灰和干净断口](#dust-missing-shape-discovery)
+- **触发**：惊悚、悬疑或轻喜剧里，观众应先知道某个方向值得怀疑，但还不能看到声源全貌 → [声音来自另一处、人物还没动：摄影机先找到落点，等人物自己进画确认](#pan-ahead-to-unseen-sound)
 
 <a id="route-c4"></a>
 ### C4｜机位、空间站位和竖版取舍
@@ -347,6 +353,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：同镜人物眼神和线索都要看清，旁边亮道具抢注意，固定运镜和机位 → [双主体还要交代视线：压暗抢眼的背景物，不把发现者拍成发光体](#darken-distractor-keep-evidence)
 - **触发**：人物背向门内某处，分镜需要通过现有玻璃或相框看见来人，而且要交代这个看见从哪里成立 → [角色不直视却看见暗处来人：先摆出真实反射角，再决定演员停哪](#reflection-geometry-before-reveal-pan)
 - **触发**：分镜/表演 → [谈判一方先退开又决定开口：用固定双人景的前后距离演出来](#fixed-two-shot-withdraw-and-return)
+- **触发**：擂台、演出、议会或竞赛入场，人物的下一个决定取决于观众离他多远、视线集中在哪里 → [主角第一次看见满场观众：索道式斜掠交代距离，再把注意力交还给人](#arenawide-spidercam-to-decision)
+- **触发**：同一人物得同时应付近处说话的人、留神远处的事，而且两个当下动作都得让观众看见 → [前景有人说话、后景同时发生线索：让两处各自清楚，再退出前景焦区](#near-far-dual-focus-release)
 
 <a id="route-c5"></a>
 ### C5｜转场、镜头交接与跨镜连续
@@ -402,6 +410,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：一句话的字面意思和当场证据冲突，听者不方便说破，笑点在他听懂后的克制 → [借口越讲越离谱但不能被立刻拆穿：用听者克制的小动作接笑点](#listener-checks-contradiction-without-exposure)
 - **触发**：分镜/表演 → [礼貌引路人其实一直盯着你：先让其在新镜里早已就位，再延迟切走](#host-already-there-surveillance)
 - **触发**：坦白或迟疑要同时保留说者、听者和两人的距离，且反应要在句子之后才交 → [坦白不是单人特写：在双侧脸的原构图里把焦点交给另一人](#rack-focus-confession-two-profiles)
+- **触发**：对话发生在座背、隔断或门柱旁，两人并不同时需要被看见，情绪变化比台词交替更重要 → [隔物对话想留在一条镜头：用遮挡交接情绪，不按台词轮流摇](#conversation-occlusion-handoff)
+- **触发**：同一场交谈或通话先要看清角色努力抓住关系的细微反应，接着人物主动结束或接受分离 → [告别话中从抓紧到放下：先轻收焦距，等最后一句落地再让机位后退](#zoom-hold-dolly-release)
 
 <a id="route-d1"></a>
 ### D1｜从已定分镜写提示词：相机、起落时间、特效证据
@@ -449,6 +459,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：明确使用 Runway Web Act-Two，单人清楚露脸，并在原镜头与新手势之间取舍 → [单人对白表演镜：先锁镜头，还是先迁移抬手动作](#act-two-gesture-or-camera)
 - **触发**：当前确认为 Runway 网页 Kling 3.0 Motion Control，角色参考与驱动方向有冲突 → [侧身进场还要回头镜：先定身体朝向跟谁，再写剩下的画面](#kling-motion-orientation-staging)
 - **触发**：Adobe Firefly 视频网页使用 Motion reference，已选参考视频但关键摄影机路线在前五秒以外 → [借运镜但关键动作在第 5 秒后：Firefly 参考先把要借的路线装进前五秒](#firefly-motion-reference-first-five)
+- **触发**：Kling 3.0 Motion Control 驱动镜中的动作已确定，只需用文字调整机位或环境 → [动作参考已演好、只需机位退开：别在文字里重写同一段身体表演](#kling-motion-text-nondriver-camera)
 
 <a id="route-d3"></a>
 ### D3｜续镜、续动作和已采用底片
@@ -493,6 +504,9 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：可灵 4.0 网页编辑已具原底，开合有两次以上；只有指定一次改盖内元素 → [底片同一个盖子打开两次，只改第二次揭晓：用“第几次开＋到哪条边第一次露出”锁新元素](#kling4-edit-repeat-reveal-event-gate)
 - **触发**：Runway：底片动作机位不变，已批准把干场换持续降雨，需保手脚触地 → [已验动作镜从干场改成已经在下雨：改整套雨况，保原贴地动作](#aleph2-weather-keep-contact-beats)
 - **触发**：Runway：背景替换，人物贴近镜头双手挡画边，需保遮挡、机位和透视 → [双手贴近镜头的换背景：新背景跟原镜头透视走，手指始终在新景前](#aleph2-background-behind-near-lens-foreground)
+- **触发**：Runway 网页 Apps → Video → Edit Studio → Expand Video，Aleph 2.0、输入既有视频 → [一段已经剪过的竖片要改横幅：沿原切点分镜扩边，不让同一关键帧指导两处空间](#expand-aleph-at-existing-cuts)
+- **触发**：Runway 网页 Tools → Video → Seedance 2.5，选 Edit 并载入现有片（Workflows 对应 Edit/Extend Video 节点） → [旧镜里要把物件移到指定边：Seedance 2.5 Edit 在代表帧画目标落位](#seedance-edit-timed-object-sketch)
+- **触发**：Google Cloud Gemini Enterprise Agent Platform 的 Veo 遮罩编辑 API，仅在所用项目和版本实际开放相应模式时用 → [旧镜要删道具：先判它在画面里固定还是会跑，别一块遮罩盖全段](#veo-mask-tracked-or-static-removal)
 
 <a id="route-d5"></a>
 ### D5｜平台限制、异常和准确输出
@@ -515,6 +529,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：Gemini API 的 Interactions／Gemini Omni 1.2 Flash／新生成 → [同一镜想带两条动作参考，但交付要 15 秒：先决定哪条参考不可替代](#omni-duration-one-motion-reference)
 - **触发**：Google Cloud Gemini platform 的 Veo 文本生成视频，新生成，句子只应被说出、不该在画面上出现 → [Veo 把说出口的话画成字：先改台词界定，不删对白](#veo-dialogue-without-quote-marks)
 - **触发**：Dream Machine API v1 入口，不泛化到 Agents API、其他模型或桌面 UI；设备呼吸灯、曳动纹章等循环镜头，常误把双图首尾锚点与 loop 同时提交 → [Luma Dream Machine 同一段既要双图定首尾又要无缝循环：先分清哪个结果必须准确](#luma-loop-or-two-image-keyframes)
+- **触发**：Runway 图生视频，Gen‑4.5 官方样例支持该判断；首帧的尘尾、拖影、悬空姿势或冲刺线与已定静止主体矛盾 → [主角应静止但首图像正在冲：先清掉错误动势，再原样重试提示词](#clean-first-frame-conflicting-motion)
 
 ## A｜改编与开场
 
@@ -2267,6 +2282,61 @@ B 用原人物基准图为唯一身份锚；同机位同中性灯再留一张局
 
 <!-- end:service-shop-seating-faces-waiting-area -->
 
+<a id="built-landscape-inherited-silhouette"></a>
+### 幻想地貌要隐约暴露是谁建的：借本族轮廓的比例，不把整座山画成脸
+
+**适用**：改编已确定某群体长期重塑地貌或修建纪念物，建立镜应让人隐约认出文化同源。普通自然地形、需要中性纪实、原作不允许地形经人为改造就不能用。
+
+**设计取舍**：从人群标记挑一个可变比例（顶部宽窄、侧边反折或开口间距），在一处最大地标上留下比例回声，景深其余地方保持地方地质或建造逻辑。原创：扇形翼族废港的拱墩沿用了薄上缘与厚下托，比例出现在三处水门，不把石桥做成展翅鸟；主坡和溪流按真实地表走。用无色剪影把族徽遮掉：应该能认出水门而非先看到一张动物脸，亮出族徽后才明白比例关联。
+
+[出处与证据边界](#source-built-landscape-inherited-silhouette)（核查用）
+
+<!-- end:built-landscape-inherited-silhouette -->
+
+<a id="mobile-house-repeat-familiar-identifiers"></a>
+### 同一座房子要跟角色上路：先定旧家识别点，再做移动状态
+
+**适用**： 载具化的房屋、快要搬走的店铺、从原址起身的塔楼等同一资产会改用途和外轮廓，但观众必须认得它仍是原物。仅为一次空景、不需跨场识别的房屋不用做多状态图。
+
+**写法**： 先问观众认出它时应该想起哪种日常，再从旧用途定一处远景轮廓和一处中近景生活痕迹。画移动或折叠状态时，只更改实现新功能的部位，标明哪些旧细节保持同一相对位置。原创：河堤缝衣铺原址有一侧不对称的矮雨棚，旧窗内沿压着两枚不同高度的布夹；迁到浮台后只换底座与登船梯，雨棚、窗和布夹相对位置照旧。把地面、色彩和任何文字遮掉对照两幅，仍应认出同一家；再看窗边，确认可容原来的递衣动作，不用添加铭牌补认知。
+
+[出处与证据边界](#source-mobile-house-repeat-familiar-identifiers)（核查用）
+
+<!-- end:mobile-house-repeat-familiar-identifiers -->
+
+<a id="small-venue-audience-sightline"></a>
+### 小场地要同时拍演出和桌边反应：用真实容量定尺寸，不放大成演唱会
+
+**适用**： 小型演出、试演、说书或排练场所，表演和熟客反应必须在同一空间随时交接，场地过大就会把两场戏拆散。不用于剧情明确要求隔绝观众的宏大演出，也不要拿任何真实馆名冒充原创场所。
+
+**写法**： 先以会在场的人和物作为尺子：表演区须容纳已定的乐手和器材；桌椅留出一个可走通的入口，第一排和表演区至少有一条不中断的视线。用一处固定的过往痕迹表达长期使用、另一处当代用品表达现在，不需要旧化一切。原创：修船街晚场评曲，舞台只够琴、鼓及二人转身；第一排邻近矮台，侧门服务路线绕在桌后；墙上旧演出合照旁仍挂当季排班牌。交空场母图和同机位俯视平面供核对，不单做群演资产。用平面检查桌边能否看见演奏者落手，走动是否必经两人视线；若一拍反应非要用长焦从远处找人，先缩观演间距再换镜头。
+
+[出处与证据边界](#source-small-venue-audience-sightline)（核查用）
+
+<!-- end:small-venue-audience-sightline -->
+
+<a id="handmade-vehicle-maker-signature"></a>
+### 角色亲手拼的载具太像工厂新品：给能用的结构与只为喜欢的装饰各一处证据
+
+**适用**： 角色自己攒成一台交通工具、移动工作台或故事道具，资产既要承载实际动作，也要让观众读到「谁做的」。专人交付的工业成品或覆着灰的遗物，需要另一种设计逻辑；粗糙不能变成无法实际操作。
+
+**写法**： 按现有剧情锁住会拍到的踏、拉、推等操作接点，让结构能解释动作；另选一个重复出现的手工连接痕迹、一个只有制作者才会做的非功能造型，不让它们压到操作点。原创：跑腿少女自己拼的港口推车保留平直推杆与箱框，左侧两段异色木条由外露短铆钉连合，雨棚耳片裁成她常画的桨叶形；耳片不遮手或妨碍折棚。验满载时她握哪、脚往哪踩，去掉配色仍能辨出车的个人改装；若改动只剩大量油污或每镜接头乱变，重做对应资产而不是让视频模型临时补。
+
+[出处与证据边界](#source-handmade-vehicle-maker-signature)（核查用）
+
+<!-- end:handmade-vehicle-maker-signature -->
+
+<a id="comfort-default-route-and-exit"></a>
+### 庇护地悄悄替居民作决定：先设计默认便捷动线，再给一次主动选择留出口
+
+**适用**： 科幻或奇幻场景表面舒适，服务布局却让居民越来越少亲自做决定。若地方从登场起就是硬禁闭，或剧情没有人需要脱离默认路线，不加这个设计层。
+
+**写法与验收**： 场景母图同时画出一路直达的服务动线和人须主动去够的次路径；前者方便到不需迈步，后者不是突然冒出的救命暗门。原创：云上驿站的软座轨道会载人过弯并把餐盘送到手边，轨道外侧留一道颜色偏旧却可握的扶手，通向无服务的观景踏台。远景不开面板、不加文字，也要能看出乘客平时怎么走、主角如何离开；若软座横向封死踏台，先改资产空间。
+
+[出处与证据边界](#source-comfort-default-route-and-exit)（核查用）
+
+<!-- end:comfort-default-route-and-exit -->
+
 ## C｜打斗、特效、运镜、转场和表演
 
 <a id="genre-action-design"></a>
@@ -3976,6 +4046,61 @@ D 按同版 C 编译：“同侧平视，推车经过第一扇窗时才开始向
 
 <!-- end:rack-focus-confession-two-profiles -->
 
+<a id="arenawide-spidercam-to-decision"></a>
+### 主角第一次看见满场观众：索道式斜掠交代距离，再把注意力交还给人
+
+**适用**： 擂台、演出、议会或竞赛入场，人物的下一个决定取决于观众离他多远、视线集中在哪里。不要把索道式运动铺给整场，也不拿来代替一次表情必要的停留。
+
+**写法与验收**： 先画一个确保能辨方向的空间：入口、表演区、后排同一张示意；从入口向表演区做一次顺观众坡度的斜向掠过，广角同时带到前景栏杆与远处看台，让位移幅度有尺度。把掠过的终点交给角色可见反应，而不是继续绕场。原创：新任乐师从低矮侧门进比赛大厅，镜头沿上层栏杆斜掠到她要站的白圈，所有领奖席朝向白圈；切回她，原本已经抬起的琴落回腰间，她转身招呼搭档先上，形成运动到决定的交接。无声预览应能画出两人和白圈的相对方向，也要辨得出谁改变了上场顺序；答不出先改终点或反应，别加更多摇臂。
+
+[出处与证据边界](#source-arenawide-spidercam-to-decision)（核查用）
+
+<!-- end:arenawide-spidercam-to-decision -->
+
+<a id="conversation-occlusion-handoff"></a>
+### 隔物对话想留在一条镜头：用遮挡交接情绪，不按台词轮流摇
+
+**适用**： 对话发生在座背、隔断或门柱旁，两人并不同时需要被看见，情绪变化比台词交替更重要。若某一拍必须看到两人同时反应、见证交接或核对空间关系，这个拍点不要藏起来。
+
+**写法与验收**： 先锁两人方向与视线，再从同一侧找能遮住非当前戏点的前景；只在信息改变听者的那一刻，让短横移交接视线，允许说话人继续在画外说完。原创：两人隔档案架谈一件借走的旧钥匙，画面先停在管理员手上；管理员说到「那天门根本没锁」时开始平移，档案架侧板遮住他的嘴，同时露出借钥匙的人已经停住的手，句尾仍是同一个人的画外声；镜头停在这只手上，不再随下一句往回晃。先用静音灰模核对谁因哪一个信息停住，再开声核对说话者没有换人；若遮挡经过正好吃掉听者反应，就前移或延后半拍，而不是把镜头拉长绕场。
+
+[出处与证据边界](#source-conversation-occlusion-handoff)（核查用）
+
+<!-- end:conversation-occlusion-handoff -->
+
+<a id="zoom-hold-dolly-release"></a>
+### 告别话中从抓紧到放下：先轻收焦距，等最后一句落地再让机位后退
+
+**适用**： 同一场交谈或通话先要看清角色努力抓住关系的细微反应，接着人物主动结束或接受分离。角色没有这个情绪拐点，或后退会提前泄露身后证据，就不套这走法。
+
+**写法与验收**： 给镜头两个不同触发，不要求平均分时。先以轻微变焦收紧但保持既有机位关系，留住眼神和手部；当一句话或放手动作真正完成，暂停强度再缓退，让原就在场景里的空地显出来。原创：夜车临发，母亲在月台电话里说「东西都拿了」，镜头由腰部缓收至手和下巴；听见对面说「你回去吧」，她先抹平车窗边的车票角，再把手从玻璃上撤下。此时机位后退带出两侧空长椅，列车方向不变。静音先看后退发生在放手之后还是之前；开声核对不能裁掉回应，且不连用两个都像在退的光学动作。
+
+[出处与证据边界](#source-zoom-hold-dolly-release)（核查用）
+
+<!-- end:zoom-hold-dolly-release -->
+
+<a id="near-far-dual-focus-release"></a>
+### 前景有人说话、后景同时发生线索：让两处各自清楚，再退出前景焦区
+
+**适用**： 同一人物得同时应付近处说话的人、留神远处的事，而且两个当下动作都得让观众看见。因果要求先不知道远处目标时，不要双清楚；普通单焦交接也不必模拟这一镜。
+
+**写法与验收**： 先把近、远两块清楚的区域错开，中间安置原场景暗柱或空隙，避免双焦分界切过脸或物证；只在前景信息完结且退出清楚区域后，将视点收向远处。原创：办事大厅，近景左边接待员把表格翻到签字处，远处右边等候者把原本并排的两把伞悄悄分开。角色先看完表，接待员把表收回并退出近景，再收向仍清晰的两把伞。缩图静音先读出「表格结束以后才追伞」，但在收镜之前就能看见伞被分开；若近景遮住整个动作，先改站位。双清楚不稳时，宁用两个互不遮挡的连续镜，保留两件事同时发生的表演逻辑。
+
+[出处与证据边界](#source-near-far-dual-focus-release)（核查用）
+
+<!-- end:near-far-dual-focus-release -->
+
+<a id="pan-ahead-to-unseen-sound"></a>
+### 声音来自另一处、人物还没动：摄影机先找到落点，等人物自己进画确认
+
+**适用**： 惊悚、悬疑或轻喜剧里，观众应先知道某个方向值得怀疑，但还不能看到声源全貌。不用于一开头就必须交代声源身份的动作，也不为无意义走路加摇镜。
+
+**写法与验收**： 第一个声响给方向，横摇只给唯一可读的落点，落点停住后人物才带着判断回画；不要把声源或物证硬生成在此前空处。原创：纸匠听到一声闷响仍扶着灯台，镜头顺吊钩的横线移到左侧空门槛停住。她追进画，抬灯扫过门槛，最后只见门缝下尘线断开。三帧预览应分得清「她听见」「机位先到」「她才证实异常」；若观众以为拍的是无关门，补一拍她的视线引导而非多一个运镜。
+
+[出处与证据边界](#source-pan-ahead-to-unseen-sound)（核查用）
+
+<!-- end:pan-ahead-to-unseen-sound -->
+
 ## D｜视频提示词与模型参考绑定
 
 <a id="h3-ref2va-audio-roles"></a>
@@ -4612,6 +4737,61 @@ D 按同版 C 编译：“同侧平视，推车经过第一扇窗时才开始向
 [出处与证据边界](#source-omni-extension-tail-context-window)（核查用）
 
 <!-- end:omni-extension-tail-context-window -->
+
+<a id="clean-first-frame-conflicting-motion"></a>
+### 主角应静止但首图像正在冲：先清掉错误动势，再原样重试提示词
+
+**适用**：Runway 图生视频，Gen‑4.5 官方样例支持该判断；首帧的尘尾、拖影、悬空姿势或冲刺线与已定静止主体矛盾。上批 Gen‑4 固定机位卡处理的是文字否定，本条处理输入图已经说反了，且摄影机可以照样移动。
+
+**写法与验收**：锁构图、服装、轴线和文字。图 A 保原图；图 B 只去误导性动势，角色受力回到明确支撑点，不去掉真实的环境烟尘。原创：展厅石兽应保持脚掌贴台，镜头横移揭示侧面的裂纹。若首图画着向后甩的披带与线状拖影，先把披带放回落定状态，裂纹和石台不变，再用原提示词。比较四脚相对台缘是否滑移，裂纹何时露出；若图 B 仍滑移，才改文字或镜头分配。未发起付费生成，本地没有样片。
+
+[出处与证据边界](#source-clean-first-frame-conflicting-motion)（核查用）
+
+<!-- end:clean-first-frame-conflicting-motion -->
+
+<a id="expand-aleph-at-existing-cuts"></a>
+### 一段已经剪过的竖片要改横幅：沿原切点分镜扩边，不让同一关键帧指导两处空间
+
+**适用**： Runway 网页 Apps → Video → Edit Studio → Expand Video，Aleph 2.0、输入既有视频。要改画幅的原片已含硬切或视角跳转。区别于已入库 Luma 卡只规定新增区域不能承担真实证据，本条限制的是单次提交的镜头边界和逐镜边缘提示。原画已经构图合适或所需空间是真实证据时，优先保留原画/留边，不用生成去补证据。
+
+**最小改写**： 原写「把整条竖片扩成横版，有电影感」改为：先按餐桌→窗外的原切点拆开。第一镜只补「左边延续餐桌木沿及原消失方向，右边只是空墙；手、碗和木沿接点留在原构图」；第二镜若无特定补景，先看不写词的关键帧，窗外另需约束时只写屋檐和天空延展。比较每段关键帧的中心构图与边缘接缝，再沿原切点接回，核对桌沿未串进天空、原画内手碗位置未漂、原声切点未移。过短的镜头不为满足产品输入下限硬拼不同画面，改用非生成留边或重新构图。未付费生成。
+
+[出处与证据边界](#source-expand-aleph-at-existing-cuts)（核查用）
+
+<!-- end:expand-aleph-at-existing-cuts -->
+
+<a id="seedance-edit-timed-object-sketch"></a>
+### 旧镜里要把物件移到指定边：Seedance 2.5 Edit 在代表帧画目标落位
+
+**适用**： Runway 网页 Tools → Video → Seedance 2.5，选 Edit 并载入现有片（Workflows 对应 Edit/Extend Video 节点）。语言「挪到门边」有多个落点，但获准改的是局部构图；没有获准改镜序、人物表演或时长。静态图生新镜或只需不变的全片画幅不是此法。
+
+**最小改写与验收**： 原写「把走廊的长凳挪去门边，别改其他」。选护士走过后能同时看见门框、旧长凳与目标地砖的帧，在参考图标一条长凳占地轮廓；正文引用界面实际插入的标注，写「按这个标记，只把长凳放到门框右侧地砖上，脚着地，保留门的开合路径；护士的走位和原移镜保持」。精确裁切与总时长在后期按原切点验。逐帧查看人经过时是遮住凳子还是被凳子穿过，原凳位置有无幽灵副本；若源镜从未露出目标区域，换能读到它的原帧或先用局部合成，不拿标线当构图保证。未生成、未付费。
+
+[出处与证据边界](#source-seedance-edit-timed-object-sketch)（核查用）
+
+<!-- end:seedance-edit-timed-object-sketch -->
+
+<a id="veo-mask-tracked-or-static-removal"></a>
+### 旧镜要删道具：先判它在画面里固定还是会跑，别一块遮罩盖全段
+
+**适用**： Google Cloud Gemini Enterprise Agent Platform 的 Veo 遮罩编辑 API，仅在所用项目和版本实际开放相应模式时用。已经批准的源镜只删特定干扰物，旧的行走、对焦、证据和剪点不重做。不是普通 Veo 3.1 文生或 Gemini Omni 的自然语言编辑入口。
+
+**最小改写**： 原写「把乱入的推车去掉，画面一样」。同一台推车随人物前方滑过，即使地标本身不动，推车的屏幕位置变化仍应在首帧将它单独圈出并选跟踪删除；提示只写「去掉原镜那辆空推车，露出原地砖接缝，保留经过的鞋、柜角和镜头移动」。反例：锁机位、边缘整段固定的临时展示牌才考虑静态区域。首帧看不到目标或两件同色物相互遮挡时，先用可控遮罩/补板，不猜模型会自行定位。验首、中、尾与被遮后重新露出附近，确认只少了指定物，脚没断、地砖缝不抽动；音轨以原片为准，视觉编辑不等于保留原声。未生成。
+
+[出处与证据边界](#source-veo-mask-tracked-or-static-removal)（核查用）
+
+<!-- end:veo-mask-tracked-or-static-removal -->
+
+<a id="kling-motion-text-nondriver-camera"></a>
+### 动作参考已演好、只需机位退开：别在文字里重写同一段身体表演
+
+**适用**： Runway Web 的 Kling 3.0 Motion Control，单一连续驱动视频加角色图，可选文字。驱动镜中的动作节奏已验过，只希望补相机或环境；若要改变挥手时机，先改驱动素材，不能把本写法当可覆盖参考动作的通用保证。
+
+**最小改写**： 原写「伸手、跨步、弯腰，再一边后退一边跟我走」容易把演员动作和摄影机混在一起。驱动已录清伸手、跨步、落手后，换成「摄影机持续平稳后移，画幅仅多露出工作台的两端」。同一角色图、驱动和朝向设置，先比较空文字与这句的起手、落脚和末尾构图；台沿变宽但人的原动作仍按拍发生才算通过。若回退有冲突，先换稳定单人驱动，别追加反向镜头命令。未调用模型生成。
+
+[出处与证据边界](#source-kling-motion-text-nondriver-camera)（核查用）
+
+<!-- end:kling-motion-text-nondriver-camera -->
 
 ## D｜提示词实写对照
 
@@ -5972,3 +6152,78 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### Omni 续段接不住早先交代的动作：让关键状态出现在实际可读的尾窗
 
 **原始证据**：[Google Cloud Extend videos](https://docs.cloud.google.com/gemini/platform/models/video/extend-videos?hl=en) 开头分模型：Gemini Omni 最多使用输入最后 10 秒生成 3–10 秒延展，返回可携带输入最后最多 30 秒；Veo 的同页合同不相同。可携带的旧画面不等于模型都会据以续拍。
+
+<a id="source-built-landscape-inherited-silhouette"></a>
+### 幻想地貌要隐约暴露是谁建的：借本族轮廓的比例，不把整座山画成脸
+
+**原始证据**：[Pixar《Cars》官方制作设定](https://www.pixar.com/cars) 的 The World → Landscapes，制作设计 Bill Cone 从汽车与沙漠两套观察推导，让居住者塑造与自己形态呼应的纪念景观，留有概念草图。不是“长得像车的山”这句口诀，也不是要求复制电影风貌。
+
+<a id="source-clean-first-frame-conflicting-motion"></a>
+### 主角应静止但首图像正在冲：先清掉错误动势，再原样重试提示词
+
+**原始证据**：[Runway Image to Video Prompting Guide](https://help.runwayml.com/hc/en-us/articles/48324313115155-Image-to-Video-Prompting-Guide)，FAQ “Why am I having challenges receiving the desired motion with a certain image?”：同 prompt、先后两张图，去掉车轮后的拖影与尘云才符合“车停住、镜头绕行”。
+
+<a id="source-arenawide-spidercam-to-decision"></a>
+### 主角第一次看见满场观众：索道式斜掠交代距离，再把注意力交还给人
+
+**原始证据**：[Pixar《Turning Red》制作页，The Concert](https://www.pixar.com/turning-red#:~:text=The%20Concert)。摄影指导 Mahyar Abousaeedi 讲到用千禧年男团音乐影像研究编舞与摄影，并用可跨场馆的 Spidercam 和广角形成超常规模感。下述目光衔接与动作落点是将该取舍用于原创分镜，不声称是正片逐镜复刻。
+
+<a id="source-expand-aleph-at-existing-cuts"></a>
+### 一段已经剪过的竖片要改横幅：沿原切点分镜扩边，不让同一关键帧指导两处空间
+
+**原始证据**：[Runway《Expanding a video's aspect ratio with Edit Studio》](https://help.runwayml.com/hc/en-us/articles/52264567609363-Expanding-a-video-s-aspect-ratio-with-Edit-Studio)，Step 2 推荐无切点的单镜头；Step 3 将边缘文字设为可选，并展示同一猫画面无指令、要求天空有太阳的两个关键帧预览。官方并不说多镜头必然失败，也没保证原区域逐像素不动。
+
+<a id="source-mobile-house-repeat-familiar-identifiers"></a>
+### 同一座房子要跟角色上路：先定旧家识别点，再做移动状态
+
+**原始证据**：[Pixar《Up》制作页](https://www.pixar.com/upfilm#:~:text=The%20House)的 The House 段与概念图：房屋需离开原址伴随故事，制作组把它当角色来选型，走访 Oakland 和 Berkeley 的旧街区，找兼具熟悉、舒适与一点寂寥的外观。以下固定识别点和状态表是原创转用，不声称电影使用了这个表。
+
+<a id="source-conversation-occlusion-handoff"></a>
+### 隔物对话想留在一条镜头：用遮挡交接情绪，不按台词轮流摇
+
+**原始证据**：[American Society of Cinematographers 对摄影指导 Eduardo Serra 的《Unbreakable》制作访问](https://theasc.com/article/eduardo-serra-unbreakable/)中以列车对话说明：利用近处座背遮住一人，短横移让另一人露出，按台词与情绪触发而不剪正反打。实核了原文，以下为独立设计，并非成片按秒复刻。
+
+<a id="source-small-venue-audience-sightline"></a>
+### 小场地要同时拍演出和桌边反应：用真实容量定尺寸，不放大成演唱会
+
+**原始证据**：[Pixar《Soul》制作页](https://www.pixar.com/soul#:~:text=The%20Half%20Note)的 The Half Note 小节，制作设计 Steve Pilcher 介绍团队考察现实爵士俱乐部，Half Note 大体保留该类场地真实尺度；墙上乐手肖像表现传统，整体气氛仍当代。以下观演距离、资产图画法和验收是原创迁移，不声称原片按这些尺寸建模。
+
+<a id="source-zoom-hold-dolly-release"></a>
+### 告别话中从抓紧到放下：先轻收焦距，等最后一句落地再让机位后退
+
+**原始证据**：[ASC 对《Lucy》导演兼掌机 Luc Besson 的访问](https://theasc.com/post/the-film-book/interview-directoroperator-luc-besson-1/)，电话对话段详述开头缓慢变焦收紧，末句开始缓慢移动机位后撤；导演说明后撤服务于人物抽离。不要把它误作同一时刻反向移动与变焦互抵的眩晕效果。
+
+<a id="source-seedance-edit-timed-object-sketch"></a>
+### 旧镜里要把物件移到指定边：Seedance 2.5 Edit 在代表帧画目标落位
+
+**原始证据**：[Runway《Creating with Seedance 2.5》](https://help.runwayml.com/hc/en-us/articles/53542207042323-Creating-with-Seedance-2-5) 的 Editing a Video with a Sketch 说明，画在源片一帧上的标注导出为带时间位置的参考图，推荐 Edit；FAQ 说明 Edit 继承原画幅和时长，时长可能有轻微变化，时间戳不能当逐帧剪辑点。
+
+<a id="source-handmade-vehicle-maker-signature"></a>
+### 角色亲手拼的载具太像工厂新品：给能用的结构与只为喜欢的装饰各一处证据
+
+**原始证据**：[Pixar《Onward》制作页](https://www.pixar.com/onward#:~:text=Guinevere)的 Guinevere 段与图，导演 Dan Scanlon 说 Barley 缺少造车经验、没照说明书，完成的自制车反映这种来历；车还有月牙形窗与飞马图案，又破旧又带个人喜好。下述可用结构、工艺痕迹和验收为原创迁移，不复制该车外形。
+
+<a id="source-near-far-dual-focus-release"></a>
+### 前景有人说话、后景同时发生线索：让两处各自清楚，再退出前景焦区
+
+**原始证据**：[ASC《Shot Craft: A Closer Look at Close-Up Attachments》](https://theasc.com/article/shot-craft-a-closer-look-at-close-up-attachments/)的《Carlito’s Way》段及示例帧。Stephen H. Burum 让主镜头聚焦舞池后景，用半片近摄镜给前景服务员补一处近焦，两人同清；谈话告一段落，画幅收向舞者，前景离开后抽掉半片。这里借空间和注意力的交接，不要求生成模型复刻器材。
+
+<a id="source-veo-mask-tracked-or-static-removal"></a>
+### 旧镜要删道具：先判它在画面里固定还是会跑，别一块遮罩盖全段
+
+**原始证据**：[Google Cloud Remove objects from Veo videos](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/remove-objects-from-videos?hl=fr)的 Veo 2 示例用源片、首帧遮罩和 REMOVE 模式；[API Mask 说明](https://docs.cloud.google.com/gemini-enterprise-agent-platform/reference/rest/Shared.Types/VideoGenerationModelInstance)区分跟随首帧目标的 remove 与画面固定区域的 remove_static，要求这些遮罩与源视频同画幅。不把通用字段存在当成所有模型都支持。
+
+<a id="source-comfort-default-route-and-exit"></a>
+### 庇护地悄悄替居民作决定：先设计默认便捷动线，再给一次主动选择留出口
+
+**原始证据**：[Pixar《WALL·E》制作页](https://www.pixar.com/wall-e/)，见 Axiom 及 John And Mary 两节：飞船以消费社会的豪华避难空间而非威慑设施定调，居民的漂浮椅承载了相应生活惯性。下述动线是原创设计推演，不声称复刻片中建筑。
+
+<a id="source-pan-ahead-to-unseen-sound"></a>
+### 声音来自另一处、人物还没动：摄影机先找到落点，等人物自己进画确认
+
+**原始证据**：[ASC《Looks That Kill: The Neon Demon》摄影制作记录](https://theasc.com/article/the-neon-demon-3/)，定位 Jesse 与邻室隔墙一段：摄影机离开呆住的 Jesse，摇向隔墙停住，Jesse 后进画贴近听，再切轮廓。此卡只借镜头与人物先后，不照搬剧情。
+
+<a id="source-kling-motion-text-nondriver-camera"></a>
+### 动作参考已演好、只需机位退开：别在文字里重写同一段身体表演
+
+**原始证据**：[Runway Kling 3.0 Motion Control 指南](https://help.runwayml.com/hc/en-us/articles/50280558448147-Creating-with-Kling-3-0-Motion-Control) Step 1 Text prompt 表中的向后拉开例，和无文字、固定机位变体分列；与已收录 Step 2 身体朝向示例不是同一个对照。官方示例不是已验证的同参数复现。

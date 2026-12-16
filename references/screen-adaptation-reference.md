@@ -52,6 +52,7 @@
 - **触发**：原著按童年顺写，影像开头需要先让观众知道两人今天走到多不同 → [青春恋爱先亮成年后的分岔：回旧日才有那个旧选择可追](#adapt-romance-open-on-developed-conflict-zone)
 - **触发**：小说开场孩子看到成人异常，影视要避免上帝视角先定案以及谁看到的边界不清 → [孩子偶得的记录先成为家里的难题，而非立刻查案](#adapt-child-recording-enters-story-as-family-problem)
 - **触发**：改编古典传说时人物已经有观众熟悉的资格，却看不懂他为什么执意担一件事；允许调整事件之前的身份状态 → [英雄头衔不用一出场就发：让原本属于他的资格变成眼下的愿望](#adapt-delay-expert-rank-until-choice-earned)
+- **触发**：原文靠另一个调查者或汇报场景提前交代真相，改编却要让主角主动查出真相 → [调查戏被旁人提前讲完：把答案拆回主角能追到的证据](#adapt-investigator-earns-the-clue)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -94,6 +95,7 @@
 - **触发**：儿童群戏将欺负主角的人一路写为障碍，最后要交代他没走进主角得到的出口 → [刺头配角不靠挨惩罚收场：让他自己接受一个不同结果](#adapt-peer-bully-chooses-after-main-child-offer)
 - **触发**：原作有人长期隐瞒，短剧把时间并短，结果还想照搬原作的愧疚或和好 → [缩掉欺瞒持续的几年：留下认错与被欺瞒者的选择](#adapt-wrongdoing-duration-changes-repair-burden)
 - **触发**：跨地区翻拍时原证据依赖旧习惯或已退场的服务，换成新物件也必须保住发现和验明的作用 → [本土化不能只换道具：要保住人物为什么会带着它](#adapt-localize-evidence-with-same-reason-for-possessing-it)
+- **触发**：小说可以反复跳回某个大事、再穿插家庭史；短集盲读时，首次观众却说不清谁作出什么决定、为什么此刻才作 → [原文用病发段和家史反复交叉：把让人读懂选择的事件先铺清](#adapt-chronology-preserve-choice-cause)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -177,6 +179,9 @@
 - **触发**：悬疑原著两位普通人用于证明案情，改编后除了提供证言和受惊就没自己的剧情 → [推理里的证人不是会说话的物证：让证词反过来给本人出难题](#adapt-witnesses-stop-being-only-procedural-evidence)
 - **触发**：原稿借当众羞辱让角色看清规则，改编时代/场所后原动作显得失真，而创作许可允许本地化动作 → [时代换了，羞辱变得更隐蔽：保留现场的权力关系，重写观众能看见的行为](#adapt-update-humiliation-preserve-power)
 - **触发**：原著靠心声解释当下判断，现场已有可信同伴，公开该判断不会泄密 → [主角要说出判断、但独白没有交锋：把可公开的部分交给能质疑并行动的既有同伴](#adapt-share-reason-with-existing-confidant)
+- **触发**：原文独白让读者理解人物犹豫，改成画面后另一条路只剩陪衬，观众看不出决定为什么难 → [原文第二个选项一看就不会选：让两条路都能兑现主角真正想要的一部分](#adapt-two-choices-real-benefits)
+- **触发**：长期同行的双主角，关系线应使双方成长；目前改编只有一人一直犯错、另一人一直纠正，片尾却说两人彼此改变 → [两个主角总是一个教、一个听：各留一次借用对方方法的选择](#adapt-dual-protagonists-borrow-tactics)
+- **触发**：原文由人物自己讲述，他当下知道事实却还没准备诚实面对，人物弧光就在从回避到承认 → [第一人称不肯认错：让观众从两次不同反应看出人物松动](#adapt-visible-shift-from-avoidance)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -3615,6 +3620,71 @@
 
 <!-- end:adapt-place-narrator-handoff-at-landmark -->
 
+<a id="adapt-investigator-earns-the-clue"></a>
+### 调查戏被旁人提前讲完：把答案拆回主角能追到的证据
+
+**何时选用。** 原文靠另一个调查者或汇报场景提前交代真相，改编却要让主角主动查出真相。作品本来就让观众提前知情、看主角何时察觉时不要用；也不能拿掉主角作出下一步选择所必需的已知事实。
+
+**写法。** 标出原文已经确认的事实，再拆成观众此刻需要知道的起点、主角可以当场核实的一条矛盾、暂缓公开的解释。删的是替人查完又复述的角色功能，不是证据。让矛盾促成下一步行动。别把每集都拖成“只见线索不见解释”，同集必须收回承诺要揭晓的部分。
+
+**原创例。** 原文报案后，副手在办公室直接说“昨夜停渡是有人冒签”。改编不新增幕后人物：渡口守员说木栈昨晚封了，女主却从原文已有的登船册翻到自己的签名；她据此要求查验当夜存根，冒签者身份仍待查。第一次读稿的人应该能答出她为什么转去查存根，却不能提前说出谁冒签。若删了署名或停渡其中一个信息，只剩“她猜到了”，就补证据，不加旁白盖过去。
+
+[出处与证据边界](#source-adapt-investigator-earns-the-clue)（核查用）
+
+<!-- end:adapt-investigator-earns-the-clue -->
+
+<a id="adapt-two-choices-real-benefits"></a>
+### 原文第二个选项一看就不会选：让两条路都能兑现主角真正想要的一部分
+
+**何时选用。** 原文独白让读者理解人物犹豫，改成画面后另一条路只剩陪衬，观众看不出决定为什么难。只在改编权限允许改变配角的呈现时用；原作若要揭露虚假选项或强迫交易，不要擅自把两方写成对等，更不要把新增情节当原著。
+
+**写法。** 先写下不可变的角色主目标与最终选择。给两个已有选项各一个在屏幕上能兑现的即时好处，再点出各自会失去什么；尽量让人物用一次取舍同时亮出好处和代价，不再加两个解释场。若主线本来不需要犹豫，就保持直接。
+
+**原创例。** 修伞学徒想把自己的第一把伞挂到门口。留在师门，当晚就能领到明日开市的摊签，但署名只能写铺名；自己出摊，邻居递给她写自己名字的招牌，摊位却只剩看不到人流的后街。她把摊签还回去，拎着自己签名的伞走向后街。盲读验收：观众能说出她放弃了哪样真实好处，也能说清她保住了什么；若只答“她当然不会选坏人那边”，说明选择仍是摆设。
+
+[出处与证据边界](#source-adapt-two-choices-real-benefits)（核查用）
+
+<!-- end:adapt-two-choices-real-benefits -->
+
+<a id="adapt-chronology-preserve-choice-cause"></a>
+### 原文用病发段和家史反复交叉：把让人读懂选择的事件先铺清
+
+**何时选用。** 小说可以反复跳回某个大事、再穿插家庭史；短集盲读时，首次观众却说不清谁作出什么决定、为什么此刻才作。只有当时间跳转不是谜题、公认的视点机制或必要情绪反差时才重排；不把所有倒叙改顺序。
+
+**写法。** 先只抽三点：决定前观众必须知道的承诺或限制、事情改变的触发、人物付诸行动的结果。把第一点挪到最贴近触发、仍能被稳定读懂的位置；枝节回忆能不插就不插。若回忆本身改变对当下的判断，可在看到问题后只插必要一段。压时长先合并重复的交代，不抢反应时间。
+
+**原创例。** 原文从旧渡口封闭切回两次交船费，再回现在去借船；两次过去交代的都是父亲留下的最后一张通票。改成先见她把通票掖进内袋，紧接着看见渡口停运，再见她拿同一张通票向渔民换一趟船。删掉一次重复付款，不添加新解法。盲读者能指出她为什么还有资格借船、为何以前不用这张票；若答不上，先找断掉的事件而不是补一句抽象解说。
+
+[出处与证据边界](#source-adapt-chronology-preserve-choice-cause)（核查用）
+
+<!-- end:adapt-chronology-preserve-choice-cause -->
+
+<a id="adapt-dual-protagonists-borrow-tactics"></a>
+### 两个主角总是一个教、一个听：各留一次借用对方方法的选择
+
+**何时选用。** 长期同行的双主角，关系线应使双方成长；目前改编只有一人一直犯错、另一人一直纠正，片尾却说两人彼此改变。若原作有意表现单向师承、权力不对等或一方拒绝成长，不要强求对称。
+
+**写法。** 找一项角色 A 的有效做法和一项角色 B 的有效做法。分别把它们移到另一个人必须作出决定的已有场次，用行动体现「借用」而非人物忽然互换性格。两次不需在同一集，短集可把第一次埋在相邻集，关键是当下决定本身可读。
+
+**原创例。** 原稿谨慎账房与热心领粮人互嫌：开始领粮人只管当场开仓；后来他先沿用账房的办法，把所需份数逐户记齐再分。账房在末尾也借领粮人的直接法，把原来准备贴给识字者看的配给表当场念给街坊。账房仍做数目，领粮人仍去现场；没删掉两人对公平的分歧。盲读能各指出一次「这次为什么改了做法」，不靠片尾说「我们都成长了」。
+
+[出处与证据边界](#source-adapt-dual-protagonists-borrow-tactics)（核查用）
+
+<!-- end:adapt-dual-protagonists-borrow-tactics -->
+
+<a id="adapt-visible-shift-from-avoidance"></a>
+### 第一人称不肯认错：让观众从两次不同反应看出人物松动
+
+**何时选用。** 原文由人物自己讲述，他当下知道事实却还没准备诚实面对，人物弧光就在从回避到承认。不是凶手谜题；如果后面才获得新事实，不要倒写为一开始就知情，必要的解释性心声也不用全删。
+
+**写法。** 找一个早晚两场都能触发的已有问题，只让人物处理问题的动作改变：早场做一件可见的回避，晚场在相似压力下反做。短集可以沿用上集已经出现的回避，今集只兑现改变，不再复述往事。
+
+**原创例。** 会计每次有人翻到断供那页就把总账抽走；本集另一人再次翻到那里，会计没抽账，反而将自己当年的签名拨到亮处。去掉旁白后盲读仍应能说出她从哪件事上收手、终于愿意承认什么；若观众误以为她第一次看到签名，先补她早先主动遮页的一拍。
+
+[出处与证据边界](#source-adapt-visible-shift-from-avoidance)（核查用）
+
+<!-- end:adapt-visible-shift-from-avoidance -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -4651,6 +4721,31 @@
 ### 长篇改编要换叙述者：把交接放在两人都能认出的事件边界
 
 **原始证据**：[Netflix Tudum《Crafting Guillermo del Toro’s Frankenstein》](https://www.netflix.com/tudum/features/creating-frankenstein-guillermo-del-toro-crafts)，剪辑 Evan Schiff 复盘三段从北极序幕进入 Victor 与 Creature 各自讲述，和导演一起斟酌章节卡、旁白及造物诞生等标志事件的放置。另一[片方结构说明](https://www.netflix.com/tudum/articles/frankenstein-guillermo-del-toro-release-date-cast-photos)明确借鉴小说的船长框架。这支持分段锚点做法，不证明电影在换视角时逐帧重放。
+
+<a id="source-adapt-investigator-earns-the-clue"></a>
+### 调查戏被旁人提前讲完：把答案拆回主角能追到的证据
+
+**原始证据**：[Focus Features 对《The Constant Gardener》编剧 Jeffrey Caine 的问答](https://www.focusfeatures.com/article/15th-anniversary_interview_jeffrey-caine)，定位到非线性结构和主要叙事焦点两问：Caine 说原著让两名英国警员较早揭出谜底，他在提案时移除了这两名警员，把推动调查的职责放回 Justin。不是所有电影都该隐瞒真相，这是该片把叙事重心转成调查过程的具体取舍。
+
+<a id="source-adapt-two-choices-real-benefits"></a>
+### 原文第二个选项一看就不会选：让两条路都能兑现主角真正想要的一部分
+
+**原始证据**：[Netflix Tudum《My Brilliant Career》剧集制作页](https://www.netflix.com/tudum/articles/my-brilliant-career-release-date-news)，定位 What's different between the series and the novel 与前面 Liz Doran 解释主角目标两段。主创说，小说主要感情对象是 Harry；剧版把 Frank 写成真实竞争者，让两人更多面，同时明确 Sybylla 自定人生道路始终高于恋情本身。这里借的是给替代选项真实分量，不是照搬三角恋，也不是鼓励扩写支线。
+
+<a id="source-adapt-chronology-preserve-choice-cause"></a>
+### 原文用病发段和家史反复交叉：把让人读懂选择的事件先铺清
+
+**原始证据**：[Focus Features 对原著作者兼编剧 Maggie O’Farrell 的《Hamnet》问答](https://www.focusfeatures.com/article/hamnet-s-author-s-journey-from-question-to-novel-to-movie)，在首次写剧本及影片节奏两问中，她指出原书在双胞胎病发与诸多生命阶段间往返，电影改编重排了年代顺序，并把事件的可循因果与每个段落放多快分开处理。这里借用诊断方法，不把原片每一镜都说成无倒叙。
+
+<a id="source-adapt-dual-protagonists-borrow-tactics"></a>
+### 两个主角总是一个教、一个听：各留一次借用对方方法的选择
+
+**原始证据**：[Focus Features《Adapting Jane Austen’s Sense and Sensibility for a New Generation》](https://www.focusfeatures.com/article/adapting-jane-austen-s-sense-and-sensibility-for-a-new-generation)，定位编剧 Diana Reid 谈两姐妹关系的第一问。她认为书里 Marianne 向 Elinor 靠拢较显著，剧本要让两人都从对方学到东西，却不失自己的特点。这里借的是关系的双向影响，不套用书中婚恋事件，也不声称下面的两拍是片中画面。
+
+<a id="source-adapt-visible-shift-from-avoidance"></a>
+### 第一人称不肯认错：让观众从两次不同反应看出人物松动
+
+**原始证据**：[Focus Features《Touch》原作者兼编剧 Ólafur Jóhann Ólafsson 问答](https://www.focusfeatures.com/article/Touch_interview-olafur-Johann-olafsson)，定位第一人称如何转成剧本一问：编剧区分了认知错误和不肯把一切说出来，并指出电影逐步展示 Kristofer 对自己更诚实。以下动作是原创转用，不是片中逐镜。
 
 ## 退库存档（不参与选用）
 
