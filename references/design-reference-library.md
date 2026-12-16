@@ -152,6 +152,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：中景必须一眼认出制服的硬挺身份，但目标动作要跨身、举手、弯肘或贴近物体；造型还没冻结 → [服装看起来像硬甲，但演员要抬臂：把硬度做进外观，不锁死关节](#armored-appearance-free-joint)
 - **触发**：角色必须自己开合衣服，还要一直看着对方，服装尚能设计 → [当面扣衣却不能丢对视：定好用手怎么拉，再定衣襟怎么合](#front-closure-holds-eyeline)
 - **触发**：资产设定，丧仪、工装、夜景或黑白片中角色须处在接近色系，又要读出身份与层次 → [低饱和或黑白群戏里衣服黏成一团：先用灰阶、织物和剪裁分出身份](#wardrobe-separation-in-grayscale)
+- **触发**：微缩、小体型或强风格化人物在近景要屈脚、踮脚或蹲下，常规写实皮鞋的厚度和缝边照搬后显得笨重，但仍须辨认出是那双旧鞋 → [小体型角色的旧鞋一弯就像硬壳：用视觉等效的薄材料保鞋型与脚背折痕](#miniature-shoe-flex-zone)
 
 <a id="route-b3"></a>
 ### B3｜道具、屏幕、识别读数和尺寸
@@ -175,6 +176,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：原剧情准许无脸器物自主转向；造型和朝向都要读清 → [道具要演出在看谁，却不能长五官的镜头：拿原物的正背和朝向来表演](#prop-facing-from-existing-shape)
 - **触发**：角色在戏中戏里扮此前见过的生物，观众既要认出原型也要看出是临时道具 → [讲古时临时扮怪兽：保住一个识别轮廓，同时露出拼装痕迹](#makeshift-costume-one-silhouette)
 - **触发**：角色自己攒成一台交通工具、移动工作台或故事道具，资产既要承载实际动作，也要让观众读到「谁做的」 → [角色亲手拼的载具太像工厂新品：给能用的结构与只为喜欢的装饰各一处证据](#handmade-vehicle-maker-signature)
+- **触发**：资产尚在定稿前，同一主体既有圆滑表面又有利落折边，几种半透明、珠光或透光叠层的设计都说得通，但转面后可能吞掉身份标记或误读成另一种材料 → [半透明角色在弧面上好看、到了硬边就像塑料：先锁造型，用同一试样选材质](#compare-materials-on-one-test-form)
+- **触发**：设计虚构异兽时，原故事给定的体形、习性或额外器官确实要上镜执行爬、伏、跃等动作，现有拼接设计看不出哪处支撑身体 → [异兽看着像随意拼了几种动物：先用一种动物决定负重和起跳](#creature-primary-animal-load-path)
 
 <a id="route-b4"></a>
 ### B4｜场景空间、内外景和材质
@@ -207,6 +210,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：载具化的房屋、快要搬走的店铺、从原址起身的塔楼等同一资产会改用途和外轮廓，但观众必须认得它仍是原物 → [同一座房子要跟角色上路：先定旧家识别点，再做移动状态](#mobile-house-repeat-familiar-identifiers)
 - **触发**：小型演出、试演、说书或排练场所，表演和熟客反应必须在同一空间随时交接，场地过大就会把两场戏拆散 → [小场地要同时拍演出和桌边反应：用真实容量定尺寸，不放大成演唱会](#small-venue-audience-sightline)
 - **触发**：科幻或奇幻场景表面舒适，服务布局却让居民越来越少亲自做决定 → [庇护地悄悄替居民作决定：先设计默认便捷动线，再给一次主动选择留出口](#comfort-default-route-and-exit)
+- **触发**：鸟屋、废塔、停产工坊等本来不能正常使用、却已成角色秘密据点 → [废墟是小人物的秘密住处：同一处破损留下旧用途，也露出他怎么改着用](#ruin-retains-repaired-use)
+- **触发**：古堡、山门或矿镇必须在第一张母图就看出建了很久，并且只能长在这块地形上 → [山城像一座建筑贴在山上：先让山体决定墙基和入口](#hill-town-terrain-sets-entry)
 
 <a id="route-b5"></a>
 ### B5｜特效资产和状态图
@@ -314,6 +319,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：只先见一个小家伙，剧情规定它引出遮挡后的同类群落，观众要理解如何找到，不只是看数量 → [发现同类群落镜：先跟一个，再借窄口把个例变成一群](#single-trace-threshold-colony-reveal)
 - **触发**：镜头要暗示旧物移开，空位的边界比台词更值得先被看见 → [柜面近景发现东西被动过：先同框给积灰和干净断口](#dust-missing-shape-discovery)
 - **触发**：惊悚、悬疑或轻喜剧里，观众应先知道某个方向值得怀疑，但还不能看到声源全貌 → [声音来自另一处、人物还没动：摄影机先找到落点，等人物自己进画确认](#pan-ahead-to-unseen-sound)
+- **触发**：同场对话的关键信息是某人主动靠近、退开或接管谈话，观众要在持续表演中读出这个决定，但摇摄总等人物已跨出才追 → [接话人边说边跨过来、摄像机总追晚半拍：在重心先变时给入画留位置](#frame-space-on-weight-shift)
 
 <a id="route-c4"></a>
 ### C4｜机位、空间站位和竖版取舍
@@ -355,6 +361,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：分镜/表演 → [谈判一方先退开又决定开口：用固定双人景的前后距离演出来](#fixed-two-shot-withdraw-and-return)
 - **触发**：擂台、演出、议会或竞赛入场，人物的下一个决定取决于观众离他多远、视线集中在哪里 → [主角第一次看见满场观众：索道式斜掠交代距离，再把注意力交还给人](#arenawide-spidercam-to-decision)
 - **触发**：同一人物得同时应付近处说话的人、留神远处的事，而且两个当下动作都得让观众看见 → [前景有人说话、后景同时发生线索：让两处各自清楚，再退出前景焦区](#near-far-dual-focus-release)
+- **触发**：两人边上楼边转入下一场，观众要看懂从哪层到哪层，也要在落脚后看清表情 → [从楼梯随行转到楼上对话：跟衣摆升高，到平台再交给平视](#stair-rise-handoff-eye-level)
+- **触发**：同一时空的宽幅场面里，观众必须先理解人的布局，再确知某人手里捏着一件很小但决定下一步的东西，且此刻允许先让观众看见 → [群像大场面里要落到一个小证物：下沉一路缩窄观察对象](#crane-crowd-to-held-evidence)
 
 <a id="route-c5"></a>
 ### C5｜转场、镜头交接与跨镜连续
@@ -373,6 +381,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：已经确认同一世界状态确实改变；大范围光气氛不足以证明变化；用一次近处已批准材质证据接回可辨宽景 → [远景光色变了还不像世界真变：插一拍材质物证，再回可辨的全景](#world-change-cutaway-material-proof-return-wide)
 - **触发**：行进载具切到出口外侧；外切要读同一出口和继续行驶的方向 → [载具冲出窄廊却不能像瞬移：切前把出口逼近，切后先让同一出口和运动去向同框](#moving-carrier-threshold-inside-to-outside)
 - **触发**：两段原有画面要跨时间连接，但没有可补拍的转场镜 → [没有专用转场素材：用现有动作接到另一个时间](#found-motion-cross-time-cut)
+- **触发**：异界、幻觉或由人物触发的空间状态变化，切前切后是同一个几何位置，观众要读出世界变了而不是人突然换房间 → [同一房间要在触碰后换到异界：一去一回沿同一条机位轨迹](#reverse-path-world-transition)
+- **触发**：同一暗场镜头里，观众必须先确认手里是什么、再读到人物意识到什么；若脸和证物同时明亮，信息先后被打平 → [暗场要先看清手里的证物再看清反应：分两拍分配局部亮度](#dark-shot-light-evidence-before-face)
 
 <a id="route-c6"></a>
 ### C6｜表演、对白、群像、画内字和声音
@@ -460,6 +470,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：当前确认为 Runway 网页 Kling 3.0 Motion Control，角色参考与驱动方向有冲突 → [侧身进场还要回头镜：先定身体朝向跟谁，再写剩下的画面](#kling-motion-orientation-staging)
 - **触发**：Adobe Firefly 视频网页使用 Motion reference，已选参考视频但关键摄影机路线在前五秒以外 → [借运镜但关键动作在第 5 秒后：Firefly 参考先把要借的路线装进前五秒](#firefly-motion-reference-first-five)
 - **触发**：Kling 3.0 Motion Control 驱动镜中的动作已确定，只需用文字调整机位或环境 → [动作参考已演好、只需机位退开：别在文字里重写同一段身体表演](#kling-motion-text-nondriver-camera)
+- **触发**：LTX 官方异步 API 的 `POST /v2/retake`、`ltx-2-3-pro`，有已通过的对白或环境音，只希望改掉现有片段局部画面且可接受接口的输出画幅与中心裁切规则 → [同一镜只有中段画面错，原声已通过：Retake 显式只换视频轨](#ltx-retake-preserve-approved-audio)
+- **触发**：本地 LTX-2.3 Dub-It IC-LoRA Beta 的视频转视频，使用 Python 本地文本编码或 ComfyUI 本地编码，输入获准使用的已有完整发言镜头 → [旧镜只改一句对白、嘴型还要对上：用完整新台词替换原句，不把翻译任务交给视频模型](#ltx-dubit-exact-line-timing)
 
 <a id="route-d3"></a>
 ### D3｜续镜、续动作和已采用底片
@@ -474,6 +486,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：H3 已有可用底片且要升清、核证原表演 → [已选动作升 2K 镜：H3 绑定原底片，不拿同首帧直出冒充同一条](#h3-i2va-regenerate-selected-take)
 - **触发**：仅限火山方舟 Seedance 2.0 实际提供轨道补齐的入口；两段已审核镜头之间缺可读状态过门，精确保留的两端留原轨；不套单片续写、只传首尾图片或其他入口 → [两段已定镜头之间补过门：用前段末态和后段首态写中段，严格保留的镜头留在剪辑轨](#ark20-gap-fill-preserve-approved-ends)
 - **触发**：Google Cloud Gemini platform 的 Omni Extend，输入比模型参考尾窗长，而下一拍依赖靠前的手势、物件状态或方位 → [Omni 续段接不住早先交代的动作：让关键状态出现在实际可读的尾窗](#omni-extension-tail-context-window)
+- **触发**：Luma Dream Machine v1 旧版生成 API 的 Ray 2，Reverse Extend；手中是自身业务下已完成、有 generation ID 的视频，希望只补它之前的动作 → [后半镜已经验收，只缺开头：让补镜在已采用视频之前收束](#ray2-reverse-extend-approved-start)
+- **触发**：LTX 云端异步 Layout to Render（`POST /v2/video-layout-to-render`；该入口请求不提供可选 model 字段），已有自有白模预演及获准的整镜风格图 → [白模机位已定，只有中段读不清道具：风格图管全镜，同拍关键帧只补一个信息点](#ltx-layout-same-frame-detail)
 
 <a id="route-d4"></a>
 ### D4｜现有成片返修：换景、重打光、换物和画幅
@@ -507,6 +521,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：Runway 网页 Apps → Video → Edit Studio → Expand Video，Aleph 2.0、输入既有视频 → [一段已经剪过的竖片要改横幅：沿原切点分镜扩边，不让同一关键帧指导两处空间](#expand-aleph-at-existing-cuts)
 - **触发**：Runway 网页 Tools → Video → Seedance 2.5，选 Edit 并载入现有片（Workflows 对应 Edit/Extend Video 节点） → [旧镜里要把物件移到指定边：Seedance 2.5 Edit 在代表帧画目标落位](#seedance-edit-timed-object-sketch)
 - **触发**：Google Cloud Gemini Enterprise Agent Platform 的 Veo 遮罩编辑 API，仅在所用项目和版本实际开放相应模式时用 → [旧镜要删道具：先判它在画面里固定还是会跑，别一块遮罩盖全段](#veo-mask-tracked-or-static-removal)
+- **触发**：Dream Machine 网页 Ray3 Modify 的源视频修改：走位、镜头或物件接触均已批准，只想把可见资产重着色或换表面 → [旧镜只改材质却多出推拉：Ray3 Modify 先收低改写强度，文字只指定表面](#ray3-material-edit-protect-camera)
 
 <a id="route-d5"></a>
 ### D5｜平台限制、异常和准确输出
@@ -2337,6 +2352,67 @@ B 用原人物基准图为唯一身份锚；同机位同中性灯再留一张局
 
 <!-- end:comfort-default-route-and-exit -->
 
+<a id="ruin-retains-repaired-use"></a>
+### 废墟是小人物的秘密住处：同一处破损留下旧用途，也露出他怎么改着用
+
+**适用**： 鸟屋、废塔、停产工坊等本来不能正常使用、却已成角色秘密据点。需要观众同时读出环境荒废和角色的主动经营。原稿里只是路过的废墟、或人物确实无力改变空间时，不强塞手工改造。
+
+**写法与验收**： 场景母图先画原本的通路在哪里失效，再把新路线、可使用区域和角色亲手改过的接点放在同一个视线链里。不把所有物件锈成一个颜色：原建筑与角色加的部件应看得出年龄、尺度和用途的差异。原创：老水车房的石梯缺了下半截，少女用同样宽度的旧木踏板补一段，顶端留一块包磨旧布的握把；夹层的低梁下固定一小盏灯和工作板。无人物无字的单幅图要能指出「哪条原路坏了、她现在怎么上去、到了哪里干活」。这张只设计空间，不替下游定相机或人物表演。
+
+[出处与证据边界](#source-ruin-retains-repaired-use)（核查用）
+
+<!-- end:ruin-retains-repaired-use -->
+
+<a id="hill-town-terrain-sets-entry"></a>
+### 山城像一座建筑贴在山上：先让山体决定墙基和入口
+
+**适用**： 古堡、山门或矿镇必须在第一张母图就看出建了很久，并且只能长在这块地形上。重点是承重与动线，不是让地貌有某个阵营的轮廓。新建的制式基地或世界观本就让建筑悬浮时不套用。
+
+**设计写法与验收**： 先画坡脊、岩层收边和唯一可走的通道，再让外墙在岩台上分段落地；保持墙面加工痕与天然石的差别，只在接缝处让颜色或风化互相过渡。原创：崖书院借天然石梁撑第一进院，靠外面的一段墙基随石台上抬，门洞只能朝短坡开；旧补砌顺着潮痕收边，却不把台阶画成无路可走的杂石。缩成全景剪影也应能指出地与墙哪里接、从哪里进；若把楼原样挪到平地仍看不出不合，就先改轮廓和落地方式，不加旧化滤镜补救。
+
+[出处与证据边界](#source-hill-town-terrain-sets-entry)（核查用）
+
+<!-- end:hill-town-terrain-sets-entry -->
+
+<a id="compare-materials-on-one-test-form"></a>
+### 半透明角色在弧面上好看、到了硬边就像塑料：先锁造型，用同一试样选材质
+
+**适用**： 资产尚在定稿前，同一主体既有圆滑表面又有利落折边，几种半透明、珠光或透光叠层的设计都说得通，但转面后可能吞掉身份标记或误读成另一种材料。只需换灯、已有合格资产仅在一镜曝光错误、或普通不透明面料已足够时，不另开材质试样。
+
+**写法**： 先挑实际景别会读到的一个圆面、一个折角和一处需保留的识别标记，固定轮廓、底色和灯位，比较两种处理；先看同一试样迎光至侧光是否失去边缘，再把胜出的局部规则写进正式资产。材质得先讲清哪层可透、哪处保持不透；不能靠额外虹彩盖掉结构。
+
+**原创例**： 盐晶引路灵有圆拱面和方形下颌，脸颊暗裂是认它的证据。两版只改透亮区域：甲让全身发透，乙只让拱背乳白透光，下颌与暗裂不透。以同角度和同灯位对照两版，再挪到剧中侧逆光验证；缩到镜头预计大小仍能看到方颌和裂缝，才定材质。两版都丢方颌就先调透光区，不换已定轮廓。
+
+[出处与证据边界](#source-compare-materials-on-one-test-form)（核查用）
+
+<!-- end:compare-materials-on-one-test-form -->
+
+<a id="creature-primary-animal-load-path"></a>
+### 异兽看着像随意拼了几种动物：先用一种动物决定负重和起跳
+
+**适用**： 设计虚构异兽时，原故事给定的体形、习性或额外器官确实要上镜执行爬、伏、跃等动作，现有拼接设计看不出哪处支撑身体。仅做静态徽记、原稿明确是机械拼装的怪物，或相关造型已冻结且只需演出时，不重做资产。
+
+**写法**： 先选一个与主要行为相符的真实动物作为支撑和位移参照，画出接触、承重、离地三个姿态；新器官另写它承担的功能与限度，不能抢走原本承担支撑的那一组肢体。先用灰形看三态里仍是同一只，再定表皮、色带和花纹，别以堆细节代替形态逻辑。
+
+**原创例**： 瓦脊寻铃兽获准有两片薄背鳍，但只在屋瓦间移步、不起飞。参照松鼠的攀附姿态：前爪落在同侧瓦脊，后腿压低承重再跃到下一块瓦；背鳍随脊线折贴、只在停稳后松开，最外侧那片缺角不换边。三幅无纹理轮廓若看起来是鳍托着它悬空，先改鳍展开时机，不加飞光。
+
+[出处与证据边界](#source-creature-primary-animal-load-path)（核查用）
+
+<!-- end:creature-primary-animal-load-path -->
+
+<a id="miniature-shoe-flex-zone"></a>
+### 小体型角色的旧鞋一弯就像硬壳：用视觉等效的薄材料保鞋型与脚背折痕
+
+**适用**： 微缩、小体型或强风格化人物在近景要屈脚、踮脚或蹲下，常规写实皮鞋的厚度和缝边照搬后显得笨重，但仍须辨认出是那双旧鞋。若角色穿的是剧情要求保持刚性的护靴，或只给远景且折痕不提供信息，不专门增加材质版本。
+
+**写法**： 先保三条跨姿态识别线：整鞋外轮廓、鞋底边和一个已有磨损点。让鞋底主要承形，鞋面只在脚趾关节及鞋口需要活动处变薄，材料压缩留下的折线短而局部；不要让所有接缝、鞋带和鞋底一起卷曲。对照平踩与踮脚两个状态，若缩到实际镜头仍读得出同一双鞋才定稿。
+
+**原创例**： 矮个送信员要在窗沿踮脚看信箱，保砖红鞋面、右前端旧划痕和一圈暗底；近平踩鞋面平顺，踮脚时只有前脚掌上方出现一道浅弧折，外侧划痕仍贴在同一块鞋片。若折痕吃掉划痕，挪折角或减鞋面厚度，不把旧划痕随手移去另一只、也不把短鞋改成长靴。
+
+[出处与证据边界](#source-miniature-shoe-flex-zone)（核查用）
+
+<!-- end:miniature-shoe-flex-zone -->
+
 ## C｜打斗、特效、运镜、转场和表演
 
 <a id="genre-action-design"></a>
@@ -4101,6 +4177,67 @@ D 按同版 C 编译：“同侧平视，推车经过第一扇窗时才开始向
 
 <!-- end:pan-ahead-to-unseen-sound -->
 
+<a id="stair-rise-handoff-eye-level"></a>
+### 从楼梯随行转到楼上对话：跟衣摆升高，到平台再交给平视
+
+**适用**： 两人边上楼边转入下一场，观众要看懂从哪层到哪层，也要在落脚后看清表情。若观众还不能知道同行者是谁，或楼梯本身只是可省掉的过场，不用这个揭示时机。
+
+**写法与验收**： 用同一根栏杆或拐角柱把三个阶段串起来：踏阶时低位跟一处正在移动的近景细节，随上升逐渐看见肩和脸，等人踩上平台才以平视跟随转角或接对话。原创：学徒举着一盘封好的账簿上楼，先见衣摆扫过栏柱，机位升高仍能见盘沿；两人脚都落在上层平台后，前方领路人让开，学徒抬眼认出门牌。分镜预览需看出人物没换向、脚没跳过平台，认门比露出上层略晚。若一段生成把台阶拉变形，拆成低跟与平台平视两镜，以同一栏柱和落脚动作衔接，不把「长镜」当必须。
+
+[出处与证据边界](#source-stair-rise-handoff-eye-level)（核查用）
+
+<!-- end:stair-rise-handoff-eye-level -->
+
+<a id="reverse-path-world-transition"></a>
+### 同一房间要在触碰后换到异界：一去一回沿同一条机位轨迹
+
+**适用**： 异界、幻觉或由人物触发的空间状态变化，切前切后是同一个几何位置，观众要读出世界变了而不是人突然换房间。若剧情刻意要求迷失方位或后场是不同地点，不强求复走。
+
+**镜头写法与验收**： 给两镜画同一桌沿、墙角或立柱作中转构图；前镜因触碰沿短弧离开脸，后镜从同一中转构图沿反弧回到同一人，先变灯光和已批准的异常，不动门位或角色落脚。原创：指尖刚触摸旧钟，镜头侧移绕到钟侧刻线；接下镜，刻线和墙角位置照旧，冷光接管，反弧回到抬眼的修钟者，只有原本静止的摆锤开始走。把两镜接点叠起来看，钟边和墙角不滑、手位不中断，盲看能说明触碰使什么变了。连续生成不稳时，锁两张匹配接点做剪辑，不把旋转扩成眩晕表演。
+
+[出处与证据边界](#source-reverse-path-world-transition)（核查用）
+
+<!-- end:reverse-path-world-transition -->
+
+<a id="frame-space-on-weight-shift"></a>
+### 接话人边说边跨过来、摄像机总追晚半拍：在重心先变时给入画留位置
+
+**适用**： 同场对话的关键信息是某人主动靠近、退开或接管谈话，观众要在持续表演中读出这个决定，但摇摄总等人物已跨出才追。前提是去向可从预备动作读出，且此时允许观众预感而不是必须隐藏来人。跟乱跑的人、突然惊吓，以及靠画外未知保悬念的镜头，不用预留去向的拍法。
+
+**写法**： 给移动者一个剧本允许的可见前兆（朝目标转眼、先松开扶桌手或脚尖换方向）；取景只随此前兆放开正在去的那一侧，不提前摇去拍空处。关键落脚时镜头停下，让靠近后没动的人或场景界线继续留在画面，观众才能看出是关系变了而非只是摄影机滑动。已建立的方位和台词归属不改。
+
+**原创例**： 修表师回答客户时仍站在柜后；听见学徒压低声音认领那块表，他先抽回撑柜的手，眼睛转向左侧。镜头略让出左边柜门，当他跨到学徒身边就停；学徒始终没挪，柜门边线仍在。静音回看三张关键姿态，应看出修表师主动从柜内走出来，不是学徒走近，也不是镜头先空等。看不清就先补扶手松开这拍，不加甩镜。
+
+[出处与证据边界](#source-frame-space-on-weight-shift)（核查用）
+
+<!-- end:frame-space-on-weight-shift -->
+
+<a id="dark-shot-light-evidence-before-face"></a>
+### 暗场要先看清手里的证物再看清反应：分两拍分配局部亮度
+
+**适用**： 同一暗场镜头里，观众必须先确认手里是什么、再读到人物意识到什么；若脸和证物同时明亮，信息先后被打平。如果必须一直看清反应来判断撒谎、线索先藏后揭并非此顺序，或没有可信光向与角色动作来交接，不硬拉亮人脸。
+
+**写法**： 在分镜先写三拍：证物先读、角色动作触发视线转移、脸上反应接管。保留可信的同一光源方向，用谁走到光里、谁抬眼或物体翻面改变相对亮度，不让整间房闪亮；先用灰阶三帧过一遍，再交视频提示词写发生次序。
+
+**原创例**： 灯塔储物间只有侧窗飞进一条雾光；检修员位于窗边阴影，先把手里断掉一齿的钥匙举进窄光带。拇指确认断口后，她将钥匙收回胸前，自己前倾半步，窗光才擦过下眼睑，眼神从核对变成停住。静音看三帧先能指出哪件物变了、再看到谁认出来；如果前后只有亮暗跳变而读不出伸手与前倾，就改站位，不用爆闪或凭空增灯。
+
+[出处与证据边界](#source-dark-shot-light-evidence-before-face)（核查用）
+
+<!-- end:dark-shot-light-evidence-before-face -->
+
+<a id="crane-crowd-to-held-evidence"></a>
+### 群像大场面里要落到一个小证物：下沉一路缩窄观察对象
+
+**适用**： 同一时空的宽幅场面里，观众必须先理解人的布局，再确知某人手里捏着一件很小但决定下一步的东西，且此刻允许先让观众看见。静态物件特写能讲清、要求维持某个角色主观视角、缺乏安全连贯视线或故意不揭示物件时，不为大运镜硬套。
+
+**写法**： 画三个读点：高位从静态建筑边界读人群关系；下降至主体位置，轮廓和手归属先对上；最后沿同一主体停到被手带入或本就可见的证物，给够辨认停留。镜头不需要中途认出其他人，也不必为了保持连续穿过人体或桌板；没有可行路径就改切，同一手、同一方位要接得上。
+
+**原创例**： 旧车站临时物资登记，从二层扶栏望见两队人隔着服务台排队。下降至靠旧蓝柱的登记员，保住她右袖与腰侧右手是连着的，最后沿袖口停在她拇指压住的缺角铜牌；其他人仍按原方向排队，不突然冻结。把三张关键帧给没读剧本的人看，应能指出铜牌属于谁、在台哪一侧；若需靠旁白才能说明持有人，拉长中位，不只放大尾帧。
+
+[出处与证据边界](#source-crane-crowd-to-held-evidence)（核查用）
+
+<!-- end:crane-crowd-to-held-evidence -->
+
 ## D｜视频提示词与模型参考绑定
 
 <a id="h3-ref2va-audio-roles"></a>
@@ -4792,6 +4929,61 @@ D 按同版 C 编译：“同侧平视，推车经过第一扇窗时才开始向
 [出处与证据边界](#source-kling-motion-text-nondriver-camera)（核查用）
 
 <!-- end:kling-motion-text-nondriver-camera -->
+
+<a id="ray3-material-edit-protect-camera"></a>
+### 旧镜只改材质却多出推拉：Ray3 Modify 先收低改写强度，文字只指定表面
+
+**适用**： Dream Machine 网页 Ray3 Modify 的源视频修改：走位、镜头或物件接触均已批准，只想把可见资产重着色或换表面。要把人形大改为非人形，或本来就要重新设计相机时，不用这条约束；不外推 Ray3.14、API 或其他入口。
+
+**最小改写**： 将「换成电影质感铜匣，镜头高级一点」改为「仅把匣盖现有深灰塑面变为细哑的旧黄铜，沿用匣盖原轮廓、开缝与手指落点」，从较贴源的 Adhere 起；别同时改照明和场景，原镜头也不另写新运动。比较源片与候选首、中、尾三组地标的相对位移，并对照手合上匣盖那一拍。若颜色改变而相机与接触偏移，仍不采用；把原声作为独立验收项。未调用生成。
+
+[出处与证据边界](#source-ray3-material-edit-protect-camera)（核查用）
+
+<!-- end:ray3-material-edit-protect-camera -->
+
+<a id="ray2-reverse-extend-approved-start"></a>
+### 后半镜已经验收，只缺开头：让补镜在已采用视频之前收束
+
+**适用**： Luma Dream Machine v1 旧版生成 API 的 Ray 2，Reverse Extend；手中是自身业务下已完成、有 generation ID 的视频，希望只补它之前的动作。任意上传 MP4、要从旧镜末尾接后续、或要求同段循环，不按此法。
+
+**最小改写**： 原写「把端杯那条续一下」容易向后续或重复已经发生的动作。将已采用的端杯镜绑定到后端，仅写前置过程：「右手从桌沿抬起，掌心转向杯柄；手指刚要碰到杯柄时结束，接上已通过的握杯起势。」若要从指定初姿开始才加起始图。验候选→原片的手指、杯柄与桌沿位置是否连续，核对接口产物是否含原片，避免再拼一次；原镜不重生成，未实跑付费接口。
+
+[出处与证据边界](#source-ray2-reverse-extend-approved-start)（核查用）
+
+<!-- end:ray2-reverse-extend-approved-start -->
+
+<a id="ltx-retake-preserve-approved-audio"></a>
+### 同一镜只有中段画面错，原声已通过：Retake 显式只换视频轨
+
+**适用**： LTX 官方异步 API 的 `POST /v2/retake`、`ltx-2-3-pro`，有已通过的对白或环境音，只希望改掉现有片段局部画面且可接受接口的输出画幅与中心裁切规则。不是静图传播式 LTX Shot Edit、不是从镜尾续写，也不用于必须保原裁切或口型不可能跟原音对上的重演。
+
+**最小改写**： 原写「把镜头里的手和配音修自然」会交出本来已通过的声音。12 秒同画幅底片在 4–7 秒右手发生跳变，设 `start_time:4, duration:3, mode:"replace_video"`；提示只写「这段里，右手从桌沿平移到票夹上，先以食指压住票夹上角，再沿原位置停住；保留左手与原场景位置，不改动作前后的姿态。」前后各对一个相邻画格，确认可接回原手位且票夹没重生；再试听原词、核对节拍和口型。回包是新视频而非承诺逐字节保留旧文件；若必须原音文件无改变，仍保留母音轨并以实际时间线对接。不同用途别省略 mode。
+
+[出处与证据边界](#source-ltx-retake-preserve-approved-audio)（核查用）
+
+<!-- end:ltx-retake-preserve-approved-audio -->
+
+<a id="ltx-layout-same-frame-detail"></a>
+### 白模机位已定，只有中段读不清道具：风格图管全镜，同拍关键帧只补一个信息点
+
+**适用**： LTX 云端异步 Layout to Render（`POST /v2/video-layout-to-render`；该入口请求不提供可选 model 字段），已有自有白模预演及获准的整镜风格图。误差集中在某个时间点的道具可读性，动作和空间不需要重设计。不是本地 LTX-2.5 ComfyUI IC-LoRA 首帧流程、Retake、Seedance 通用图视频参考，也不是靠另一个视角替换预演。
+
+**最小改写**： 旧：「用参考图换成铜色，参照白模，全程有电影感」。新：预演保留已定的绕台路径，整镜风格图只给铜壳和冷顶光；只在镜头转到票柜缺角的那一源帧补同机位定妆帧，画面中缺角位置与尺寸对齐原白模。提示写「镜头按预演绕台；转到票柜近侧时，同一条磨白的缺角在冷顶光下可读；手保持预演原停点。」局部提示不能补一条不存在的运镜。验收先把补帧与原白模同拍叠看，检查手、柜沿、门框无位移；再对照成片前后邻帧，缺角不跳位、不复制，加工出来的光质不抢掉接点。
+
+[出处与证据边界](#source-ltx-layout-same-frame-detail)（核查用）
+
+<!-- end:ltx-layout-same-frame-detail -->
+
+<a id="ltx-dubit-exact-line-timing"></a>
+### 旧镜只改一句对白、嘴型还要对上：用完整新台词替换原句，不把翻译任务交给视频模型
+
+**适用**： 本地 LTX-2.3 Dub-It IC-LoRA Beta 的视频转视频，使用 Python 本地文本编码或 ComfyUI 本地编码，输入获准使用的已有完整发言镜头。只改一段说词，需沿用获准的说话者外观和声音身份。官方验证语言为英语、法语、西班牙语、德语、俄语，不作中文、LTX-2.5、云端翻译接口或多人抢话保证；只有画外音、画面无需重演时，优先在剪辑中换音。
+
+**最小改写**： 原写「改成让对方窗口等，保持原音色」既无实际台词也没说哪个窗口。示例原镜有一句 “Wait by the side door.”，已获批只改地点，写「人物用英语平声对同一听者说：‘Wait by the front desk.’」新句与原句占用相近节拍，不写新场景、不把字变成字幕。先对原镜起止口型与空拍时长，试听完整词、声音归属及停顿，再核对非口部位置和既定环境声；如已批准场景录音丢失，以原有分轨恢复，不用重复生成修声景。
+
+[出处与证据边界](#source-ltx-dubit-exact-line-timing)（核查用）
+
+<!-- end:ltx-dubit-exact-line-timing -->
 
 ## D｜提示词实写对照
 
@@ -6227,3 +6419,78 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 动作参考已演好、只需机位退开：别在文字里重写同一段身体表演
 
 **原始证据**：[Runway Kling 3.0 Motion Control 指南](https://help.runwayml.com/hc/en-us/articles/50280558448147-Creating-with-Kling-3-0-Motion-Control) Step 1 Text prompt 表中的向后拉开例，和无文字、固定机位变体分列；与已收录 Step 2 身体朝向示例不是同一个对照。官方示例不是已验证的同参数复现。
+
+<a id="source-ruin-retains-repaired-use"></a>
+### 废墟是小人物的秘密住处：同一处破损留下旧用途，也露出他怎么改着用
+
+**原始证据**：[Pixar《Luca》制作页](https://www.pixar.com/luca#:~:text=Island) The World 下的 Island 段；布景主管 Chris Bernardi 说明旧罗马塔楼梯已经断，Alberto 自搭梯通往剩下的楼层；故事主管 McKenna Harris 解释据点同时暗示不安定的过去和孩子想拥有自己天地的愿望。与库中《Luca》的身体变形卡使用不同素材和机制，不重复收变形。
+
+<a id="source-stair-rise-handoff-eye-level"></a>
+### 从楼梯随行转到楼上对话：跟衣摆升高，到平台再交给平视
+
+**原始证据**：[ASC《Once Upon a Time in the South》](https://theasc.com/article/once-upon-a-time-in-the-south/) 的 mansion staircase 段；摄影指导 Robert Richardson 团队从栏杆内的衣摆取景，机位随楼梯上升，抬出两位女性，再以眼高随她们走过二楼回廊。下述门牌和接戏动作是原创，不是原片信息。
+
+<a id="source-ray3-material-edit-protect-camera"></a>
+### 旧镜只改材质却多出推拉：Ray3 Modify 先收低改写强度，文字只指定表面
+
+**原始证据**：[Luma Ray3 Modify User Guide](https://lumalabs.ai/learning-hub/ray3-modify-user-guide) 的 Modify Strength 和 Camera Information：Adhere 更贴源边缘；高 Reimagine 有可能重解释机位，产生缩放或位移。它不同于库中同指南的末帧截断案例；不把 Adhere 当机位硬锁。
+
+<a id="source-hill-town-terrain-sets-entry"></a>
+### 山城像一座建筑贴在山上：先让山体决定墙基和入口
+
+**原始证据**：[Pixar《Brave》制作页](https://www.pixar.com/brave#:~:text=Castle%20DunBroch) The World → Castle DunBroch 的概念图与制作设计 Steve Pilcher 的说明：城堡被设计得几乎成为岬地本身的一部分，需要看起来在故事前几百年就立在那里。下述墙基细节不是对原片资产的断言。
+
+<a id="source-reverse-path-world-transition"></a>
+### 同一房间要在触碰后换到异界：一去一回沿同一条机位轨迹
+
+**原始证据**：[ASC《How Camera and Design Shaped Insidious: Out of the Further》](https://theasc.com/article/insidious-out-of-the-further-cinematography-production-design/)，摄影 Dave Garbett 和制作设计 Nick Bassett 说明：触碰触发相机转动，换灯至 Further 状态后反向重复运动，依靠可重复运动对齐剪点。不是让生成模型保证逐帧一致。
+
+<a id="source-ray2-reverse-extend-approved-start"></a>
+### 后半镜已经验收，只缺开头：让补镜在已采用视频之前收束
+
+**原始证据**：[Luma 官方 Video Generation 文档](https://docs.lumalabs.ai/docs/video-generation) Extend Video → Reverse extend a video with a start-frame：示例把已完成生成的 ID 作为 frame1 的 generation 终点，额外起始图用 frame0；不是两个图像关键帧，也不是把原片倒放。只按该版本示例，不外推新 Agents API、原声或成片拼接形态。
+
+<a id="source-compare-materials-on-one-test-form"></a>
+### 半透明角色在弧面上好看、到了硬边就像塑料：先锁造型，用同一试样选材质
+
+**原始证据**：[Pixar 原团队《Out of This World Shading》](https://research.pixar.com/docs/2025.SiggraphTalk.CLY.pdf#page=2) 第 2 节及图 2：团队在角色模型未定稿时先用同时含曲面、硬角的几何体，在基础色上试多种光照材料组合。此条借用同几何变量对照，与既有《Elio》同套能量纹在不同载体承担光源/纹理任务不同。
+
+<a id="source-frame-space-on-weight-shift"></a>
+### 接话人边说边跨过来、摄像机总追晚半拍：在重心先变时给入画留位置
+
+**原始证据**：[ASC《Jackie》摄影 Stéphane Fontaine 访谈](https://theasc.com/post/the-film-book/jackie-interview-with-cinematographer-stephane-fontaine-afc/)，第 3 节谈演员在同一长段里持续表演；第 4 节谈预感演员将移动时先为她留位，再让其自己进入该画面空间。此处不复制特定正片镜头，也不把手持广角当硬性要求。
+
+<a id="source-ltx-retake-preserve-approved-audio"></a>
+### 同一镜只有中段画面错，原声已通过：Retake 显式只换视频轨
+
+**原始证据**：[LTX Retake API](https://docs.ltx.io/api-documentation/api-reference/async-video-generation/submit-retake)，查 Request 的 start_time、duration、mode、model、resolution；不指定轨道默认重做画面和声音。编辑区间最短两秒，按实际输入帧率检查 505 帧上限；文档注明按输入片长计费，不把局部改动误当成局部计费。此为文档核实，无付费实测。
+
+<a id="source-creature-primary-animal-load-path"></a>
+### 异兽看着像随意拼了几种动物：先用一种动物决定负重和起跳
+
+**原始证据**：[Framestore 真人版《驯龙高手》视觉开发访谈索引](https://framestore.com/news/art-vfx-dive-deep-how-train-your-dragon)所链接的[主创问答](https://www.artofvfx.com/how-to-train-your-dragon-christian-manz-production-vfx-supervisor-glen-mcintosh-production-animation-supervisor/)，定位「不同形体和习性的龙如何设计」一问：动画主管 Glen McIntosh 以黑豹解释无牙仔早期林间跳跃试验；另以鳄鱼的咬合牙与瞬膜解释另一只龙的局部设计，反对无逻辑地拼肢体。不同于总册里动画版原著改编用共同飞行建立人物关系，本条只处理真人版异兽资产的功能结构。
+
+<a id="source-dark-shot-light-evidence-before-face"></a>
+### 暗场要先看清手里的证物再看清反应：分两拍分配局部亮度
+
+**原始证据**：[Pixar RenderMan《Only a Dream》镜头拆解](https://renderman.pixar.com/only-a-dream)，Light for Animation：先把人物置于半影以让手中物成为重点，随后调整补光强度将注意力交给脸上反应，同时控制反射不抢眼。来源是制作演示，不是把人脸移焦或给道具无依据发光。
+
+<a id="source-ltx-layout-same-frame-detail"></a>
+### 白模机位已定，只有中段读不清道具：风格图管全镜，同拍关键帧只补一个信息点
+
+**原始证据**：[LTX Layout to Render 官方 API](https://docs.ltx.io/api-documentation/api-reference/async-video-generation/submit-video-layout-to-render)中 Prepare your input 与 Request：`video_uri` 引导机位、运动和构图，`look_uri` 定全镜外观且会按视频中心裁切；最多可补三张同构图、同画幅、各自指向不同源帧的可选关键帧。不是必须从帧零起，也不是把整镜风格图当那个时点的空间证据。仅核文档，未付费实跑。
+
+<a id="source-miniature-shoe-flex-zone"></a>
+### 小体型角色的旧鞋一弯就像硬壳：用视觉等效的薄材料保鞋型与脚背折痕
+
+**原始证据**：[LAIKA 制作方商店](https://shop.laika.com/)，页面定位 “Norman's well-worn sneakers”：为保有足够耐用性又让布偶能穿，制作使用古董皮手套提供的薄皮。只借用按表演尺度选择视觉等效材料的思路；不推断电影的具体折痕设计，也不推荐购买或使用古董材料。
+
+<a id="source-crane-crowd-to-held-evidence"></a>
+### 群像大场面里要落到一个小证物：下沉一路缩窄观察对象
+
+**原始证据**：[Criterion 收录 ASC 摄影师 John Bailey 拆解《Notorious》](https://www.criterion.com/current/posts/6156-how-hitchcock-pulled-off-a-shot-for-the-ages)，定位开头宴会调度描述和附录片段：机位从楼梯高处看宴会，下降并接近 Alicia，最后停在她手中的钥匙。不同于本轮《Django Unchained》楼梯一镜随人物上升并在上层对话，本条通过缩窄注意范围，从公共空间交到私人携有的线索。
+
+<a id="source-ltx-dubit-exact-line-timing"></a>
+### 旧镜只改一句对白、嘴型还要对上：用完整新台词替换原句，不把翻译任务交给视频模型
+
+**原始证据**：[LTX 官方 Dub-It Beta](https://docs.ltx.io/open-source-model/feature-guides/audio/dub-it-beta)，页首适用范围及 Prompting：源视频提供画面及声音身份条件，提示传入完整新句，适当贴合原句时长和音节，不自动翻译；不声称音轨其余成分逐字节保留。这是官方说明核对，未运行模型。
