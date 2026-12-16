@@ -175,6 +175,8 @@
 - **触发**：听障家庭或照护改编把青年写成不可替代的唯一翻译和帮手，求学离开像失责 → [离家不是抛弃：让那个最想留下的人亲眼见一次别人也接得住](#adapt-care-role-lets-leaver-test-other-support)
 - **触发**：原著排版用缺字、空白泡泡或字掉了表示没接收全，改写时加旁白等于替人物补齐 → [人物只接收到半句话：下一步写他据哪半句误解，不补全给他](#adapt-translate-perception-gap-into-turn-taking)
 - **触发**：悬疑原著两位普通人用于证明案情，改编后除了提供证言和受惊就没自己的剧情 → [推理里的证人不是会说话的物证：让证词反过来给本人出难题](#adapt-witnesses-stop-being-only-procedural-evidence)
+- **触发**：原稿借当众羞辱让角色看清规则，改编时代/场所后原动作显得失真，而创作许可允许本地化动作 → [时代换了，羞辱变得更隐蔽：保留现场的权力关系，重写观众能看见的行为](#adapt-update-humiliation-preserve-power)
+- **触发**：原著靠心声解释当下判断，现场已有可信同伴，公开该判断不会泄密 → [主角要说出判断、但独白没有交锋：把可公开的部分交给能质疑并行动的既有同伴](#adapt-share-reason-with-existing-confidant)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -227,6 +229,9 @@
 - **触发**：扩写漫画世代线，正传旧角色结局已经成立，却想使旧事在新人身上产生新问题 → [漫画旧角色不是来客串：新人物第一次行动要承接前代尚未结束的负担](#adapt-canon-gap-makes-descendant-inherit-unfinished-burden)
 - **触发**：跨世代历史改编常用编年叙述，主题相同却想让当代线显示另一种可选途径 → [两代人的困境可以并剪：让相似压力换一个答案，不让后辈重演祖辈](#adapt-identity-pressure-parallel-by-asymmetric-choices)
 - **触发**：刑侦或市井改编跨南北，若只换方言服装，旧城里靠人介绍、接触的桥段在本地不可信 → [移到新城市别换招牌就完：重写大家会在哪遇到能办事的人](#adapt-district-rooted-genre-details-are-contact-opportunities)
+- **触发**：原著用文字交代人物所在的集体及其生活，改编仍需在一场会谈内把谈话与普通日常同时交代 → [会议只在讲社区，观众却看不见社区：换一个能让两层日常同时发生的会面地点](#adapt-meeting-location-shows-community)
+- **触发**：本集冲突已收束，但原作存在可在别人手里重现的证据；需要观众知道“这个人已经知道有问题”，而不是又听一遍真相 → [主角以为瞒过去了，集尾只需让另一人认出道具里的矛盾](#adapt-final-witness-spots-object-contradiction)
+- **触发**：原作本来由多名叙述者接力，改编要压缩嵌套结构；观众须认出是在换讲述权，不是跳到另一个无关事件 → [长篇改编要换叙述者：把交接放在两人都能认出的事件边界](#adapt-place-narrator-handoff-at-landmark)
 
 ## 影视改编案例正文
 
@@ -3545,6 +3550,71 @@
 
 <!-- end:adapt-audible-contradiction-selective-reaction -->
 
+<a id="adapt-update-humiliation-preserve-power"></a>
+### 时代换了，羞辱变得更隐蔽：保留现场的权力关系，重写观众能看见的行为
+
+**何时选用。** 原稿借当众羞辱让角色看清规则，改编时代/场所后原动作显得失真，而创作许可允许本地化动作。若原作的具体历史事件、原话本身是后续证据，则保留，不能以这条换事实。
+
+**写法。** 先锁原场景中谁能定规矩、观众何时知道谁被针对、主角当场能做或不能做什么。只换承载方式；用可观察的差别和一个后果让判断落地，不额外加旁白宣布受辱。对比时只看权力关系/角色选择是否还清楚，而不是统计保留了多少原句。
+
+**原创例。** 旧稿里老板拿来访者的口音当众起哄。改成今天的远程评审：主持人两次说“线路不清”而关掉同一人的麦克风，另一位说话同样含混却被邀请继续，来访者将原稿中要指出的问题改为贴进会议纪要。问旁观者“谁有发言权、谁改用什么方式、为什么”。这是改编阶段因果，不指定景别或工具用法。
+
+[出处与证据边界](#source-adapt-update-humiliation-preserve-power)（核查用）
+
+<!-- end:adapt-update-humiliation-preserve-power -->
+
+<a id="adapt-meeting-location-shows-community"></a>
+### 会议只在讲社区，观众却看不见社区：换一个能让两层日常同时发生的会面地点
+
+**何时选用。** 原著用文字交代人物所在的集体及其生活，改编仍需在一场会谈内把谈话与普通日常同时交代。剧情允许移动地点，或允许改变房间与公共区的视觉关系。**不用**：密谈、封闭空间或隔墙听不见本身就是情节证据；也不用给每场对白都加窗。
+
+**写法。** 列清原地点不能丢的选择、物件及私密度，再给这场戏补一件具代表性的背景行动，让它代替原文的一小段设定介绍。会面仍按原因果走，背景行动不另开支线、不抢证物揭晓。先改可拍的空间关系，再把镜头与特效留给分镜。
+
+**原创例。** 原文在镇公所里说排队等工的居民整天不能离开。若此会面本来就是公开的，把议事桌移到检工棚内侧，让同一个排队者拎着饭盒由坐等到天暗时仍在原处，然后再保留主角提出更改排班的决定。读者应能说出她为什么提议，且不出现第二轮设定说明。若该次会面须对外保密，则不挪桌，考虑会前的一次短交代。这是改编方法，不是机位、布景资产表或 MP4 指令。
+
+[出处与证据边界](#source-adapt-meeting-location-shows-community)（核查用）
+
+<!-- end:adapt-meeting-location-shows-community -->
+
+<a id="adapt-share-reason-with-existing-confidant"></a>
+### 主角要说出判断、但独白没有交锋：把可公开的部分交给能质疑并行动的既有同伴
+
+**何时选用。** 影视改编。原作靠心声交代主角准备怎么办，现场又已有可信同伴，且把这段判断说出来不会改变秘密的知情范围。若泄密会改变后续因果、人物此刻不能说话，或心声本身刻画自欺，保留短心声或改为行为证据，不硬塞对白。
+
+**写法。** 把心声拆成“看到的证据、做出的判断、不可说的动机”。能看见的证据留在画面，能公开的判断交给一句存在异议的问答，秘密只在非交代不可时保留一句心声。
+
+**原创例。** 门口积水向室内流；搭档问是不是有人刚进去，主角用鞋尖拦住他，说“水在往里吸，别跨线。”搭档改走侧阶，而主角认识记号的原因不泄露。看完应明白为什么改道，而不是只多听了一遍独白。
+
+[出处与证据边界](#source-adapt-share-reason-with-existing-confidant)（核查用）
+
+<!-- end:adapt-share-reason-with-existing-confidant -->
+
+<a id="adapt-final-witness-spots-object-contradiction"></a>
+### 主角以为瞒过去了，集尾只需让另一人认出道具里的矛盾
+
+**何时选用。** 本集冲突已收束，但原作存在可在别人手里重现的证据；需要观众知道“这个人已经知道有问题”，而不是又听一遍真相。若原作悬念靠证据未落入对方手里，或这一集不能泄露，不能为钩子提前发放证据。
+
+**写法。** 前段只埋一个观众看懂的识别信息，中段让主角按原作完成眼前目标；尾声把已存在的识别信息放回有资格查证的角色手里，留“正在比较”的动作，不追加追捕或解释。
+
+**原创例。** 主角顺利拿到临时通行证；值班员下班前收到了早先发出的交接照片，指尖停在本应缺角却完整的印章上。观众知道矛盾，仍不知道值班员明天如何处理。盖上照片就不成立，说明必须埋清识别信息而非只留皱眉。
+
+[出处与证据边界](#source-adapt-final-witness-spots-object-contradiction)（核查用）
+
+<!-- end:adapt-final-witness-spots-object-contradiction -->
+
+<a id="adapt-place-narrator-handoff-at-landmark"></a>
+### 长篇改编要换叙述者：把交接放在两人都能认出的事件边界
+
+**何时选用。** 原作本来由多名叙述者接力，改编要压缩嵌套结构；观众须认出是在换讲述权，不是跳到另一个无关事件。若只有一条视角链，只需改变一个镜头的注意力，不抬成分章。
+
+**写法。** 先写清是谁接过叙述和他真正能知道什么；把一段已有的地标事件作为边界，上一叙述者交既知结果，下一叙述者直接交此前未见的行动，不再演一遍结果。
+
+**原创例。** 车站断灯是两条口述的共同时间点；站长讲到灯灭为止，巡检员接上同一声警铃后自己离开检票窗的事。让只看一次的人说得出事实、叙述者和未知，不加无原文依据的第三个版本。
+
+[出处与证据边界](#source-adapt-place-narrator-handoff-at-landmark)（核查用）
+
+<!-- end:adapt-place-narrator-handoff-at-landmark -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -4556,6 +4626,31 @@
 ### 不写“他假装没听见”：让他只对一个更小的日常声音有反应
 
 **原始证据**：[主创访谈](https://www.motionpictures.org/2024/01/the-zone-of-interest-sound-designer-johnnie-burn-on-creating-the-soundscape-from-hell/)。《利益区域》声音设计师 Johnnie Burn 解释避免把关键画外声对齐人物反应，并举人物只回应室内小声的反差；只借叙事方法，不使用原素材。
+
+<a id="source-adapt-update-humiliation-preserve-power"></a>
+### 时代换了，羞辱变得更隐蔽：保留现场的权力关系，重写观众能看见的行为
+
+**依据**：[Netflix Tudum，剧集主创 Georgia Lee 对照《Partner Track》原著与剧集](https://www.netflix.com/tudum/articles/partner-track-book-vs-show)，第 32–35 行、From Page to Screen 的企业团建片段下方。Lee 明确说两版改了台上表演的具体形式，原因是保持同一问题的力度而让表达符合当下。这不是一条“删去不适台词”的规则。
+
+<a id="source-adapt-meeting-location-shows-community"></a>
+### 会议只在讲社区，观众却看不见社区：换一个能让两层日常同时发生的会面地点
+
+**出处**：[Netflix Tudum《The Thursday Murder Club》原书到电影](https://www.netflix.com/tudum/articles/thursday-murder-club-richard-osman-book-to-screen)，“Despite the character through lines”段。文章记载制作设计 James Merifield 将原书的封闭聚会处改成能看到园区的玻璃橘园；窗外可见居民活动。来源只证明地点安排和可见生活，不推断任何精确机位或剪辑顺序。
+
+<a id="source-adapt-share-reason-with-existing-confidant"></a>
+### 主角要说出判断、但独白没有交锋：把可公开的部分交给能质疑并行动的既有同伴
+
+**原始证据**：[Netflix Tudum《睡魔》漫画与剧集对照](https://www.netflix.com/tudum/articles/the-sandman-based-on-comic-books-show)，在“Do you need to read the graphic novels beforehand?”末段，剧集扩大原作渡鸦 Matthew 的戏份，让原由思维气泡交代的部分内容通过同伴交谈出现。这个例子与库里同剧餐馆两卡（Bette、John Dee）不同；质疑和共同决定是下文的迁移设计，并非声称剧集每次都这样做。
+
+<a id="source-adapt-final-witness-spots-object-contradiction"></a>
+### 主角以为瞒过去了，集尾只需让另一人认出道具里的矛盾
+
+**来源**：[Netflix Tudum《Ripley》结局，Does Tom Ripley get away with murder?](https://www.netflix.com/tudum/articles/ripley-ending-explained)。编导 Steven Zaillian 解释选择再给探员一个结尾瞬间；探员收到书，书中照片与其既有认知相冲突。与总册中同片 Caravaggio 跨年代呼应不同。
+
+<a id="source-adapt-place-narrator-handoff-at-landmark"></a>
+### 长篇改编要换叙述者：把交接放在两人都能认出的事件边界
+
+**原始证据**：[Netflix Tudum《Crafting Guillermo del Toro’s Frankenstein》](https://www.netflix.com/tudum/features/creating-frankenstein-guillermo-del-toro-crafts)，剪辑 Evan Schiff 复盘三段从北极序幕进入 Victor 与 Creature 各自讲述，和导演一起斟酌章节卡、旁白及造物诞生等标志事件的放置。另一[片方结构说明](https://www.netflix.com/tudum/articles/frankenstein-guillermo-del-toro-release-date-cast-photos)明确借鉴小说的船长框架。这支持分段锚点做法，不证明电影在换视角时逐帧重放。
 
 ## 退库存档（不参与选用）
 

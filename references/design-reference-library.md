@@ -149,6 +149,9 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：原服装不变；低姿态有真正承托面；长下摆必须在同镜由悬垂到压地或离地 → [长裙角色跪坐到地面时衣摆容易飘或穿：先画真实支撑，再画垂布与贴地布](#floor-kneel-skirt-support-contact-states)
 - **触发**：同一衣服同一步态通过前后两个角度复核；非转身余势、裙摆触地或再次定妆 → [常走路的长袍在换反打时总露馅：同一跨步以前斜、后斜同时验衣边](#costume-walk-cycle-dual-angle)
 - **触发**：近景同一个角色出汗、脏痕跨镜，位置按人物身体侧不换脸 → [人脸近景要接疲态或污痕：用同一张脸的局部状态，不再捏一张脸](#face-surface-state-on-stable-identity)
+- **触发**：中景必须一眼认出制服的硬挺身份，但目标动作要跨身、举手、弯肘或贴近物体；造型还没冻结 → [服装看起来像硬甲，但演员要抬臂：把硬度做进外观，不锁死关节](#armored-appearance-free-joint)
+- **触发**：角色必须自己开合衣服，还要一直看着对方，服装尚能设计 → [当面扣衣却不能丢对视：定好用手怎么拉，再定衣襟怎么合](#front-closure-holds-eyeline)
+- **触发**：资产设定，丧仪、工装、夜景或黑白片中角色须处在接近色系，又要读出身份与层次 → [低饱和或黑白群戏里衣服黏成一团：先用灰阶、织物和剪裁分出身份](#wardrobe-separation-in-grayscale)
 
 <a id="route-b3"></a>
 ### B3｜道具、屏幕、识别读数和尺寸
@@ -197,6 +200,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：微小主体确实要走完整条已定路线；不用于只比大小或省略赶路 → [微缩角色走向大门的镜头：先铺出整条实体脚点，再让角色逐步消耗这段距离](#miniature-route-visible-stepping-pads)
 - **触发**：初次进入祖宅、行会或公馆，原稿所述职业需要通过门厅到内室的同一动线看懂 → [首次进入行会家宅：入口认行当，内室认它还在怎么用](#entry-display-inner-work-wear)
 - **触发**：建筑必须挡住直射日光，几个机位却还要保持能解释的同一自然光路 → [极端日照场景母图：从遮热结构反推室内反光方向](#weather-constrained-bounce-shaft)
+- **触发**：设定明确有早期居民和后来的人群，单张场景母图需要展示共同设施而不把各群体画成同一种装饰 → [同一座城要看出谁先建、谁后来住进来：先设计共用主路，再设计各群体如何接入](#founder-network-and-later-crossing)
+- **触发**：狭长服务店的工作点需要面向等候者，方便街坊自然参与对话 → [狭长服务店需要像街坊会客厅：转朝向，不靠堆装饰](#service-shop-seating-faces-waiting-area)
 
 <a id="route-b5"></a>
 ### B5｜特效资产和状态图
@@ -284,6 +289,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：同一发光道具从携带改为双手承托；承托不中断，手和原底座可见，后续外部发光另拍 → [从携带到双手托奉一件发光道具：先分承托面和发光区，别让特效把换握和停稳盖掉](#prop-offer-support-below-live-core)
 - **触发**：已双手捧稳，允许被托物局部表演；近景需要读出近掌遮挡和腹底接触 → [双手捧着异形小生物的近镜：先锁承托位置，再让近侧手缘压住腹底](#hand-held-creature-contact-matte)
 - **触发**：剧本明确是半空接住；近远景各有不可互换的证据 → [半空接住的镜头：远景先留空隙，近景交代接点，再回远景证明下坠停了](#support-catch-wide-gap-insert-wide-arrest)
+- **触发**：人物或道具快速横移或翻转，起落点要看清，中程不需要读细节，风格允许二维卡通夸张 → [卡通快动作读不出方向：在两个清楚姿态之间只放一次有方向的色形](#colored-shape-between-strong-poses)
 
 <a id="route-c3"></a>
 ### C3｜发现、揭晓与视觉线索
@@ -340,6 +346,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：同一视点看吊物从近前升向固定出口；不用于主体从洞口探头或镜头穿出 → [固定开口中看东西越升越远的镜头：外沿保住尺寸，让物体缩小并露回一圈亮隙](#fixed-rim-depth-receding-silhouette)
 - **触发**：同镜人物眼神和线索都要看清，旁边亮道具抢注意，固定运镜和机位 → [双主体还要交代视线：压暗抢眼的背景物，不把发现者拍成发光体](#darken-distractor-keep-evidence)
 - **触发**：人物背向门内某处，分镜需要通过现有玻璃或相框看见来人，而且要交代这个看见从哪里成立 → [角色不直视却看见暗处来人：先摆出真实反射角，再决定演员停哪](#reflection-geometry-before-reveal-pan)
+- **触发**：分镜/表演 → [谈判一方先退开又决定开口：用固定双人景的前后距离演出来](#fixed-two-shot-withdraw-and-return)
 
 <a id="route-c5"></a>
 ### C5｜转场、镜头交接与跨镜连续
@@ -392,6 +399,9 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：宽镜须兼顾群众分区活动和主角去向；已有可走通的来路与目的地 → [群像大景要同时看清来路和目的地：先分停留岛、流动带与主角接近线，别把人平均铺满](#crowd-zones-flow-avoidance-wide)
 - **触发**：演员、木偶或拟物角色五官不能改变，但一条新消息必须让观众看见反应 → [戴硬壳面具的人听见坏消息：固定脸不动，停手和头向说情绪](#rigid-mask-reaction-visible-stop)
 - **触发**：行动目标没变但人物临时退缩，观众需要看见选择本身而非听一段自述 → [准备赴约却改变主意：同一个动作重新做，第二次做不完](#preparation-gesture-choice-reversal)
+- **触发**：一句话的字面意思和当场证据冲突，听者不方便说破，笑点在他听懂后的克制 → [借口越讲越离谱但不能被立刻拆穿：用听者克制的小动作接笑点](#listener-checks-contradiction-without-exposure)
+- **触发**：分镜/表演 → [礼貌引路人其实一直盯着你：先让其在新镜里早已就位，再延迟切走](#host-already-there-surveillance)
+- **触发**：坦白或迟疑要同时保留说者、听者和两人的距离，且反应要在句子之后才交 → [坦白不是单人特写：在双侧脸的原构图里把焦点交给另一人](#rack-focus-confession-two-profiles)
 
 <a id="route-d1"></a>
 ### D1｜从已定分镜写提示词：相机、起落时间、特效证据
@@ -417,6 +427,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：可灵 4.0 网页 Keyframes 多张独立定稿；为各图锁职责、上一镜出点与下一镜入点 → [多镜已定关键帧，切过去却会跳：给每张图写落帧职责，再写它从上一镜的哪个动作接上](#kling4-keyframe-per-cut-exit-cue)
 - **触发**：同一角色已准许背侧到正面机位；反应只在脸可读后发生 → [背影开场、正面才给反应：把环绕写成背面、侧面、反应落点，不写空转一圈](#ark-seedance20-orbit-reveal-face-on-cue)
 - **触发**：原镜允许改变景别；具体的视线变化才是节拍 → [小反应值得给观众看、但不能提前说破的镜头：视线到位后，只快速收紧一次](#runway-crash-zoom-on-readable-look)
+- **触发**：Runway Gen-4 图生视频，画面中的人或物要动，但机位要稳 → [Runway Gen-4 图生视频的固定机位反而漂移：把否定词改成看得见的不变量](#runway-gen4-positive-fixed-camera)
 
 <a id="route-d2"></a>
 ### D2｜图/视频参考怎么分工：身份、外观、动作与机位
@@ -451,6 +462,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：两次续段分别接双人对话和场景揭示 → [双人接话后才拉开远景的续段：上一拍留问句，下一拍才给场景证据](#extend-dialogue-by-speaker-and-reveal)
 - **触发**：H3 已有可用底片且要升清、核证原表演 → [已选动作升 2K 镜：H3 绑定原底片，不拿同首帧直出冒充同一条](#h3-i2va-regenerate-selected-take)
 - **触发**：仅限火山方舟 Seedance 2.0 实际提供轨道补齐的入口；两段已审核镜头之间缺可读状态过门，精确保留的两端留原轨；不套单片续写、只传首尾图片或其他入口 → [两段已定镜头之间补过门：用前段末态和后段首态写中段，严格保留的镜头留在剪辑轨](#ark20-gap-fill-preserve-approved-ends)
+- **触发**：Google Cloud Gemini platform 的 Omni Extend，输入比模型参考尾窗长，而下一拍依赖靠前的手势、物件状态或方位 → [Omni 续段接不住早先交代的动作：让关键状态出现在实际可读的尾窗](#omni-extension-tail-context-window)
 
 <a id="route-d4"></a>
 ### D4｜现有成片返修：换景、重打光、换物和画幅
@@ -500,6 +512,9 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：方舟 Seedance 2.5 参考图生视频有画内字；精确证据则另层 → [会动的字牌镜：选图定字形，号码口令必须准确时改用后期](#ark-ref2v-glyph-card-or-post)
 - **触发**：当前方舟 2.5 且重复对白字面、无字幕原生对白镜；有烧录参考另走已有节 → [双人对白镜：对白正文只写一次，语气挂回说话人，不让提示复述变成字幕](#ark-sd25-dialogue-once-no-overlay)
 - **触发**：只有原稿明确是普通人物情绪反应且画面误加高亮时调用，真正的异瞳或已定幻觉必须保留；不把反向约束当通用净化词。不自动套到 Seedance 2.0 Mini 的 APImart 入口 → [真人惊叹近景：让眼皮与呼吸演情绪，不把眼睛写成特效](#seedance25-emotion-not-glow)
+- **触发**：Gemini API 的 Interactions／Gemini Omni 1.2 Flash／新生成 → [同一镜想带两条动作参考，但交付要 15 秒：先决定哪条参考不可替代](#omni-duration-one-motion-reference)
+- **触发**：Google Cloud Gemini platform 的 Veo 文本生成视频，新生成，句子只应被说出、不该在画面上出现 → [Veo 把说出口的话画成字：先改台词界定，不删对白](#veo-dialogue-without-quote-marks)
+- **触发**：Dream Machine API v1 入口，不泛化到 Agents API、其他模型或桌面 UI；设备呼吸灯、曳动纹章等循环镜头，常误把双图首尾锚点与 loop 同时提交 → [Luma Dream Machine 同一段既要双图定首尾又要无缝循环：先分清哪个结果必须准确](#luma-loop-or-two-image-keyframes)
 
 ## A｜改编与开场
 
@@ -2193,6 +2208,65 @@ B 用原人物基准图为唯一身份锚；同机位同中性灯再留一张局
 <!-- end:shared-energy-pattern-distinct-light-roles -->
 
 
+<a id="armored-appearance-free-joint"></a>
+### 服装看起来像硬甲，但演员要抬臂：把硬度做进外观，不锁死关节
+
+**触发**：中景必须一眼认出制服的硬挺身份，但目标动作要跨身、举手、弯肘或贴近物体；造型还没冻结。不是解决衣服跨镜变脏，也不是已经做好的衣服换色。
+
+**设计取舍**：先标清哪些面积保持硬挺，哪些活动区只是“看起来硬”。肩灯与胸口鸟纹等固定识别件保持轮廓；近关节以可伸缩底层维持同色同纹，避免用实硬板跨过活动轴。定妆以相同中景曝光对比自然站立和实际大动作，不靠换材质或改机位掩盖卡肘。
+
+**原创盲验**：石库守门人制服需要刚挺的旧黑漆观感，还要双臂交叉验印。在胸面保留薄挺内衬，肘弯改同色弹性织物，印制仿旧漆盔纹；压臂时折线应出现于关节而不是胸牌。题“不能显出运动服软塌感，但要跨身验印”可用；题“整件壳本身是真硬物，而且撞击要让观众识别”不把硬物消失，回去设计分片或换动作。人工走题，无生成。
+
+[出处与证据边界](#source-armored-appearance-free-joint)（核查用）
+
+<!-- end:armored-appearance-free-joint -->
+
+<a id="front-closure-holds-eyeline"></a>
+### 当面扣衣却不能丢对视：定好用手怎么拉，再定衣襟怎么合
+
+**适用**：角色必须自己开合衣服，还要一直看着对方，服装尚能设计。若背扣必须由同僚系上、转身本身是剧情动作，或制式固定而不能改，不把扣子挪到前面。
+
+**怎么设计**：在定妆草图上标出手的握点、拉力方向、闭合后的叠襟位置、以及不需要转头就能摸到的范围。维持衣服的身份和轮廓；用同一斜前中景核对扣前、拉紧、扣好三个状态，手没有遮住反应，已扣好也能认出来。若看不到衣服状态，先调整握点或叠襟，不默认补特写。
+
+**原创反例与验收**：渡口接班人必须边扣防风外衣边盯住同僚；用左胸下方可盲摸的大木扣，手向下收紧，前后看同一角度，能读出眼神与衣襟搭合。若变为「必须由同僚帮她系背扣」则保留背扣，把转身表演交给分镜。正反题均为案头核对，未生图。
+
+[出处与证据边界](#source-front-closure-holds-eyeline)（核查用）
+
+<!-- end:front-closure-holds-eyeline -->
+
+<a id="founder-network-and-later-crossing"></a>
+### 同一座城要看出谁先建、谁后来住进来：先设计共用主路，再设计各群体如何接入
+
+**触发**：设定明确有早期居民和后来的人群，单张场景母图需要展示共同设施而不把各群体画成同一种装饰。不是仅用配色区分阵营；没有迁入史或并存需求，就不凭空造一层历史。
+
+**怎么设计**：用创立群体的物理习惯决定贯穿母图的公共主轴，用后来群体的实际通过方式决定支线如何接入。两条路径都要有真实落脚、入口、交接点和去处，别只贴文化纹样。道路通行先于建筑表皮，保持远景就能追踪主轴。原创例：浮台镇中央仍是一道潮汐平码头，山地居民的坡阶沿侧墙汇入口；两路在登船平台合并但不让坡阶堵住卸货。遮掉招牌仍能让读者画出两条通路才算资产设计可用。不指定镜头调度。
+
+[出处与证据边界](#source-founder-network-and-later-crossing)（核查用）
+
+<!-- end:founder-network-and-later-crossing -->
+
+<a id="wardrobe-separation-in-grayscale"></a>
+### 低饱和或黑白群戏里衣服黏成一团：先用灰阶、织物和剪裁分出身份
+
+**适用**：资产设定，丧仪、工装、夜景或黑白片中角色须处在接近色系，又要读出身份与层次。没有暗场聚集或色彩叙事需要时不机械限制色相；制服仍遵循时代、职业与群体共同制式。
+
+**怎么设计**：同画面先定灰阶邻接、再挑反光行为和轮廓三项。原创：煤站夜班，主管穿中灰紧织斜纹、挺直领线，维修工穿更暗的洗旧帆布、宽袖口露浅色补缝，访客大衣上身浅灰哑光、门襟窄。把三人缩小放共同中灰背景、转灰阶并模拟侧光，先看人和人能否分开，再看门襟与肩线区别；不要为区分身份破坏应有共用制服。
+
+[出处与证据边界](#source-wardrobe-separation-in-grayscale)（核查用）
+
+<!-- end:wardrobe-separation-in-grayscale -->
+
+<a id="service-shop-seating-faces-waiting-area"></a>
+### 狭长服务店需要像街坊会客厅：转朝向，不靠堆装饰
+
+**适用**：场景资产，剃头铺、修理摊、便民柜台需要让等候者自然参与，工作动作也须可信。私密诊疗或排队者不该看到操作，不套用。
+
+**怎么设计**：先确定工作点、候位和通行线，再画可交流的坐姿方向。原创：钥匙维修铺窄门进来，工作台横置于后半，坐凳斜对等候椅，邻里说话看得到操作者的脸，侧边仍空出员工绕过工作台的路。出一张空景图和一张带简略人形的站位验证图；随后擦掉人形时也能读懂谁坐哪儿，不靠墙面照片声明“这里很有人情味”。
+
+[出处与证据边界](#source-service-shop-seating-faces-waiting-area)（核查用）
+
+<!-- end:service-shop-seating-faces-waiting-area -->
+
 ## C｜打斗、特效、运镜、转场和表演
 
 <a id="genre-action-design"></a>
@@ -3843,6 +3917,65 @@ D 按同版 C 编译：“同侧平视，推车经过第一扇窗时才开始向
 <!-- end:preparation-gesture-choice-reversal -->
 
 
+<a id="colored-shape-between-strong-poses"></a>
+### 卡通快动作读不出方向：在两个清楚姿态之间只放一次有方向的色形
+
+**适用**：人物或道具快速横移或翻转，起落点要看清，中程不需要读细节，风格允许二维卡通夸张。**不用**：镜头要交代手指扣合或出示证据、材质要求写实、连续特效本身就是剧情状态。
+
+**分镜取舍**：先定出发的清轮廓、落定的清轮廓和主体识别色，再把夸张限制在中间。只从出发侧朝落点侧拉一块同色短形，别把背景和听者一起糊掉。末态恢复外形并让关键槽位可读。若装配接触才是因果，把接触放在下一拍、不是藏进色形。
+
+**原创验收**：蓝色检票夹从左手甩到右手，两手位置先明确，蓝形只掠过空隙，右手接住后蓝夹恢复可读轮廓，接好才把票夹入。静看起末帧应读得出前后位置，连看不出现第二只蓝夹；若题目改为必须看票何时入夹，改成两拍，不能继续用色形掩盖过程。
+
+[出处与证据边界](#source-colored-shape-between-strong-poses)（核查用）
+
+<!-- end:colored-shape-between-strong-poses -->
+
+<a id="listener-checks-contradiction-without-exposure"></a>
+### 借口越讲越离谱但不能被立刻拆穿：用听者克制的小动作接笑点
+
+**适用**：一句话的字面意思和当场证据冲突，听者不方便说破，笑点在他听懂后的克制。**不用**：需要第一次清晰展示物证、观众还不知道冲突事实，或说话者此刻做出的关键选择只能在他脸上读到。
+
+**分镜取舍**：先给观众一处客观反差，再让借口正常说下去。只在词义翻转后的呼吸间隔切听者，给一个没做完的动作（笔悬住、眼睛扫过矛盾物件），不要三个人轮流瞪眼。说话声可跨镜，反应不抢原台词、不另给一轮解释。下一拍回到谁决定把话接下去，保持场面方向。
+
+**原创验收**：仓管说货物一直没拆，观众刚看见台上那枚反放的封签。对方讲到“一直”时，审单员落笔前停住，再把写好的日期划掉，不说破。截听者反应，删台词仍能认出他注意到异常；若前镜没亮过封签则应先补物证，不先切反应。
+
+[出处与证据边界](#source-listener-checks-contradiction-without-exposure)（核查用）
+
+<!-- end:listener-checks-contradiction-without-exposure -->
+
+<a id="host-already-there-surveillance"></a>
+### 礼貌引路人其实一直盯着你：先让其在新镜里早已就位，再延迟切走
+
+**适用**：分镜/表演。表面接待、实际上控制动线的角色，观众应先感到不对劲，再从剧情确认。普通接待或需要明确交代抵达时间的镜头别用；不能无视空间路线让人像瞬移。
+
+**可迁移写法**：先在远景交代接待员与内廊相通；访客拐弯后，从他的提问切到内廊中景，接待员已在尽头微笑，不给入画镜；前景两人停下，她的笑只比寻常多停一拍；下一镜访客回看门牌，接待员肩影仍在画缘。观众先认出“她比我们更熟悉每一个出口”。遮掉对白后仍能分辨反常，不需要推脸、闪白或加一句“有人在监视”。
+
+[出处与证据边界](#source-host-already-there-surveillance)（核查用）
+
+<!-- end:host-already-there-surveillance -->
+
+<a id="fixed-two-shot-withdraw-and-return"></a>
+### 谈判一方先退开又决定开口：用固定双人景的前后距离演出来
+
+**适用**：分镜/表演。人物从回避变成愿意承担，场景至少有前后两层，距离变化本身能传达关系。只需观众看手里小证物，或距离在现实中无移动理由，不强撑同镜。
+
+**怎么排**：固定中全景，保留不动的一方作距离参照；另一方以合理的事务退到背景但保持可见，手停下后沿侧边走近，先进入前景再说决定句。只有说完后对方的反应改变剧情才切。原创：徒弟退到柜边收起账册，本以为师父会走；师父仍等在桌边，徒弟关上抽屉后主动回桌，把钥匙放到前景。无对白也应看懂“退出未遂，改为承担”，镜头不用替人物推进。
+
+[出处与证据边界](#source-fixed-two-shot-withdraw-and-return)（核查用）
+
+<!-- end:fixed-two-shot-withdraw-and-return -->
+
+<a id="rack-focus-confession-two-profiles"></a>
+### 坦白不是单人特写：在双侧脸的原构图里把焦点交给另一人
+
+**适用**：坦白或迟疑要同时保留说者、听者和两人的距离，且反应要在句子之后才交。两人的脸在同一景深平面时先改站位；只需交代细小物证则用独立细节镜。
+
+**怎么排**：斜侧中近景，前层说者脸和后层听者脸都露轮廓。说者先在清晰层；讲完和听者准备答话之间只做一次转焦，留说者在前层但不追脸。原创：店员承认弄丢交接簿，唇停到门边搭档把钥匙收掌才转过去，让他“打算留下”的细表情落在后层。勿在每个逗号来回拉焦，机位保持两人空间关系。
+
+[出处与证据边界](#source-rack-focus-confession-two-profiles)（核查用）
+
+<!-- end:rack-focus-confession-two-profiles -->
+
 ## D｜视频提示词与模型参考绑定
 
 <a id="h3-ref2va-audio-roles"></a>
@@ -4422,6 +4555,63 @@ D 按同版 C 编译：“同侧平视，推车经过第一扇窗时才开始向
 **负例。** 人在房间原大小不变但走廊变形 → 推拉变焦；从角色背面绕至前侧才能露脸 → 已有 D1 环绕；在全景锚定、只是生成物自己弯伸 → 已有 Runway Static。动态验证只看“原幅认环境、唯一快收服务转眼、停后确实能读原反应”，不是把术语当可执行指令。
 
 <!-- end:runway-crash-zoom-on-readable-look -->
+
+<a id="omni-duration-one-motion-reference"></a>
+### 同一镜想带两条动作参考，但交付要 15 秒：先决定哪条参考不可替代
+
+**触发与边界**：Gemini API 的 Interactions／Gemini Omni 1.2 Flash／新生成。当前文档区分允许上传的数量与模型能否跨视频理解，不把历史 1.1 演示当作今天的承诺。不是编辑或续写，亦不外推到 H3、即梦或 Flow。
+
+**最小改写**：把“按两段视频各自做，全长 15 秒”改成“附件 A 只给左侧木偶抬臂的节奏；右侧纸偶不参考 A，先垂手，左侧停住后它才侧身折起袖口；持续同一中景”。只随请求带 A，时长设在 response_format.duration，不靠文本争抢时长。如果两条都是不可替代的真实动作分解，回剪辑拆成短镜分别生成，而不是在同次调用猜两条参照的合成。
+
+**原创盲验**：输入“15 秒不切，左边挥臂、右边折袖各有视频，电机声要保留”；应读出 API 只传不可替代的一条，另一动作写成可观察的动作轨迹，电机声单独明确写，不声称从视频继承。离线文档和写法验收，无模型调用，未生成 MP4。
+
+[出处与证据边界](#source-omni-duration-one-motion-reference)（核查用）
+
+<!-- end:omni-duration-one-motion-reference -->
+
+<a id="veo-dialogue-without-quote-marks"></a>
+### Veo 把说出口的话画成字：先改台词界定，不删对白
+
+**适用**：Google Cloud Gemini platform 的 Veo 文本生成视频，新生成，句子只应被说出、不该在画面上出现。先核实际启用了支持音频的模型。如果文字是书证、门牌或用户要的字幕，不用这条把它抹掉；不改 H3、即梦等模板。
+
+**最小改写**：旧：维修员朝门外说：「把门留着。」新：维修员朝门外低声说：把门留着。 保持原字、说话人、说话时间和场景，用动作明确发声，不用引号把声词做成文本对象。若原镜含墙上字样，仍独立写在画面状态中。本条未调用模型；对照验证只比较对白有无、说话人是否正确、嘴边和画面下方有没有自动生成词条，场景本来的字仍须保留。字幕可另用后期，不拿删对白交换画面干净。
+
+[出处与证据边界](#source-veo-dialogue-without-quote-marks)（核查用）
+
+<!-- end:veo-dialogue-without-quote-marks -->
+
+<a id="luma-loop-or-two-image-keyframes"></a>
+### Luma Dream Machine 同一段既要双图定首尾又要无缝循环：先分清哪个结果必须准确
+
+**适用**：Dream Machine API v1 入口，不泛化到 Agents API、其他模型或桌面 UI；设备呼吸灯、曳动纹章等循环镜头，常误把双图首尾锚点与 loop 同时提交。
+
+**可迁移写法**：循环优先：只用首帧，启用 loop，正文写“固定机位，徽章不移动，蓝光由暗渐亮再回到起始亮度，只完成一个周期”，不另外指定新结尾姿态。准确状态优先：保留双图，关 loop，正文只写从 A 到 B 的过程；需要循环时另做重复剪辑并检查衔接，不假设反放适合烟、液体等有方向的动作。原地亮度周期与角色位移不要混在一个测试里。这里只验证文档请求契约，无付费模型实测，不保证首尾逐帧相等。
+
+[出处与证据边界](#source-luma-loop-or-two-image-keyframes)（核查用）
+
+<!-- end:luma-loop-or-two-image-keyframes -->
+
+<a id="runway-gen4-positive-fixed-camera"></a>
+### Runway Gen-4 图生视频的固定机位反而漂移：把否定词改成看得见的不变量
+
+**适用**：Runway Gen-4 图生视频，画面中的人或物要动，但机位要稳。与已收录的 Gen-4.5 文生井底仰视卡不同：这里处理现成首图与负向语法，不要求低仰角或用几何框架。其他厂商若明确支持独立负向字段，不套用这条。
+
+**怎么写**：旧：不要摇移，不要拉近，不要让桌子动。新：固定机位，中景构图保持不变。窗框与桌沿始终留在画面原位。纸页右下角被风掀起一次，随后平贴桌面。用画面里两条直边做核验，只考察人物或物体局部运动、边界是否漂移；其余与首图保持不变。没有本地模型样片，不宣称保证稳定。
+
+[出处与证据边界](#source-runway-gen4-positive-fixed-camera)（核查用）
+
+<!-- end:runway-gen4-positive-fixed-camera -->
+
+<a id="omni-extension-tail-context-window"></a>
+### Omni 续段接不住早先交代的动作：让关键状态出现在实际可读的尾窗
+
+**适用**：Google Cloud Gemini platform 的 Omni Extend，输入比模型参考尾窗长，而下一拍依赖靠前的手势、物件状态或方位。不是新生成参考图模式，也不是只检查返回文件有没有重复旧尾。
+
+**怎么写**：先快速回看最后 10 秒；若关键状态在尾窗之外，优先使用能合法接回的尾窗或把它变成新段起始可见状态，不把全片剧情再念一遍。原创：36 秒原片第 18 秒左手接到钥匙，第 26–36 秒已不再露手。续稿从“左掌已握钥匙，第一拍抬至门锁高度，镜头保持右侧视向”写起；若钥匙外观必须精确一致但没有尾窗证据，另作绑定清晰参考的独立接镜，不承诺 Extend 能记住。这里是文档核实，验收必须比对新段手别、状态和轴线。
+
+[出处与证据边界](#source-omni-extension-tail-context-window)（核查用）
+
+<!-- end:omni-extension-tail-context-window -->
 
 ## D｜提示词实写对照
 
@@ -5707,3 +5897,78 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 准备赴约却改变主意：同一个动作重新做，第二次做不完
 
 [剪辑师 Jérôme Eltabet 谈《The Substance》](https://blog.adobe.com/en/publish/2025/02/13/editing-oscar-nominee-the-substance-with-premiere-pro-after-effects)“favorite scene or moment”回答：镜前梳妆从赴约期待转为无法出门，剪辑节奏是关键；原创不是原片镜头或时码。 只引用来源与创作取舍；未引用时码、转存素材或调用生成。
+
+<a id="source-armored-appearance-free-joint"></a>
+### 服装看起来像硬甲，但演员要抬臂：把硬度做进外观，不锁死关节
+
+**证据**：[电影艺术与科学学院 Academy Originals 的 Judianna Makovsky 主创讲解](https://www.oscars.org/news/story-captain-america-winter-soldier-costume)，定位硬织物观感用弹力底料与印制纹理实现的段落。来源证明本体与表面观感可分工，不是保证图像模型能模拟真实织物弹力。现库在变形处留裁片的做法是改剪裁，此条优先改材料构成，目标是保持统一外观。
+
+<a id="source-omni-duration-one-motion-reference"></a>
+### 同一镜想带两条动作参考，但交付要 15 秒：先决定哪条参考不可替代
+
+**依据**：[Google 官方 Omni 文档｜Control video duration](https://aistudio.google.com/docs/omni#control-video-duration) + [Limitations](https://aistudio.google.com/docs/omni#limitations)：11–15 秒只支持一条最长 3 秒的视频参考；3–10 秒可传最多三条，但跨视频推理不受支持。参考视频在新生成中使用，视频参考的声音不作为声音参考。Google 的[历史演示](https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-omni-1-1-flash/#:~:text=Add%20video%20references)归档原写法，不作为 1.2 稳定性证据。
+
+<a id="source-colored-shape-between-strong-poses"></a>
+### 卡通快动作读不出方向：在两个清楚姿态之间只放一次有方向的色形
+
+**原始证据**：[Blender Studio《Sprite Fright》动画师 Pablo Fournier 的制作拆解](https://studio.blender.org/blog/one-thing-ive-learned-from-sprite-fright-animation-edition/)，定位 Motion Blur Without The Motion Blur，正文说明用定向色形连接左右位置；有公开停帧示例及动态对照。官方正文已读；不假定片中帧数、播放时码或 AI 执行成功率。
+
+<a id="source-listener-checks-contradiction-without-exposure"></a>
+### 借口越讲越离谱但不能被立刻拆穿：用听者克制的小动作接笑点
+
+**原始证据**：[Adobe 刊载《Greedy People》剪辑师 Jamie Kirkpatrick 的具体成片复盘](https://blog.adobe.com/en/publish/2024/09/05/behind-the-scenes-lionsgates-greedy-people-with-editor-jamie-kirkpatrick-ace)，按 “Tell us about a favorite scene…” 问答定位。主创明确指出 Keith 家中那场的说词被家人打岔、Will 听他说话时的小反应使场面好笑。原依据是具体场次的剪辑经验，不替成片编造切点或时码。
+
+<a id="source-front-closure-holds-eyeline"></a>
+### 当面扣衣却不能丢对视：定好用手怎么拉，再定衣襟怎么合
+
+**出处**：[《Nosferatu》服装设计 Linda Muir 在 Vogue 的第一人称制作复盘](https://www.vogue.com/article/nosferatu-costume-design-linda-muir-interview)，Ellen 段自紧胸衣一段。她选用可在身前自行收紧的结构，让表演者操作衣服时仍能看向两名对手演员。借的是扣件结构服务表演，不是历史服饰的通用规定。
+
+<a id="source-founder-network-and-later-crossing"></a>
+### 同一座城要看出谁先建、谁后来住进来：先设计共用主路，再设计各群体如何接入
+
+**来源**：[Pixar《Elemental》制作设定页](https://www.pixar.com/elemental)，找到 Wetro 及制作设计 Don Shank 的说明：水元素最早创城，运河为主要交通，其他元素带来各自的方式。它只证明共同网络与分支并存，不把片中每项交通泛化成统一结构。
+
+<a id="source-veo-dialogue-without-quote-marks"></a>
+### Veo 把说出口的话画成字：先改台词界定，不删对白
+
+**原始证据**：[Google Cloud Best practices for generating videos](https://docs.cloud.google.com/gemini/platform/models/video/best-practice?hl=en#avoid-quotation-marks) 的 Avoid quotation marks，有只改台词标点的官方写法对照。它是提示方式而非字幕开关，不保证不出文字。
+
+<a id="source-host-already-there-surveillance"></a>
+### 礼貌引路人其实一直盯着你：先让其在新镜里早已就位，再延迟切走
+
+**原始证据**：[Avid 剪辑师 Payton 访谈记录](https://www.avid.com/customer-stories/the-editor-is-the-audience)，章节“Cutting Fan Moments Without Turning Them Into Fan Art”谈《降世神通》Ba Sing Se：延长 Joo Dee 的微笑、切进她已经在场的镜头、在背景让观众再认出她。这里只取视觉调度，不规定声音。
+
+<a id="source-luma-loop-or-two-image-keyframes"></a>
+### Luma Dream Machine 同一段既要双图定首尾又要无缝循环：先分清哪个结果必须准确
+
+**原始证据**：[Dream Machine API Errors](https://docs.lumalabs.ai/docs/errors) 的 Before submission 明确双图 frame0/frame1 不支持 loop；[Video Generation](https://docs.lumalabs.ai/docs/video-generation) 有单起始帧加 loop 的官方请求示例。参数不兼容，补写“无缝”无法修复。
+
+<a id="source-wardrobe-separation-in-grayscale"></a>
+### 低饱和或黑白群戏里衣服黏成一团：先用灰阶、织物和剪裁分出身份
+
+**来源**：[Netflix Tudum《Ripley》制作设计，The Style / The quiet luxury of Dickie Greenleaf](https://www.netflix.com/tudum/features/ripley-series-locations-costumes-black-white-cinematography)。服装团队按年代地区查证，并在黑白目标下发展灰阶；角色访谈也谈及剪裁与动作感。下列材质组合为应用样例，非剧集实物复刻。
+
+<a id="source-fixed-two-shot-withdraw-and-return"></a>
+### 谈判一方先退开又决定开口：用固定双人景的前后距离演出来
+
+**来源**：[ASC《Blackout》摄影 Collin Brazie 与导演 Larry Fessenden 对谈](https://theasc.com/podcast/blackout-collin-brazie-and-larry-fessenden-123/)，定位“he’s still in the frame, but he gets smaller”段；导演说明退到背景、再走到前面决定讲述，坐下才接覆盖镜头。
+
+<a id="source-runway-gen4-positive-fixed-camera"></a>
+### Runway Gen-4 图生视频的固定机位反而漂移：把否定词改成看得见的不变量
+
+**来源**：[Runway Gen-4 Video Prompting Guide](https://help.runwayml.com/hc/en-us/articles/39789879462419-Gen-4-Video-Prompting-Guide)，“Use positive phrasing only”直接对照否定镜头运动与明确固定机位；“Focus on describing the motion”说明图像已经承担结构与外观。
+
+<a id="source-service-shop-seating-faces-waiting-area"></a>
+### 狭长服务店需要像街坊会客厅：转朝向，不靠堆装饰
+
+**原始证据**：[Pixar《Soul》世界设定 Barbershop](https://www.pixar.com/soul)，场景艺术指导 Paul Abadilla 说明考察纽约狭窄理发店时，发现男士理发时顾客可以背镜朝等候人，便于自然交谈。这是针对片中环境的观察，不是所有理发店规则。
+
+<a id="source-rack-focus-confession-two-profiles"></a>
+### 坦白不是单人特写：在双侧脸的原构图里把焦点交给另一人
+
+**原始证据**：[意大利摄影协会 Collettivo Chiaroscuro 专访《Isola》摄影 Valentina Caniglia](https://collettivochiaroscuro.com/a-light-suspended-in-time-conversation-with-valentina-caniglia-asc-ccs-about-isola-by-nora-jaenicke/?lang=en)，在 Ada 向 Joanna 坦白“没有人照顾过自己”的段落，摄影师明确两人同镜、常用侧脸及转焦。以下焦点切换拍点是迁移设计。
+
+<a id="source-omni-extension-tail-context-window"></a>
+### Omni 续段接不住早先交代的动作：让关键状态出现在实际可读的尾窗
+
+**原始证据**：[Google Cloud Extend videos](https://docs.cloud.google.com/gemini/platform/models/video/extend-videos?hl=en) 开头分模型：Gemini Omni 最多使用输入最后 10 秒生成 3–10 秒延展，返回可携带输入最后最多 30 秒；Veo 的同页合同不相同。可携带的旧画面不等于模型都会据以续拍。
