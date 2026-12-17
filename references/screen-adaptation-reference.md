@@ -53,6 +53,7 @@
 - **触发**：小说开场孩子看到成人异常，影视要避免上帝视角先定案以及谁看到的边界不清 → [孩子偶得的记录先成为家里的难题，而非立刻查案](#adapt-child-recording-enters-story-as-family-problem)
 - **触发**：改编古典传说时人物已经有观众熟悉的资格，却看不懂他为什么执意担一件事；允许调整事件之前的身份状态 → [英雄头衔不用一出场就发：让原本属于他的资格变成眼下的愿望](#adapt-delay-expert-rank-until-choice-earned)
 - **触发**：原文靠另一个调查者或汇报场景提前交代真相，改编却要让主角主动查出真相 → [调查戏被旁人提前讲完：把答案拆回主角能追到的证据](#adapt-investigator-earns-the-clue)
+- **触发**：原作的遥远过往与现在有明确因果，直接从现在起笔时，观众前几场只见异象却无从关心任何选择；同时故事允许较早亮出“有人做过这件事”，仍要保住触发原理、责任归属或接收方等后续悬念 → [科幻改编把源头放到开场：先给观众看到一次不可撤回的选择，不提前解释现代谜底](#historic-choice-echo-withhold-present-cause)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -96,6 +97,7 @@
 - **触发**：原作有人长期隐瞒，短剧把时间并短，结果还想照搬原作的愧疚或和好 → [缩掉欺瞒持续的几年：留下认错与被欺瞒者的选择](#adapt-wrongdoing-duration-changes-repair-burden)
 - **触发**：跨地区翻拍时原证据依赖旧习惯或已退场的服务，换成新物件也必须保住发现和验明的作用 → [本土化不能只换道具：要保住人物为什么会带着它](#adapt-localize-evidence-with-same-reason-for-possessing-it)
 - **触发**：小说可以反复跳回某个大事、再穿插家庭史；短集盲读时，首次观众却说不清谁作出什么决定、为什么此刻才作 → [原文用病发段和家史反复交叉：把让人读懂选择的事件先铺清](#adapt-chronology-preserve-choice-cause)
+- **触发**：长篇改编调整了中间事件，结局有一个读者记得的关系回收动作，但原著铺垫可能被删 → [支线已经改了，结尾还能不能留原著：先保护主关系的回收动作](#adapt-preserve-ending-action-rebuild-setup)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -186,6 +188,7 @@
 - **触发**：原文靠叙述区分人物的判断力和社会地位，影视版却靠结巴、吞回半句话、反复道歉同时表现两者，容易让观众误以为人物自己不知道答案 → [人物明明懂，却被改得像没主见：把“没说完”改成“说完了，没人接”](#adapt-finished-line-unheard)
 - **触发**：改编跨地区、阶层或行业的故事，原文以叙述交代那里的规矩，但影视版只剩风景、介绍词或一位专门讲解的本地人；观众看不出主角依自己的经验做事为什么行不通 → [外来主角一进陌生地方就什么都懂：把理解偏差写成会改变关系的一件事](#adapt-outsider-rule-changes-action)
 - **触发**：第一人称只听到传闻，作品故意不判定是怪力、误会还是人为；机械照搬会变成一群人轮流讲怪事，直拍超自然实体又会提前判案 → [原文靠转述保留闹鬼疑问：让观众感到异常，却不拍出异常的施动者](#adapt-uncertain-haunt-evidence)
+- **触发**：原作依靠回忆或内心独白表述“我不是那种人”到慢慢承担某种关系；改编需要将变化移到当下，且原作已给出她主动介入或照顾他人的依据 → [人物嘴上拒绝承担身份，观众却该看出她变了：让她主动做一次以前会推开的事](#identity-turn-via-voluntary-responsibility)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -242,6 +245,8 @@
 - **触发**：本集冲突已收束，但原作存在可在别人手里重现的证据；需要观众知道“这个人已经知道有问题”，而不是又听一遍真相 → [主角以为瞒过去了，集尾只需让另一人认出道具里的矛盾](#adapt-final-witness-spots-object-contradiction)
 - **触发**：原作本来由多名叙述者接力，改编要压缩嵌套结构；观众须认出是在换讲述权，不是跳到另一个无关事件 → [长篇改编要换叙述者：把交接放在两人都能认出的事件边界](#adapt-place-narrator-handoff-at-landmark)
 - **触发**：长篇压成短片时，原著在主线即将收束前才首次引入一组关系；他们的选择很重要，却会因没时间认识而显得是拖延 → [尾声突然换一批重要人物：把新关系提到开头，往事只补当下需要的原因](#adapt-open-with-late-relationship)
+- **触发**：原作有两条相对独立的主线，短片里交替出现却像两个作品；两线原本就共享一名人物，且他在各线面对不同关系和选择 → [改编双主线时，让同一个人带着不同关系穿过两条线](#shared-character-changes-obligation-across-plots)
+- **触发**：原作的同一行业、手艺或机构有数个时期的代表物，需要让观众在一场理解主角为什么非去不可，而不能把所有年代都另拍一遍 → [原作跨几年铺陈同一门手艺：用一次有理由的回顾展把旧成果摆到当下](#diegetic-retrospective-compresses-craft-eras)
 
 ## 影视改编案例正文
 
@@ -3755,6 +3760,71 @@
 
 <!-- end:adapt-uncertain-haunt-evidence -->
 
+<a id="shared-character-changes-obligation-across-plots"></a>
+### 改编双主线时，让同一个人带着不同关系穿过两条线
+
+**何时选用。** 原作有两条相对独立的主线，短片里交替出现却像两个作品；两线原本就共享一名人物，且他在各线面对不同关系和选择。没有原有关系或因果时，不强塞媒人，也不把两个只在主题上呼应的事件硬改成同一事件。
+
+**写法。** 列出两线各自不可替换的决定；再写共享人物在甲线找谁求什么、在乙线为什么反过来帮谁。初次转换时，先让观众认出他，再用对方的举动表明新的关系，不靠重复介绍。桥只负责让两线进入同一个故事世界，不能替任何主角完成关键决定。
+
+**原创例。** 修船工先来找姐姐签一张自己无权签的出航单；转到另一线，他把自己有权出借的压舱秤递给多年未出海的老朋友，但是否重返码头仍由对方决定。删掉人名旁白，看观众能否指出两处是同一个修船工、哪次他在求帮忙、哪次他在帮人，且不误读成压舱秤解决了签字。
+
+[出处与证据边界](#source-shared-character-changes-obligation-across-plots)（核查用）
+
+<!-- end:shared-character-changes-obligation-across-plots -->
+
+<a id="identity-turn-via-voluntary-responsibility"></a>
+### 人物嘴上拒绝承担身份，观众却该看出她变了：让她主动做一次以前会推开的事
+
+**何时选用。** 原作依靠回忆或内心独白表述“我不是那种人”到慢慢承担某种关系；改编需要将变化移到当下，且原作已给出她主动介入或照顾他人的依据。若原作刻意让她保持拒绝，或观众切实需要听到一层画面无法表达的矛盾，不强改成认领身份，也不删必要心声。
+
+**写法。** 先定她原来会怎么退出，然后找一件当下必须做选择的事，让她在可以退出时主动留下来做完。用接手物件、停下脚步或占住值班位置让观众看到代价；仍不必说“我变了”。关系若尚未确认，动作只交付态度的改变，不提前颁布身份。
+
+**原创例。** 老修表师之前只修钟、不收徒，把徒弟名册推回去。夜里听见少年在后厢把同一颗螺钉落掉第三次，她本可锁门离开，却解下自己的眼镜，按亮第二盏灯，把工具盘推过去示意重来。盲看应能说出她决定留下教，不应误以为收徒仪式或亲缘揭晓已发生。
+
+[出处与证据边界](#source-identity-turn-via-voluntary-responsibility)（核查用）
+
+<!-- end:identity-turn-via-voluntary-responsibility -->
+
+<a id="historic-choice-echo-withhold-present-cause"></a>
+### 科幻改编把源头放到开场：先给观众看到一次不可撤回的选择，不提前解释现代谜底
+
+**何时选用。** 原作的遥远过往与现在有明确因果，直接从现在起笔时，观众前几场只见异象却无从关心任何选择；同时故事允许较早亮出“有人做过这件事”，仍要保住触发原理、责任归属或接收方等后续悬念。不适用于原作最大反转就是“此事从未发生过或做的人并非此人”的情形。
+
+**写法。** 先把开场允许知道的事实、此时不能解释的问题分开；历史场只呈现当事人面前的两个选择和他实际做的那个。切到现实，让一项能被观察到的变化呼应它但不足以解谜；时间标记按需显式给出，避免观众把两场读成同时发生。
+
+**原创例。** 三十年前，值守员看到仪器不应发出的应答音，手从记录键移开，改按保留原带的键。今天的档案员第一次播放碎裂的磁带，未转动的计数盘却跳了一格。两场只交付“有人选择保留”和“现在确实不寻常”；保存出于什么目的、数字是谁改的留给后文。盲读要能分清时代和两个动作，又不能仅凭开头说出机制。
+
+[出处与证据边界](#source-historic-choice-echo-withhold-present-cause)（核查用）
+
+<!-- end:historic-choice-echo-withhold-present-cause -->
+
+<a id="diegetic-retrospective-compresses-craft-eras"></a>
+### 原作跨几年铺陈同一门手艺：用一次有理由的回顾展把旧成果摆到当下
+
+**何时选用。** 原作的同一行业、手艺或机构有数个时期的代表物，需要让观众在一场理解主角为什么非去不可，而不能把所有年代都另拍一遍。必须有当下角色能去的展示事件，不能将尚未发生的成果提前陈列，或把未经证实的展出当作真实史实。
+
+**写法。** 先找真有叙事用途的两三件旧物；再选一个允许回顾的当前活动，安排主角通过比较、触摸或选择拿到信息。让一期物件负责一项变化，最后由主角的选择收束；如果原作需要单独看到某一件如何诞生，保留那一场，不把它塞进回顾展代讲。
+
+**原创例。** 主角想把老码头的木制渡标交回原作坊。改编用船工会迁馆前的公藏展，把初代手刻件、改良浮标和最后一块带空位的底座摆进同一张桌。主角先把自己那块掉转，凹口恰与空位相合，才决定留下修复。盲读要看出这些并非同年制成，并能说明主角为何留下，而不必听完整行会历史。
+
+[出处与证据边界](#source-diegetic-retrospective-compresses-craft-eras)（核查用）
+
+<!-- end:diegetic-retrospective-compresses-craft-eras -->
+
+<a id="adapt-preserve-ending-action-rebuild-setup"></a>
+### 支线已经改了，结尾还能不能留原著：先保护主关系的回收动作
+
+**何时选用。** 长篇改编调整了中间事件，结局有一个读者记得的关系回收动作，但原著铺垫可能被删。若人物的最终选择已改变，不强拗成原结局。
+
+**写法。** 挑一个动作而非一整场台词，倒推它所需要的共同记忆和当下仍有效的关系。把共同记忆嵌进一场本来就要发生的新戏，不另加一段回顾；保证原结局动作现在仍由角色自己选择。
+
+**原创例。** 海岛兄弟最后用坏哨子和好。中段的童年回忆已删，就在逃雨的现实场让两人用旧哨的漏气声互相辨位；结尾哥哥把坏哨留在空椅上，弟弟听见同样短响才折返。不补人物解释，让未读原著的观众说明他认出了什么、为什么愿意回来。
+
+[出处与证据边界](#source-adapt-preserve-ending-action-rebuild-setup)（核查用）
+
+<!-- end:adapt-preserve-ending-action-rebuild-setup -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -4841,6 +4911,31 @@
 ### 原文靠转述保留闹鬼疑问：让观众感到异常，却不拍出异常的施动者
 
 **原始证据**：[Focus Features《The Little Stranger》原作与电影对读](https://www.focusfeatures.com/article/focus-book-club_the-little-stranger_sarah-waters)，定位 Faraday 从未直接目睹的段落：小说靠不完全可靠的人物转述，电影用加深的阴影与声响传达闹鬼感。本条借的是改编如何保留可知范围，不把具体镜头归给未核原片的时码。
+
+<a id="source-shared-character-changes-obligation-across-plots"></a>
+### 改编双主线时，让同一个人带着不同关系穿过两条线
+
+**原始证据**：[Focus Features《安娜·卡列尼娜》制作笔记](https://www.focusfeatures.com/article/from_novel_to_screenplay_to_unique_setting)。Joe Wright 说明两线由奥勃朗斯基串起：在一条线上他是向妹妹安娜求助的哥哥，在另一条线上是试着帮助列文的朋友。取的是同一人物在两线承担相反方向的关系行动，不照搬戏剧舞台或原片场序。
+
+<a id="source-identity-turn-via-voluntary-responsibility"></a>
+### 人物嘴上拒绝承担身份，观众却该看出她变了：让她主动做一次以前会推开的事
+
+**原始证据**：[Focus Features《Admission》改编笔记](https://www.focusfeatures.com/article/graduating_from_novel_to_screenplay)。编剧 Karen Croner 说电影将原著许多过去时内容放到现在发生；制片人与编剧具体指出，Portia 从公开排斥母亲角色，到开始像母亲一样对待 Jeremiah。这里借用角色先行动再被理解的机制，不把承担照顾写成确认亲缘，也不复述原片事件。
+
+<a id="source-historic-choice-echo-withhold-present-cause"></a>
+### 科幻改编把源头放到开场：先给观众看到一次不可撤回的选择，不提前解释现代谜底
+
+**原始证据**：[Netflix Tudum《3 Body Problem》片方资料](https://www.netflix.com/tudum/articles/3-body-problem-teaser-release-date)，What's it about 与 Why are some characters 不同两节。片方说明剧集起于 1960 年代中国的一项决定，影响延续到现在，主创列出调整事件先后和现代主要地点等做法。仅借影视版让年代源头与当代谜团相接的结构，不推断各版小说章节排序，亦不套腾讯剧版教学段的做法。
+
+<a id="source-diegetic-retrospective-compresses-craft-eras"></a>
+### 原作跨几年铺陈同一门手艺：用一次有理由的回顾展把旧成果摆到当下
+
+**原始证据**：[Focus Features 访《Mrs. Harris Goes to Paris》导演兼联合编剧 Anthony Fabian](https://www.focusfeatures.com/article/mrs-harris_anthony-fabian-interview)，fashion show 问答。片方保留 1957 年背景，但把秀改写为原书没有的周年回顾，让当年和较早的代表服饰在同一场相遇。借用的是给跨年物件一个同场理由，不是照搬服装、品牌或历史说法。
+
+<a id="source-adapt-preserve-ending-action-rebuild-setup"></a>
+### 支线已经改了，结尾还能不能留原著：先保护主关系的回收动作
+
+**原始证据**：[Netflix Tudum《Firefly Lane》结尾问答](https://www.netflix.com/tudum/articles/firefly-lane-season-2-ending-explainer) 的 “Is the ending the same as in the book?”：主创 Maggie Friedman 区分剧集自行发展的段落和回到原著的收尾，并指出轮椅与回忆盒两场保留自原作。倒推铺垫是迁移方法，不是主创原话。
 
 ## 退库存档（不参与选用）
 

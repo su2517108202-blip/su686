@@ -153,6 +153,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：角色必须自己开合衣服，还要一直看着对方，服装尚能设计 → [当面扣衣却不能丢对视：定好用手怎么拉，再定衣襟怎么合](#front-closure-holds-eyeline)
 - **触发**：资产设定，丧仪、工装、夜景或黑白片中角色须处在接近色系，又要读出身份与层次 → [低饱和或黑白群戏里衣服黏成一团：先用灰阶、织物和剪裁分出身份](#wardrobe-separation-in-grayscale)
 - **触发**：微缩、小体型或强风格化人物在近景要屈脚、踮脚或蹲下，常规写实皮鞋的厚度和缝边照搬后显得笨重，但仍须辨认出是那双旧鞋 → [小体型角色的旧鞋一弯就像硬壳：用视觉等效的薄材料保鞋型与脚背折痕](#miniature-shoe-flex-zone)
+- **触发**：主角在连续镜头里转肩或抬臂，服装有明确的细条、斜纹或格子；不区分裁片容易让纹样跨接缝乱走，看起来像变装 → [服装转身特写：让条纹跟裁片走，不要糊成一张贴在身体上的花纸](#cloth-pattern-follows-cut-panels)
 
 <a id="route-b3"></a>
 ### B3｜道具、屏幕、识别读数和尺寸
@@ -178,6 +179,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：角色自己攒成一台交通工具、移动工作台或故事道具，资产既要承载实际动作，也要让观众读到「谁做的」 → [角色亲手拼的载具太像工厂新品：给能用的结构与只为喜欢的装饰各一处证据](#handmade-vehicle-maker-signature)
 - **触发**：资产尚在定稿前，同一主体既有圆滑表面又有利落折边，几种半透明、珠光或透光叠层的设计都说得通，但转面后可能吞掉身份标记或误读成另一种材料 → [半透明角色在弧面上好看、到了硬边就像塑料：先锁造型，用同一试样选材质](#compare-materials-on-one-test-form)
 - **触发**：设计虚构异兽时，原故事给定的体形、习性或额外器官确实要上镜执行爬、伏、跃等动作，现有拼接设计看不出哪处支撑身体 → [异兽看着像随意拼了几种动物：先用一种动物决定负重和起跳](#creature-primary-animal-load-path)
+- **触发**：叙事要求从特写分清旧修补和当下损伤，但生成稿把每条边都刷成同色破损，导致角色认不出哪处曾修 → [道具近景要看出早就补过、如今又掉漆：把补料、底材和积灰拆成三个不同区域](#prop-repair-patch-vs-fresh-chip)
+- **触发**：角色会先后操作同一种屏幕或工作终端，画面既要交付同一个剧情事实，又要看出两人的熟悉程度、工作习惯或取舍 → [同一台设备要显出两个人的使用习惯：固定硬件，区别默认入口和手上动作](#shared-device-distinct-role-habits)
 
 <a id="route-b4"></a>
 ### B4｜场景空间、内外景和材质
@@ -212,6 +215,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：科幻或奇幻场景表面舒适，服务布局却让居民越来越少亲自做决定 → [庇护地悄悄替居民作决定：先设计默认便捷动线，再给一次主动选择留出口](#comfort-default-route-and-exit)
 - **触发**：鸟屋、废塔、停产工坊等本来不能正常使用、却已成角色秘密据点 → [废墟是小人物的秘密住处：同一处破损留下旧用途，也露出他怎么改着用](#ruin-retains-repaired-use)
 - **触发**：古堡、山门或矿镇必须在第一张母图就看出建了很久，并且只能长在这块地形上 → [山城像一座建筑贴在山上：先让山体决定墙基和入口](#hill-town-terrain-sets-entry)
+- **触发**：科幻站体、山城索道或大型机械场景会反复出现，后续有人在门边、面板旁操作；如果只出一张壮观远景，近镜容易换掉尺度、接口与外形 → [科幻大场景既要远景成体系又要贴近能操作：先定共用模块，再细化会上镜的节点](#repeat-environment-module-refine-contact)
+- **触发**：手绘风格的固定场景会反复与人物互动，静帧只有颗粒或水彩滤镜，素材仍像塑料 → [手绘场景做成资产会像塑料：先定纸底与影边，再按景深减少纹样](#painted-scene-material-depth-layers)
 
 <a id="route-b5"></a>
 ### B5｜特效资产和状态图
@@ -320,6 +325,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：镜头要暗示旧物移开，空位的边界比台词更值得先被看见 → [柜面近景发现东西被动过：先同框给积灰和干净断口](#dust-missing-shape-discovery)
 - **触发**：惊悚、悬疑或轻喜剧里，观众应先知道某个方向值得怀疑，但还不能看到声源全貌 → [声音来自另一处、人物还没动：摄影机先找到落点，等人物自己进画确认](#pan-ahead-to-unseen-sound)
 - **触发**：同场对话的关键信息是某人主动靠近、退开或接管谈话，观众要在持续表演中读出这个决定，但摇摄总等人物已跨出才追 → [接话人边说边跨过来、摄像机总追晚半拍：在重心先变时给入画留位置](#frame-space-on-weight-shift)
+- **触发**：已有素材能看到同款道具或同一物理关系，结尾解决问题时却像临时变出来；缺一个早期能被看到的证据，不必重做整场 → [高潮用到的规则没铺垫、现有素材又缺专用镜头：从原素材拼一拍只负责埋线索](#existing-footage-plants-missing-payoff-evidence)
 
 <a id="route-c4"></a>
 ### C4｜机位、空间站位和竖版取舍
@@ -383,6 +389,9 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：两段原有画面要跨时间连接，但没有可补拍的转场镜 → [没有专用转场素材：用现有动作接到另一个时间](#found-motion-cross-time-cut)
 - **触发**：异界、幻觉或由人物触发的空间状态变化，切前切后是同一个几何位置，观众要读出世界变了而不是人突然换房间 → [同一房间要在触碰后换到异界：一去一回沿同一条机位轨迹](#reverse-path-world-transition)
 - **触发**：同一暗场镜头里，观众必须先确认手里是什么、再读到人物意识到什么；若脸和证物同时明亮，信息先后被打平 → [暗场要先看清手里的证物再看清反应：分两拍分配局部亮度](#dark-shot-light-evidence-before-face)
+- **触发**：一组角色从安静地点走向活动现场，目标是让观众感到他们越来越兴奋，而不是交代每一步路线 → [人物走向热闹场所：先给一次走得过去的路，再收紧镜头让情绪自己升温](#quiet-route-to-crowded-arrival)
+- **触发**：几个人在同一桌争论，当前对话已有交叠；一个闪回只需改变观众对某句话的理解，不能把发言、回应和时间点搅在一起 → [多人桌戏已经抢话，还要插旧事：把回到现在的那一拍先留出来](#flashback-return-on-unfinished-table-action)
+- **触发**：两条素材机位相近，较好的表演条缺少上镜已存在的背景物，换另一条会损失反应 → [两次拍摄只有一条表演到位，却少了背景连续物：保主演动作，把补拍范围画小](#protect-performance-repair-background-continuity)
 
 <a id="route-c6"></a>
 ### C6｜表演、对白、群像、画内字和声音
@@ -422,6 +431,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：坦白或迟疑要同时保留说者、听者和两人的距离，且反应要在句子之后才交 → [坦白不是单人特写：在双侧脸的原构图里把焦点交给另一人](#rack-focus-confession-two-profiles)
 - **触发**：对话发生在座背、隔断或门柱旁，两人并不同时需要被看见，情绪变化比台词交替更重要 → [隔物对话想留在一条镜头：用遮挡交接情绪，不按台词轮流摇](#conversation-occlusion-handoff)
 - **触发**：同一场交谈或通话先要看清角色努力抓住关系的细微反应，接着人物主动结束或接受分离 → [告别话中从抓紧到放下：先轻收焦距，等最后一句落地再让机位后退](#zoom-hold-dolly-release)
+- **触发**：一场对话已交付矛盾和人物选择，接下来仍须让观众感到关系的后果；继续解释反而重复 → [对话伤到人，下一场不要再说伤心：给同场人物一段共同动作，但不把它拍成和好](#shared-task-after-wounding-line)
 
 <a id="route-d1"></a>
 ### D1｜从已定分镜写提示词：相机、起落时间、特效证据
@@ -448,6 +458,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：同一角色已准许背侧到正面机位；反应只在脸可读后发生 → [背影开场、正面才给反应：把环绕写成背面、侧面、反应落点，不写空转一圈](#ark-seedance20-orbit-reveal-face-on-cue)
 - **触发**：原镜允许改变景别；具体的视线变化才是节拍 → [小反应值得给观众看、但不能提前说破的镜头：视线到位后，只快速收紧一次](#runway-crash-zoom-on-readable-look)
 - **触发**：Runway Gen-4 图生视频，画面中的人或物要动，但机位要稳 → [Runway Gen-4 图生视频的固定机位反而漂移：把否定词改成看得见的不变量](#runway-gen4-positive-fixed-camera)
+- **触发**：用 Runway Dev 的 `h3_max`，已审核角色关系、手部动作、停顿点或必须执行的叙事顺序，正在追查模型是否按原文演出 → [H3 Max 严格复现已审稿时，先把提示扩写关掉，别把扩写变化当作原提示失败](#h3-max-approved-prompt-expansion-baseline)
 
 <a id="route-d2"></a>
 ### D2｜图/视频参考怎么分工：身份、外观、动作与机位
@@ -545,6 +556,10 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：Google Cloud Gemini platform 的 Veo 文本生成视频，新生成，句子只应被说出、不该在画面上出现 → [Veo 把说出口的话画成字：先改台词界定，不删对白](#veo-dialogue-without-quote-marks)
 - **触发**：Dream Machine API v1 入口，不泛化到 Agents API、其他模型或桌面 UI；设备呼吸灯、曳动纹章等循环镜头，常误把双图首尾锚点与 loop 同时提交 → [Luma Dream Machine 同一段既要双图定首尾又要无缝循环：先分清哪个结果必须准确](#luma-loop-or-two-image-keyframes)
 - **触发**：Runway 图生视频，Gen‑4.5 官方样例支持该判断；首帧的尘尾、拖影、悬空姿势或冲刺线与已定静止主体矛盾 → [主角应静止但首图像正在冲：先清掉错误动势，再原样重试提示词](#clean-first-frame-conflicting-motion)
+- **触发**：Runway API 的 Kling O3 图生视频既有两三段明确的镜头/动作时长，又有人想拿指定尾图锁终点 → [可灵 O3 一条片要准时换动作、又想锁死尾帧：先选优先级，不同时提交](#kling-o3-end-frame-or-multiprompt)
+- **触发**：Google Cloud Gemini platform 的 veo-3.1-generate-001，用 asset reference images 时交付剪辑只需约 4 秒，生成镜头却只能提交 8 秒 → [Veo 角色参考镜只需 4 秒，但接口要 8 秒：写可剪出点，不把剩余时间硬写成新戏](#veo-reference-eight-seconds-editable-four)
+- **触发**：通过 Runway API 使用 `seedance2_5`，已准备先试镜再保留一条升清晰度；动作节拍、参考资产或对白尚需修改时，先判是否该换草稿，不给增强请求追加修正指令 → [Seedance 2.5 从 480p 草稿升 1080p：先确认动作能用，改内容不是增强](#seedance25-approved-draft-enhance)
+- **触发**：Runway Dev API 的 Seedance 2.0 / Fast / Mini（文生、图生或视频生视频），输出的细绳、颗粒或小纹样泛方块，人物动作和镜头已基本符合要求 → [细纹像破碎噪点，但动作已经对：Seedance 2.0 先分辨压缩和画面错误](#seedance2-bitrate-compression-not-motion)
 
 ## A｜改编与开场
 
@@ -2413,6 +2428,71 @@ B 用原人物基准图为唯一身份锚；同机位同中性灯再留一张局
 
 <!-- end:miniature-shoe-flex-zone -->
 
+<a id="prop-repair-patch-vs-fresh-chip"></a>
+### 道具近景要看出早就补过、如今又掉漆：把补料、底材和积灰拆成三个不同区域
+
+**适用**： 叙事要求从特写分清旧修补和当下损伤，但生成稿把每条边都刷成同色破损，导致角色认不出哪处曾修。仅是远景普通做旧、原文没有旧修补、或需要从真实照片断定未知检修历史时，不编造分层或增加伤痕。
+
+**写法**： 将同一视角画成干净底材和三个小区：旧修补留在原接缝里且与漆面略不同；这一次脱落的边缘才露出底材；灰只在不常擦碰处积起。只让剧情要辨认的状态变化，其余身份标记、倒角、接缝锁定；分清形变与表面层变化，不让掉漆自动长成裂缝。
+
+**原创例**： 红色投信匣左下角早用米白补料填过一条细缝，刚擦碰的漆片只在它旁边露出灰金属，灰泥仍压在未被碰到的提手槽里。把擦碰前后用同角度叠看，只有露底区改变；盲看可区分先前的填补和刚发生的擦碰，不能仅凭痕迹判断是谁碰的。
+
+[出处与证据边界](#source-prop-repair-patch-vs-fresh-chip)（核查用）
+
+<!-- end:prop-repair-patch-vs-fresh-chip -->
+
+<a id="cloth-pattern-follows-cut-panels"></a>
+### 服装转身特写：让条纹跟裁片走，不要糊成一张贴在身体上的花纸
+
+**适用**： 主角在连续镜头里转肩或抬臂，服装有明确的细条、斜纹或格子；不区分裁片容易让纹样跨接缝乱走，看起来像变装。纯色远景不必加纹样；不是所有真实接缝都对花，只有原设定明确要对花的位置才对齐。
+
+**写法**： 先写能看见的接缝，再给前身、袖、滚边各自的布纹方向与尺度。分清故意错向的滚边、必须连续的对花点和允许折断的位置；一张局部检验图同时露出两块相邻裁片，不要求重新设计整套衣装。翻面或抬肩时让花纹随布折转、遮挡，不随屏幕保持平直。
+
+**原创例**： 海图抄绘员的靛青短褂，胸前细灰条竖向，曲臂时袖条沿上臂转折；领缘是独立的斜裁滚条，只有前襟重叠边两侧细线对齐。先看平站，再看抬手把纸递给人：领口还是同一条斜滚边，肩缝两边方向可不同，袖口不能凭空换成宽条。
+
+[出处与证据边界](#source-cloth-pattern-follows-cut-panels)（核查用）
+
+<!-- end:cloth-pattern-follows-cut-panels -->
+
+<a id="repeat-environment-module-refine-contact"></a>
+### 科幻大场景既要远景成体系又要贴近能操作：先定共用模块，再细化会上镜的节点
+
+**适用**： 科幻站体、山城索道或大型机械场景会反复出现，后续有人在门边、面板旁操作；如果只出一张壮观远景，近镜容易换掉尺度、接口与外形。当原作强调每一栋建筑都是独立历史遗迹时，不应硬塞一种模块。
+
+**写法**： 在同一套造型里定两三个可辨认的模块、接口相对位置和一个人尺度参照。远景靠重复识别体系，用用途差异打破均匀；近景只给人物实际触碰或被剧情识别的节点加结构细节。把近景设定放回远景，能指到原位才算完成，不靠画面文字解释。
+
+**原创例**： 山谷温室三座塔都沿用三角舷窗和腰部两条引水管，检测塔比其余塔多一个短检修平台。远镜能找到它；近镜保留三角窗与双管，只给平台上角色拉开的检修盖添铰链、握边和开盖空间。将近镜按统一视角缩回远景，检查盖子没有挤到窗或跨到隔壁塔。
+
+[出处与证据边界](#source-repeat-environment-module-refine-contact)（核查用）
+
+<!-- end:repeat-environment-module-refine-contact -->
+
+<a id="shared-device-distinct-role-habits"></a>
+### 同一台设备要显出两个人的使用习惯：固定硬件，区别默认入口和手上动作
+
+**适用**： 角色会先后操作同一种屏幕或工作终端，画面既要交付同一个剧情事实，又要看出两人的熟悉程度、工作习惯或取舍。区别必须有剧本支持，不用年龄替代能力，也不要为了对比把同一设备换成另一品牌或时代。对仅显示一行必要文字、并不承担人物信息的屏幕，不额外设计操作差异。
+
+**写法**： 资产图先锁屏幕外框、常驻操作位和剧情要读的唯一反馈，再分角色给出“从哪进入、在哪里停、用什么确认”。常驻逻辑相同；有原文证据时才区分个人快捷方式或依赖实体标记。让手部动作和屏幕反馈能在相邻镜头里对上，临时测试文案不混进最终界面。
+
+**原创例**： 两人轮用一台旧渡口终端查同一班次。值守员贴纸标住左下常用开关，先压键再等屏幕变绿；临时调度员从桌面已置顶的班次入口直达，同样看到绿灯与同一条延时状态。盲看既能确认是同一设备、读到同一事实，也能看出哪个人才有长期使用的痕迹；换角色年龄而不改动作，习惯判断仍应成立。
+
+[出处与证据边界](#source-shared-device-distinct-role-habits)（核查用）
+
+<!-- end:shared-device-distinct-role-habits -->
+
+<a id="painted-scene-material-depth-layers"></a>
+### 手绘场景做成资产会像塑料：先定纸底与影边，再按景深减少纹样
+
+**适用**： 手绘风格的固定场景会反复与人物互动，静帧只有颗粒或水彩滤镜，素材仍像塑料。写实金属必须靠反射辨形时不套用扁平处理。
+
+**写法**： 将统一纸纹底、局部色块与轮廓分开；先标明光暗交界在哪里，再允许纸纤维轻度打破边缘，不把噪点覆到所有细节。按前、中、远层约定同一套纸感但不同粗细：手要碰的位置可读，远处用粗色块淡去。
+
+**原创例**： 纸灯修补铺，近处工作台切口和折痕清晰，台面影边像一笔干刷；中景纸盒只留折边，远处木架和灯影退成两层淡墨。出一张日间、一张夜间，同一折痕与层距应稳定，换光不变材质也不吞针孔。
+
+[出处与证据边界](#source-painted-scene-material-depth-layers)（核查用）
+
+<!-- end:painted-scene-material-depth-layers -->
+
 ## C｜打斗、特效、运镜、转场和表演
 
 <a id="genre-action-design"></a>
@@ -4238,6 +4318,71 @@ D 按同版 C 编译：“同侧平视，推车经过第一扇窗时才开始向
 
 <!-- end:crane-crowd-to-held-evidence -->
 
+<a id="shared-task-after-wounding-line"></a>
+### 对话伤到人，下一场不要再说伤心：给同场人物一段共同动作，但不把它拍成和好
+
+**适用**： 一场对话已交付矛盾和人物选择，接下来仍须让观众感到关系的后果；继续解释反而重复。人物原本就有一件可无对白共同做的事，而且关系不能在这一拍自动修复。若缺的是新事实、事件决定或必要答复，不拿抒情蒙太奇代替。
+
+**写法**： 保住上一场造成的关系变化；下一段用原故事允许的共同小任务，让动作完成却不出现恢复亲密的默认反应。在宽位先看懂他们为什么同时在场，随后只加一处可读的不同步、接物方式或实际距离。环境音或临时无音乐版先审，看完仍不能说他们已经和好。
+
+**原创例**： 散场后两人照例把展板搬回储藏间。甲托起自己一端，乙半拍后才抬；进门时顺势一起避开门槛，放下后甲把手留在板沿，乙只把门挂好，没有回身。关掉声音也应能看出他们仍能配合工作、但前一场的话没被收回；若被读成冷战升级或彻底和解，先改收尾的停留和视线，不补解释对白。
+
+[出处与证据边界](#source-shared-task-after-wounding-line)（核查用）
+
+<!-- end:shared-task-after-wounding-line -->
+
+<a id="quiet-route-to-crowded-arrival"></a>
+### 人物走向热闹场所：先给一次走得过去的路，再收紧镜头让情绪自己升温
+
+**适用**： 一组角色从安静地点走向活动现场，目标是让观众感到他们越来越兴奋，而不是交代每一步路线。入口必须空间清晰；若进场时有重要告示、排队规则或安全信息，不为提速剪掉必要的阅读和反应时间。
+
+**写法**： 用一个有目标方向的会合镜头交代出发；到入口前，以能接上的动作收短画面空白，保留一个能确认“真的进去了”的跨界动作；入场后才让环境中互不重复的细节接力，每个镜头只交付一个新刺激。保留表情动机，别只把整段播放速度拉快。
+
+**原创例**： 两个孩子在钟楼下碰头，远处纸灯已经越过院墙；以同一朝向越过拱门后切手递灯杆、脚避开一截彩绳、脸上扫过一片暖灯，最后在同伴看见最大的灯时停一拍。静音审一遍，应画得出入口方向，也能指明哪一刻情绪从期待变成亲眼看见；去掉任意两张同类型灯笼特写，节奏不应反而变清楚。
+
+[出处与证据边界](#source-quiet-route-to-crowded-arrival)（核查用）
+
+<!-- end:quiet-route-to-crowded-arrival -->
+
+<a id="existing-footage-plants-missing-payoff-evidence"></a>
+### 高潮用到的规则没铺垫、现有素材又缺专用镜头：从原素材拼一拍只负责埋线索
+
+**适用**： 已有素材能看到同款道具或同一物理关系，结尾解决问题时却像临时变出来；缺一个早期能被看到的证据，不必重做整场。重组只能用于允许重剪的虚构素材，不伪造纪实事件；若明示规则需要真正的原因、对话或不同资产，不靠错接补出假因果。
+
+**写法**： 从高潮倒推观众只需提前看见哪一项证据，再选空间、视线或道具状态能接的素材，组织成一次不起眼的动作结果。视效仅补同一画面中的连续性细节，不把两个不相干角色的举动拼成责任指控。先做无特效粗剪，确认证据已能被看见，再考虑少量补画。
+
+**原创例**： 结尾要靠茶馆老窗半开时木牌的影子刚好遮住记号。可从晨间现有窗框、整理木牌两个镜头借出短段，接一个桌面补画，让影子自然扫过标记一次，不提前解释之后为何有用。试读时，第一次看能指出木牌会投影；到结尾才理解用意，且没有误以为早场已有人刻意掩盖。
+
+[出处与证据边界](#source-existing-footage-plants-missing-payoff-evidence)（核查用）
+
+<!-- end:existing-footage-plants-missing-payoff-evidence -->
+
+<a id="flashback-return-on-unfinished-table-action"></a>
+### 多人桌戏已经抢话，还要插旧事：把回到现在的那一拍先留出来
+
+**适用**： 几个人在同一桌争论，当前对话已有交叠；一个闪回只需改变观众对某句话的理解，不能把发言、回应和时间点搅在一起。不用于必须完整交代往事的独立场；若现在这句听不清，先理发言关系，不靠更多闪回掩盖。
+
+**写法**： 先画出现在这句由谁说、谁接、谁因它改变动作；决定闪回必须回答的唯一具体问题，只交付这一项。离桌前给一个当前证据，回桌后第一拍接原未完成的动作或应答；过去不必跟现实用同一画风，时间跳转须有可辨信号。若用现在声音越过过去画面，先锁住当前关键字与声源，不在同一瞬间叠两句都必须懂的话。
+
+**原创例**： 四人桌边争执时一人说“我没拿过那枚章”，姐姐把茶杯推到桌中央，杯底碰到章盒。插入前夜同一盒内已经空掉的一眼，回到现在以杯沿停住和对面问“那盒呢？”完成应答。检查读者能分清谁否认、空盒发生在何时、闪回只证实章不在而不证明窃取者。试剪丢掉回桌动作时若像跳到新场，就先修回来，不加解释旁白。
+
+[出处与证据边界](#source-flashback-return-on-unfinished-table-action)（核查用）
+
+<!-- end:flashback-return-on-unfinished-table-action -->
+
+<a id="protect-performance-repair-background-continuity"></a>
+### 两次拍摄只有一条表演到位，却少了背景连续物：保主演动作，把补拍范围画小
+
+**适用**： 两条素材机位相近，较好的表演条缺少上镜已存在的背景物，换另一条会损失反应。背景物是连续性，不是决定人物行动的证据；如需互动、明显遮挡或剧情归因，另做完整镜头。
+
+**写法**： 分镜先标不可换的动作和遮挡时刻，再标可单独补拍的背景范围；须同机位方向、光线、距离，保留进入退出画面的空间。若能在动作空档让背景物退出则不用补；如后期补入，只动局部，不另改主演的读秒和反应。
+
+**原创例**： 园圃工人读到撤园公告的瞬间抬手又放下，最好的那次拍摄缺了上一镜穿过花坛的独轮推车。安排同机位补录推车在墙根缓缓经过，保持在人物身后、不越过手臂。连看前后两镜，既确认推车行进无折返，也确认目光仍落在放手那一刻。
+
+[出处与证据边界](#source-protect-performance-repair-background-continuity)（核查用）
+
+<!-- end:protect-performance-repair-background-continuity -->
+
 ## D｜视频提示词与模型参考绑定
 
 <a id="h3-ref2va-audio-roles"></a>
@@ -4984,6 +5129,71 @@ D 按同版 C 编译：“同侧平视，推车经过第一扇窗时才开始向
 [出处与证据边界](#source-ltx-dubit-exact-line-timing)（核查用）
 
 <!-- end:ltx-dubit-exact-line-timing -->
+
+<a id="kling-o3-end-frame-or-multiprompt"></a>
+### 可灵 O3 一条片要准时换动作、又想锁死尾帧：先选优先级，不同时提交
+
+**适用**： Runway API 的 Kling O3 图生视频既有两三段明确的镜头/动作时长，又有人想拿指定尾图锁终点。若实际用的是别家 O3、可灵原站、剪辑软件或文生视频，不直接搬用字段；普通文字描述不是对秒或对像素的保证。
+
+**写法**： 判定交付哪项不可放松：剪辑一定要对接指定结束画面时，用首尾帧，正文只写一条通顺的动作因果，不另传结构化多段；分段节拍更重要时，用首帧加多段、各段写自己的动作和结束状态，不传尾帧，尾部留时间停稳。若两项都硬性，拆成不同镜头并在已有确认帧接切，不指望互斥字段同时生效。
+
+**原创例**： 修复师打开古钟侧门，接镜必须与一张带刻痕的齿轮图严格对位。首尾帧版写“她把盖门慢慢托开，阴影退出，刻痕露全后停住”，对照出口构图；若切点更重要而尾图只是示意，则用 O3 首帧 + 3 秒托门、3 秒阴影离开刻痕、2 秒停住，验段点与末尾可读性，不要求末帧复刻参考图。读取提交预览时确认两种参数从不共存。
+
+[出处与证据边界](#source-kling-o3-end-frame-or-multiprompt)（核查用）
+
+<!-- end:kling-o3-end-frame-or-multiprompt -->
+
+<a id="veo-reference-eight-seconds-editable-four"></a>
+### Veo 角色参考镜只需 4 秒，但接口要 8 秒：写可剪出点，不把剩余时间硬写成新戏
+
+**适用**： Google Cloud Gemini platform 的 veo-3.1-generate-001，用 asset reference images 时交付剪辑只需约 4 秒，生成镜头却只能提交 8 秒。不是对首末帧、同品牌全部入口或服务商包装的泛化；整个 8 秒若都要交付，按真实戏量重做节奏，不套下面留量。
+
+**写法**： 把可用的一段动作放在前半；指定切点前已有可读结果，随后让人物维持同一个已经成立的姿势与方向，只有呼吸等自然余量，不追加关键事件。若镜头承担精确的连续对白或节拍，先选可落剪的声画窗口，不将 8 秒整体加速到 4 秒。回片从实际结果找出点，不能因为提示里写了秒数就假定对帧。
+
+**原创例**： 参考案卷管理员形象，把抽屉拉开、拾起旧票并露出角标的动作写在前约 4 秒；角标可读后手稳在案边，眼睛仍看票，窗帘轻动，余段不追加转头或台词。剪辑核对从开头到有效出点能否保住“拉开→拾起→角标可读”；若角标到第 6 秒才看清，不把 4 秒处裁成一个无结果镜头。
+
+[出处与证据边界](#source-veo-reference-eight-seconds-editable-four)（核查用）
+
+<!-- end:veo-reference-eight-seconds-editable-four -->
+
+<a id="seedance25-approved-draft-enhance"></a>
+### Seedance 2.5 从 480p 草稿升 1080p：先确认动作能用，改内容不是增强
+
+**适用**： 通过 Runway API 使用 `seedance2_5`，已准备先试镜再保留一条升清晰度；动作节拍、参考资产或对白尚需修改时，先判是否该换草稿，不给增强请求追加修正指令。不泛化给 2.5 Flash、即梦页面或别的转接商。
+
+**写法**： 把取舍放到 480p 阶段：先看角色身份、动作因果、镜头出点及对白位置，480p 看不清的小纹理不要单独判死。走位或故事信息错了就改草稿；走位对了、细节不够清楚才保留成功任务 ID 做增强。增强后重新核关键帧和口型，不把参数沿用等同于剪辑点完全不变。
+
+**原创例**： 女邮差扶住被风吹开的门，先稳门再递信，收件人确实接住才切。若 480p 已读得出两个动作却看不清信封压纹，可选增强；若手尚未碰门信就飞过去，重写起手和交接，不能在增强时多塞一句。记下已选草稿和确认时刻，增强片复查手、门和信在切点的状态。
+
+[出处与证据边界](#source-seedance25-approved-draft-enhance)（核查用）
+
+<!-- end:seedance25-approved-draft-enhance -->
+
+<a id="h3-max-approved-prompt-expansion-baseline"></a>
+### H3 Max 严格复现已审稿时，先把提示扩写关掉，别把扩写变化当作原提示失败
+
+**适用**： 用 Runway Dev 的 `h3_max`，已审核角色关系、手部动作、停顿点或必须执行的叙事顺序，正在追查模型是否按原文演出。初期只是找风格、没有严格动作锁点时，可以另选扩写，不把关闭设成所有模型的通用默认。
+
+**写法**： 先把优先顺序直接写进一段可演的提示，并保存发送的正文与实际模式。需定位时先交付不扩写基线；若获准做对照，只改模式，保持原文、帧、时长和可固定的条件相同。逐项比动作前后、接触与出点；若两种都偏，回头消除正文自己的矛盾，不把单次随机差异说成扩写翻案。
+
+**原创例**： 灯塔巡检员先扣紧透明罩，再转灯舵；灯束只在舵指向海口后亮起，最后停在海图上同一个遮挡区。若结果自动先亮灯再碰罩，用原稿和不扩写设置保留基线；两段都看“扣紧→转动→发亮”是否可见，不因更亮更炫就判断改写更对。
+
+[出处与证据边界](#source-h3-max-approved-prompt-expansion-baseline)（核查用）
+
+<!-- end:h3-max-approved-prompt-expansion-baseline -->
+
+<a id="seedance2-bitrate-compression-not-motion"></a>
+### 细纹像破碎噪点，但动作已经对：Seedance 2.0 先分辨压缩和画面错误
+
+**适用**： Runway Dev API 的 Seedance 2.0 / Fast / Mini（文生、图生或视频生视频），输出的细绳、颗粒或小纹样泛方块，人物动作和镜头已基本符合要求。本条不适用于其他供应商页面、不用于修关节、闪烁或补素材中本不存在的细节。
+
+**写法**： 先看原厂下载文件，排除播放器转码；再查看压缩痕迹是否成片集中在运动中的细部。如获准对照，保留原提示、帧比、时长、输入图和其他可控参数，仅将默认 `bitrate: "standard"` 改为 `bitrate: "high"`；两次生成可能并非同一画面，不能把所有变化归因于码率。不是已生成片的免付费增强。
+
+**原创例**： 桌边固定机位，手沿细格布边平移木尺，现有镜头姿势与速度都正确。先用源文件逐帧看，区分格线边缘断续的编码噪点和格纹本身错位；只有前者疑似压缩时才对照输出，验收格线可读且木尺动作未变。
+
+[出处与证据边界](#source-seedance2-bitrate-compression-not-motion)（核查用）
+
+<!-- end:seedance2-bitrate-compression-not-motion -->
 
 ## D｜提示词实写对照
 
@@ -6494,3 +6704,78 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 旧镜只改一句对白、嘴型还要对上：用完整新台词替换原句，不把翻译任务交给视频模型
 
 **原始证据**：[LTX 官方 Dub-It Beta](https://docs.ltx.io/open-source-model/feature-guides/audio/dub-it-beta)，页首适用范围及 Prompting：源视频提供画面及声音身份条件，提示传入完整新句，适当贴合原句时长和音节，不自动翻译；不声称音轨其余成分逐字节保留。这是官方说明核对，未运行模型。
+
+<a id="source-prop-repair-patch-vs-fresh-chip"></a>
+### 道具近景要看出早就补过、如今又掉漆：把补料、底材和积灰拆成三个不同区域
+
+**原始证据**：[RenderMan 刊载的《Making an F1 Toy Car》制作拆解](https://renderman.pixar.com/f1-toy-car)，Texturing 段查 Color to Mask：作者用基础色隔离局部区域，分别叠加掉漆、灰尘、填补料与轻度磨损。来源是作者的数字资产案例，不表示其作品里每一痕迹都有下面的原创剧情意义。
+
+<a id="source-shared-task-after-wounding-line"></a>
+### 对话伤到人，下一场不要再说伤心：给同场人物一段共同动作，但不把它拍成和好
+
+**原始证据**：[剪辑师 Graham Mason 谈《Good One》](https://blog.adobe.com/en/publish/2024/01/24/producer-editor-graham-mason-used-adobe-creative-cloud-edit-sundances-good-one)，favorite scene 段：一次令人心碎的场景之后接两人游泳的无对白段落，剪辑加入最终获许可的音乐。只采样从冲突转到无对白共同行为的结构，不推断两人固定站位、真实片长，亦不复用音乐。
+
+<a id="source-kling-o3-end-frame-or-multiprompt"></a>
+### 可灵 O3 一条片要准时换动作、又想锁死尾帧：先选优先级，不同时提交
+
+**原始证据**：[Runway Dev《API Input Parameters》Kling 段](https://docs.dev.runwayml.com/assets/inputs/)。文档说明 Kling O3 的图生视频尾关键帧不能与 `providerSettings.multiPrompt` 同用；该段给出每条提示的长度及分段数量、时长约束。已核文档，未发生成请求。
+
+<a id="source-cloth-pattern-follows-cut-panels"></a>
+### 服装转身特写：让条纹跟裁片走，不要糊成一张贴在身体上的花纸
+
+**原始证据**：[RenderMan《Making of The Princess》制作拆解](https://prod.renderman.pixar.com/making-of-the-princess)，Texturing and UVs 段。作者为让反复布纹正确贴合服装接缝，选择展开的断缝和拉直的边，并用棋盘格预检。这里迁移的是按裁片定方向与检查，不要求图像模型暴露三维贴图参数。
+
+<a id="source-quiet-route-to-crowded-arrival"></a>
+### 人物走向热闹场所：先给一次走得过去的路，再收紧镜头让情绪自己升温
+
+**原始证据**：[剪辑师 Arielle Zakowski 谈《Dìdi（弟弟）》](https://blog.adobe.com/en/publish/2024/01/22/editor-arielle-zakowski-shares-how-she-edited-sundance-feature-film-didi-using-adobe-creative-cloud-tools)，favorite scene 段。她举王王在公园见朋友到泳池派对的片段，团队不断压紧剪辑，让能量接近孩子们身处聚会时的兴奋。来源没有披露具体镜长；下面的节拍和取景是迁移设计，不是原片复刻。
+
+<a id="source-veo-reference-eight-seconds-editable-four"></a>
+### Veo 角色参考镜只需 4 秒，但接口要 8 秒：写可剪出点，不把剩余时间硬写成新戏
+
+**原始证据**：[Google Cloud《Veo 3.1》模型说明](https://docs.cloud.google.com/gemini/platform/models/veo/3-1-generate?hl=en)，核 Video generation 支持 Asset images，以及 Technical specifications 将常规时长与参考图转视频固定 8 秒区分。模型页列英语提示；下文中文只用于审阅写法，不是对直接中文提交效果的承诺。未运行模型。
+
+<a id="source-repeat-environment-module-refine-contact"></a>
+### 科幻大场景既要远景成体系又要贴近能操作：先定共用模块，再细化会上镜的节点
+
+**原始证据**：[Framestore《Geostorm》制作拆解](https://www.framestore.com/work/geostorm)，ISS Build 和 The Testudo Net 段。工作室把站体用门、面板、太阳能阵列、管件等组件反复组合；天气卫星枢纽有变体，团队集中细化后来会进近镜的少数节点。只借做资产家族与分配细节的方法，不沿用比例或资产。
+
+<a id="source-existing-footage-plants-missing-payoff-evidence"></a>
+### 高潮用到的规则没铺垫、现有素材又缺专用镜头：从原素材拼一拍只负责埋线索
+
+**原始证据**：[剪辑师 Geoffrey Boothby 谈《Didn’t Die》](https://blog.adobe.com/en/publish/2025/01/26/sundance-2025-editing-didnt-die-a-thriller-about-podcasting-in-a-zombie-apocalypse)，favorite scene 段。结尾需要铺垫，但未拍专用素材；他经导演同意组合其他场次的画面和少量视效补出这段。访谈没有揭晓具体镜头或伏笔内容；例子是原创迁移。
+
+<a id="source-seedance25-approved-draft-enhance"></a>
+### Seedance 2.5 从 480p 草稿升 1080p：先确认动作能用，改内容不是增强
+
+**原始证据**：[Runway Dev《Seedance 2.5 draft mode》](https://docs.dev.runwayml.com/guides/models/#seedance-25-draft-mode)。API 指南写明先以 `draft: true` 做 480p；同账号成功任务须在创建后 7 天内以模型和 `draftTaskId` 向文生视频入口提交，沿用时长、素材、提示、种子与声音等，产物是 1080p 并另计费，不接受一同修改这些输入。这里只核文档，未调用，也不保证逐帧相同。
+
+<a id="source-shared-device-distinct-role-habits"></a>
+### 同一台设备要显出两个人的使用习惯：固定硬件，区别默认入口和手上动作
+
+**原始证据**：[编剧、导演兼剪辑 Josh Margolin 谈《Thelma》](https://blog.adobe.com/en/publish/2024/01/18/director-writer-editor-josh-margolin-uses-adobe-premiere-pro-bring-thelma-sundance-stage)，post-production challenges 段。他说屏幕视效既传递剧情也显出人物，团队给不同年龄角色使用技术的方式设计不同的观感。其访谈不列出具体手势与界面版式，下面只迁移设计原则。
+
+<a id="source-flashback-return-on-unfinished-table-action"></a>
+### 多人桌戏已经抢话，还要插旧事：把回到现在的那一拍先留出来
+
+**原始证据**：[剪辑师 Bryan Mason 谈《Jimpa》](https://blog.adobe.com/en/publish/2025/02/12/sundance-2025-editor-bryan-mason-on-making-of-jimpa)，favorite scene 与 post-production challenges 段。他描述六人咖啡桌戏、重叠对白、双机覆盖，以及在快速对话中穿插闪回；闪回效果也经过声音和混录协作。来源不公开逐个切点，以下时间与镜位是设计建议。
+
+<a id="source-h3-max-approved-prompt-expansion-baseline"></a>
+### H3 Max 严格复现已审稿时，先把提示扩写关掉，别把扩写变化当作原提示失败
+
+**原始证据**：[Runway Dev《MiniMax H3 Max on Runway Dev》](https://docs.dev.runwayml.com/changelog/#minimax-h3-max-on-runway-dev) 与[输入指南](https://docs.dev.runwayml.com/assets/inputs/)的模型段：`promptExpansionMode` 允许不做提示扩写（`disabled`）、短改写（默认 `balanced`）或更充分改写（`quality`）。这是该转接入口的参数，不外推到秘塔、海螺网页或普通 H3；关闭扩写不担保逐字执行，未发生成请求。
+
+<a id="source-painted-scene-material-depth-layers"></a>
+### 手绘场景做成资产会像塑料：先定纸底与影边，再按景深减少纹样
+
+**原始证据**：[Pixar RenderMan《The Making of Cardboard》](https://renderman.pixar.com/stories/the-making-of-cardboard) “Texturing process for Cardboard” 后的制作团队说明：平色、光影终止线的手绘化、扫描纸纹以及由深度控制的远景画笔化。原创迁移不等同于生成模型已复现。
+
+<a id="source-protect-performance-repair-background-continuity"></a>
+### 两次拍摄只有一条表演到位，却少了背景连续物：保主演动作，把补拍范围画小
+
+**原始证据**：[Adobe 访《Sabar Bonda》剪辑师 Anadi Athaley](https://blog.adobe.com/en/publish/2025/01/27/sundance-2025-how-editor-anadi-athaley-brought-sabar-bonda-to-life-with-premiere-pro)，剪辑师明确叙述从另一条素材取猫做局部补入，以保住所选表演；非同机位生成测试。
+
+<a id="source-seedance2-bitrate-compression-not-motion"></a>
+### 细纹像破碎噪点，但动作已经对：Seedance 2.0 先分辨压缩和画面错误
+
+**原始证据**：[Runway Dev《Professional outputs》](https://docs.dev.runwayml.com/guides/professional-outputs/) 的 Seedance 2.0 高码率小节及 [API Input Parameters](https://docs.dev.runwayml.com/assets/inputs/) 对应模型条目；高码率保留更多细节且文件更大。未调用生成。
