@@ -129,6 +129,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：一个标志性独立部件跨不同人物佩戴；人物身份与尺寸不改，同一件有旧痕和明确过渡状态 → [标志部件换到另一个角色身上：同一件的轮廓别重做，新佩戴者也不能换长相](#transfer-signature-silhouette-part-between-cast)
 - **触发**：同一角色临时乔装，场内的人需要先认错；到原定一拍才露一处可认回真身的旧特征 → [乔装角色要让同场人短暂认错：新剪影先成立，真身只留一处能被镜头揭开的破绽](#disguise-cover-original-tell)
 - **触发**：同族角色换正侧背角度就像换了材质，且需要保住同族与个体差异 → [树皮、石纹等异形角色：让纹理沿脸到后脑连续生长](#bark-face-grain-direction)
+- **触发**：同一人物或异形跨清洁、沾污、擦拭等状态反复出场，面部或肢体原有的花纹容易和泥灰混成一片 → [同一角色有旧纹、又会沾上新污迹：固定身份层，把污染单独做成剧情状态](#identity-marks-versus-temporary-dirt)
 
 <a id="route-b2"></a>
 ### B2｜服装、饰纹和接触表情资产
@@ -154,6 +155,9 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：资产设定，丧仪、工装、夜景或黑白片中角色须处在接近色系，又要读出身份与层次 → [低饱和或黑白群戏里衣服黏成一团：先用灰阶、织物和剪裁分出身份](#wardrobe-separation-in-grayscale)
 - **触发**：微缩、小体型或强风格化人物在近景要屈脚、踮脚或蹲下，常规写实皮鞋的厚度和缝边照搬后显得笨重，但仍须辨认出是那双旧鞋 → [小体型角色的旧鞋一弯就像硬壳：用视觉等效的薄材料保鞋型与脚背折痕](#miniature-shoe-flex-zone)
 - **触发**：主角在连续镜头里转肩或抬臂，服装有明确的细条、斜纹或格子；不区分裁片容易让纹样跨接缝乱走，看起来像变装 → [服装转身特写：让条纹跟裁片走，不要糊成一张贴在身体上的花纸](#cloth-pattern-follows-cut-panels)
+- **触发**：角色先应以无脸形象出现，揭晓前仍有侧拍或贴近镜头；面罩材质看起来像悬浮贴纸，或高光一变就透出身份 → [反光面罩要藏脸到揭晓：先锁面罩与领口接合，再定不同角度该反出什么](#reflective-visor-fit-delayed-face)
+- **触发**：有真人服装照片，但角色头身比、肩宽或四肢粗细与真人不同；照搬照片会把宽松画成臃肿，把短装画成长衣 → [把真人服装做成风格化角色资产：先重画剪裁轮廓，再保留识别细节](#live-costume-to-stylized-cut)
+- **触发**：角色设计有天然物的形象隐喻，但仍需穿现实可活动的服装；直接写“像某种昆虫”“矿石质感”容易把角色长成怪物，或让布料看成硬壳 → [让服装像甲壳或矿石而不变成道具：把参照拆成外形、分区和织物表现](#natural-shape-to-garment-panels)
 
 <a id="route-b3"></a>
 ### B3｜道具、屏幕、识别读数和尺寸
@@ -181,6 +185,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：设计虚构异兽时，原故事给定的体形、习性或额外器官确实要上镜执行爬、伏、跃等动作，现有拼接设计看不出哪处支撑身体 → [异兽看着像随意拼了几种动物：先用一种动物决定负重和起跳](#creature-primary-animal-load-path)
 - **触发**：叙事要求从特写分清旧修补和当下损伤，但生成稿把每条边都刷成同色破损，导致角色认不出哪处曾修 → [道具近景要看出早就补过、如今又掉漆：把补料、底材和积灰拆成三个不同区域](#prop-repair-patch-vs-fresh-chip)
 - **触发**：角色会先后操作同一种屏幕或工作终端，画面既要交付同一个剧情事实，又要看出两人的熟悉程度、工作习惯或取舍 → [同一台设备要显出两个人的使用习惯：固定硬件，区别默认入口和手上动作](#shared-device-distinct-role-habits)
+- **触发**：玄幻、童话或科幻中同一件日用品被放大，观众要先认出旧物、再相信人物能靠它完成新动作 → [普通小物放大后要被当工具使用：保留识别轮廓，按新用途定接触面](#ordinary-prop-scaled-to-new-use)
 
 <a id="route-b4"></a>
 ### B4｜场景空间、内外景和材质
@@ -432,6 +437,11 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：对话发生在座背、隔断或门柱旁，两人并不同时需要被看见，情绪变化比台词交替更重要 → [隔物对话想留在一条镜头：用遮挡交接情绪，不按台词轮流摇](#conversation-occlusion-handoff)
 - **触发**：同一场交谈或通话先要看清角色努力抓住关系的细微反应，接着人物主动结束或接受分离 → [告别话中从抓紧到放下：先轻收焦距，等最后一句落地再让机位后退](#zoom-hold-dolly-release)
 - **触发**：一场对话已交付矛盾和人物选择，接下来仍须让观众感到关系的后果；继续解释反而重复 → [对话伤到人，下一场不要再说伤心：给同场人物一段共同动作，但不把它拍成和好](#shared-task-after-wounding-line)
+- **触发**：一段对话从轻松逐渐转为让人不安，靠双方反应改变读法，而不是某句台词本身揭底 → [谈笑还没停，观众却该先觉出不对：让接话动作逐渐失效，再给明确反应](#conversation-replies-stop-landing)
+- **触发**：场面已有完整对白，但真正改变关系的那句前面有多轮试探；全拍说话人的嘴会把每句变成一样重 → [坦白前有多句铺垫：先决定哪些话要看听者，把不切镜留给真正开口的一拍](#dialogue-preparation-before-confession-hold)
+- **触发**：人物的举动需要由宠物或拟真生物回应，但设计只写了“很感动”“很害怕”，没写能拍到什么 → [无对白动物或生物要替场面回应：先标出真实的小动作，再决定何时切回人](#observable-animal-response-cues)
+- **触发**：人物认真地把空椅、旧钟或别的物件当谈话对象，喜感或哀伤取决于人们是否照常给“对方”留回应空间；物件在这场不需要动或开口 → [人与不动的物件对话：用等待和回看让观众认出它占着谁的位置](#inanimate-object-as-listener)
+- **触发**：剧本文字已定，逐句排分镜时习惯全部切说话人，或每句都机械正反打；实际上这一句说到哪个词变重、谁先有动作，才决定画面该给谁 → [同一句台词换个机位也能拍：先选能演出转折的一拍，再补空间连续](#choose-line-coverage-for-turning-word)
 
 <a id="route-d1"></a>
 ### D1｜从已定分镜写提示词：相机、起落时间、特效证据
@@ -499,6 +509,10 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：Google Cloud Gemini platform 的 Omni Extend，输入比模型参考尾窗长，而下一拍依赖靠前的手势、物件状态或方位 → [Omni 续段接不住早先交代的动作：让关键状态出现在实际可读的尾窗](#omni-extension-tail-context-window)
 - **触发**：Luma Dream Machine v1 旧版生成 API 的 Ray 2，Reverse Extend；手中是自身业务下已完成、有 generation ID 的视频，希望只补它之前的动作 → [后半镜已经验收，只缺开头：让补镜在已采用视频之前收束](#ray2-reverse-extend-approved-start)
 - **触发**：LTX 云端异步 Layout to Render（`POST /v2/video-layout-to-render`；该入口请求不提供可选 model 字段），已有自有白模预演及获准的整镜风格图 → [白模机位已定，只有中段读不清道具：风格图管全镜，同拍关键帧只补一个信息点](#ltx-layout-same-frame-detail)
+- **触发**：Runway Dev 视频生视频的 HappyWan / HappyWan Prime，打算从一条已审片段继续同一个动作，却临时要增加独立参考图或参考音 → [HappyWan 续镜想再带一张新道具图：尾部状态只从底片接，强新参考就另开一镜](#happywan-extension-or-new-reference)
+- **触发**：Adobe Firefly 网页的 Firefly Video Editor 时间线内选择 Firefly Video，先加首帧或尾帧后发现 Motion reference 或 Composition Reference 变灰；需要区分画面终态不可动，还是参考运镜必须保留 → [Firefly 时间线已锁首尾构图却想借运镜：先选主约束，再用画面动作补另一项](#firefly-editor-frames-versus-motion-reference)
+- **触发**：走 Luma Dream Machine v1 API 文档中的 Camera Motions，用文字生成一段绕固定主体的镜头，而“镜头绕一下”“转到侧面”常把主体自己转动或在原地横摇也算成完成 → [Luma API 绕拍容易变成原地转向：用支持的运镜词，再写清主体是否动和终点看见什么](#luma-api-orbit-subject-anchor)
+- **触发**：走 Google Cloud Veo API 的具体入口已确认支持独立的 negativePrompt，镜中只需要人物表演却混入自动字幕、贴纸之类 → [Veo 把多余字幕带进镜头：主提示写要发生的动作，负向字段只列不该出现的东西](#veo-negative-field-not-storyboard)
 
 <a id="route-d4"></a>
 ### D4｜现有成片返修：换景、重打光、换物和画幅
@@ -533,6 +547,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：Runway 网页 Tools → Video → Seedance 2.5，选 Edit 并载入现有片（Workflows 对应 Edit/Extend Video 节点） → [旧镜里要把物件移到指定边：Seedance 2.5 Edit 在代表帧画目标落位](#seedance-edit-timed-object-sketch)
 - **触发**：Google Cloud Gemini Enterprise Agent Platform 的 Veo 遮罩编辑 API，仅在所用项目和版本实际开放相应模式时用 → [旧镜要删道具：先判它在画面里固定还是会跑，别一块遮罩盖全段](#veo-mask-tracked-or-static-removal)
 - **触发**：Dream Machine 网页 Ray3 Modify 的源视频修改：走位、镜头或物件接触均已批准，只想把可见资产重着色或换表面 → [旧镜只改材质却多出推拉：Ray3 Modify 先收低改写强度，文字只指定表面](#ray3-material-edit-protect-camera)
+- **触发**：Runway Dev 的 Product Swap Recipe，`POST /v1/recipes/product_swap`，原片动作与机位已可用，只需同类道具换样 → [稳定手持镜只换道具：替换物先对齐手的动作和转过的视角](#runway-product-swap-hand-view-continuity)
 
 <a id="route-d5"></a>
 ### D5｜平台限制、异常和准确输出
@@ -2493,6 +2508,71 @@ B 用原人物基准图为唯一身份锚；同机位同中性灯再留一张局
 
 <!-- end:painted-scene-material-depth-layers -->
 
+<a id="identity-marks-versus-temporary-dirt"></a>
+### 同一角色有旧纹、又会沾上新污迹：固定身份层，把污染单独做成剧情状态
+
+**适用**： 同一人物或异形跨清洁、沾污、擦拭等状态反复出场，面部或肢体原有的花纹容易和泥灰混成一片。背景群演一次露面、脏污没有叙事作用时不另做状态图。
+
+**写法**： 先定清洁基底，包括底色、纹样锚点与固有的左右不对称；再写新污迹从哪个接触点出现、边缘会覆盖哪里、擦除后还剩在哪。资产提示只把第二层写成随镜头变化的状态，别让它改动脸型、固有纹样或服装主色。需要多张参考时用同构图对照，不把多张脸拼来充当单一角色参考。
+
+**原创例**： 潮汐图书馆的鳞纹管理员右颊有三枚紧邻耳侧的浅色旧鳞，淋到湿砖水后左袖肘部沾一簇灰泥，擦过只在肘缝留一点干痕。对照干净、沾污、擦后各状态，右颊三枚旧鳞的位置和间距不变，唯一可变的是肘部的附着痕。
+
+[出处与证据边界](#source-identity-marks-versus-temporary-dirt)（核查用）
+
+<!-- end:identity-marks-versus-temporary-dirt -->
+
+<a id="reflective-visor-fit-delayed-face"></a>
+### 反光面罩要藏脸到揭晓：先锁面罩与领口接合，再定不同角度该反出什么
+
+**适用**： 角色先应以无脸形象出现，揭晓前仍有侧拍或贴近镜头；面罩材质看起来像悬浮贴纸，或高光一变就透出身份。若原作要求观众从反光里提前看到证据，则需为该镜单独保留可读区域，不能一律遮蔽。
+
+**写法**： 在资产设定中锁面罩边沿、颈圈卡位、肩颈转动时的间隙及遮住哪部分发际，先区分不透光和有反射：反射随环境方向改变，不随意变成透视。把闭合与开启当作同一件资产的两个状态，保持铰接点和相邻服装不变。用正、侧两个状态对照更新，不让新状态重新长出一套头盔或衣领。
+
+**原创例**： 高山邮站的巡场员戴铅灰色面罩，左耳后短轴接入同一皮领，闭合时只反出库前长条窗，贴近也看不到眼睛；揭晓时面罩从左侧短轴抬起，面沿和领口位置不变。先比窗左亮、窗右亮两个参考：亮条会移，边沿和遮脸范围不移；再查开启时短轴仍在同处。
+
+[出处与证据边界](#source-reflective-visor-fit-delayed-face)（核查用）
+
+<!-- end:reflective-visor-fit-delayed-face -->
+
+<a id="live-costume-to-stylized-cut"></a>
+### 把真人服装做成风格化角色资产：先重画剪裁轮廓，再保留识别细节
+
+**适用**： 有真人服装照片，但角色头身比、肩宽或四肢粗细与真人不同；照搬照片会把宽松画成臃肿，把短装画成长衣。若参考是要精准复刻的历史服装或实物商品，保留经核实的剪裁比例，不为了画风任意改款。
+
+**写法**： 先从参考提取决定识别的两三处结构，例如落肩线、斜门襟和短下摆。以目标角色的肩峰、腰线为坐标重新落位，先看正侧面剪影，再补能解释接合的缝线和辨识用的材质细节。饰物或微纹不是剪裁；当缩小看不出衣型时先改边缘，不加装饰遮掩。同一套衣服在正侧面按同一结构画。
+
+**原创例**： 真人照上的旧棉马甲套给头大、肩窄的动画街坊：肩线小幅外扩，留出胳膊与袖窿之间的缝隙；斜门襟仍从右肩向左腰收，下摆刚到腰线。先做无纹纯色正侧剪影，看是窄马甲还是大衣；成立后只补斜襟边缘的粗针线，不把参考照的每个褶子贴到身上。
+
+[出处与证据边界](#source-live-costume-to-stylized-cut)（核查用）
+
+<!-- end:live-costume-to-stylized-cut -->
+
+<a id="natural-shape-to-garment-panels"></a>
+### 让服装像甲壳或矿石而不变成道具：把参照拆成外形、分区和织物表现
+
+**适用**： 角色设计有天然物的形象隐喻，但仍需穿现实可活动的服装；直接写“像某种昆虫”“矿石质感”容易把角色长成怪物，或让布料看成硬壳。没有自然意象的角色不用强行找象征。
+
+**写法**： 把参照拆成三个具体决策：哪里借轮廓，哪里借分区，哪里只借表面色阶或光泽。每个决策落实到一片真实布料或裁片上，再写布料如何随肘、肩和腰折叠。中远景只查衣型，近景才查纹样与表面反光；保持人体结构，不凭隐喻新增肢体。
+
+**原创例**： 水库管理员的礼服借河蚌意象：肩两侧浅弧对应贝壳边缘，腰封以下是普通呢料，只有领里织出淡灰到粉白的珠光，不配实体贝壳。转身时呢料下摆仍折叠，近景才看清领里。分别看全身与领口：全身仍是礼服，领口才有河蚌联想，去掉设定标题也不读成硬甲。
+
+[出处与证据边界](#source-natural-shape-to-garment-panels)（核查用）
+
+<!-- end:natural-shape-to-garment-panels -->
+
+<a id="ordinary-prop-scaled-to-new-use"></a>
+### 普通小物放大后要被当工具使用：保留识别轮廓，按新用途定接触面
+
+**适用**： 玄幻、童话或科幻中同一件日用品被放大，观众要先认出旧物、再相信人物能靠它完成新动作。若原文只安排体型变大，没有新用途，就只做尺寸对照，不擅自加功能。
+
+**写法**： 用同一张资产表画原尺寸和放大态，留下两个原轮廓或材质标记；再按手、脚或承重物的接触关系补一张尺度小图。新用途由物件可见的形状、稳定面和环境反差读出来，不靠给资产贴用途标签。未设定物性改变时，不因为尺寸变大就擅自换材质或颜色。
+
+**原创例**： 笔筒里的普通软木塞放大后被借作水上落脚处。两态都保留上宽下窄的轮廓和顶边的旧缺口；大态给出鞋底落在平顶的尺度，遇水先斜再回正，暗水里浅棕顶面仍可辨。检查远景先认出软木塞、近景再看脚踩在哪里，不给它凭空添船舷。
+
+[出处与证据边界](#source-ordinary-prop-scaled-to-new-use)（核查用）
+
+<!-- end:ordinary-prop-scaled-to-new-use -->
+
 ## C｜打斗、特效、运镜、转场和表演
 
 <a id="genre-action-design"></a>
@@ -4383,6 +4463,71 @@ D 按同版 C 编译：“同侧平视，推车经过第一扇窗时才开始向
 
 <!-- end:protect-performance-repair-background-continuity -->
 
+<a id="conversation-replies-stop-landing"></a>
+### 谈笑还没停，观众却该先觉出不对：让接话动作逐渐失效，再给明确反应
+
+**适用**： 一段对话从轻松逐渐转为让人不安，靠双方反应改变读法，而不是某句台词本身揭底。原作若要求突然惊觉，不增加两三次提前预警。
+
+**写法**： 分镜先给一轮正常对答作基准。气氛变时，让听者在同样的接话位置漏掉一个本来会有的反应，仍把动作做明白，再用说话方继续原有节奏构成反差。有可用的现场声就给那一下留空间，不必先放恐怖音乐；下一镜把不安落实为可见选择，不靠重复怼脸解释。
+
+**原创例**： 闭店的修琴铺里，学徒每报一项正常维修，店长就敲一下笔盖接话；报到一把上周已经退回的琴，他照样提起笔却没敲，拨弦的店外声也恰好停下。学徒继续翻页，店长却按住收琴簿。验收先静音：应能看出何时不再是闲聊；再开声：音效只放大那一下空拍，不提前替观众宣布反转。
+
+[出处与证据边界](#source-conversation-replies-stop-landing)（核查用）
+
+<!-- end:conversation-replies-stop-landing -->
+
+<a id="dialogue-preparation-before-confession-hold"></a>
+### 坦白前有多句铺垫：先决定哪些话要看听者，把不切镜留给真正开口的一拍
+
+**适用**： 场面已有完整对白，但真正改变关系的那句前面有多轮试探；全拍说话人的嘴会把每句变成一样重。若话语归属模糊、同时多人抢话，先给足一个辨认说话人的镜头或声音线索，不追求全程画外。
+
+**写法**： 用两套站位先排试探与承接。一般铺垫可以连续从画外听见，让画面看听者手头的事如何被打断，不拆录、不改整句语义。在真正承认、请求或拒绝前回到承受决定的人或说话人，给这一拍足够的连续时间，让开口、停顿、对方接到结果在同一镜头里发生。以是否读出决断为准，不机械规定每次坦白都拍长镜。
+
+**原创例**： 夜班结束前，学徒在画外解释钥匙为什么还没交，画面先留在师傅收拾抽屉的手上；听见“我过了桥才发现”时师傅停下，镜头随后回到两人同框。学徒把钥匙推回去才承认“我没敢进门”，不抢切反打，等师傅决定接不接。只听音轨要能跟住同一说话人；静音要能看出从敷衍到等待的动作变化。
+
+[出处与证据边界](#source-dialogue-preparation-before-confession-hold)（核查用）
+
+<!-- end:dialogue-preparation-before-confession-hold -->
+
+<a id="observable-animal-response-cues"></a>
+### 无对白动物或生物要替场面回应：先标出真实的小动作，再决定何时切回人
+
+**适用**： 人物的举动需要由宠物或拟真生物回应，但设计只写了“很感动”“很害怕”，没写能拍到什么。若动作没有改变观众对关系或随后动作的理解，不必专切一个反应镜头。
+
+**写法**： 先标注刺激出现在哪里，再为动物取一个可见的动作变化及其对象，例如耳尖从门口转向放在地上的物件。留到动作变化读清，才切回人的下一步。不是每只动物都要瞪眼、流泪或点头；优先使用符合该物种的小动作。无对白不等于没声音，但先静音读镜，确认声音不是唯一解释。
+
+**原创例**： 搬家当天，孩子把旧围巾放入打开的纸箱。狗从过道探头，先看孩子，再低头把下巴放在露出箱沿的围巾上；切回孩子压箱盖的手停住，把围巾留下。若反应镜被删，孩子的停手像无因；若动作过大撞翻整个箱子，反而夺走了孩子的选择。
+
+[出处与证据边界](#source-observable-animal-response-cues)（核查用）
+
+<!-- end:observable-animal-response-cues -->
+
+<a id="inanimate-object-as-listener"></a>
+### 人与不动的物件对话：用等待和回看让观众认出它占着谁的位置
+
+**适用**： 人物认真地把空椅、旧钟或别的物件当谈话对象，喜感或哀伤取决于人们是否照常给“对方”留回应空间；物件在这场不需要动或开口。若剧情确实要求物件答话，不能用本条抹掉已经确认的回答。
+
+**写法**： 先用同框或顺视线镜头确定人看的是它，不是画外另一人。给物件一个可辨认的固定位置；把变化放在人身上：问完等一下，眼睛仍对着原位置，第二人也沿同方向看过去，最后由人接起冷场。物件空镜不反复堆叠，不为强调“这是物件”临时加发光、眨眼或低语。
+
+**原创例**： 告别值班室时，两个夜班同事给旧挂钟留了一张交班表。近景里新人问“今天也走得慢？”他抬眼向上等，同框可见秒针已停；老同事顺着他的视线看过去，仍把表压在钟下，自己接话“明天我来调”。静音也应读出他们在等钟，不是在看墙上另一处；秒针不因戏剧需要突然跳动。
+
+[出处与证据边界](#source-inanimate-object-as-listener)（核查用）
+
+<!-- end:inanimate-object-as-listener -->
+
+<a id="choose-line-coverage-for-turning-word"></a>
+### 同一句台词换个机位也能拍：先选能演出转折的一拍，再补空间连续
+
+**适用**： 剧本文字已定，逐句排分镜时习惯全部切说话人，或每句都机械正反打；实际上这一句说到哪个词变重、谁先有动作，才决定画面该给谁。没有关系变化的普通交代可以留在一个能读清的镜头内，不为比较而分更多镜。
+
+**写法**： 给关键句画两个候选画面，例如说者近景与可同时看见对方动作的双人画面。只改变画面承载的位置，台词全文、顺序与语气目标保持。先连看一句前、句中转折和下一反应，选最清楚的组合，再补看同一道具的位置、视线和出入画方向。这个比较可用文字板完成，不要求多跑一次视频。
+
+**原创例**： 店长说“柜子是我锁的，你不用替我解释”。版本一从头拍店长；版本二让店长在同框里说话，镜内学徒听见“我”时才放下已经举到一半的钥匙，句尾留在那个动作上。若选择第二版，前一镜先让钥匙进入同一只手；后一镜不能又从原高度开始。验收看谁承担责任、学徒因哪个词停下，不用靠闪回或把台词切成两份才能解释。
+
+[出处与证据边界](#source-choose-line-coverage-for-turning-word)（核查用）
+
+<!-- end:choose-line-coverage-for-turning-word -->
+
 ## D｜视频提示词与模型参考绑定
 
 <a id="h3-ref2va-audio-roles"></a>
@@ -5194,6 +5339,71 @@ D 按同版 C 编译：“同侧平视，推车经过第一扇窗时才开始向
 [出处与证据边界](#source-seedance2-bitrate-compression-not-motion)（核查用）
 
 <!-- end:seedance2-bitrate-compression-not-motion -->
+
+<a id="runway-product-swap-hand-view-continuity"></a>
+### 稳定手持镜只换道具：替换物先对齐手的动作和转过的视角
+
+**适用**： Runway Dev 的 Product Swap Recipe，`POST /v1/recipes/product_swap`，原片动作与机位已可用，只需同类道具换样。该入口调用版本化工作流，不是指定视频模型的自由文本提示；若新道具改变握法、承重、开合方向或实际操作，不能指望按原动作直接替换。
+
+**写法**： 把“只换哪件东西”落到三项参考绑定：原片 `referenceVideo`、标出原道具的单图 `originalProductImage`、覆盖原片实际可见面的新道具图 `newProductImages`（可标 `front`、`side`、`back`）。先逐拍检查握点、转出角度和遮住手的范围，再选相近形制。片头、时长或声音必须严格保留时，不把工作流默认值视为继承；原片保留，用编辑对照验证。
+
+**原创例**： 商铺演示员提起竹编手提篮，稍转侧身并放回台面。把道具换成同高同提梁位置的藤篮，准备正、侧面并保留清晰的原篮图；不要换成抱持式木箱。验收提梁与手的位置、转侧时纹样方向、落台接触和落下后的停留，任何一拍像穿手或漂浮都不能算通过。
+
+[出处与证据边界](#source-runway-product-swap-hand-view-continuity)（核查用）
+
+<!-- end:runway-product-swap-hand-view-continuity -->
+
+<a id="happywan-extension-or-new-reference"></a>
+### HappyWan 续镜想再带一张新道具图：尾部状态只从底片接，强新参考就另开一镜
+
+**适用**： Runway Dev 视频生视频的 HappyWan / HappyWan Prime，打算从一条已审片段继续同一个动作，却临时要增加独立参考图或参考音。只用于该入口的 `mode: "extend"`，不把同名模型在别处的规则套进来。
+
+**写法**： 同镜一定要连续时，以输入片最后可见的姿势、手物位置和运动方向作提示词第一句，只写之后的新动作及结果，不要求新参考。若关键新物的形制必须由图决定，则把显露该物写成下一个独立镜头，选择允许此类参考的生成模式并按同一动作切点接回。续镜的 `ratio` 仅选 `auto_480p`、`auto_720p` 或 `auto_1080p` 的质量档，不用于构图转换。
+
+**原创例**： 原片停在钟楼值守员的左手压住活页账本、右手正朝抽屉伸去。续镜正文写“左手仍压在翘起的纸角，右手接着向内拉开抽屉，停在木柄刚露出的地方”；如果把手形状非指定参考不可，则另做带图的抽屉特写，原片保留。验收接点手位与速度未重置、色温和构图不跳，且新出现的道具不会为了兼顾它而重演前半。
+
+[出处与证据边界](#source-happywan-extension-or-new-reference)（核查用）
+
+<!-- end:happywan-extension-or-new-reference -->
+
+<a id="firefly-editor-frames-versus-motion-reference"></a>
+### Firefly 时间线已锁首尾构图却想借运镜：先选主约束，再用画面动作补另一项
+
+**适用**： Adobe Firefly 网页的 Firefly Video Editor 时间线内选择 Firefly Video，先加首帧或尾帧后发现 Motion reference 或 Composition Reference 变灰；需要区分画面终态不可动，还是参考运镜必须保留。不是主页 Generate video 入口的参考时长问题，也不泛化到第三方模型。
+
+**写法**： 若叙事必须落在指定图，不移除关键帧换取控制项；描述镜头如何从起始地标移动到落点，以及主体/背景在过程中分别如何变动。若路线比定格更重要，去掉首尾锚点，使用实际可见的参考运镜设置，并把终态写成构图目标；重要交接可另接一剪，不假定文案能精准复现指定图。提交前确认界面允许的选项；开关互斥不是改写一遍文本就能解除。
+
+**原创例**： 收尾须切到后镜同一张桌牌：保留写好桌牌位置的尾帧，提示写“相机从柜沿缓慢右移，右移时前方空杯先向左掠过，桌牌最后固定在右侧三分线”，不写“完全复制参考摄影路线”。如果要的是与前镜绕同一弧线，就改走 Motion reference，末尾只要求桌牌重回右侧并后接可控的落版。验收先看必保项，再比较另一项是否够用；没开启的输入不要写成已传给模型。
+
+[出处与证据边界](#source-firefly-editor-frames-versus-motion-reference)（核查用）
+
+<!-- end:firefly-editor-frames-versus-motion-reference -->
+
+<a id="luma-api-orbit-subject-anchor"></a>
+### Luma API 绕拍容易变成原地转向：用支持的运镜词，再写清主体是否动和终点看见什么
+
+**适用**： 走 Luma Dream Machine v1 API 文档中的 Camera Motions，用文字生成一段绕固定主体的镜头，而“镜头绕一下”“转到侧面”常把主体自己转动或在原地横摇也算成完成。不套用于其他厂商、网页控制或独立的 Camera Concepts 参数。
+
+**写法**： 先在实际入口查支持的运镜词，把一个支持词放进 prompt；其余文字固定主体朝向、起点能看见的一侧，以及终点应当露出的新表面。用前后景相对位移区分真实绕行与原地横摇，而不是同写 orbit、pan、zoom 相互抢方向。方向实在没有命中时，先比较视点和主体是否改变，不假定文档词能保证每次命中。
+
+**原创例**： 选列表可用的 “camera orbit left”，文字写：“展柜里的木鸟始终朝着展厅门口；镜头起幅从木鸟正面略偏右看过去，沿弧线绕向它的左侧，前景柜角掠过画面，最后露出左翼的三颗白点。”检查门口与柜角发生相对位移，白点是换机位才显露，而不是木鸟转身或画面裁切放大。
+
+[出处与证据边界](#source-luma-api-orbit-subject-anchor)（核查用）
+
+<!-- end:luma-api-orbit-subject-anchor -->
+
+<a id="veo-negative-field-not-storyboard"></a>
+### Veo 把多余字幕带进镜头：主提示写要发生的动作，负向字段只列不该出现的东西
+
+**适用**： 走 Google Cloud Veo API 的具体入口已确认支持独立的 negativePrompt，镜中只需要人物表演却混入自动字幕、贴纸之类。画面本来就需读公告或证据时，不能把所有文字都加入排除项；也不要把这条格式硬套给没有独立字段的入口。
+
+**写法**： 主提示锁定镜头主体、动作和应保留的画面证据；独立负向字段只列具体的多余元素，不写一串“不要怎样”的指令。先用动作描述正面锁住镜头；如剪辑要切换，在镜尾描述最终构图，不让负向字段替代分镜。交付时只检查这镜应保留与应排除的对象是否互相冲突。
+
+**原创例**： 主提示写“采访镜头固定在胸口以上，窗边受访者放下水杯后开口说话，背后公告栏的原纸不动”；负向字段列“底部字幕条、说话人姓名贴、动画贴纸”。不要写“任何文字”，否则连必须保留的公告纸也可能受影响。验收同时看公告纸是否保留、是不是又多出标题贴，不为示范而调用模型。
+
+[出处与证据边界](#source-veo-negative-field-not-storyboard)（核查用）
+
+<!-- end:veo-negative-field-not-storyboard -->
 
 ## D｜提示词实写对照
 
@@ -6779,3 +6989,78 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 细纹像破碎噪点，但动作已经对：Seedance 2.0 先分辨压缩和画面错误
 
 **原始证据**：[Runway Dev《Professional outputs》](https://docs.dev.runwayml.com/guides/professional-outputs/) 的 Seedance 2.0 高码率小节及 [API Input Parameters](https://docs.dev.runwayml.com/assets/inputs/) 对应模型条目；高码率保留更多细节且文件更大。未调用生成。
+
+<a id="source-identity-marks-versus-temporary-dirt"></a>
+### 同一角色有旧纹、又会沾上新污迹：固定身份层，把污染单独做成剧情状态
+
+**原始证据**：[John Saleem 在 Pixar RenderMan 的《Making of Baz》](https://renderman.pixar.com/making-of-baz) “Texturing and UVs” 与 “Layering Skin Shader and Costume” 段把固有深色纹样、基底与污渍分层，并说明保留对各层的单独控制。跨镜状态例为独立迁移，未声称使用生成模型验证。
+
+<a id="source-conversation-replies-stop-landing"></a>
+### 谈笑还没停，观众却该先觉出不对：让接话动作逐渐失效，再给明确反应
+
+**原始证据**：[Adobe 对《BunnyLovr》剪辑师 Keenan Dulowski 的采访](https://blog.adobe.com/en/publish/2025/01/26/sundance-2025-behind-the-scenes-with-the-editor-of-bunnylovr) “Tell us about a favorite scene or moment” 一问：剪辑师描述用微表情和声音逐步把一段关键对话从轻松改为不安。重复接话动作与静音验收是独立演绎方法，不声称是原片具体调度。
+
+<a id="source-runway-product-swap-hand-view-continuity"></a>
+### 稳定手持镜只换道具：替换物先对齐手的动作和转过的视角
+
+**原始证据**：[Runway Dev《Product Swap》](https://docs.dev.runwayml.com/recipes/product-swap/) 的 Inputs 与 Tips：原参考片为 1.8–15 秒、新物图 1–10 张（可标视角），官方建议同类同形状并警告动作不兼容会影响结果。有生成音频开关；文中对接触与停留的验证为迁移建议，未实测。
+
+<a id="source-reflective-visor-fit-delayed-face"></a>
+### 反光面罩要藏脸到揭晓：先锁面罩与领口接合，再定不同角度该反出什么
+
+**原始证据**：[ILM 访视觉特效监督 David Seager《Tron: Ares》](https://www.ilm.com/tron-ares-david-seager-interview-ilm-vfx/)，在 “Now You See Him, Now You Don’t” 段解释后期补做反光头盔以延迟露脸，要求与现成服装、实拍环境匹配，近脸镜头也逐镜跟踪。开闭结构及对照法是迁移，不是片中器具规格。
+
+<a id="source-dialogue-preparation-before-confession-hold"></a>
+### 坦白前有多句铺垫：先决定哪些话要看听者，把不切镜留给真正开口的一拍
+
+**原始证据**：[Adobe 对《The Things You Kill》导演兼联合剪辑 Alireza Khatami 的采访](https://blog.adobe.com/en/publish/2025/01/22/sundance-2025-filmmaker-alireza-khatami-used-premiere-pro-and-after-effects-to-bring-sundance-debut-the-things-you-kill-to-life) “Tell us about a favorite scene or moment” 段：坦白场由一条长镜承担情绪，前面的张力使用两个机位，并逐句取舍话语在画内还是画外。原创示例不是对原台词和机位的复述。
+
+<a id="source-happywan-extension-or-new-reference"></a>
+### HappyWan 续镜想再带一张新道具图：尾部状态只从底片接，强新参考就另开一镜
+
+**原始证据**：[Runway Dev《API Input Parameters》Video inputs 的 HappyWan 条](https://docs.dev.runwayml.com/assets/inputs/#video-inputs) 明示 `extend` 沿输入构图且不收其他参考，`ratio` 只控制档位，输入视频与输出总长上限 90 秒。示例是提示词写法，未提交任务。
+
+<a id="source-live-costume-to-stylized-cut"></a>
+### 把真人服装做成风格化角色资产：先重画剪裁轮廓，再保留识别细节
+
+**原始证据**：[Netflix Tudum《Entergalactic》服装设计](https://www.netflix.com/tudum/articles/entergalactic-virgil-abloh-costume-design)，在从真人服装照片转入动画风格一段，导演 Fletcher Moules 讲到团队重新解释照片，并判断作品画风里的剪裁与轮廓。具体身体锚点、剪影对照和马甲是本条迁移方法，不是该片的资产参数。
+
+<a id="source-observable-animal-response-cues"></a>
+### 无对白动物或生物要替场面回应：先标出真实的小动作，再决定何时切回人
+
+**原始证据**：[Adobe 对《The Friend》剪辑师 Isaac Hagy 的访谈](https://blog.adobe.com/en/publish/2025/04/18/behind-scenes-the-friend-with-editor-isaac-hagy)，在 “What were some specific post-production challenges” 段，Hagy 说从犬演员长条素材里标记可讲故事的微动作或表情；上一段另举追思会上犬只长嚎。本条的刺激与反应切点、围巾场面是分镜迁移，不是电影原镜头次序。
+
+<a id="source-firefly-editor-frames-versus-motion-reference"></a>
+### Firefly 时间线已锁首尾构图却想借运镜：先选主约束，再用画面动作补另一项
+
+**原始证据**：[Adobe Firefly《Generate video with Firefly models and add it to the timeline》](https://helpx.adobe.com/firefly/web/firefly-video-editor/generate-videos/generate-video-using-firefly-models.html)，Camera、Composition 选项附近的提示明确指出添加首或尾帧会关闭指定设置，包括 Motion reference；两个取舍方案是提示设计建议，未进行生成实测。
+
+<a id="source-natural-shape-to-garment-panels"></a>
+### 让服装像甲壳或矿石而不变成道具：把参照拆成外形、分区和织物表现
+
+**原始证据**：[Netflix Tudum《Frankenstein》主创对谈](https://www.netflix.com/tudum/features/frankenstein-jacob-elordi-oscar-isaac-mia-goth-the-lineup)，在 Anthony Breznican 问自然如何进入服装的段落，服装设计师 Kate Hawley 分别谈甲虫和解剖如何进入设计、X-ray dress 的印花以及矿石色泽与织物工艺。三项拆法及河蚌礼服是本条迁移，不是该片的材质清单。
+
+<a id="source-inanimate-object-as-listener"></a>
+### 人与不动的物件对话：用等待和回看让观众认出它占着谁的位置
+
+**原始证据**：[Adobe 访《By Design》剪辑师 Benjamin Shearn](https://blog.adobe.com/en/publish/2025/01/23/sundance-2025-editor-benjamin-shearn-on-using-premiere-pro-and-frame-io-to-bring-by-design-to-life)，在 “favorite scene or moment” 段，他以同两位朋友喝酒的场面举例，认为严肃地与不动的人／物继续交谈构成明确的荒诞感。视线、等待和旧钟是原创分镜设计，并非该片镜序还原。
+
+<a id="source-luma-api-orbit-subject-anchor"></a>
+### Luma API 绕拍容易变成原地转向：用支持的运镜词，再写清主体是否动和终点看见什么
+
+**原始证据**：[Luma Dream Machine API《Video Generation》Camera Motions](https://docs.lumalabs.ai/docs/video-generation#camera-motions)，官方提供支持词列表端点，并明确把运镜词写入 prompt，列举 “camera orbit left”，同时提示近义表述可能不匹配。上述锚点和验收是原创提示设计，不是生成结果声明。
+
+<a id="source-ordinary-prop-scaled-to-new-use"></a>
+### 普通小物放大后要被当工具使用：保留识别轮廓，按新用途定接触面
+
+**原始证据**：[Pixar RenderMan《The Magic of Onward》Lighting 段](https://renderman.pixar.com/stories/the-magic-of-onward)，灯光监督 Jonathan Pytko 的制作说明举普通橙色奶酪泡芙被放大用于穿过暗洞水道为例，并谈到幽默镜头的清晰可读性。资产对照表、接触点和软木塞物性是迁移设计，不是 Pixar 该镜内部规格。
+
+<a id="source-choose-line-coverage-for-turning-word"></a>
+### 同一句台词换个机位也能拍：先选能演出转折的一拍，再补空间连续
+
+**原始证据**：[Adobe 访《Opus》剪辑师 Ernie Gilbert](https://blog.adobe.com/en/publish/2025/04/04/how-editor-ernie-gilbert-crafted-psychosocial-thriller-opus-with-premiere-pro-after-effects)，在日常剪辑流程中，他解释如何按剧本逐句把不同机位的表演并列，先组初版，再细查表演和空间。本条将素材剪辑方法前移到文字分镜比较；举钥匙的表演是原创场面。
+
+<a id="source-veo-negative-field-not-storyboard"></a>
+### Veo 把多余字幕带进镜头：主提示写要发生的动作，负向字段只列不该出现的东西
+
+**原始证据**：[Google Cloud 视频提示指南 Negative prompts](https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide)建议直接描述不想出现的元素，避免否定式命令；[Veo 文生视频请求](https://docs.cloud.google.com/gemini/platform/models/video/generate-videos-from-text)独立示范 negativePrompt 字段。采访例是提示写法，不是实测结果。

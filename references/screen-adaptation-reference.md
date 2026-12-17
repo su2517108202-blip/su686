@@ -54,6 +54,7 @@
 - **触发**：改编古典传说时人物已经有观众熟悉的资格，却看不懂他为什么执意担一件事；允许调整事件之前的身份状态 → [英雄头衔不用一出场就发：让原本属于他的资格变成眼下的愿望](#adapt-delay-expert-rank-until-choice-earned)
 - **触发**：原文靠另一个调查者或汇报场景提前交代真相，改编却要让主角主动查出真相 → [调查戏被旁人提前讲完：把答案拆回主角能追到的证据](#adapt-investigator-earns-the-clue)
 - **触发**：原作的遥远过往与现在有明确因果，直接从现在起笔时，观众前几场只见异象却无从关心任何选择；同时故事允许较早亮出“有人做过这件事”，仍要保住触发原理、责任归属或接收方等后续悬念 → [科幻改编把源头放到开场：先给观众看到一次不可撤回的选择，不提前解释现代谜底](#historic-choice-echo-withhold-present-cause)
+- **触发**：原作以叙述交代家人管得严、当事人缺少自主，改编需要观众理解他为何瞒着家人作决定，又不想把家人写成反派 → [角色被家人保护却失去选择：用一条日常安排写出好意怎样挡住他](#protective-routine-removes-choice)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -189,6 +190,8 @@
 - **触发**：改编跨地区、阶层或行业的故事，原文以叙述交代那里的规矩，但影视版只剩风景、介绍词或一位专门讲解的本地人；观众看不出主角依自己的经验做事为什么行不通 → [外来主角一进陌生地方就什么都懂：把理解偏差写成会改变关系的一件事](#adapt-outsider-rule-changes-action)
 - **触发**：第一人称只听到传闻，作品故意不判定是怪力、误会还是人为；机械照搬会变成一群人轮流讲怪事，直拍超自然实体又会提前判案 → [原文靠转述保留闹鬼疑问：让观众感到异常，却不拍出异常的施动者](#adapt-uncertain-haunt-evidence)
 - **触发**：原作依靠回忆或内心独白表述“我不是那种人”到慢慢承担某种关系；改编需要将变化移到当下，且原作已给出她主动介入或照顾他人的依据 → [人物嘴上拒绝承担身份，观众却该看出她变了：让她主动做一次以前会推开的事](#identity-turn-via-voluntary-responsibility)
+- **触发**：原作靠书信、笔记或内心独白传达一段关系里的保留，外在行动又确实有过温暖或欢快的时刻 → [两人相处明明顺利，却有人已经在犹豫：让未发出的文字和过去片段说不同的话](#unsent-letter-versus-warm-images)
+- **触发**：主角必须在两条路之间选择，配角在改编稿里只剩一个负面标签，导致选择像标准答案 → [两难选择一眼就能猜到结果：给另一条路一个真实好处，不改原作的决定](#make-the-road-not-taken-credible)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -247,6 +250,8 @@
 - **触发**：长篇压成短片时，原著在主线即将收束前才首次引入一组关系；他们的选择很重要，却会因没时间认识而显得是拖延 → [尾声突然换一批重要人物：把新关系提到开头，往事只补当下需要的原因](#adapt-open-with-late-relationship)
 - **触发**：原作有两条相对独立的主线，短片里交替出现却像两个作品；两线原本就共享一名人物，且他在各线面对不同关系和选择 → [改编双主线时，让同一个人带着不同关系穿过两条线](#shared-character-changes-obligation-across-plots)
 - **触发**：原作的同一行业、手艺或机构有数个时期的代表物，需要让观众在一场理解主角为什么非去不可，而不能把所有年代都另拍一遍 → [原作跨几年铺陈同一门手艺：用一次有理由的回顾展把旧成果摆到当下](#diegetic-retrospective-compresses-craft-eras)
+- **触发**：原著靠同行者失散后下落未明留下牵挂，改编想改变人物或动物平时与同行者的距离，使这份牵挂更具体 → [失散悬念只问“还找得到吗”：可重排同行位置，但不能把悬念先拍死](#separation-change-travel-keep-fate-open)
+- **触发**：原著的亲情、求职或婚恋跨越数季，观众知道年代却看不出“为什么不能明年再决定”；有可信的当地时间锚和当时真的会变少的机会 → [时代只写在字幕上，人物却不着急：把一年落到一个正在缩小的选择窗口](#historical-pressure-narrows-choice-window)
 
 ## 影视改编案例正文
 
@@ -3825,6 +3830,71 @@
 
 <!-- end:adapt-preserve-ending-action-rebuild-setup -->
 
+<a id="separation-change-travel-keep-fate-open"></a>
+### 失散悬念只问“还找得到吗”：可重排同行位置，但不能把悬念先拍死
+
+**何时选用。** 原著靠同行者失散后下落未明留下牵挂，改编想改变人物或动物平时与同行者的距离，使这份牵挂更具体。只在允许调整位置且不改变失散因果时使用；若原位置决定谁目击、谁负责或谁能逃离，就按原文保留。
+
+**写法。** 拆出三件事：失散之前角色怎样主动照顾对方、失散之后还观察得到什么、集尾不能知道什么。只在第一件事里加一个合理的同行安排，结束时让角色确认“已经找不到”，而不是替他确认“已经遇难”或“已经安全”。下一集接着回答同一个问题，不把悬念换成另一个巧合。
+
+**原创例。** 山路队伍出发前，领队把总独自走在后面的送信少年叫到自己身旁，给他留一半伞沿。雾散后队伍到齐，只有领队伞沿另一边空了。领队折回喊他的名字，没人答，集尾不展示少年的另一个空间。让未读原文的人说出谁不见了、为什么领队要回头、哪一件事目前还不能断定。
+
+[出处与证据边界](#source-separation-change-travel-keep-fate-open)（核查用）
+
+<!-- end:separation-change-travel-keep-fate-open -->
+
+<a id="historical-pressure-narrows-choice-window"></a>
+### 时代只写在字幕上，人物却不着急：把一年落到一个正在缩小的选择窗口
+
+**何时选用。** 原著的亲情、求职或婚恋跨越数季，观众知道年代却看不出“为什么不能明年再决定”；有可信的当地时间锚和当时真的会变少的机会。原著没有缩小机会的理由就不新增倒计时，真实背景也不能用虚构的政策替代。
+
+**写法。** 先确定开头和收束的季节，再从当期背景找一个能改变角色可选路径的因素，不只写年月或堆历史大事。第一次只让人物看到机会还在，下一次让同一件日常工作证明它正在收窄，第三次让人物在剩余选择里自己决定。把天象、季节等气氛和真正限制选择的因果分开。
+
+**原创例。** 故事写一名旧书装订学徒拖着不肯申请外地工作。初夏山区纸坊窗口还能递三班送货便车的报名条，雨季到来后只剩最后一班；他前后两次去同一窗口，第二次看到另外两班名册已收走，必须选择这次递表还是继续留在师傅身边。删掉开头和结尾的日期字幕后，冷读者仍应知道为什么这次非得选。
+
+[出处与证据边界](#source-historical-pressure-narrows-choice-window)（核查用）
+
+<!-- end:historical-pressure-narrows-choice-window -->
+
+<a id="protective-routine-removes-choice"></a>
+### 角色被家人保护却失去选择：用一条日常安排写出好意怎样挡住他
+
+**何时选用。** 原作以叙述交代家人管得严、当事人缺少自主，改编需要观众理解他为何瞒着家人作决定，又不想把家人写成反派。若限制在前集已明确、这次没有变，只交代它如何影响当前选择，不再解释背景。
+
+**写法。** 保住原作的核心关系和决定，把“保护”和“没得选”放在同一件日常安排里。先让家人做一件有正当理由的事，再让观众看见这项安排占走角色本来可以用来做什么的时间、空间或机会。到冲突处只写角色如何接住、回避或打破安排，不新增能代替原作决定的大事故。
+
+**原创例。** 少年原想放学去试听社团。家人为免他再淋雨，主动改成接送，并临出门把那张预约条夹进另一门课的收据里，说下课就来接他。少年把预约条抽回来，没有争辩，晚些时候头一次请朋友替他留位。读这段时应能同时讲清家人为什么接送，以及少年为什么没有直接说自己要去哪。若观众只读出“家人坏”，把保护的理由放回同一件事，不让角色追加自白。
+
+[出处与证据边界](#source-protective-routine-removes-choice)（核查用）
+
+<!-- end:protective-routine-removes-choice -->
+
+<a id="unsent-letter-versus-warm-images"></a>
+### 两人相处明明顺利，却有人已经在犹豫：让未发出的文字和过去片段说不同的话
+
+**何时选用。** 原作靠书信、笔记或内心独白传达一段关系里的保留，外在行动又确实有过温暖或欢快的时刻。若保留只是不影响任何选择的情绪注释，或原作有意让观众和对方一起到后面才知道，不要提前加画外声泄题。
+
+**写法。** 先交代字是谁写的、现在是不是发给了别人，再让声音只说行动无法表达的担忧；画面保留一到两个确实相处融洽的细节，不把声音逐句图解。收在一个能确认是否发送的动作，让下一场的人仍然只拥有他们实际收到的信息。画外文字不代替当事人的决定。
+
+**原创例。** 两个同事合租的小店刚试营业，片段里他们把挂歪的招牌扶正，笑着点灯。画外只留其中一人的草稿“我怕你以为我还会续租”。末尾他锁屏而不发送；下一场对方继续排下个月的值班表，不会凭空知道他有顾虑。读完应能分别答出他们真的合作得怎样、谁开始动摇、谁还不知道。
+
+[出处与证据边界](#source-unsent-letter-versus-warm-images)（核查用）
+
+<!-- end:unsent-letter-versus-warm-images -->
+
+<a id="make-the-road-not-taken-credible"></a>
+### 两难选择一眼就能猜到结果：给另一条路一个真实好处，不改原作的决定
+
+**何时选用。** 主角必须在两条路之间选择，配角在改编稿里只剩一个负面标签，导致选择像标准答案。若原作故意让人看清某条路不可选，或对方的伤害已经成为关键因果，不用本法粉饰。
+
+**写法。** 先锁住原文真正的选择及其代价。让较弱的一条路提供一个主角确实需要的东西，由对方做的一件具体小事证明，而不是突然加一段自辩。另一条路也保留已有代价。观众应能在决定前说出为什么两边都值得考虑，决定后仍能说明主角为何如此选择。
+
+**原创例。** 乐手最终留在家乡。巡演领队不是来嘲笑小城，他先替乐手把能带上车的谱架空位留好，并答应每周留一晚让他写自己的歌；留乡能接过病愈师傅的排练室，却暂时没有巡演收入。最后仍按原作让他留，观众能看懂他放下了什么。
+
+[出处与证据边界](#source-make-the-road-not-taken-credible)（核查用）
+
+<!-- end:make-the-road-not-taken-credible -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -4936,6 +5006,31 @@
 ### 支线已经改了，结尾还能不能留原著：先保护主关系的回收动作
 
 **原始证据**：[Netflix Tudum《Firefly Lane》结尾问答](https://www.netflix.com/tudum/articles/firefly-lane-season-2-ending-explainer) 的 “Is the ending the same as in the book?”：主创 Maggie Friedman 区分剧集自行发展的段落和回到原著的收尾，并指出轮椅与回忆盒两场保留自原作。倒推铺垫是迁移方法，不是主创原话。
+
+<a id="source-separation-change-travel-keep-fate-open"></a>
+### 失散悬念只问“还找得到吗”：可重排同行位置，但不能把悬念先拍死
+
+**原始证据**：[Netflix Tudum《Little House on the Prairie》开场片段与主创解说](https://www.netflix.com/tudum/articles/little-house-on-the-prairie-sneak-peek) 中问到 Jack 的段落：Rebecca Sonnenshine 说剧版让 Jack 上车，改变了原书的同行安排，但保留过河后观众不知道 Jack 下落的情感悬念。官方页确认的是开场片段收点，不是整集结尾；将同样的信息边界用作集尾是迁移建议。
+
+<a id="source-historical-pressure-narrows-choice-window"></a>
+### 时代只写在字幕上，人物却不着急：把一年落到一个正在缩小的选择窗口
+
+**原始证据**：[Netflix Tudum 访 Dolly Alderton 谈 2026 剧版《Pride and Prejudice》](https://www.netflix.com/tudum/articles/pride-and-prejudice-easter-eggs-historical-details-behind-the-scenes) 的 “Alderton on setting the series in 1811–1812” 段。主创以明确年份、季节、彗星和战争背景组织时代；她区分彗星的情感寓意和战事对镇上婚配选择的实际压力。原创例的报名窗口并非原剧事件。
+
+<a id="source-protective-routine-removes-choice"></a>
+### 角色被家人保护却失去选择：用一条日常安排写出好意怎样挡住他
+
+**原始证据**：[Netflix Tudum 改编访谈《Mara Brock Akil Modernizes Judy Blume’s Forever》](https://www.netflix.com/tudum/articles/forever-book-adaptation-mara-brock-akil)，在制片人谈 2018 年安全压力及 “On finding the balance with Justin” 段，说明家庭安排压缩 Justin 的自主选择，也明确交代家人保护他的出发点。接送与社团是原创演绎，不是剧中场次或对原著章节的考据。
+
+<a id="source-unsent-letter-versus-warm-images"></a>
+### 两人相处明明顺利，却有人已经在犹豫：让未发出的文字和过去片段说不同的话
+
+**原始证据**：[《The Storied Life of AJ Fikry》原作者兼编剧 Gabrielle Zevin 和导演 Hans Canosa 对谈](https://www.thewrap.com/the-storied-life-of-aj-fikry-movie-gabrielle-zevin-interview/)，在第二次登岛蒙太奇一段，导演谈键盘声和未寄邮件的画外内容；Zevin 指出两人浪漫的画面与害怕不现实的邮件相反。小店示例及人物知情检查是迁移方法，不是原场复述。
+
+<a id="source-make-the-road-not-taken-credible"></a>
+### 两难选择一眼就能猜到结果：给另一条路一个真实好处，不改原作的决定
+
+**原始证据**：[《The Buccaneers》主创 Katherine Jakeways 谈改编](https://www.townandcountrymag.com/leisure/arts-and-culture/a45768563/the-buccaneers-creator-adapting-edith-wharton-interview/)，在原著哪些人物改动较大的问答中，她说 Theo 被写成 Nan 真正会考虑的人选，而非一好一坏的简单分配。乐手例和保住结局的约束是迁移方法。
 
 ## 退库存档（不参与选用）
 
