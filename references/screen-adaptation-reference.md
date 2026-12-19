@@ -59,6 +59,7 @@
 - **触发**：原文慢热，事后的一个事实能让开场抓人，但揭晓机制后悬念会消失 → [开篇跳到事后，只提前给代价，不提前交答案](#flashforward-reveal-cost-only)
 - **触发**：原文世界规则变化，但开场需要观众先看懂人物失去了什么 → [开场不解释新世界：先让一种日常权限突然失效](#ordinary-pass-becomes-restricted)
 - **触发**：小说用某种说法让熟读的观众事后认出叙述者，短剧又需要在揭示前给一次公平的线索 → [原文靠叙述措辞藏身份：改用可拍的职业习惯，不靠演员遮脸](#narrative-diction-to-occupational-habit)
+- **触发**：第一人称误判转成客观影像时容易拍下假事实 → [角色看错了，镜头不能撒谎](#misreading-limited-true-evidence)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -109,6 +110,7 @@
 - **触发**：原文有多个功能相近的配角，改编需要精简，但两份独立见闻可能支撑同一反转 → [合并配角前，先检查两种证词还能不能独立成立](#merge-roles-keep-independent-testimony)
 - **触发**：原文冲突里两个目标都合理，压缩后人物容易变成无故翻脸 → [两条路都讲得通时，用失去谁的信任写取舍](#two-valid-choices-change-same-relationship)
 - **触发**：原文用多步工序和解释交代主角如何证明一个判断，影视时长容不下全流程 → [技术流程太长：只拍第一次做错和随后验证修正](#same-observable-after-procedure-failure)
+- **触发**：原著用大段数字说明量变，短剧不能要求观众停下读完统计表 → [原文只报数量：改成同一个容器前后装不下](#one-fixed-capacity-shows-scale)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -211,6 +213,8 @@
 - **触发**：原文写熟人因新角色出现而改态，但场次太短不足以铺长背景 → [来客打破默契，先给观众看一遍默契怎么运行](#arrival-displaces-quiet-contract)
 - **触发**：内心独白反复强调一个不会由旁人发现的承诺，而且承诺必须影响这一场的走向 → [关键承诺藏在内心独白里：先写出人物为守约放弃了什么](#private-promise-forfeit-live-option)
 - **触发**：同一事件出现多次转述，差异会影响主角接下来相信谁 → [同一事件多人转述：只保留改变当事人判断的证词差](#retell-only-trust-changing-difference)
+- **触发**：原文用送礼改变关系，收下动作却可能被理解为暂存 → [收礼还是接手：给角色一次能退回的机会](#receiving-gift-assumes-duty)
+- **触发**：称呼变化代表关系，但照念台词像故意提示观众 → [人物改口前，先让两人的关系动一次](#relationship-action-before-new-address)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -277,6 +281,7 @@
 - **触发**：旧规矩只在叙述里出现，而且它明确改变人物当下做法 → [别把旧规矩讲成旁白：让主角当场拒绝走捷径](#old-rule-reject-easy-action)
 - **触发**：原文有多轮排查或试错，而短篇不能逐次展示 → [反复尝试只留三拍：原猜想、被打脸、改了做法](#shorten-loop-keep-failure-learning)
 - **触发**：原章末尾有多个连续信息点，缩成短集后每个信息都在争最后一拍 → [章节收尾信息多：先决定观众在哪一刻改判，再决定在哪儿断集](#cut-on-revised-belief)
+- **触发**：小说交替跟随不同主角，换人容易像打开另一条不相干的戏 → [断集换主角：把未完成的一件事交过去](#new-lead-inherits-open-task)
 
 ## 影视改编案例正文
 
@@ -4293,6 +4298,81 @@
 
 <!-- end:retell-only-trust-changing-difference -->
 
+<a id="receiving-gift-assumes-duty"></a>
+### 收礼还是接手：给角色一次能退回的机会
+
+**何时选用。** 原文用送礼改变关系，收下动作却可能被理解为暂存。
+
+**写法。** 先给一个真的能退回的窗口，再用主动承担责任的动作关闭它。原文要暧昧时别提前落定。
+
+**原创例。** 徒弟把钥匙伸向旧挂钩，最后却用它开门迎客，将自己的名牌放在柜上。
+
+**验收。** 静音仍能区分暂收与接手。
+
+[出处与证据边界](#source-receiving-gift-assumes-duty)（核查用）
+
+<!-- end:receiving-gift-assumes-duty -->
+
+<a id="one-fixed-capacity-shows-scale"></a>
+### 原文只报数量：改成同一个容器前后装不下
+
+**何时选用。** 原著用大段数字说明量变，短剧不能要求观众停下读完统计表。
+
+**写法。** 先定一个观众能估量的固定尺度，让它在压力改变前后出现；增长必须改变人物下一步的动作。原文若有法律、悬疑等精确量的约束，另外保留数字。
+
+**原创例。** 第一趟送来的雨鞋能摆满门边单层鞋架；下一趟鞋架不变，新来的鞋堆到台阶，值班人只能拉开原先不开放的侧门当入口。
+
+**验收。** 观众不必知道实数，也能知道超过哪条容量线、为什么人物不得不改安排。
+
+[出处与证据边界](#source-one-fixed-capacity-shows-scale)（核查用）
+
+<!-- end:one-fixed-capacity-shows-scale -->
+
+<a id="misreading-limited-true-evidence"></a>
+### 角色看错了，镜头不能撒谎
+
+**何时选用。** 第一人称误判转成客观影像时容易拍下假事实。
+
+**写法。** 把客观发生、当时可见范围和角色解释分开；第一次只拍真实但有限的证据，后续加独立证据，不重写事实。
+
+**原创例。** 角色隔磨砂窗看见红围裙离去，当成搭档离岗；稍后见两套同款围裙和不同值班牌，才知是临时帮工。
+
+**验收。** 二刷首场仍然成立，真相不是篡改旧镜头。
+
+[出处与证据边界](#source-misreading-limited-true-evidence)（核查用）
+
+<!-- end:misreading-limited-true-evidence -->
+
+<a id="new-lead-inherits-open-task"></a>
+### 断集换主角：把未完成的一件事交过去
+
+**何时选用。** 小说交替跟随不同主角，换人容易像打开另一条不相干的戏。
+
+**写法。** 让前一人留下已经开始的任务；下集新主角先撞到同一阻力，再给他独有的解决办法，别重讲起因。独立单元不必硬串。
+
+**原创例。** 奶奶没补完漏水的纸窗，孙女下集先发现窗下的米已潮湿，挪米再找旧纸。
+
+**验收。** 观众认得同一难题，又看得到新主角的不同选择。
+
+[出处与证据边界](#source-new-lead-inherits-open-task)（核查用）
+
+<!-- end:new-lead-inherits-open-task -->
+
+<a id="relationship-action-before-new-address"></a>
+### 人物改口前，先让两人的关系动一次
+
+**何时选用。** 称呼变化代表关系，但照念台词像故意提示观众。
+
+**写法。** 先安排一次双方都能参与的试探，旧称呼和行为形成张力；另一方接受或拒绝之后，才在需要叫住人时改口。
+
+**原创例。** 学徒仍喊师傅，却把自己烧的碗摆进同价区；师傅递过收款板，之后她才直呼对方名字。
+
+**验收。** 删掉称呼还看得出关系变化，保密型称呼不提前声明。
+
+[出处与证据边界](#source-relationship-action-before-new-address)（核查用）
+
+<!-- end:relationship-action-before-new-address -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -5552,6 +5632,31 @@
 
 <a id="source-retell-only-trust-changing-difference"></a>
 ### 同一事件多人转述：只保留改变当事人判断的证词差
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-receiving-gift-assumes-duty"></a>
+### 收礼还是接手：给角色一次能退回的机会
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-one-fixed-capacity-shows-scale"></a>
+### 原文只报数量：改成同一个容器前后装不下
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-misreading-limited-true-evidence"></a>
+### 角色看错了，镜头不能撒谎
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-new-lead-inherits-open-task"></a>
+### 断集换主角：把未完成的一件事交过去
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-relationship-action-before-new-address"></a>
+### 人物改口前，先让两人的关系动一次
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
