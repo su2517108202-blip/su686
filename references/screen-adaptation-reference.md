@@ -62,6 +62,7 @@
 - **触发**：第一人称误判转成客观影像时容易拍下假事实 → [角色看错了，镜头不能撒谎](#misreading-limited-true-evidence)
 - **触发**：原文靠解释说明规章内部有冲突，画面里却人人口头抱怨 → [抽象规则很像口号：让人物接到不能同时完成的两项任务](#abstract-rule-grants-incompatible-responsibilities)
 - **触发**：原著有许多民间传闻，剧情只需要观众知道其中一个边界 → [传闻不必讲完：用一个对照分开禁忌和规律](#first-test-separates-superstition-from-rule)
+- **触发**：章末要保留同一符号不确定性，影视特写容易把正确答案提前宣布 → [原文符号尚未解开：保留一次错误但合理的解读](#uncertain-symbol-preserve-failed-reading)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -115,6 +116,7 @@
 - **触发**：原著用大段数字说明量变，短剧不能要求观众停下读完统计表 → [原文只报数量：改成同一个容器前后装不下](#one-fixed-capacity-shows-scale)
 - **触发**：局面变了才收到旧信，观众必须理解信息落后于现实，而不是听完全文 → [长篇书信压缩：只保留那一处来不及改的称谓](#late-letter-one-outdated-address)
 - **触发**：原文反复往返同一路线，只有选择的代价在变化 → [三次往返不都拍路：只留角色付出的代价变化](#repeated-journeys-change-the-payment)
+- **触发**：原著从两个人嘴里重复同一分歧，短剧不需要复述双方观点 → [两段争论说同一事：留一项没对齐的操作](#parallel-dialogues-one-observable-disagreement)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -223,6 +225,8 @@
 - **触发**：原文一句交代角色有多年经验，短剧在解决难题时显得凭空变强 → [原著的熟练是铺垫：把日常动作先拍成工作，再拍成解法](#ambient-work-reappears-as-payoff)
 - **触发**：原著靠内心解释为什么甲要替乙挡住外界评价 → [保护不是安慰：拍角色主动把自己放在公开位置](#protect-someone-by-reversing-public-credit)
 - **触发**：原著用多次近义内心描写人物逐渐放下戒心 → [同一个动作第二次做完：让观众看到关系变化](#the-unfinished-gesture-reappears-under-new-terms)
+- **触发**：小说从两段内心独白解释为什么安慰没用 → [好意没帮到人：拍双方要修的其实不是一件事](#relationship-hidden-by-mismatched-repair)
+- **触发**：原著里人物拒绝的是被施舍的方式，不是互助本身 → [帮助被拒绝时，不急着把接受写成和解](#offer-and-return-differing-dignity)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -292,6 +296,7 @@
 - **触发**：小说交替跟随不同主角，换人容易像打开另一条不相干的戏 → [断集换主角：把未完成的一件事交过去](#new-lead-inherits-open-task)
 - **触发**：原章过程慢但后果有吸引力，要倒置开场而不泄掉伏笔 → [一集从结果开场：先展示不可逆的变化，不提前说原因](#open-with-aftereffect-withhold-cause)
 - **触发**：原章切换两条支线，改编后碰面像为了省人物硬凑 → [两条支线并轨：先证明双方需要同一件东西](#parallel-actions-merge-on-shared-resource)
+- **触发**：长篇换章复述已知真相，短剧容易片头重播上一集 → [上集揭晓后，下集从谁还不知道开始](#next-episode-does-not-repeat-revealed-information)
 
 ## 影视改编案例正文
 
@@ -4533,6 +4538,81 @@
 
 <!-- end:the-unfinished-gesture-reappears-under-new-terms -->
 
+<a id="parallel-dialogues-one-observable-disagreement"></a>
+### 两段争论说同一事：留一项没对齐的操作
+
+**何时选用。** 原著从两个人嘴里重复同一分歧，短剧不需要复述双方观点。
+
+**写法。** 先列两人真正做法的差别，合成一次共同操作，在手伸向不同目标的地方留下争议；台词只留动作之外的必要信息。
+
+**原创例。** 两位亲属都说想保留旧店，约好一起收摊时一人拿起招牌包装，另一人把同一招牌挂回门外。
+
+**验收。** 不听解释依然看出分歧，但不能凭动作替原文补谁是对的。
+
+[出处与证据边界](#source-parallel-dialogues-one-observable-disagreement)（核查用）
+
+<!-- end:parallel-dialogues-one-observable-disagreement -->
+
+<a id="uncertain-symbol-preserve-failed-reading"></a>
+### 原文符号尚未解开：保留一次错误但合理的解读
+
+**何时选用。** 章末要保留同一符号不确定性，影视特写容易把正确答案提前宣布。
+
+**写法。** 把符号放在一项眼下能执行的假设里，呈现这次解读哪里失效，不把后文才能验证的解释塞进此场。
+
+**原创例。** 手绘三角被当成指路标，主角按它找进三个储物间却发现同一人把三角也盖在旧相片背面，止在这里不下定论。
+
+**验收。** 当前解释已经动摇，观众还有问题继续追，不是创作方忘了填谜底。
+
+[出处与证据边界](#source-uncertain-symbol-preserve-failed-reading)（核查用）
+
+<!-- end:uncertain-symbol-preserve-failed-reading -->
+
+<a id="relationship-hidden-by-mismatched-repair"></a>
+### 好意没帮到人：拍双方要修的其实不是一件事
+
+**何时选用。** 小说从两段内心独白解释为什么安慰没用。
+
+**写法。** 先明确求助者要对方做的具体事，再把援手放在另一件看似合理的任务上；差异落在同一场时间与物件，不把善意写成恶意。
+
+**原创例。** 孩子想有人陪她收回寄出的报名表，家长却连夜替她补好另一套更漂亮的材料；她把材料夹推回却仍盯着邮局回执。
+
+**验收。** 静音能看出援手做了事但没解决求助者的目标。
+
+[出处与证据边界](#source-relationship-hidden-by-mismatched-repair)（核查用）
+
+<!-- end:relationship-hidden-by-mismatched-repair -->
+
+<a id="next-episode-does-not-repeat-revealed-information"></a>
+### 上集揭晓后，下集从谁还不知道开始
+
+**何时选用。** 长篇换章复述已知真相，短剧容易片头重播上一集。
+
+**写法。** 列清观众与各人物各自知道什么；开头不重揭，从一个尚不知情的人做出正常动作开始，用观众已经知道的事实改变戏剧张力。
+
+**原创例。** 上集观众已知信箱搬空，下集从送报人照常把珍藏的最后一期送过去开始；不再拍一遍搬离过程。
+
+**验收。** 老观众得到新问题，新观众靠当场行为能跟上基本关系；不能让需要真相的角色无故跳知。
+
+[出处与证据边界](#source-next-episode-does-not-repeat-revealed-information)（核查用）
+
+<!-- end:next-episode-does-not-repeat-revealed-information -->
+
+<a id="offer-and-return-differing-dignity"></a>
+### 帮助被拒绝时，不急着把接受写成和解
+
+**何时选用。** 原著里人物拒绝的是被施舍的方式，不是互助本身。
+
+**写法。** 先区分援助内容与给援助的姿态，保留第二次条件变化，让人物以主动方式参与而不是被劝服。
+
+**原创例。** 邻居把备用凳从门缝塞进屋，被推回门口；后来请对方帮忙看摊并为两人各摆一张凳，对方自己提凳坐下。
+
+**验收。** 两次变化来自关系和参与权，而非道具突然值钱。
+
+[出处与证据边界](#source-offer-and-return-differing-dignity)（核查用）
+
+<!-- end:offer-and-return-differing-dignity -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -5867,6 +5947,31 @@
 
 <a id="source-the-unfinished-gesture-reappears-under-new-terms"></a>
 ### 同一个动作第二次做完：让观众看到关系变化
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-parallel-dialogues-one-observable-disagreement"></a>
+### 两段争论说同一事：留一项没对齐的操作
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-uncertain-symbol-preserve-failed-reading"></a>
+### 原文符号尚未解开：保留一次错误但合理的解读
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-relationship-hidden-by-mismatched-repair"></a>
+### 好意没帮到人：拍双方要修的其实不是一件事
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-next-episode-does-not-repeat-revealed-information"></a>
+### 上集揭晓后，下集从谁还不知道开始
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-offer-and-return-differing-dignity"></a>
+### 帮助被拒绝时，不急着把接受写成和解
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
