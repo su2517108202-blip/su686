@@ -61,6 +61,7 @@
 - **触发**：小说用某种说法让熟读的观众事后认出叙述者，短剧又需要在揭示前给一次公平的线索 → [原文靠叙述措辞藏身份：改用可拍的职业习惯，不靠演员遮脸](#narrative-diction-to-occupational-habit)
 - **触发**：第一人称误判转成客观影像时容易拍下假事实 → [角色看错了，镜头不能撒谎](#misreading-limited-true-evidence)
 - **触发**：原文靠解释说明规章内部有冲突，画面里却人人口头抱怨 → [抽象规则很像口号：让人物接到不能同时完成的两项任务](#abstract-rule-grants-incompatible-responsibilities)
+- **触发**：原著有许多民间传闻，剧情只需要观众知道其中一个边界 → [传闻不必讲完：用一个对照分开禁忌和规律](#first-test-separates-superstition-from-rule)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -113,6 +114,7 @@
 - **触发**：原文用多步工序和解释交代主角如何证明一个判断，影视时长容不下全流程 → [技术流程太长：只拍第一次做错和随后验证修正](#same-observable-after-procedure-failure)
 - **触发**：原著用大段数字说明量变，短剧不能要求观众停下读完统计表 → [原文只报数量：改成同一个容器前后装不下](#one-fixed-capacity-shows-scale)
 - **触发**：局面变了才收到旧信，观众必须理解信息落后于现实，而不是听完全文 → [长篇书信压缩：只保留那一处来不及改的称谓](#late-letter-one-outdated-address)
+- **触发**：原文反复往返同一路线，只有选择的代价在变化 → [三次往返不都拍路：只留角色付出的代价变化](#repeated-journeys-change-the-payment)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -219,6 +221,8 @@
 - **触发**：称呼变化代表关系，但照念台词像故意提示观众 → [人物改口前，先让两人的关系动一次](#relationship-action-before-new-address)
 - **触发**：原文以感想描述信任加深，但不用交出承诺或牺牲来证明 → [从互相提防到信任：谁允许对方核对自己的证据](#verification-permission-signals-trust)
 - **触发**：原文一句交代角色有多年经验，短剧在解决难题时显得凭空变强 → [原著的熟练是铺垫：把日常动作先拍成工作，再拍成解法](#ambient-work-reappears-as-payoff)
+- **触发**：原著靠内心解释为什么甲要替乙挡住外界评价 → [保护不是安慰：拍角色主动把自己放在公开位置](#protect-someone-by-reversing-public-credit)
+- **触发**：原著用多次近义内心描写人物逐渐放下戒心 → [同一个动作第二次做完：让观众看到关系变化](#the-unfinished-gesture-reappears-under-new-terms)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -287,6 +291,7 @@
 - **触发**：原章末尾有多个连续信息点，缩成短集后每个信息都在争最后一拍 → [章节收尾信息多：先决定观众在哪一刻改判，再决定在哪儿断集](#cut-on-revised-belief)
 - **触发**：小说交替跟随不同主角，换人容易像打开另一条不相干的戏 → [断集换主角：把未完成的一件事交过去](#new-lead-inherits-open-task)
 - **触发**：原章过程慢但后果有吸引力，要倒置开场而不泄掉伏笔 → [一集从结果开场：先展示不可逆的变化，不提前说原因](#open-with-aftereffect-withhold-cause)
+- **触发**：原章切换两条支线，改编后碰面像为了省人物硬凑 → [两条支线并轨：先证明双方需要同一件东西](#parallel-actions-merge-on-shared-resource)
 
 ## 影视改编案例正文
 
@@ -4453,6 +4458,81 @@
 
 <!-- end:ambient-work-reappears-as-payoff -->
 
+<a id="repeated-journeys-change-the-payment"></a>
+### 三次往返不都拍路：只留角色付出的代价变化
+
+**何时选用。** 原文反复往返同一路线，只有选择的代价在变化。
+
+**写法。** 先列每次去哪和必须割舍什么，第一趟交代空间，中间用已确认痕迹压缩，最后只拍新代价和选择，不把三趟合成一次瞬移。
+
+**原创例。** 第一次送稿赶上末班车；之后用两张相同路线但不同日期的票略过往返，最后一次角色把演出票送人，留下等出版社开门。
+
+**验收。** 能够复述重复到第几次性质改变，而不只觉得路变长。
+
+[出处与证据边界](#source-repeated-journeys-change-the-payment)（核查用）
+
+<!-- end:repeated-journeys-change-the-payment -->
+
+<a id="first-test-separates-superstition-from-rule"></a>
+### 传闻不必讲完：用一个对照分开禁忌和规律
+
+**何时选用。** 原著有许多民间传闻，剧情只需要观众知道其中一个边界。
+
+**写法。** 保留一项静态的对照，让角色依次改变一项事物，拍出规律的作用边界。不能把书中没有验证的反应写成定论。
+
+**原创例。** 屋里两只旧钟总被传说会在闭灯后走快；角色遮住一只钟的表面才发现，走快的是贴了另一张刻度纸的那只，机芯并未改变。
+
+**验收。** 观众能指出两个样本唯一重要差别；悬而未决的传闻仍留不确定性。
+
+[出处与证据边界](#source-first-test-separates-superstition-from-rule)（核查用）
+
+<!-- end:first-test-separates-superstition-from-rule -->
+
+<a id="protect-someone-by-reversing-public-credit"></a>
+### 保护不是安慰：拍角色主动把自己放在公开位置
+
+**何时选用。** 原著靠内心解释为什么甲要替乙挡住外界评价。
+
+**写法。** 先明确谁原本会被看见或被问责，让甲在见证者到场后亲自改变对外展示的信息，并保留对乙的真实影响，不加不存在的法律后果。
+
+**原创例。** 新人做坏了店门招贴，店主把自己的姓名贴到重做样张上并留在台前解释，让新手留在后间反复练那一笔。
+
+**验收。** 静音可看出谁承担对外回应；角色没有顺便抹掉乙未来的选择权。
+
+[出处与证据边界](#source-protect-someone-by-reversing-public-credit)（核查用）
+
+<!-- end:protect-someone-by-reversing-public-credit -->
+
+<a id="parallel-actions-merge-on-shared-resource"></a>
+### 两条支线并轨：先证明双方需要同一件东西
+
+**何时选用。** 原章切换两条支线，改编后碰面像为了省人物硬凑。
+
+**写法。** 在各自独立场景先建立需求和所剩选择，确认会遇见的共同资源本就由原情节允许；将并轨时点留给一次具体取舍。
+
+**原创例。** 夜校老师需要唯一干燥的教室开课，修理员需要那一格地面摊开湿图纸；双方都到门口后，一方先挪开桌子让出一条共享工作带。
+
+**验收。** 删任何一条前置需求都会损坏碰面的因果；不能新增一个解决一切的重合条件。
+
+[出处与证据边界](#source-parallel-actions-merge-on-shared-resource)（核查用）
+
+<!-- end:parallel-actions-merge-on-shared-resource -->
+
+<a id="the-unfinished-gesture-reappears-under-new-terms"></a>
+### 同一个动作第二次做完：让观众看到关系变化
+
+**何时选用。** 原著用多次近义内心描写人物逐渐放下戒心。
+
+**写法。** 先拍一次动作在关键点因旧关系而停，再让后文在同型情境下完成；把发生变化的条件设计在两次之间，不以音乐暗示代替情节。
+
+**原创例。** 家访时孩子第一次把同学照片递到桌缘就抽回；监护人后来主动摘掉公开值日表上的旧标签，下一次孩子才把照片翻到自己指给她看。
+
+**验收。** 两次完成程度可对照，中间确实出现使决定改变的事件。
+
+[出处与证据边界](#source-the-unfinished-gesture-reappears-under-new-terms)（核查用）
+
+<!-- end:the-unfinished-gesture-reappears-under-new-terms -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -5762,6 +5842,31 @@
 
 <a id="source-ambient-work-reappears-as-payoff"></a>
 ### 原著的熟练是铺垫：把日常动作先拍成工作，再拍成解法
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-repeated-journeys-change-the-payment"></a>
+### 三次往返不都拍路：只留角色付出的代价变化
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-first-test-separates-superstition-from-rule"></a>
+### 传闻不必讲完：用一个对照分开禁忌和规律
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-protect-someone-by-reversing-public-credit"></a>
+### 保护不是安慰：拍角色主动把自己放在公开位置
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-parallel-actions-merge-on-shared-resource"></a>
+### 两条支线并轨：先证明双方需要同一件东西
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-the-unfinished-gesture-reappears-under-new-terms"></a>
+### 同一个动作第二次做完：让观众看到关系变化
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
