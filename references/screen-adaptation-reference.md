@@ -60,6 +60,7 @@
 - **触发**：原文世界规则变化，但开场需要观众先看懂人物失去了什么 → [开场不解释新世界：先让一种日常权限突然失效](#ordinary-pass-becomes-restricted)
 - **触发**：小说用某种说法让熟读的观众事后认出叙述者，短剧又需要在揭示前给一次公平的线索 → [原文靠叙述措辞藏身份：改用可拍的职业习惯，不靠演员遮脸](#narrative-diction-to-occupational-habit)
 - **触发**：第一人称误判转成客观影像时容易拍下假事实 → [角色看错了，镜头不能撒谎](#misreading-limited-true-evidence)
+- **触发**：原文靠解释说明规章内部有冲突，画面里却人人口头抱怨 → [抽象规则很像口号：让人物接到不能同时完成的两项任务](#abstract-rule-grants-incompatible-responsibilities)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -111,6 +112,7 @@
 - **触发**：原文冲突里两个目标都合理，压缩后人物容易变成无故翻脸 → [两条路都讲得通时，用失去谁的信任写取舍](#two-valid-choices-change-same-relationship)
 - **触发**：原文用多步工序和解释交代主角如何证明一个判断，影视时长容不下全流程 → [技术流程太长：只拍第一次做错和随后验证修正](#same-observable-after-procedure-failure)
 - **触发**：原著用大段数字说明量变，短剧不能要求观众停下读完统计表 → [原文只报数量：改成同一个容器前后装不下](#one-fixed-capacity-shows-scale)
+- **触发**：局面变了才收到旧信，观众必须理解信息落后于现实，而不是听完全文 → [长篇书信压缩：只保留那一处来不及改的称谓](#late-letter-one-outdated-address)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -215,6 +217,8 @@
 - **触发**：同一事件出现多次转述，差异会影响主角接下来相信谁 → [同一事件多人转述：只保留改变当事人判断的证词差](#retell-only-trust-changing-difference)
 - **触发**：原文用送礼改变关系，收下动作却可能被理解为暂存 → [收礼还是接手：给角色一次能退回的机会](#receiving-gift-assumes-duty)
 - **触发**：称呼变化代表关系，但照念台词像故意提示观众 → [人物改口前，先让两人的关系动一次](#relationship-action-before-new-address)
+- **触发**：原文以感想描述信任加深，但不用交出承诺或牺牲来证明 → [从互相提防到信任：谁允许对方核对自己的证据](#verification-permission-signals-trust)
+- **触发**：原文一句交代角色有多年经验，短剧在解决难题时显得凭空变强 → [原著的熟练是铺垫：把日常动作先拍成工作，再拍成解法](#ambient-work-reappears-as-payoff)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -282,6 +286,7 @@
 - **触发**：原文有多轮排查或试错，而短篇不能逐次展示 → [反复尝试只留三拍：原猜想、被打脸、改了做法](#shorten-loop-keep-failure-learning)
 - **触发**：原章末尾有多个连续信息点，缩成短集后每个信息都在争最后一拍 → [章节收尾信息多：先决定观众在哪一刻改判，再决定在哪儿断集](#cut-on-revised-belief)
 - **触发**：小说交替跟随不同主角，换人容易像打开另一条不相干的戏 → [断集换主角：把未完成的一件事交过去](#new-lead-inherits-open-task)
+- **触发**：原章过程慢但后果有吸引力，要倒置开场而不泄掉伏笔 → [一集从结果开场：先展示不可逆的变化，不提前说原因](#open-with-aftereffect-withhold-cause)
 
 ## 影视改编案例正文
 
@@ -4373,6 +4378,81 @@
 
 <!-- end:relationship-action-before-new-address -->
 
+<a id="late-letter-one-outdated-address"></a>
+### 长篇书信压缩：只保留那一处来不及改的称谓
+
+**何时选用。** 局面变了才收到旧信，观众必须理解信息落后于现实，而不是听完全文。
+
+**写法。** 分开写信时点、到达时点和仅在旧状态成立的认知。先用一处可见事实建立现在，再让读者撞到信里唯一能证明落后的字句；保留送达造成的新选择。
+
+**原创例。** 裁缝主动摘掉门外的合伙招牌；迟到的信还写“在我们店里见”，她看到“我们”才把已经裁开的双人围裙重新折起。
+
+**验收。** 观众能区分信里的过去与店里的现在，字句会改变下一个动作；邮寄延迟不是剧情时别硬造。
+
+[出处与证据边界](#source-late-letter-one-outdated-address)（核查用）
+
+<!-- end:late-letter-one-outdated-address -->
+
+<a id="abstract-rule-grants-incompatible-responsibilities"></a>
+### 抽象规则很像口号：让人物接到不能同时完成的两项任务
+
+**何时选用。** 原文靠解释说明规章内部有冲突，画面里却人人口头抱怨。
+
+**写法。** 只保留两条实际在场生效的义务，给每条义务不同的对象和动作，不能补不存在的惩罚。
+
+**原创例。** 最后一只回收柜既须在闭店清空，又须留给今晚最后一位还伞人；店员取走空篮时看见那张未结的小票，又把篮推回去。
+
+**验收。** 静音看得出两条义务顶在同一行动上。
+
+[出处与证据边界](#source-abstract-rule-grants-incompatible-responsibilities)（核查用）
+
+<!-- end:abstract-rule-grants-incompatible-responsibilities -->
+
+<a id="verification-permission-signals-trust"></a>
+### 从互相提防到信任：谁允许对方核对自己的证据
+
+**何时选用。** 原文以感想描述信任加深，但不用交出承诺或牺牲来证明。
+
+**写法。** 给一项双方都有权利或理由保留的信息，让其中一人主动开放核对，把信任落在对方可做的新动作上。
+
+**原创例。** 两位接班人最初只各报总数；后来一人把缺页的工作记录翻到对方面前，自己不再挡着手写行。
+
+**验收。** 删心理旁白后仍能看到可核权变了，不能凭空泄露无关私密。
+
+[出处与证据边界](#source-verification-permission-signals-trust)（核查用）
+
+<!-- end:verification-permission-signals-trust -->
+
+<a id="open-with-aftereffect-withhold-cause"></a>
+### 一集从结果开场：先展示不可逆的变化，不提前说原因
+
+**何时选用。** 原章过程慢但后果有吸引力，要倒置开场而不泄掉伏笔。
+
+**写法。** 分别列后果、原因与责任人；开场只拿后果中的一项可见差异，回到前时段明确时间基准，不拐弯假装后果未发生。
+
+**原创例。** 晨景全桌空着只有一只仍冒汽的茶杯；回到昨夜开店时同机位每把椅子都有人，杯子属于谁以后揭开。
+
+**验收。** 观众先问为什么，时间线不被误认成同一分钟。
+
+[出处与证据边界](#source-open-with-aftereffect-withhold-cause)（核查用）
+
+<!-- end:open-with-aftereffect-withhold-cause -->
+
+<a id="ambient-work-reappears-as-payoff"></a>
+### 原著的熟练是铺垫：把日常动作先拍成工作，再拍成解法
+
+**何时选用。** 原文一句交代角色有多年经验，短剧在解决难题时显得凭空变强。
+
+**写法。** 提前找最短的真实工作动作，同时留一个可以迁移的可见特征；高潮在不同用途重现同一特征，别重复整段手艺说明。
+
+**原创例。** 修伞人习惯先听合骨卡住的细响；后来陌生折叠展架打不开，他从同一类轻响找到一根始终没有到位的滑条。
+
+**验收。** 不用主角自夸也能把前后动作连上；该角色不会的不要补成万能。
+
+[出处与证据边界](#source-ambient-work-reappears-as-payoff)（核查用）
+
+<!-- end:ambient-work-reappears-as-payoff -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -5657,6 +5737,31 @@
 
 <a id="source-relationship-action-before-new-address"></a>
 ### 人物改口前，先让两人的关系动一次
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-late-letter-one-outdated-address"></a>
+### 长篇书信压缩：只保留那一处来不及改的称谓
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-abstract-rule-grants-incompatible-responsibilities"></a>
+### 抽象规则很像口号：让人物接到不能同时完成的两项任务
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-verification-permission-signals-trust"></a>
+### 从互相提防到信任：谁允许对方核对自己的证据
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-open-with-aftereffect-withhold-cause"></a>
+### 一集从结果开场：先展示不可逆的变化，不提前说原因
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-ambient-work-reappears-as-payoff"></a>
+### 原著的熟练是铺垫：把日常动作先拍成工作，再拍成解法
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
