@@ -63,6 +63,7 @@
 - **触发**：原文靠解释说明规章内部有冲突，画面里却人人口头抱怨 → [抽象规则很像口号：让人物接到不能同时完成的两项任务](#abstract-rule-grants-incompatible-responsibilities)
 - **触发**：原著有许多民间传闻，剧情只需要观众知道其中一个边界 → [传闻不必讲完：用一个对照分开禁忌和规律](#first-test-separates-superstition-from-rule)
 - **触发**：章末要保留同一符号不确定性，影视特写容易把正确答案提前宣布 → [原文符号尚未解开：保留一次错误但合理的解读](#uncertain-symbol-preserve-failed-reading)
+- **触发**：原文说主角像隔着一层玻璃看人，但情节根本没有超自然玻璃 → [内心比喻不是世界设定：把它落实在角色怎么行动](#internal-metaphor-to-observable-rule)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -117,6 +118,7 @@
 - **触发**：局面变了才收到旧信，观众必须理解信息落后于现实，而不是听完全文 → [长篇书信压缩：只保留那一处来不及改的称谓](#late-letter-one-outdated-address)
 - **触发**：原文反复往返同一路线，只有选择的代价在变化 → [三次往返不都拍路：只留角色付出的代价变化](#repeated-journeys-change-the-payment)
 - **触发**：原著从两个人嘴里重复同一分歧，短剧不需要复述双方观点 → [两段争论说同一事：留一项没对齐的操作](#parallel-dialogues-one-observable-disagreement)
+- **触发**：原文逐室描写环境，改编时容易把画面拍成参观 → [旧宅描写很长：先找哪一处会改变人物选择](#cut-description-that-does-not-attach-to-choice)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -227,6 +229,8 @@
 - **触发**：原著用多次近义内心描写人物逐渐放下戒心 → [同一个动作第二次做完：让观众看到关系变化](#the-unfinished-gesture-reappears-under-new-terms)
 - **触发**：小说从两段内心独白解释为什么安慰没用 → [好意没帮到人：拍双方要修的其实不是一件事](#relationship-hidden-by-mismatched-repair)
 - **触发**：原著里人物拒绝的是被施舍的方式，不是互助本身 → [帮助被拒绝时，不急着把接受写成和解](#offer-and-return-differing-dignity)
+- **触发**：原著关键在甲看出乙没说全，却决定此刻不追问 → [人物决定不追问：用一件实事替代点头和安慰](#withholding-judgment-with-concrete-work)
+- **触发**：原著先道歉后慢慢重建信任，影视压成一句原谅会丢掉人物距离 → [道歉发生了，关系别在同一拍修好](#apology-with-restoration-not-instant-forgiveness)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -297,6 +301,7 @@
 - **触发**：原章过程慢但后果有吸引力，要倒置开场而不泄掉伏笔 → [一集从结果开场：先展示不可逆的变化，不提前说原因](#open-with-aftereffect-withhold-cause)
 - **触发**：原章切换两条支线，改编后碰面像为了省人物硬凑 → [两条支线并轨：先证明双方需要同一件东西](#parallel-actions-merge-on-shared-resource)
 - **触发**：长篇换章复述已知真相，短剧容易片头重播上一集 → [上集揭晓后，下集从谁还不知道开始](#next-episode-does-not-repeat-revealed-information)
+- **触发**：上一集已经做完决定，下一集需要找一个画面让代价浮现 → [上一集的后果不要在原地复播：去被影响的一方看](#next-episode-shows-cost-in-different-place)
 
 ## 影视改编案例正文
 
@@ -4613,6 +4618,81 @@
 
 <!-- end:offer-and-return-differing-dignity -->
 
+<a id="internal-metaphor-to-observable-rule"></a>
+### 内心比喻不是世界设定：把它落实在角色怎么行动
+
+**何时选用。** 原文说主角像隔着一层玻璃看人，但情节根本没有超自然玻璃。
+
+**写法。** 先分清比喻描述的是感觉还是现实事实；选一段确实受这种心态影响的互动，不把比喻字面化。
+
+**原创例。** 店里人人绕桌分饼，主角只看到空盘推到面前。他把自己的盘沿外挪，不加真的玻璃或声效。
+
+**验收。** 不读旁白也感到疏离，同时不会误以为角色能生成屏障。
+
+[出处与证据边界](#source-internal-metaphor-to-observable-rule)（核查用）
+
+<!-- end:internal-metaphor-to-observable-rule -->
+
+<a id="cut-description-that-does-not-attach-to-choice"></a>
+### 旧宅描写很长：先找哪一处会改变人物选择
+
+**何时选用。** 原文逐室描写环境，改编时容易把画面拍成参观。
+
+**写法。** 用角色的目标挑出一个阻碍与一个有用途的特征，把其他美术留在背景；不因某扇窗写得漂亮就增加一次停留。
+
+**原创例。** 回来拿毕业照的人只在锁着的旧抽屉前停；墙上照片背后的储物钥匙让她决定去找姐姐帮忙，而不是把整栋房挨个逛完。
+
+**验收。** 删掉其余游览不影响因果，环境仍通过两项细节有年代感。
+
+[出处与证据边界](#source-cut-description-that-does-not-attach-to-choice)（核查用）
+
+<!-- end:cut-description-that-does-not-attach-to-choice -->
+
+<a id="withholding-judgment-with-concrete-work"></a>
+### 人物决定不追问：用一件实事替代点头和安慰
+
+**何时选用。** 原著关键在甲看出乙没说全，却决定此刻不追问。
+
+**写法。** 把本来会继续的追问动作写到刚开始，再让当事人转手承担眼下有用的事；不删掉之后仍需要的对质或说明。
+
+**原创例。** 甲手已按住移开的包裹单准备问是谁寄的，见搭档反复揉手，将清点夹板合上，先帮对方把湿纸铺开晾干。
+
+**验收。** 不追问是选择而非没察觉；之后关系仍有未说完的空间。
+
+[出处与证据边界](#source-withholding-judgment-with-concrete-work)（核查用）
+
+<!-- end:withholding-judgment-with-concrete-work -->
+
+<a id="next-episode-shows-cost-in-different-place"></a>
+### 上一集的后果不要在原地复播：去被影响的一方看
+
+**何时选用。** 上一集已经做完决定，下一集需要找一个画面让代价浮现。
+
+**写法。** 列决定改变了谁原本计划，开头直接进入受影响者的日常缺口；后果必须可从前一集推出，不编新灾难提速。
+
+**原创例。** 上一集借走最后一张加班门卡，下一集不重拍借卡，先看负责早班的人到了关着的工作室，提着箱子只能坐在门外等。
+
+**验收。** 看过上一集的人认得因果，没看过也能读出眼前阻碍。
+
+[出处与证据边界](#source-next-episode-shows-cost-in-different-place)（核查用）
+
+<!-- end:next-episode-shows-cost-in-different-place -->
+
+<a id="apology-with-restoration-not-instant-forgiveness"></a>
+### 道歉发生了，关系别在同一拍修好
+
+**何时选用。** 原著先道歉后慢慢重建信任，影视压成一句原谅会丢掉人物距离。
+
+**写法。** 将承认和实际修复写成不同拍；让接受者只接受可见修复，不强制马上信任或拥抱。
+
+**原创例。** 合伙人收回误划的工作时段，亲手把原班表重新贴正；对方看过修正后继续交班，却还把备用钥匙放回自己口袋。
+
+**验收。** 观众能同时看见改变和仍保留的边界；原文确实当面和解时不用刻意拖延。
+
+[出处与证据边界](#source-apology-with-restoration-not-instant-forgiveness)（核查用）
+
+<!-- end:apology-with-restoration-not-instant-forgiveness -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -5972,6 +6052,31 @@
 
 <a id="source-offer-and-return-differing-dignity"></a>
 ### 帮助被拒绝时，不急着把接受写成和解
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-internal-metaphor-to-observable-rule"></a>
+### 内心比喻不是世界设定：把它落实在角色怎么行动
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-cut-description-that-does-not-attach-to-choice"></a>
+### 旧宅描写很长：先找哪一处会改变人物选择
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-withholding-judgment-with-concrete-work"></a>
+### 人物决定不追问：用一件实事替代点头和安慰
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-next-episode-shows-cost-in-different-place"></a>
+### 上一集的后果不要在原地复播：去被影响的一方看
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-apology-with-restoration-not-instant-forgiveness"></a>
+### 道歉发生了，关系别在同一拍修好
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 

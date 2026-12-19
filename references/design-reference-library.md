@@ -142,6 +142,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：跨镜要保同一角色和服装，但剧情造成局部脏湿 → [服装局部变狼狈：只改有成因的衣片](#localized-costume-damage-instance)
 - **触发**：只用面部图区分人，剪到递物手部就互相认错 → [手部近景多：角色资产登记常露的手部差异](#proximity-role-hands-distinct-from-face)
 - **触发**：哭笑差异大，参考图只剩中性正脸时容易换五官 → [演出强表情不换脸：给角色保留多表情里的固定结构](#identity-face-state-not-different-person)
+- **触发**：人物在工作姿势和正式亮相时身形差异大，模型容易改年龄和体型 → [角色驼背和站直不是两个身高](#keep-body-proportions-when-posture-changes)
 
 <a id="route-b2"></a>
 ### B2｜服装、饰纹和接触表情资产
@@ -175,6 +176,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：衣服扣到第几颗能证明角色被打断，资产却只有穿好一版 → [同件服装的开合是剧情时间戳](#costume-closure-carries-timing)
 - **触发**：主角大部分戏坐着，定妆图只有静态站姿 → [站着好看坐下塌：服装参考先补实际工作姿态](#costume-folds-designed-around-sitting)
 - **触发**：帽子或发饰要被当场取下，定妆只有佩戴好一版 → [头饰不是漂在头顶：先定接触区和取下后的发型](#headwear-contact-hair-free-outline)
+- **触发**：人物有内衬和外搭，参考一吹风就让两层交换或连成一片 → [两层衣摆遇风别一起飞：各定固定点和活动边](#fabric-layers-anchored-under-crosswind)
 
 <a id="route-b3"></a>
 ### B3｜道具、屏幕、识别读数和尺寸
@@ -213,6 +215,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：剧情要求外层标贴移动，底层标识仍留在原处 → [道具标贴会被撕走：记层级和露出的底面](#prop-label-movement-range)
 - **触发**：道具的一个小组件不在了，颜色或文字不能作为主要证据 → [只差一小块的道具：靠留空形状说明缺件](#two-states-readable-by-negative-space)
 - **触发**：两个同形控制件作用不同，不能靠给所有开关贴大字区分 → [长得一样的两个开关：资产参考要显示不同的行程](#disambiguate-similar-switches-by-travel)
+- **触发**：道具需要从轻飘到有重量，图参只给平铺版 → [空袋和装满的袋不要共用同一形状](#prop-carrier-shape-under-real-load)
 
 <a id="route-b4"></a>
 ### B4｜场景空间、内外景和材质
@@ -259,6 +262,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：柜台或架子决定某人能不能碰某物，空间图只写宽敞或整洁 → [空间里高低差关系到谁做得到：给资产写到手高度](#scene-reachable-height-by-role)
 - **触发**：同个厅对话多次，成员席位变化推进关系，空间参考却不标坐标 → [人物改坐席不等于换房：做同场座位基准](#standing-seating-plan-same-public-space)
 - **触发**：同地点要拍昼夜两个版本，夜景图容易让窗外光像从相反方向进来 → [场景夜版保留窗向：灯位置和窗外光分开备案](#real-window-and-practical-light-directions)
+- **触发**：同一室内有大面积镜面，空景参考正面看像多出一扇门 → [镜中能见的角落不能变成真实通道](#room-reflected-zone-is-not-buildable-floor)
 
 <a id="route-b5"></a>
 ### B5｜特效资产和状态图
@@ -291,6 +295,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：效果结束后还要让角色发现某个痕迹，又不能全片持续发亮 → [余留的痕迹不是持续的特效：分开活动态和残留态](#effect-residue-distinct-from-active-form)
 - **触发**：资产会产生光和影，画面中只有亮源状态没给近处遮挡效果 → [特效影子不能随意变软：从光源面积反推](#effect-cast-shadow-softness-reference)
 - **触发**：一个图案必须贴附对象，换到侧视却变成悬空实体 → [贴面的特效需要侧视厚度边界](#effect-on-surface-vs-volume-thickness)
+- **触发**：特效写了统一蓝光，生成图让所有东西变成同一纯蓝 → [同一色光打到浅布和深漆：做两块真实承光材质](#light-effect-color-not-independent-of-surface)
 
 <a id="route-c1"></a>
 ### C1｜打斗与特效设计：起手、碰点、峰值、余留
@@ -333,6 +338,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：光带或雾要从门缝漏进来但不能穿过墙面，导演稿只写满场效果 → [特效绕不绕得过遮挡：先用硬边写影响范围](#effect-moves-around-a-fixed-edge)
 - **触发**：小型特效退场时常在切镜后消失，显得没有物理结束点 → [环境变化别在切镜时才结束：钉在可见对象上](#practical-effects-end-on-object-not-frame)
 - **触发**：异常覆盖不同距离的人，分镜里所有人无缘由一齐察觉 → [灯阵变化先出现，人群别同时做出反应](#effect-starts-before-feedback-follows-later)
+- **触发**：剧情需要薄小范围热扰动，角色不能看到独立彩光 → [看不见的空气只通过背景偏移读出来](#effect-visibility-dependent-on-background-motion)
 
 <a id="route-c2"></a>
 ### C2｜接触动作和动作节奏：重量、方向、拿稳、停顿
@@ -370,6 +376,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：物件从架左移到架右，摄影跟随全程导致重要信息一闪而过 → [横移不是追速度：先固定必须读到的停留点](#pan-with-reading-stop-not-object-speed)
 - **触发**：场景轮廓很相似，多个走廊转角会让接镜像原地打转 → [跟拍一次看不懂方向：用地面标记证明人物转过哪里](#relocate-with-a-ground-plane-landmark)
 - **触发**：绕柱运镜时常在遮挡间隙无故从角色跳焦到柱子 → [绕过前景再看人：先决定人是否应一直清楚](#pan-around-occluder-preserve-same-focus-plane)
+- **触发**：从手部或半身扩大到全景，生成分镜容易把人搬到房间中间 → [人物在近景：扩大画面时先保他和背景的物理关系](#plan-portrait-foreground-before-wide-reveal)
 
 <a id="route-c3"></a>
 ### C3｜发现、揭晓与视觉线索
@@ -400,6 +407,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：一处可见物在揭示前应有合理的两个解释，观众不该一看就被引导 → [反转前把线索拍成可两解，不急于用音乐宣布](#show-two-readings-before-confirming-one)
 - **触发**：关键线索是正常组合里一项变化，单独放大看不出异常 → [特写太多反而找不到线索：先做三个同类物的对照](#three-object-inventory-one-difference)
 - **触发**：场面信息不是发现新物，而是旧物得到新的解释 → [同样三件东西：摆放顺序揭晓谁在准备告别](#cover-object-order-reveal-intent)
+- **触发**：叙事关键是数量耗尽，独拍剩下的一件读不出曾经满 → [镜头先看多数，再找出唯一剩下的那件](#change-focus-to-discover-remaining-quantity)
 
 <a id="route-c4"></a>
 ### C4｜机位、空间站位和竖版取舍
@@ -452,6 +460,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：人物说错话后仍得继续工作，镜头总用皱眉或低头泛演 → [道歉不靠垂头：让同一个工作动作改节奏](#actor-rhythm-changes-after-mistake)
 - **触发**：群演都在动，主角的细反应容易被遮或误读 → [人潮里主角慢半拍：让动作从群体节奏里显出来](#small-action-reads-despite-crowd-tempo)
 - **触发**：情绪突然转变但真正动作本应已经进行了一半 → [人物后悔不能只愣住：让旧动作受阻后选择自己停](#prop-resistance-reveals-decision-in-two-movements)
+- **触发**：对话连着交物，人物说反应台词时东西还没真正落到手上 → [接别人递来的重件：先演接到重量，再演表情](#wait-for-real-weight-before-release)
 
 <a id="route-c5"></a>
 ### C5｜转场、镜头交接与跨镜连续
@@ -484,6 +493,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：两处发生独立可并行的动作，观众可能误以为一前一后 → [双线并行看不出同时：用共同的复现信号定位](#cut-between-routines-interrupted-same-count)
 - **触发**：两个地点气氛相近，声桥容易误让观众以为仍在同一空间 → [转场先交代声音离开旧地方，再进入新声场](#foreground-sound-exit-frame-to-new-location)
 - **触发**：跨两个地面材质的接镜容易把上个地方的踩踏声直接复制 → [脚步做接点：新地面一出现就改变听感](#step-foley-rhythm-changes-surface-at-cut)
+- **触发**：同一盒盖合上后应轮到对方回应，接镜常重复闭盒 → [闭合动作切镜：合上之后切，别在两镜各做一遍](#reverse-cut-on-completed-lid-closure)
 
 <a id="route-c6"></a>
 ### C6｜表演、对白、群像、画内字和声音
@@ -588,6 +598,9 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：通用侧移镜头中，固定桌椅常连着墙一起漂 → [让背景流动但桌子不动：把摄影移动和布景移动拆开](#general-keep-camera-not-object-stationary)
 - **触发**：通用单镜提示里的“先微笑后严肃”经常首帧就严肃 → [笑容退下不能提前：让触发音落完再改表情](#general-expression-reset-only-after-cue)
 - **触发**：通用执行稿要让物品交给镜外人，模型只拍道具突然没了 → [物品出画不等于消失：交代入画一侧的接收手](#general-visible-handoff-offframe-proof)
+- **触发**：通用人物近景中“眼睛要亮”经常额外出现多个光源 → [想看清眼神，不把脸打成双向光](#general-eye-catchlight-one-direction)
+- **触发**：通用单镜写‘推近并放大’导致演员和家具一起变比例 → [要更靠近感，不写‘变焦又拉近’两个指令](#general-same-space-reaction-no-zoom-token)
+- **触发**：通用带对白的入口里，听者等台词时整个人静止 → [画外话没说完，画内工作不要停成僵帧](#general-offscreen-speech-subordinate-to-task)
 
 <a id="route-d2"></a>
 ### D2｜图/视频参考怎么分工：身份、外观、动作与机位
@@ -620,6 +633,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：通用图参视频只绑定背面，描述却要求回身露脸 → [只有背影参考：不要让模型猜出正脸](#general-reference-back-not-guess-front)
 - **触发**：通用支持多图的参考生成，灯光图里的人会被读成服装参考 → [色光图只借光，不把参考人物的衣服换进去](#general-assign-light-reference-not-costume)
 - **触发**：多参考视频入口里，木纹小样的纹路比例被放大到门框 → [材质小样只借纹理：不要把小样放大成场景](#general-texture-reference-does-not-set-scale)
+- **触发**：多视图角色图当作参考时，生成会把图里所有同人当多人 → [一张资产图有几个展示角：只给本镜用的一格](#general-reference-role-one-panel-by-frame-edge)
 
 <a id="route-d3"></a>
 ### D3｜续镜、续动作和已采用底片
@@ -648,6 +662,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：通用续镜入口常把已经清走的东西重新布回去 → [续镜扫完半张桌：只继承剩下的物件](#general-continuation-remaining-items-not-reset)
 - **触发**：通用图或文续镜常把前镜已经完成的取物再演一次 → [续镜不要又拿一次：从手里已经有的东西起](#general-continue-on-hand-held-object-state)
 - **触发**：通用续镜里，模型照前镜动态继续移动，而剧情已停止 → [上一镜已刹住：续镜别继续沿原方向滑](#general-continuation-direction-after-stop)
+- **触发**：通用两段动作入口把已拉紧的绳恢复松垂 → [上一镜拉紧了绳，续镜从有张力开始](#general-continue-with-same-held-tension)
 
 <a id="route-d4"></a>
 ### D4｜现有成片返修：换景、重打光、换物和画幅
@@ -3293,6 +3308,71 @@ B 用原人物基准图为唯一身份锚；同机位同中性灯再留一张局
 
 <!-- end:identity-face-state-not-different-person -->
 
+<a id="fabric-layers-anchored-under-crosswind"></a>
+### 两层衣摆遇风别一起飞：各定固定点和活动边
+
+**适用。** 人物有内衬和外搭，参考一吹风就让两层交换或连成一片。
+
+**做法。** 在母版注明两层分别在腰、肩或扣位的固定方式，给侧风一个侧面姿态，写清哪层是自由边。
+
+**原创例。** 内衬背心跟腰线不动，外罩薄纱只在左后下摆抬起；停风后回到同一侧褶线。
+
+**验收。** 侧视能指出每层固定点；软硬程度的差别不用靠变颜色表示。
+
+<!-- end:fabric-layers-anchored-under-crosswind -->
+
+<a id="prop-carrier-shape-under-real-load"></a>
+### 空袋和装满的袋不要共用同一形状
+
+**适用。** 道具需要从轻飘到有重量，图参只给平铺版。
+
+**做法。** 固同一个外观长宽、提手与接缝，增空置、承重悬挂和落地三态；写出受力折弯，不凭空增加容积。
+
+**原创例。** 布袋装进三本书后底边变平，提带扯成窄弧；落地后提带沿原缝方向倒下，红标签不移。
+
+**验收。** 三态同一袋可辨，提起哪根带决定哪片布被拉紧。
+
+<!-- end:prop-carrier-shape-under-real-load -->
+
+<a id="room-reflected-zone-is-not-buildable-floor"></a>
+### 镜中能见的角落不能变成真实通道
+
+**适用。** 同一室内有大面积镜面，空景参考正面看像多出一扇门。
+
+**做法。** 场景平面分别标实际开口和镜中可见范围，资产图给一个偏侧角能看清镜面边界。
+
+**原创例。** 排练室镜中能看到对墙的红门，地面格线在镜脚终止；实际走路路线只通向镜子左侧窄门。
+
+**验收。** 从俯图和侧图可还原真实路径，不按反射地图走位。
+
+<!-- end:room-reflected-zone-is-not-buildable-floor -->
+
+<a id="light-effect-color-not-independent-of-surface"></a>
+### 同一色光打到浅布和深漆：做两块真实承光材质
+
+**适用。** 特效写了统一蓝光，生成图让所有东西变成同一纯蓝。
+
+**做法。** 用同方向、同光色做两种材质小样；保留一个未受光区，记录蓝光是提高亮斑还是轻染漫反射。
+
+**原创例。** 浅围裙中间染出钴蓝散斑，深釉柜只在转角泛窄蓝边，暗部维持原色。
+
+**验收。** 看得出同一光来向，底材质仍分得开；需要纯黑剪影时不强求读出底纹。
+
+<!-- end:light-effect-color-not-independent-of-surface -->
+
+<a id="keep-body-proportions-when-posture-changes"></a>
+### 角色驼背和站直不是两个身高
+
+**适用。** 人物在工作姿势和正式亮相时身形差异大，模型容易改年龄和体型。
+
+**做法。** 用同一骨架比例做惯常姿态和伸展态，只调整脊柱弯度、肩与下巴位置；同一画面尺度保留地面。
+
+**原创例。** 老书匠坐起时肩会回开，戴眼镜的耳根、上臂长度和鞋码仍同一套资产。
+
+**验收。** 体态差异读得出，肩胯和肢段长度不换。
+
+<!-- end:keep-body-proportions-when-posture-changes -->
+
 ## C｜打斗、特效、运镜、转场和表演
 
 <a id="genre-action-design"></a>
@@ -5833,6 +5913,71 @@ D 按同版 C 编译：“同侧平视，推车经过第一扇窗时才开始向
 
 <!-- end:effect-starts-before-feedback-follows-later -->
 
+<a id="wait-for-real-weight-before-release"></a>
+### 接别人递来的重件：先演接到重量，再演表情
+
+**适用。** 对话连着交物，人物说反应台词时东西还没真正落到手上。
+
+**做法。** 先给承重手掌下降或手肘改变角度，再上抬眼或开口；递的人等支撑建立才放手，主镜位不遮接点。
+
+**原创例。** 年轻人接来装满手稿的纸箱，箱底落侧掌后手肘沉了一下，他才抬眼问要不要全搬。
+
+**验收。** 画面删掉台词仍知有多重以及何时接稳；轻件不要套大幅下坠。
+
+<!-- end:wait-for-real-weight-before-release -->
+
+<a id="plan-portrait-foreground-before-wide-reveal"></a>
+### 人物在近景：扩大画面时先保他和背景的物理关系
+
+**适用。** 从手部或半身扩大到全景，生成分镜容易把人搬到房间中间。
+
+**做法。** 先定近景人物对最近硬边的位置，再定扩展后哪些东西会在什么方向入框；从同一机位扩大而非假装穿越。
+
+**原创例。** 前景修鞋人肩贴门框右边，扩大后右边仍见同一门框，工作桌从画面左侧逐渐进入。
+
+**验收。** 两个构图可以同一平面图解释；实际是切到别的机位要另写方位。
+
+<!-- end:plan-portrait-foreground-before-wide-reveal -->
+
+<a id="change-focus-to-discover-remaining-quantity"></a>
+### 镜头先看多数，再找出唯一剩下的那件
+
+**适用。** 叙事关键是数量耗尽，独拍剩下的一件读不出曾经满。
+
+**做法。** 在前景给成排空位，保持一个在场人和同样的拨动动作；焦点最后停在仍有实物的一格，别提前给解释字幕。
+
+**原创例。** 柜员指尖掠过排空的小抽屉，抽屉边都有编号印痕；镜头最后落在唯一顶住她手指的最后一枚号码牌。
+
+**验收。** 能看懂空位和剩件是同一类物，不误认是仓库只本来进过一件。
+
+<!-- end:change-focus-to-discover-remaining-quantity -->
+
+<a id="reverse-cut-on-completed-lid-closure"></a>
+### 闭合动作切镜：合上之后切，别在两镜各做一遍
+
+**适用。** 同一盒盖合上后应轮到对方回应，接镜常重复闭盒。
+
+**做法。** 把声音和盖子停稳放在前镜，第二镜以已经闭合的边线做静态前景并给接手方动作；如果想用动作中切则明确两镜各保哪一半。
+
+**原创例。** 工作台前盖扣咔一声，下镜盒沿已经平，收件人只在封口放一张透明签。
+
+**验收。** 逐镜看闭盒一次，观众不会认为第二个盒子被关。
+
+<!-- end:reverse-cut-on-completed-lid-closure -->
+
+<a id="effect-visibility-dependent-on-background-motion"></a>
+### 看不见的空气只通过背景偏移读出来
+
+**适用。** 剧情需要薄小范围热扰动，角色不能看到独立彩光。
+
+**做法。** 固定一条在扰动后方贯穿的直线和一个未受扰对照，让扰动经过时只局部折线；不要把实体线掰弯或加彩色光球。
+
+**原创例。** 烘干架后墙直线经过暖气上方短暂发颤，上下线段原位置，纸片轮廓没被特效覆盖。
+
+**验收。** 越过扰动后直线恢复，范围外像没发生；真实实体形变不使用这种表达。
+
+<!-- end:effect-visibility-dependent-on-background-motion -->
+
 ## D｜视频提示词与模型参考绑定
 
 <a id="h3-ref2va-audio-roles"></a>
@@ -7278,6 +7423,71 @@ D 按同版 C 编译：“同侧平视，推车经过第一扇窗时才开始向
 **验收。** 前后只有一只杯，画边能看懂支撑何时换手。
 
 <!-- end:general-visible-handoff-offframe-proof -->
+
+<a id="general-eye-catchlight-one-direction"></a>
+### 想看清眼神，不把脸打成双向光
+
+**适用。** 通用人物近景中“眼睛要亮”经常额外出现多个光源。
+
+**最小改写。** 改成“只留左窗反射的一粒浅亮点在她两眼偏左；鼻下与右颊保留原阴影。她抬眼时亮点轻微变化，不加正面补光。”。
+
+**边界。** 明暗关系以实际定景为准；若已有多光源不强行删灯，消除的是新增冲突。
+
+**验收。** 眼神读得出，窗外轮廓和鼻影不换方向。
+
+<!-- end:general-eye-catchlight-one-direction -->
+
+<a id="general-continue-with-same-held-tension"></a>
+### 上一镜拉紧了绳，续镜从有张力开始
+
+**适用。** 通用两段动作入口把已拉紧的绳恢复松垂。
+
+**最小改写。** 改成“首帧两手间麻绳已经拉直，左手仍压桌沿，右手只在原方向再往外送半掌；最后停在桌角，未松手，绳不下坠。”。
+
+**边界。** 张力来自明确的两端，不只写形状；若下一段需要松开，具体写哪一端先离手。
+
+**验收。** 接上时绳弧不突然恢复，松紧变化只出现在约定动作后。
+
+<!-- end:general-continue-with-same-held-tension -->
+
+<a id="general-reference-role-one-panel-by-frame-edge"></a>
+### 一张资产图有几个展示角：只给本镜用的一格
+
+**适用。** 多视图角色图当作参考时，生成会把图里所有同人当多人。
+
+**最小改写。** 改成“【多视图定妆】只用右侧背视图的衣背缝与发尾，本镜只出现一个人、背向镜头；中间正视图不构成第二人。”。
+
+**边界。** 能单独裁已授权参考时先裁背视图；不说接口保证识别分区。
+
+**验收。** 结果只有一人，背部结构来自指定视图，画面没有分栏。
+
+<!-- end:general-reference-role-one-panel-by-frame-edge -->
+
+<a id="general-same-space-reaction-no-zoom-token"></a>
+### 要更靠近感，不写‘变焦又拉近’两个指令
+
+**适用。** 通用单镜写‘推近并放大’导致演员和家具一起变比例。
+
+**最小改写。** 改成“机位沿柜台边缓慢靠近角色；近端的杯子逐渐落出画，远处窗框移动更慢。人保持站位，最后只留她攥住账本的手和脸。”。
+
+**边界。** 通用提示描述可见构图，不假定入口可传焦距；如果需要固定机位变焦就不写相机走位。
+
+**验收。** 靠近过程有合理的前后景差速，角色不在原地缩放。
+
+<!-- end:general-same-space-reaction-no-zoom-token -->
+
+<a id="general-offscreen-speech-subordinate-to-task"></a>
+### 画外话没说完，画内工作不要停成僵帧
+
+**适用。** 通用带对白的入口里，听者等台词时整个人静止。
+
+**最小改写。** 改成“画外只甲说‘我放在柜边了’；乙不张嘴，手继续把票依次拍齐。‘柜边’落完后才停手半拍，眼移向柜边，背景仍是工作声。”。
+
+**边界。** 只在画外台词确实不需要脸的段落用；无音频模式用后期音轨计划。
+
+**验收。** 说话归甲，乙有连续工作的动作，停下由最后关键词触发。
+
+<!-- end:general-offscreen-speech-subordinate-to-task -->
 
 ## D｜提示词实写对照
 
