@@ -64,6 +64,7 @@
 - **触发**：原著有许多民间传闻，剧情只需要观众知道其中一个边界 → [传闻不必讲完：用一个对照分开禁忌和规律](#first-test-separates-superstition-from-rule)
 - **触发**：章末要保留同一符号不确定性，影视特写容易把正确答案提前宣布 → [原文符号尚未解开：保留一次错误但合理的解读](#uncertain-symbol-preserve-failed-reading)
 - **触发**：原文说主角像隔着一层玻璃看人，但情节根本没有超自然玻璃 → [内心比喻不是世界设定：把它落实在角色怎么行动](#internal-metaphor-to-observable-rule)
+- **触发**：原文同时列出多项背景操作，人物这一刻只需要做一个决定 → [介绍规矩只保留必须决定的那一条](#turn-exposition-into-reversible-choice)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -119,6 +120,7 @@
 - **触发**：原文反复往返同一路线，只有选择的代价在变化 → [三次往返不都拍路：只留角色付出的代价变化](#repeated-journeys-change-the-payment)
 - **触发**：原著从两个人嘴里重复同一分歧，短剧不需要复述双方观点 → [两段争论说同一事：留一项没对齐的操作](#parallel-dialogues-one-observable-disagreement)
 - **触发**：原文逐室描写环境，改编时容易把画面拍成参观 → [旧宅描写很长：先找哪一处会改变人物选择](#cut-description-that-does-not-attach-to-choice)
+- **触发**：原著从两条视角各查了一遍，影视容易双倍复述 → [两个人各查出同一句线索：着重交代他们为何得到不同解释](#compress-why-two-characters-know-same-detail)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -231,6 +233,8 @@
 - **触发**：原著里人物拒绝的是被施舍的方式，不是互助本身 → [帮助被拒绝时，不急着把接受写成和解](#offer-and-return-differing-dignity)
 - **触发**：原著关键在甲看出乙没说全，却决定此刻不追问 → [人物决定不追问：用一件实事替代点头和安慰](#withholding-judgment-with-concrete-work)
 - **触发**：原著先道歉后慢慢重建信任，影视压成一句原谅会丢掉人物距离 → [道歉发生了，关系别在同一拍修好](#apology-with-restoration-not-instant-forgiveness)
+- **触发**：原文中人物加入团体却仍抗拒旧称号，压成一句答应容易抹平冲突 → [同意一起做事，不等于认同被安排的身份](#someone-accepts-place-without-accepting-role)
+- **触发**：原著跨度长，第一次见面还不适合说开全部旧事 → [重逢先不谈和好：明确两人眼下还必须合作的目标](#need-kept-after-reconciliation-attempt)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -302,6 +306,7 @@
 - **触发**：原章切换两条支线，改编后碰面像为了省人物硬凑 → [两条支线并轨：先证明双方需要同一件东西](#parallel-actions-merge-on-shared-resource)
 - **触发**：长篇换章复述已知真相，短剧容易片头重播上一集 → [上集揭晓后，下集从谁还不知道开始](#next-episode-does-not-repeat-revealed-information)
 - **触发**：上一集已经做完决定，下一集需要找一个画面让代价浮现 → [上一集的后果不要在原地复播：去被影响的一方看](#next-episode-shows-cost-in-different-place)
+- **触发**：原章收尾已有决定，但后续对手的回应可以成为整集钩子 → [断集落在轮到另一个人选择的时候](#end-when-choice-passes-to-someone-else)
 
 ## 影视改编案例正文
 
@@ -4693,6 +4698,81 @@
 
 <!-- end:apology-with-restoration-not-instant-forgiveness -->
 
+<a id="turn-exposition-into-reversible-choice"></a>
+### 介绍规矩只保留必须决定的那一条
+
+**何时选用。** 原文同时列出多项背景操作，人物这一刻只需要做一个决定。
+
+**写法。** 以角色能否反悔为轴，安排先做一次还来得及撤回的动作，再露出决定一旦落定会改变的事；其余条目留在背景。
+
+**原创例。** 图书馆闭馆前，归还登记最后一步是盖接收章；志愿者从扉页发现这是馆际借来的本子，把章停在单上，先将书转到交换箱旁。
+
+**验收。** 观众知道哪个动作会使哪件事不可逆，不需要背一组制度。
+
+[出处与证据边界](#source-turn-exposition-into-reversible-choice)（核查用）
+
+<!-- end:turn-exposition-into-reversible-choice -->
+
+<a id="compress-why-two-characters-know-same-detail"></a>
+### 两个人各查出同一句线索：着重交代他们为何得到不同解释
+
+**何时选用。** 原著从两条视角各查了一遍，影视容易双倍复述。
+
+**写法。** 第一次交代取证和线索，第二次只交代另一人行动前缺了哪项背景，再拍他用不同方式验证，不暗加另一条线索。
+
+**原创例。** 两人都见纸上“周三”，修表匠还认得记号是收件日，访客只知道周三停业，以为是拒见；第二段只拍访客去试门。
+
+**验收。** 观众不再看重复取证，同时知道分歧来自掌握的背景不同。
+
+[出处与证据边界](#source-compress-why-two-characters-know-same-detail)（核查用）
+
+<!-- end:compress-why-two-characters-know-same-detail -->
+
+<a id="someone-accepts-place-without-accepting-role"></a>
+### 同意一起做事，不等于认同被安排的身份
+
+**何时选用。** 原文中人物加入团体却仍抗拒旧称号，压成一句答应容易抹平冲突。
+
+**写法。** 把她同意完成的具体任务与不愿接受的角色标记拆开，用同一场两件小动作证明。
+
+**原创例。** 她把合照灯架搬到摊位里帮忙，见旧工作证还是写着“临时助手”，剪下自己名字贴到正式名单空处。
+
+**验收。** 观众知道她愿意做哪件事，也知道她拒绝哪个身份。
+
+[出处与证据边界](#source-someone-accepts-place-without-accepting-role)（核查用）
+
+<!-- end:someone-accepts-place-without-accepting-role -->
+
+<a id="end-when-choice-passes-to-someone-else"></a>
+### 断集落在轮到另一个人选择的时候
+
+**何时选用。** 原章收尾已有决定，但后续对手的回应可以成为整集钩子。
+
+**写法。** 第一人只做确定的选择，把其后选择权如何真实交给第二人写进动作，不用第二人的空反应硬吊着。
+
+**原创例。** 女孩把旧租约交到柜台后仍退到门边，房东得亲手拿起笔选签续约还是放回；断在两样物件同时被推到他手边。
+
+**验收。** 下集有可兑现的问题，不靠另外找一个隐情圆场。
+
+[出处与证据边界](#source-end-when-choice-passes-to-someone-else)（核查用）
+
+<!-- end:end-when-choice-passes-to-someone-else -->
+
+<a id="need-kept-after-reconciliation-attempt"></a>
+### 重逢先不谈和好：明确两人眼下还必须合作的目标
+
+**何时选用。** 原著跨度长，第一次见面还不适合说开全部旧事。
+
+**写法。** 让双方各自用一个可辨的动作建立当前共同目标，并保留未变的私人界线；不替原著先安排原谅。
+
+**原创例。** 多年未见的姐妹先各扶长桌两端挪出漏雨区，扶稳才分别收手；两人都没拿桌中央对方的伞。
+
+**验收。** 合作和疏远同场成立，删掉怀旧台词也能看出来。
+
+[出处与证据边界](#source-need-kept-after-reconciliation-attempt)（核查用）
+
+<!-- end:need-kept-after-reconciliation-attempt -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -6077,6 +6157,31 @@
 
 <a id="source-apology-with-restoration-not-instant-forgiveness"></a>
 ### 道歉发生了，关系别在同一拍修好
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-turn-exposition-into-reversible-choice"></a>
+### 介绍规矩只保留必须决定的那一条
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-compress-why-two-characters-know-same-detail"></a>
+### 两个人各查出同一句线索：着重交代他们为何得到不同解释
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-someone-accepts-place-without-accepting-role"></a>
+### 同意一起做事，不等于认同被安排的身份
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-end-when-choice-passes-to-someone-else"></a>
+### 断集落在轮到另一个人选择的时候
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-need-kept-after-reconciliation-attempt"></a>
+### 重逢先不谈和好：明确两人眼下还必须合作的目标
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
