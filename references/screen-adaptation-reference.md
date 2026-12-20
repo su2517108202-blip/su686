@@ -71,6 +71,7 @@
 - **触发**：原文在人物离开后留下一个真正发生的变化，后面的当事人暂时还不知道这条线索 → [观众先看见的异常，不用让人物回头确认](#viewer-only-change-after-character-leaves)
 - **触发**：原文有资源短缺但开场都在交代背景，且已有一件日常事被直接耽误 → [让短缺先妨碍一件小事，不用开场介绍大危机](#opening-shortage-interrupts-routine)
 - **触发**：原文主角被误当成有权负责的人，而且误认立即妨碍他做原本的事 → [开场先让人物背一次空名，不先解释为什么](#mistaken-authority-interrupts-own-duty)
+- **触发**：主角回到熟悉岗位才发现别人已接过他的工作，原文用长段解释他的失位 → [开场先看见一件工作被旁人做完](#arrive-to-role-already-performed)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -133,6 +134,7 @@
 - **触发**：原文反复出现同类物件，第一处显示反常，第二处能对照过去，第三处才提供今天发生的实证 → [三个发现解决三个问题，不因物品同类就合拍](#preserve-evidence-by-distinct-conclusions)
 - **触发**：两段场景之间的路程可略，但途中改变了谁来承担下一场的责任 → [省掉路程，不省去抵达前交换的承诺](#skip-journey-preserve-responsibility-handoff)
 - **触发**：同一截止时刻被多次提醒，只有两次实际改变了行动 → [原文的倒计时只剩两次提醒，分别改变两件事](#deadline-reminders-change-different-decisions)
+- **触发**：原文商量过程很长，正式场景只用一个不起眼的预先信号改变行动 → [把会前商量删到只剩会上用得着的暗号](#skip-meeting-retain-prearranged-signal)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -259,6 +261,8 @@
 - **触发**：同一人物事前事后都做同样的手艺，但先前的答复已改变这件事是为谁做的 → [收到答复前后各做一次相同工作，显出承诺变质](#same-craft-changes-recipient-after-answer)
 - **触发**：群体对两位角色口头引用同一规矩，却给了他们不同的处理机会 → [规矩对两个人执行不同，把差别落到同一张表](#same-form-different-chance-to-correct)
 - **触发**：人物看懂了线索方向却被制度或关系限制，不能直接取证 → [人物不是没看见，而是没资格开那个抽屉](#recognizes-evidence-lacks-access)
+- **触发**：人物表面放手，但原文暗示他仍在等对方改变决定 → [嘴上说随你，手却把唯一的退路留着](#verbal-release-leaves-costly-return-route)
+- **触发**：原文角色当场确认对方并非失信，但并未马上恢复信任 → [误会消除后关系未修好，给最后一句留实际后果](#clarified-misunderstanding-retains-practical-separation)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -337,6 +341,7 @@
 - **触发**：原文用看不见的声音收尾，人物只确定声音更清楚或变了节奏，不知道谁在发声 → [片尾只听见线索：把听得到的变化和未知来源分开](#audible-ending-without-source-confirmation)
 - **触发**：本集人物能拿到申请凭据但不能知道决定，下一集才见结果 → [结尾交出凭据，别把下一集的结果也一起交代](#submission-receipt-not-final-decision)
 - **触发**：本集新证据已经回答发生了什么，但不足以认定唯一责任人 → [真相能揭晓，责任没定，结尾别替人物判案](#confirm-event-withhold-responsibility)
+- **触发**：本集最后一拍具有明确选择权转移，但新决定者在原文还没回答 → [结尾把选择交给沉默的人，不把答案剪出来](#transfer-choice-withhold-answer)
 
 ## 影视改编案例正文
 
@@ -5253,6 +5258,81 @@
 
 <!-- end:confirm-event-withhold-responsibility -->
 
+<a id="arrive-to-role-already-performed"></a>
+### 开场先看见一件工作被旁人做完
+
+**何时选用。** 主角回到熟悉岗位才发现别人已接过他的工作，原文用长段解释他的失位。
+
+**写法。** 让他带着原本会用的物件入场，站到惯常能插手的位置，却看到另一个人先走完正确的手顺。保留他如何收回动作，不新增免职通知。
+
+**原创例。** 面包师提着割包刀推门，案前新人已把他常割的三道口画好；他把刀套扣回去，才去找自己的围裙。
+
+**验收。** 观众在解释前能看出他少了什么位置；若只是自愿换班，不暗加敌意。
+
+[出处与证据边界](#source-arrive-to-role-already-performed)（核查用）
+
+<!-- end:arrive-to-role-already-performed -->
+
+<a id="skip-meeting-retain-prearranged-signal"></a>
+### 把会前商量删到只剩会上用得着的暗号
+
+**何时选用。** 原文商量过程很长，正式场景只用一个不起眼的预先信号改变行动。
+
+**写法。** 留下信号首次确认和谁知道；跳过其他分支，在正式场景再次拍到它并当场兑现。信号不能是结尾才补出的解释。
+
+**原创例。** 排练时主持人把水杯转把手朝外，搭档便收下备稿；会上杯把转出，搭档暂停递第二张提问纸。
+
+**验收。** 初见能认出约定，复见能读出行动因果；事前各版本的提案若分别造成后果，不全删成暗号。
+
+[出处与证据边界](#source-skip-meeting-retain-prearranged-signal)（核查用）
+
+<!-- end:skip-meeting-retain-prearranged-signal -->
+
+<a id="verbal-release-leaves-costly-return-route"></a>
+### 嘴上说随你，手却把唯一的退路留着
+
+**何时选用。** 人物表面放手，但原文暗示他仍在等对方改变决定。
+
+**写法。** 不让他再说一句表白。留下一个会减少他自己方便的等候动作和仍可回来的路径，让后续行为证实而不是先替他解释。
+
+**原创例。** 室友说不用等我，另一人关了客厅灯，却把门链取下才往房里走。
+
+**验收。** 能看出让路的成本与对象；若留门只是公寓习惯且后来没回扣，不强写深情。
+
+[出处与证据边界](#source-verbal-release-leaves-costly-return-route)（核查用）
+
+<!-- end:verbal-release-leaves-costly-return-route -->
+
+<a id="clarified-misunderstanding-retains-practical-separation"></a>
+### 误会消除后关系未修好，给最后一句留实际后果
+
+**何时选用。** 原文角色当场确认对方并非失信，但并未马上恢复信任。
+
+**写法。** 把澄清落到可核验的事实，再延续误会期间已作出的一个不便逆转的安排。让人物承认事实，却不靠拥抱或一句原谅把安排抹去。
+
+**原创例。** 邮戳显示邀请信并未迟寄，邻居向对方点头道歉，但临时租来的两张桌子仍分在不同院里。
+
+**验收。** 看得出误会解了、关系尚未复位；如果原文已明确和解，不创造一个永久障碍。
+
+[出处与证据边界](#source-clarified-misunderstanding-retains-practical-separation)（核查用）
+
+<!-- end:clarified-misunderstanding-retains-practical-separation -->
+
+<a id="transfer-choice-withhold-answer"></a>
+### 结尾把选择交给沉默的人，不把答案剪出来
+
+**何时选用。** 本集最后一拍具有明确选择权转移，但新决定者在原文还没回答。
+
+**写法。** 用能处分的权利或物件完成交接，给接手人一个可停下的动作。保留两条路都尚可行，不用配乐或反应提前宣布选择。
+
+**原创例。** 老裁缝把店铺钥匙夹在两份合同中间，孙女抽出钥匙握住，手尚未伸向任一份。
+
+**验收。** 观众知道现在由谁决定、决定什么；没有清晰备选时先把选择拍明白。
+
+[出处与证据边界](#source-transfer-choice-withhold-answer)（核查用）
+
+<!-- end:transfer-choice-withhold-answer -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -6812,6 +6892,31 @@
 
 <a id="source-confirm-event-withhold-responsibility"></a>
 ### 真相能揭晓，责任没定，结尾别替人物判案
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-arrive-to-role-already-performed"></a>
+### 开场先看见一件工作被旁人做完
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-skip-meeting-retain-prearranged-signal"></a>
+### 把会前商量删到只剩会上用得着的暗号
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-verbal-release-leaves-costly-return-route"></a>
+### 嘴上说随你，手却把唯一的退路留着
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-clarified-misunderstanding-retains-practical-separation"></a>
+### 误会消除后关系未修好，给最后一句留实际后果
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-transfer-choice-withhold-answer"></a>
+### 结尾把选择交给沉默的人，不把答案剪出来
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 

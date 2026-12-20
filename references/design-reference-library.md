@@ -150,6 +150,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：同一位角色有早年的档案照片和当前设定，观众需要认出来但不应该觉得照片是昨天拍的 → [角色在照片和当下隔多年：复用骨相，不复用表面磨损](#portrait-and-present-age-surface-history)
 - **触发**：人物多在晃动的车厢背光侧面被识别，同时另一人也坐在窗边 → [设计颠簸座位上仍认得出的侧脸](#recognizable-profile-in-backlit-carriage)
 - **触发**：人物需要单耳收听又要听现场，跨场容易被画成双耳全戴 → [耳机只戴一边，给常用手与裸耳留稳定辨认点](#single-ear-monitor-fixed-side)
+- **触发**：两名相似人物有换装剧情，识别不允许只绑定衣色 → [双胞胎不是靠衣服颜色才分得清](#twin-recognition-independent-of-clothes)
 
 <a id="route-b2"></a>
 ### B2｜服装、饰纹和接触表情资产
@@ -191,6 +192,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：同一件制服在背带承重和摘带后需要两个外观状态 → [织物上的压线只在受力处出现，别把身体画出永久凹槽](#temporary-strap-pressure-vs-permanent-wear)
 - **触发**：人物穿工作裤需要在硬地反复蹲跪，定妆图还没有受力姿态 → [跪下工作的工装，膝片落点要按动作画](#kneeling-trousers-pad-placement)
 - **触发**：同队人物在外景穿相似雨披，下镜脱下后还得一眼对上身份和岗位 → [制服外再套雨披，工种特征从哪里露](#rain-poncho-reveals-job-identifier)
+- **触发**：角色身份靠自制衣服的痕迹建立，礼服和常服形制变化很大 → [同角色礼服和常服共享一处缝制习惯](#shared-handseam-across-formal-and-daily)
 
 <a id="route-b3"></a>
 ### B3｜道具、屏幕、识别读数和尺寸
@@ -237,6 +239,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：剧情要比对两只同款容器，除了标签外还有能被认出的原始形状差异 → [两个几乎一样的杯子，给它们放在反光里也分得清的缺口](#matched-cups-distinguished-by-edge-notch)
 - **触发**：同一张卡片套在不透明封套里，关键缺角后面才被看见 → [给卡片设计一条被薄封套遮住的缺角](#sleeved-card-reveals-fixed-missing-corner)
 - **触发**：道具交接要求外层信封留在桌上，只有第二层内页随人离开 → [双层信封只抽内页，设计手掀开的那道纸口](#double-envelope-one-layer-remains)
+- **触发**：剧情要把同一物挂上再取下，观众需辨认是否承重 → [弹簧秤上的读数对应挂点，不只画一张好看的表盘](#spring-scale-load-positions)
 
 <a id="route-b4"></a>
 ### B4｜场景空间、内外景和材质
@@ -291,6 +294,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：同一房间靠帘幕改变回声和可见边界，场景图容易按两处空间画 → [音乐厅吸声帘开合：两场还在同一房间](#one-hall-two-curtain-positions)
 - **触发**：两间房隔一扇高窗交接小物，人物看得见对方但脚不能穿过去 → [房间隔着高窗传递物件，按手够到的高度画](#high-window-handoff-reach-section)
 - **触发**：狭窄空间中镜面把唯一门口映到另一侧，走位必须能认出真门 → [暗房只有一个可见出口，不把镜面反射画成第二扇门](#mirror-reflection-not-second-exit)
+- **触发**：门下水痕用来判断哪侧临街，室内外共用相同建模单元 → [巷口同一扇门前后两拍不能互换雨水方向](#threshold-water-direction-across-reverse)
 
 <a id="route-b5"></a>
 ### B5｜特效资产和状态图
@@ -331,6 +335,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：镜面般的湿地叠一个独立光纹，分不清哪部分随水面、哪部分随效果移动 → [地面效果有湿干两个边界：把真实反光和虚构纹路分开](#wet-ground-reflection-independent-of-effect)
 - **触发**：温差在不同材质的接缝生成冷凝，下一镜需要认出哪块部件更冷 → [同一次冷凝只沿一条材质边出现](#condensation-one-material-side)
 - **触发**：同一个布面图案要由清晰过渡到因使用变淡，褪色是剧情线索 → [淡掉的图案保留原来的染料边，不做成一块皮肤灯](#cloth-fading-retains-dye-boundary)
+- **触发**：正常屏幕熄后要露出玻璃污痕，但环境灯仍工作 → [电幕熄灭显出脏污，不让故障黑掉整间房](#screen-off-reveals-physical-smudges)
 
 <a id="route-c1"></a>
 ### C1｜打斗与特效设计：起手、碰点、峰值、余留
@@ -379,6 +384,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：同一突发气流打断桌边动作，画面常把近处物件统一做成同幅振动 → [局部吹飞的是轻纸，不让桌上重物一起抖](#gust-separates-light-paper-from-stable-mass)
 - **触发**：短雾消失后看不清它碰过哪里，但既定演法需要保留范围 → [可移动的雾散了，残留水线才是前一拍的证据](#mist-clears-leaves-local-waterline)
 - **触发**：道具被外部震动影响，但在故事里必须留在原位 → [有振动没位移，画面别替它滑走](#visible-vibration-without-object-translation)
+- **触发**：角色隔着透明屏障见到液体冲过，反应不能误让观众以为已被淋 → [水花先过玻璃，人物还没立刻湿](#glass-keeps-splash-away-from-actor)
 
 <a id="route-c2"></a>
 ### C2｜接触动作和动作节奏：重量、方向、拿稳、停顿
@@ -424,6 +430,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：一个非暴力日常开合动作第一次遇阻，第二次通过换握法才成功，表演易直接跳到已开 → [拉罐盖发卡时，先留下停住的位置，再拍换着力点](#stalled-opening-resumes-after-grip-change)
 - **触发**：两人交接扁托盘，上一人松手与下一人承重常被镜头藏掉 → [托盘交接先露出第二只手承重](#serving-tray-two-hand-weight-transfer)
 - **触发**：开门人要留门给后面的人，却同时准备转身离开 → [扶门等另一人过去，手松得晚于身体通过](#hold-door-until-carried-edge-clears)
+- **触发**：搬同一件不对称大件，缺少一步会读成两人各拿了一件东西 → [两人合抬先对上各自抓位，再同向起步](#shared-carry-grips-before-first-step)
 
 <a id="route-c3"></a>
 ### C3｜发现、揭晓与视觉线索
@@ -461,6 +468,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：线索实物已有，但现实取光条件不允许镜头一下给全；主角必须主动确认 → [暗处只看清一条边：让人物调整物件后读到剩下部分](#turn-evidence-through-existing-light-strip)
 - **触发**：同一张凭证只证明某事在过去成立，却有角色想据此通行 → [展示一张旧票有效过，别把票当成今还能用](#expired-ticket-proof-not-current-admission)
 - **触发**：脚印在材质边缘中断，后面的路线在当时看不到 → [脚印到边缘停住，只让人物确认看得见的终点](#footprint-ends-at-surface-boundary)
+- **触发**：展开的地图只允许角色定位一个交点，遮住的目的地还不可见 → [只有半张图可读，镜头给到坐标而不是答案](#map-intersection-not-hidden-destination)
 
 <a id="route-c4"></a>
 ### C4｜机位、空间站位和竖版取舍
@@ -520,6 +528,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：两人坐同一边并肩说话，不能靠面对面反打让其他桌边人物误以为都听到 → [长桌上同侧邻座说悄悄话：机位不跨桌，也要留可见接收方向](#side-by-side-whisper-receiver)
 - **触发**：需要俯看两手的工作区，同时还要看懂坐着的人怎样调整身体施力 → [高处向下看一项工作，不顺带把执行者变小变远](#over-table-oblique-keeps-actor-effort)
 - **触发**：两扇同色车窗分属不同车厢，反打容易误读成同一人的两侧 → [前景的一扇车窗切到另一扇前先交代车厢间距](#similar-carriage-windows-establish-separation)
+- **触发**：上下两层楼用同色走廊资产，剪接容易误成同一层 → [两层楼的相似走廊先跟一个固定标志，不靠字幕跳层](#similar-corridors-establish-floor-change)
 
 <a id="route-c5"></a>
 ### C5｜转场、镜头交接与跨镜连续
@@ -612,6 +621,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：场里角色多，各人在做不同事，但新消息要让环境逐次安静；不是需要同时惊跳的事件 → [群戏里的集体静下来：先锁住一个合适声源，再分配各自停手的顺序](#room-activity-quietens-in-causal-order)
 - **触发**：角色原文并未开口，但要让观众看见他中途放弃打断 → [角色欲开口又咽回去时，声音不能替他说完](#swallowed-interruption-without-audible-word)
 - **触发**：两位角色都焦急，但原文一位想催另一位想维持体面 → [两个人等同一答复，手上动作不同步](#waiting-shared-answer-different-coping)
+- **触发**：人物不露慌张，但原文当场会检查是否有人发现 → [先查对方看没看见，再装作没事](#check-witness-before-resuming-routine)
 
 <a id="route-d1"></a>
 ### D1｜从已定分镜写提示词：相机、起落时间、特效证据
@@ -683,6 +693,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：通用文字到视频提示词；听者被环境声盖住部分台词，但原场景应继续发声 → [提到“没听清”时，别把说话角色换成闭口](#general-partial-listener-audio-not-mute-speaker)
 - **触发**：通用文本视频提示词，已经确定同一发言跨过两个画面且只发生一次 → [同句话陪伴两处观察时不重复发声](#general-continuing-one-line-over-reaction-cut)
 - **触发**：通用文本视频提示词，一镜有两个角色和两台设备，又出现连续代词 → [一句“他关掉它”改成可核对的手和物](#general-replace-ambiguous-device-pronoun)
+- **触发**：通用视频提示词，相连片段同处风口且上一段尾声还未停 → [风声接得上，不要每段重开一阵风](#general-continuous-wind-until-door-seals)
 
 <a id="route-d2"></a>
 ### D2｜图/视频参考怎么分工：身份、外观、动作与机位
@@ -723,6 +734,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：参考图用于锁身份，当前镜需要早已定稿的小范围舞台妆，不应重画五官 → [人体参考明确无妆，当前角色的局部舞台妆另写位置](#general-identity-reference-plus-local-stage-mark)
 - **触发**：通用有图参考的视频提示词，输入一张人物参考图，只有这一场临时加一个工牌 → [把参考图的纹样和镜头内临时挂件分开](#general-fixed-pattern-versus-temporary-badge)
 - **触发**：通用带图参考模式，两件同款物品一旧一新，参考照仅对应旧件 → [参考照保留旧折线，不给新拿出的替代件复制磨损](#general-keep-old-fold-off-new-copy)
+- **触发**：通用带参考素材提示词，已有正脸图与手套材质图，不希望后者改掉脸或演员造型 → [两个局部参考只分配给各自该继承的一项](#general-two-refs-one-responsibility-each)
 
 <a id="route-d3"></a>
 ### D3｜续镜、续动作和已采用底片
@@ -759,6 +771,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：通用续镜；前镜已扯开封条一端，切到新视角还要继续开封 → [接着拍拆开纸封条，不能把前镜半裂恢复成完整](#general-paper-seal-tear-resumes-existing-boundary)
 - **触发**：通用续写提示词，上个片段确定容器停在倾斜但未倒出的中途状态 → [上一镜端住的半满容器，下镜先续液面再变](#general-continue-before-first-drop)
 - **触发**：通用续写提示词，上一镜停在手伸出而对方没有接的状态 → [镜尾还捏着没送出去的票，下镜不从票已递完开始](#general-continue-ticket-before-handoff)
+- **触发**：通用续写提示词，上一段结束在按键已压下、指示灯尚未亮的停顿 → [一帧后才亮的灯，下段先保持暗](#general-hold-dark-before-indicator-on)
 
 <a id="route-d4"></a>
 ### D4｜现有成片返修：换景、重打光、换物和画幅
@@ -798,6 +811,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：已有视频可作为返修输入；画面问题只是背景固定物边线抽动，动作本身已通过 → [返修画面里的竖线抖动，保住演员原有手持晃动](#general-stabilize-background-not-performer)
 - **触发**：通用提示词返写，预览没看清握杯的手，但人物归属和动作方向已对 → [只修杯口遮手，不把承重关系换给另一人](#general-adjust-grip-view-preserve-owner)
 - **触发**：通用提示词返写，人物既定向门外离开，但上一版因构图误解成倒退 → [修“倒着走”的错读，不反转真实出门方向](#general-fix-backward-reading-not-direction)
+- **触发**：通用提示词返写，前景高光遮关键表演，原场景的远处光仍是跨镜参照 → [只改前景太亮，不把背景的光源换掉](#general-trim-foreground-glint-not-background-light)
 
 <a id="route-d5"></a>
 ### D5｜平台限制、异常和准确输出
@@ -830,6 +844,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **触发**：视频出稿前，分镜还未确定一段轮廓是人、假人或道具，但生成稿常自行挑一个实体 → [暂缓固化误读的视觉证据：把未确认项放在生成前记录里](#general-hold-unknown-silhouette-without-assigning-identity)
 - **触发**：通用视频提示词只要求让人认出排队取号的小票，不依赖特定号码或长文字 → [识别小票用途，不让生成画面硬写票号](#general-take-ticket-without-legible-number)
 - **触发**：通用单镜文本提示词，剧情要求暗处角色身份暂不明，但观众需要读到一个实物标记 → [暗场只亮证据一角，别同时要求人人脸都看清](#general-light-evidence-without-revealing-face)
+- **触发**：通用文本视频提示词既要广角空间关系，又要辨认小表盘数字 → [把读表留给近景，广角只说人等没等](#general-wide-relationship-close-reading)
 
 ## A｜改编与开场
 
@@ -3913,6 +3928,61 @@ B 用原人物基准图为唯一身份锚；同机位同中性灯再留一张局
 
 <!-- end:cloth-fading-retains-dye-boundary -->
 
+<a id="twin-recognition-independent-of-clothes"></a>
+### 双胞胎不是靠衣服颜色才分得清
+
+**适用。** 两名相似人物有换装剧情，识别不允许只绑定衣色。
+
+**做法。** 分别定两处不靠造型临时变化的辨认点，例如头颈姿态和不同位置的小痣，安排光线下可拍的角度。再画互换外套后的对照。
+
+**验收。** 同背景同服饰、彩色与灰度下都可辨；有情节需要混淆时在指定镜才有意遮掉辨认点。
+
+<!-- end:twin-recognition-independent-of-clothes -->
+
+<a id="shared-handseam-across-formal-and-daily"></a>
+### 同角色礼服和常服共享一处缝制习惯
+
+**适用。** 角色身份靠自制衣服的痕迹建立，礼服和常服形制变化很大。
+
+**做法。** 固定一项能自然跨版型的做法，例如领口内侧短线结；礼服藏在翻领下，常服留在修补边。不要让两件衣服仅靠统一颜色相像。
+
+**验收。** 衣服各自符合场合，同时放大一处仍能看出同一个人动手；不把手缝痕当成品牌。
+
+<!-- end:shared-handseam-across-formal-and-daily -->
+
+<a id="spring-scale-load-positions"></a>
+### 弹簧秤上的读数对应挂点，不只画一张好看的表盘
+
+**适用。** 剧情要把同一物挂上再取下，观众需辨认是否承重。
+
+**做法。** 定空钩与受载时钩端、指针位置和握点。准备空、加载、取回三态，表盘方向和物件挂点复用同一轴。
+
+**验收。** 不看具体数值也能看出称量开始与结束；若剧情需数字，独立用受控标注落实。
+
+<!-- end:spring-scale-load-positions -->
+
+<a id="threshold-water-direction-across-reverse"></a>
+### 巷口同一扇门前后两拍不能互换雨水方向
+
+**适用。** 门下水痕用来判断哪侧临街，室内外共用相同建模单元。
+
+**做法。** 剖面先定门外坡度、门槛、水停位置和内侧干线，再给同一门从内外看过去的对照图。门槛不改坐标，倒影不替水源。
+
+**验收。** 两面反看仍能指同一干湿线；无雨和无积水版本不继承错水痕。
+
+<!-- end:threshold-water-direction-across-reverse -->
+
+<a id="screen-off-reveals-physical-smudges"></a>
+### 电幕熄灭显出脏污，不让故障黑掉整间房
+
+**适用。** 正常屏幕熄后要露出玻璃污痕，但环境灯仍工作。
+
+**做法。** 分离发光画面、玻璃反光、实物指印及室内补光四层，画关闭前后并标明谁消失谁还在。关闭后靠同方向斜光照出痕迹。
+
+**验收。** 不用突然闪白也看见污痕，背景照明不灭；环境同时断电另画可用照明条件。
+
+<!-- end:screen-off-reveals-physical-smudges -->
+
 ## C｜打斗、特效、运镜、转场和表演
 
 <a id="genre-action-design"></a>
@@ -6953,6 +7023,61 @@ D 按同版 C 编译：“同侧平视，推车经过第一扇窗时才开始向
 
 <!-- end:waiting-shared-answer-different-coping -->
 
+<a id="glass-keeps-splash-away-from-actor"></a>
+### 水花先过玻璃，人物还没立刻湿
+
+**适用。** 角色隔着透明屏障见到液体冲过，反应不能误让观众以为已被淋。
+
+**做法。** 先露片框或已有反射，再在外侧成珠，留一个内侧干衣领参照。人物能退步，但后续不得凭湿衣接镜，除非液体随后进来。
+
+**验收。** 暂停能指出水在哪一侧及角色感知了什么；若故事写屏障破损，就交代实际穿过点。
+
+<!-- end:glass-keeps-splash-away-from-actor -->
+
+<a id="shared-carry-grips-before-first-step"></a>
+### 两人合抬先对上各自抓位，再同向起步
+
+**适用。** 搬同一件不对称大件，缺少一步会读成两人各拿了一件东西。
+
+**做法。** 同镜看到四个握点与同一边角；一人先抬高，第二人把底边接稳，之后才同时换重心走第一步。中途切人脸，回镜抓位不能互换。
+
+**验收。** 看得出受力从哪里进入同一个物体；物件重量不需协作时不强行加第二人充数。
+
+<!-- end:shared-carry-grips-before-first-step -->
+
+<a id="map-intersection-not-hidden-destination"></a>
+### 只有半张图可读，镜头给到坐标而不是答案
+
+**适用。** 展开的地图只允许角色定位一个交点，遮住的目的地还不可见。
+
+**做法。** 局部近景带到两个参照点及手指交汇处，切人脸保持视线沿那一块。画面边缘保留地图未展开的区域，不靠动画凭空补完路线。
+
+**验收。** 观众能复述已确定位置，不能从该镜认出尚未知的终点；终点本就早见则不故弄遮挡。
+
+<!-- end:map-intersection-not-hidden-destination -->
+
+<a id="similar-corridors-establish-floor-change"></a>
+### 两层楼的相似走廊先跟一个固定标志，不靠字幕跳层
+
+**适用。** 上下两层楼用同色走廊资产，剪接容易误成同一层。
+
+**做法。** 先从第一层标志跟到实际楼梯口，再切第二层同位置的不同标志作为路标；维持走向到落地再重新建轴。
+
+**验收。** 不读字幕能指出一次过层和哪边是来路；如果不能拍过层，需要别的既有线索而非凭空添楼梯。
+
+<!-- end:similar-corridors-establish-floor-change -->
+
+<a id="check-witness-before-resuming-routine"></a>
+### 先查对方看没看见，再装作没事
+
+**适用。** 人物不露慌张，但原文当场会检查是否有人发现。
+
+**做法。** 把动作拆成短扫视和恢复日常手势，扫视方向一定对应可能发现的那个人。切回对方要么按原文无反应，要么给明确已见线索，不能两者都模糊。
+
+**验收。** 静音能看出他在观察谁、想隐藏哪件事；原文本来不知道风险时不添加心虚眼神。
+
+<!-- end:check-witness-before-resuming-routine -->
+
 ## D｜视频提示词与模型参考绑定
 
 <a id="h3-ref2va-audio-roles"></a>
@@ -8898,6 +9023,61 @@ D 按同版 C 编译：“同侧平视，推车经过第一扇窗时才开始向
 **验收。** 文字给出可见与不可见的不同对象；若必须同时认人，应分拍或另设光源，不承诺模型自动遮脸。
 
 <!-- end:general-light-evidence-without-revealing-face -->
+
+<a id="general-continuous-wind-until-door-seals"></a>
+### 风声接得上，不要每段重开一阵风
+
+**适用。** 通用视频提示词，相连片段同处风口且上一段尾声还未停。
+
+**最小改写。** 「开头延续同方向的低风声，传单沿窗缝轻拍；门贴合后风声减弱，传单才落静。」不同场景独立片段不要靠该句当音频拼接保证。
+
+**验收。** 两段文字的开合、动作和声音变弱有统一时序；已静音的首段不能反标为未停。
+
+<!-- end:general-continuous-wind-until-door-seals -->
+
+<a id="general-two-refs-one-responsibility-each"></a>
+### 两个局部参考只分配给各自该继承的一项
+
+**适用。** 通用带参考素材提示词，已有正脸图与手套材质图，不希望后者改掉脸或演员造型。
+
+**最小改写。** 「人脸及发际只照人物照；手套参考只用于掌心旧皮纹，不继承其手型、衣袖或背景。」
+
+**验收。** 文字能逐条说明素材负责的范围；输入入口若不接收两图，应先确认实际可送素材，不假定双图加权。
+
+<!-- end:general-two-refs-one-responsibility-each -->
+
+<a id="general-hold-dark-before-indicator-on"></a>
+### 一帧后才亮的灯，下段先保持暗
+
+**适用。** 通用续写提示词，上一段结束在按键已压下、指示灯尚未亮的停顿。
+
+**最小改写。** 「按键仍压在底部，灯窗保持暗；下一拍才出一点暖光，接着手指松开回弹。」
+
+**验收。** 按下、亮灯、回弹三个状态顺序不重排；不了解真设备机制时只按既定剧本状态写。
+
+<!-- end:general-hold-dark-before-indicator-on -->
+
+<a id="general-trim-foreground-glint-not-background-light"></a>
+### 只改前景太亮，不把背景的光源换掉
+
+**适用。** 通用提示词返写，前景高光遮关键表演，原场景的远处光仍是跨镜参照。
+
+**最小改写。** 「远处窗格的冷光与原投影不动；减轻前景盘缘的高光，让手指从盘边松开的动作能看清。」
+
+**验收。** 可明确说出保留哪条光、只削哪处反射；若关键动作仍在遮挡里，不把照明当作能穿透的修复。
+
+<!-- end:general-trim-foreground-glint-not-background-light -->
+
+<a id="general-wide-relationship-close-reading"></a>
+### 把读表留给近景，广角只说人等没等
+
+**适用。** 通用文本视频提示词既要广角空间关系，又要辨认小表盘数字。
+
+**最小改写。** 「广角只交代三人谁站谁坐、面向同一张桌；紧接独立近景放清表盘数值，三人不在该近景同时入画。」
+
+**验收。** 两级信息各有足够画幅；若要求单镜，改为推动到读数而不是声称广角和特写能同时看清。
+
+<!-- end:general-wide-relationship-close-reading -->
 
 ## D｜提示词实写对照
 
