@@ -75,6 +75,7 @@
 - **触发**：主角的两难来自先把自己的工具借给别人，原文把理由写在大段内心活动里 → [开场借出一件马上用得着的东西，让损失先发生](#lend-needed-tool-before-own-cost)
 - **触发**：开头的核心事件是日常清点多出一件物，来源要到后面才查清 → [从清点后多出一件开场，不先交代谁放的](#inventory-extra-item-with-no-home)
 - **触发**：原文开篇需要让观众知道一个人越界，但不宜马上宣布他的真实身份 → [先拍角色把不该在这里的东西归还](#return-misplaced-object-establish-access)
+- **触发**：主角回到改过布局的老地方，原文用回忆介绍他离开了多久 → [进门认错一条动线，先看谁真的属于这里](#old-route-reveals-new-layout)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -141,6 +142,7 @@
 - **触发**：同一件事需先后向两个人解释，只有第二人真的改变决定，但第一人已经根据解释做了事 → [删掉第一次解释，但保留第一次解释造成的行动](#retain-first-explanation-action-not-speech)
 - **触发**：寻找过程经过多个熟人，只有一人提供有效路径并要求主角付出代价 → [省掉重复找人，保留找到人的代价](#skip-search-repetition-keep-access-cost)
 - **触发**：原文多次重做同件工作，失败表面重复，但损失逐次变化 → [两次返工各留一次不同的损失](#rework-retain-different-losses)
+- **触发**：角色多次原地等同一人，原文要表现等待方向逐渐改变 → [不拍每次等待，只留下等来的东西变了](#repeated-wait-changed-objective)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -275,6 +277,8 @@
 - **触发**：原本答应给某人的机会改给另一人，原受益者仍以旧准备继续 → [同一项承诺换了受益者，给旧对象一个残留动作](#transferred-promise-old-recipient-still-prepared)
 - **触发**：角色当众维护同伴，但原文后来仍反对同伴的决定 → [替人挡住问题，不等于同意他的做法](#protect-peer-without-endorsing-decision)
 - **触发**：角色把物交给别人代保管，原文没有转让使用或丢弃的权限 → [换了保管人，不要换掉谁有处置权](#custody-not-disposal-right)
+- **触发**：原著人物拒绝独占功劳并明确把功劳归给他人 → [人物不肯受表扬，就把荣誉让到实际干活的人手里](#transfer-credit-to-actual-worker)
+- **触发**：两个人对同一句话的认真程度理解不同，误读随后造成可见后果 → [有人把一句玩笑当成命令，后续先拍错误执行](#joke-misread-executed-as-order)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -357,6 +361,7 @@
 - **触发**：本集能确认手里的材料并非原件，下集才去寻找真的 → [结尾找到错误版本，不提前给出正确版本](#disprove-copy-withhold-genuine-location)
 - **触发**：原文结尾只终止当前安排，两人仍有必须共同做的下一件事 → [结尾撤回一项动作，不等于撤回整段关系](#cancel-arrangement-preserve-other-obligation)
 - **触发**：原文结尾不是揭秘，而是人物改变公开主张，原先押上的东西因此失去 → [结尾让改口付出一个看得见的代价](#retraction-pays-visible-cost)
+- **触发**：本集收在人物结束当次出场，下一集要承接一件尚待处理的工作 → [最后一件物留下来，说明人已离开但工作没结束](#departure-leaves-existing-task-unfinished)
 
 ## 影视改编案例正文
 
@@ -5573,6 +5578,81 @@
 
 <!-- end:retraction-pays-visible-cost -->
 
+<a id="old-route-reveals-new-layout"></a>
+### 进门认错一条动线，先看谁真的属于这里
+
+**何时选用。** 主角回到改过布局的老地方，原文用回忆介绍他离开了多久。
+
+**写法。** 让他本能走向旧用途的位置，却撞见新的工作秩序。用一个现用物提示改变，下一个动作让他学着绕行，不加年份字幕来代替体验。
+
+**原创例。** 老顾客熟门熟路伸手去拿旧书店的篮子，手碰到的却是修书台。新学徒把借阅篮从另一头递来。
+
+**验收。** 观众知道他以前熟悉此地、现在不再熟悉；布局没变的原文不硬造物理变化。
+
+[出处与证据边界](#source-old-route-reveals-new-layout)（核查用）
+
+<!-- end:old-route-reveals-new-layout -->
+
+<a id="repeated-wait-changed-objective"></a>
+### 不拍每次等待，只留下等来的东西变了
+
+**何时选用。** 角色多次原地等同一人，原文要表现等待方向逐渐改变。
+
+**写法。** 保留首尾两次，用同一座位或拿在手里的东西让观众认出重复。只在后一次改掉等候的实际目标，不补整段天色蒙太奇。
+
+**原创例。** 初次她端着两杯茶等人，最后一次只端一杯，却仍在原位等对方把钥匙送还。
+
+**验收。** 认得等候对象没变、目的变了；若天色本身影响期限，应保留必要时间线索。
+
+[出处与证据边界](#source-repeated-wait-changed-objective)（核查用）
+
+<!-- end:repeated-wait-changed-objective -->
+
+<a id="transfer-credit-to-actual-worker"></a>
+### 人物不肯受表扬，就把荣誉让到实际干活的人手里
+
+**何时选用。** 原著人物拒绝独占功劳并明确把功劳归给他人。
+
+**写法。** 把一般性的谦词省到一处，同时留下能改变公开归属的动作，例如把感谢信或发言位置交还。先让实际工作有证据，不给无关人硬加功劳。
+
+**原创例。** 师傅把颁奖人递来的话筒转给学徒，自己只在台上托着学徒刚修好的旧木框。
+
+**验收。** 观众能指明荣誉转给谁、凭什么；原文只是敷衍不领赏时保留原意。
+
+[出处与证据边界](#source-transfer-credit-to-actual-worker)（核查用）
+
+<!-- end:transfer-credit-to-actual-worker -->
+
+<a id="joke-misread-executed-as-order"></a>
+### 有人把一句玩笑当成命令，后续先拍错误执行
+
+**何时选用。** 两个人对同一句话的认真程度理解不同，误读随后造成可见后果。
+
+**写法。** 保留原句与说话人可见的轻松状态，但切到听者收下的实际任务，不让旁白先宣布误会。后续只在出现真正冲突时解释。
+
+**原创例。** 店员开玩笑说“最好把今天的椅子都收了”，新人真的把仍在用的座位叠起来，客人拿着杯子找不到原处。
+
+**验收。** 能追到谁听错及误读造成什么；若原话本来含真实指令，则不另加玩笑语义。
+
+[出处与证据边界](#source-joke-misread-executed-as-order)（核查用）
+
+<!-- end:joke-misread-executed-as-order -->
+
+<a id="departure-leaves-existing-task-unfinished"></a>
+### 最后一件物留下来，说明人已离开但工作没结束
+
+**何时选用。** 本集收在人物结束当次出场，下一集要承接一件尚待处理的工作。
+
+**写法。** 让离开动作完成，收在原文留下的半成品或待签物上；不要用一个新人物或异动替代尚未完成的任务。
+
+**原创例。** 打烊后学徒走远，柜台还留未压平的卷边和按住它的旧铁块；没拍别人回来继续熨。
+
+**验收。** 清楚什么已经结束、什么仍待处理；若原作任务真的完成，不能凭道具制造未完成。
+
+[出处与证据边界](#source-departure-leaves-existing-task-unfinished)（核查用）
+
+<!-- end:departure-leaves-existing-task-unfinished -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -7232,6 +7312,31 @@
 
 <a id="source-retraction-pays-visible-cost"></a>
 ### 结尾让改口付出一个看得见的代价
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-old-route-reveals-new-layout"></a>
+### 进门认错一条动线，先看谁真的属于这里
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-repeated-wait-changed-objective"></a>
+### 不拍每次等待，只留下等来的东西变了
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-transfer-credit-to-actual-worker"></a>
+### 人物不肯受表扬，就把荣誉让到实际干活的人手里
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-joke-misread-executed-as-order"></a>
+### 有人把一句玩笑当成命令，后续先拍错误执行
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-departure-leaves-existing-task-unfinished"></a>
+### 最后一件物留下来，说明人已离开但工作没结束
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
