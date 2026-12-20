@@ -87,6 +87,7 @@
 - **适用场景**：原作以某物第一次没有响应开悬念，但观众不熟悉本来该响什么，只看静止不会读成异常 → [开场先给正常响应，第一次漏响才有意义](#open-with-normal-contact-before-missing-response)
 - **适用场景**：原作一件东西经过异象仍归某人保管，开场若跳过持有关系，后续归属容易被误作新角色接管 → [一动作先让观众知道责任在谁手里，异象过后才检验有没有移交](#custody-establish-before-state-shift)
 - **适用场景**：原作开场的异常随后会失灵，读者原已见过它有一项可用能力；直接剪到失灵会把第二次尝试看成无端试运气 → [先兑现一项小用途，异常才有理由被试第二次](#first-small-use-justifies-retry)
+- **适用场景**：原稿有一个先占用、后报时的机会窗口，压缩易误让迟到者以为报时才开始 → [先让观众看到名额实际用掉，再让迟到者听见铃](#accepted-before-bell-proof)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -165,6 +166,7 @@
 - **适用场景**：原作逐一写好几个局部恢复，只有一个留着旧状态，后段决定必须由它成立，压缩却容易写成全场如初 → [合并恢复动作时，留住仍然没恢复的一项](#collapse-resets-preserve-one-unrestored)
 - **适用场景**：原作反复报告谁离席，某个留在现场的后果却必须在那个角色实际离开后才由旁人发现 → [删掉重复的出场叙述，但留住谁先离开现场的一次实拍](#show-exit-once-before-other-observer)
 - **适用场景**：人物始终在原地等，但原稿中途从等人变成等已设条件，压缩易误认为他毫无进展 → [删重复等候，留下等待对象已经换了的那一刻](#waiting-remains-object-changes)
+- **适用场景**：同一动作反复发生，只有最后一次接收对象改变并影响后续 → [删重复派发，留住最后一份换了接收人](#compress-loop-retain-changing-recipient)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -323,6 +325,8 @@
 - **适用场景**：原场人物无法、无需或不愿在移动时说话；转成对白场会改变原策略或过早泄露信息 → [静默不是停戏：先写有压力的动作，保留原稿没人出声的决定](#unspoken-movement-still-advances-choice)
 - **适用场景**：原作分别安排一人亲见变化、一人只听到明示约定声，二人都行动但认识不同 → [让只听见的人遵守约定，不知道物件具体变了什么](#agreed-sound-only-limits-knowledge)
 - **适用场景**：原作多人给方案，只有一人的既有动作提供能立即使用的条件，逐句留对白容易同权 → [原决定尚未说出口，关注是谁先给了真正可用的选项](#one-offer-enables-but-not-decides)
+- **适用场景**：原稿分开交代拾到物件和辨认归属，辨认只支撑后面的主动归还 → [不提前解说物主，用归还动作露出关系](#reveal-owner-through-return-choice)
+- **适用场景**：两人回答相同，但原稿只有一人付出既定时间或材料 → [同样都说行，用实际投入区分同意和承诺](#two-identical-answers-different-commitment)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -417,6 +421,7 @@
 - **适用场景**：原作本集的局部防护已经按设定收束，而第二场所发现的直接后果下集才揭晓 → [终场防护结束，后果从下一处才被人发现](#end-protection-before-remote-consequence)
 - **适用场景**：原稿的收尾是一个持续存在的物面变化，而下一场是否读到它取决于新的角色站位 → [让末场结果停在载体上，下一场再证明谁看到了它](#residual-is-seen-first-by-next-observer)
 - **适用场景**：上集完成一次尝试及明确的局部拒绝，下集还留着原作另一条可行路径 → [结尾截在被拒绝的一处入口，不替后集取消所有可能](#local-rejection-not-all-options)
+- **适用场景**：原作章末未收到答复，但主角已踏上明确写过的替代方向 → [答案未交付，结尾只兑现备选方案开始执行](#unresolved-answer-replace-with-fixed-option)
 
 ## 影视改编案例正文
 
@@ -6543,6 +6548,91 @@
 
 <!-- end:local-rejection-not-all-options -->
 
+<a id="accepted-before-bell-proof"></a>
+### 先让观众看到名额实际用掉，再让迟到者听见铃
+
+**何时选用。** 原稿有一个先占用、后报时的机会窗口，压缩易误让迟到者以为报时才开始。
+
+**写法。** 让已知接收方完成原稿登记或拿走可用名额；同场只让未看见的人听到原有报时声。后者的判断保留，不用字幕宣布谁应负责。
+
+**原创例。** 屋里最后一张空号牌被工作人员扣入登记槽，走廊中的来客随后听见挂钟。
+
+**边界。** 报时本身在原剧情中确实开放名额时，不能改成已经结束。
+
+**验收。** 静音确认名额先失；只听铃不能确定是谁拿走。
+
+[出处与证据边界](#source-accepted-before-bell-proof)（核查用）
+
+<!-- end:accepted-before-bell-proof -->
+
+<a id="compress-loop-retain-changing-recipient"></a>
+### 删重复派发，留住最后一份换了接收人
+
+**何时选用。** 同一动作反复发生，只有最后一次接收对象改变并影响后续。
+
+**写法。** 前轮只留一次建立原接收关系，最后一次保持同件东西和同一手法，切给新接收人的实际接收与旧接收人是否看见。
+
+**原创例。** 前三页回执送回原窗口，最后一页递向仍候在侧桌的临时接办者。
+
+**边界。** 前几次若各自决定人物欠账或后果，保留能交代差异的必要一拍。
+
+**验收。** 不依赖旁白也看懂交给谁；没改变接收对象时不用。
+
+[出处与证据边界](#source-compress-loop-retain-changing-recipient)（核查用）
+
+<!-- end:compress-loop-retain-changing-recipient -->
+
+<a id="reveal-owner-through-return-choice"></a>
+### 不提前解说物主，用归还动作露出关系
+
+**何时选用。** 原稿分开交代拾到物件和辨认归属，辨认只支撑后面的主动归还。
+
+**写法。** 压掉前段物主履历，保留原稿中可核的认领动作；先让角色拒绝无据的猜测，之后用他把物件放回具体位置表现判断。
+
+**原创例。** 游客捡到一片布标，直到管理员把它对回空置的木夹才把布标交过去。
+
+**边界。** 只在原作允许暂不明说归属时用；不能靠临时碰巧归还来创造人物关系。
+
+**验收。** 画面能分辨猜测与已核归属；不新造标记或角色。
+
+[出处与证据边界](#source-reveal-owner-through-return-choice)（核查用）
+
+<!-- end:reveal-owner-through-return-choice -->
+
+<a id="unresolved-answer-replace-with-fixed-option"></a>
+### 答案未交付，结尾只兑现备选方案开始执行
+
+**何时选用。** 原作章末未收到答复，但主角已踏上明确写过的替代方向。
+
+**写法。** 将迟迟未回复缩成一次可见确认，留住他执行原有替代决定的第一动作；停在不可撤回的承诺前，除非正文已确认它。
+
+**原创例。** 作业台的回执格仍为空，主角收下旁桌已有的明早改约单。
+
+**边界。** 备选若只被提及、尚未启动，不能补成已经出发。
+
+**验收。** 备选开始成立，但不把原请求写成已拒绝。
+
+[出处与证据边界](#source-unresolved-answer-replace-with-fixed-option)（核查用）
+
+<!-- end:unresolved-answer-replace-with-fixed-option -->
+
+<a id="two-identical-answers-different-commitment"></a>
+### 同样都说行，用实际投入区分同意和承诺
+
+**何时选用。** 两人回答相同，但原稿只有一人付出既定时间或材料。
+
+**写法。** 可合并同意短句，分开记录谁真正交出什么，谁只是表态；如双方都能听见，保留知情差距而不另造谎话。
+
+**原创例。** 两人都举手；其中一人把当晚已有的房间预约纸递给主持人。
+
+**边界。** 原作两人已明确接受同等责任时，别用出镜长短改写承诺。
+
+**验收。** 遮掉台词仍能指出哪一方承担了已写明的代价。
+
+[出处与证据边界](#source-two-identical-answers-different-commitment)（核查用）
+
+<!-- end:two-identical-answers-different-commitment -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -8502,6 +8592,31 @@
 
 <a id="source-local-rejection-not-all-options"></a>
 ### 结尾截在被拒绝的一处入口，不替后集取消所有可能
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-accepted-before-bell-proof"></a>
+### 先让观众看到名额实际用掉，再让迟到者听见铃
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-compress-loop-retain-changing-recipient"></a>
+### 删重复派发，留住最后一份换了接收人
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-reveal-owner-through-return-choice"></a>
+### 不提前解说物主，用归还动作露出关系
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-unresolved-answer-replace-with-fixed-option"></a>
+### 答案未交付，结尾只兑现备选方案开始执行
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-two-identical-answers-different-commitment"></a>
+### 同样都说行，用实际投入区分同意和承诺
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
