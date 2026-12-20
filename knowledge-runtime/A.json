@@ -1,5 +1,5 @@
 {
- "sourceCommit": "dff0b86c558c876c9339cc2b864f32e677ab74b8",
+ "sourceCommit": "1040c3fbdd1388d46c7a9e48fadcf99a9f73ac85",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -6648,6 +6648,86 @@
    "reference": {
     "file": "screen-adaptation-reference.md",
     "anchor": "local-rejection-not-all-options"
+   }
+  },
+  {
+   "id": "accepted-before-bell-proof",
+   "route": "a1",
+   "title": "先让观众看到名额实际用掉，再让迟到者听见铃",
+   "when": "原稿有一个先占用、后报时的机会窗口，压缩易误让迟到者以为报时才开始。",
+   "steps": [
+    "让已知接收方完成原稿登记或拿走可用名额；同场只让未看见的人听到原有报时声。后者的判断保留，不用字幕宣布谁应负责。"
+   ],
+   "acceptance": "静音确认名额先失；只听铃不能确定是谁拿走。",
+   "boundary": "报时本身在原剧情中确实开放名额时，不能改成已经结束。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "accepted-before-bell-proof"
+   }
+  },
+  {
+   "id": "compress-loop-retain-changing-recipient",
+   "route": "a2",
+   "title": "删重复派发，留住最后一份换了接收人",
+   "when": "同一动作反复发生，只有最后一次接收对象改变并影响后续。",
+   "steps": [
+    "前轮只留一次建立原接收关系，最后一次保持同件东西和同一手法，切给新接收人的实际接收与旧接收人是否看见。"
+   ],
+   "acceptance": "不依赖旁白也看懂交给谁；没改变接收对象时不用。",
+   "boundary": "前几次若各自决定人物欠账或后果，保留能交代差异的必要一拍。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "compress-loop-retain-changing-recipient"
+   }
+  },
+  {
+   "id": "reveal-owner-through-return-choice",
+   "route": "a3",
+   "title": "不提前解说物主，用归还动作露出关系",
+   "when": "原稿分开交代拾到物件和辨认归属，辨认只支撑后面的主动归还。",
+   "steps": [
+    "压掉前段物主履历，保留原稿中可核的认领动作；先让角色拒绝无据的猜测，之后用他把物件放回具体位置表现判断。"
+   ],
+   "acceptance": "画面能分辨猜测与已核归属；不新造标记或角色。",
+   "boundary": "只在原作允许暂不明说归属时用；不能靠临时碰巧归还来创造人物关系。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "reveal-owner-through-return-choice"
+   }
+  },
+  {
+   "id": "unresolved-answer-replace-with-fixed-option",
+   "route": "a4",
+   "title": "答案未交付，结尾只兑现备选方案开始执行",
+   "when": "原作章末未收到答复，但主角已踏上明确写过的替代方向。",
+   "steps": [
+    "将迟迟未回复缩成一次可见确认，留住他执行原有替代决定的第一动作；停在不可撤回的承诺前，除非正文已确认它。"
+   ],
+   "acceptance": "备选开始成立，但不把原请求写成已拒绝。",
+   "boundary": "备选若只被提及、尚未启动，不能补成已经出发。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "unresolved-answer-replace-with-fixed-option"
+   }
+  },
+  {
+   "id": "two-identical-answers-different-commitment",
+   "route": "a3",
+   "title": "同样都说行，用实际投入区分同意和承诺",
+   "when": "两人回答相同，但原稿只有一人付出既定时间或材料。",
+   "steps": [
+    "可合并同意短句，分开记录谁真正交出什么，谁只是表态；如双方都能听见，保留知情差距而不另造谎话。"
+   ],
+   "acceptance": "遮掉台词仍能指出哪一方承担了已写明的代价。",
+   "boundary": "原作两人已明确接受同等责任时，别用出镜长短改写承诺。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "two-identical-answers-different-commitment"
    }
   }
  ]

@@ -1,5 +1,5 @@
 {
- "sourceCommit": "dff0b86c558c876c9339cc2b864f32e677ab74b8",
+ "sourceCommit": "1040c3fbdd1388d46c7a9e48fadcf99a9f73ac85",
  "records": [
   {
    "id": "h3-ref2va-audio-roles",
@@ -5078,6 +5078,93 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "remove-misbound-foley-not-mouth"
+   },
+   "mode": "返修",
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+  },
+  {
+   "id": "d-shadow-turn-follows-only-approved-mask",
+   "route": "d1",
+   "title": "同一块影随遮挡转向，原材料亮边并不自动改变",
+   "when": "普通纯文本执行稿；确认投影随既有遮挡件转向，但实物主光与相邻亮边不变。",
+   "steps": [
+    "补原件转到哪里、阴影怎样沿既有纹移去，留住不变主光作为稳定参照。只描写局部投影，不要求镜头跟它移动。"
+   ],
+   "acceptance": "只看到影的位置更新，固定亮边及原物尺寸与上一拍一致。",
+   "boundary": "没确认转向不新增；不改光源、机位或遮挡件形状。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-shadow-turn-follows-only-approved-mask"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "d-existing-hold-ended-made-visible-by-empty-contact",
+   "route": "d1",
+   "title": "明确已松手时先露接点空隙，再接原物的末态",
+   "when": "普通纯文本执行稿；第三步已锁释放和物件接下来的状态，模型把手粘回去或重复抓住。",
+   "steps": [
+    "在确认松开的对应拍只补能读出分离的局部观察，物体按原定支撑状态，不用夸张飞移把释放讲大。后拍若手仍在附近，空隙仍可辨。"
+   ],
+   "acceptance": "只出现一次分离，手物各有既定末位，无重抓。",
+   "boundary": "已确认只是卸力、仍在握持时不套用；不新增滑落或拟音。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-existing-hold-ended-made-visible-by-empty-contact"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "d-material-reference-local-dull-edge-not-retime",
+   "route": "d2",
+   "title": "参考只给冷却后的一条哑边，不把它提前到在燃时",
+   "when": "已给实际材质图参；同一表面先有既定亮态后冷却，所给图片只对应末态，容易一开始就套成哑边。",
+   "steps": [
+    "绑定照片里的质地仅到原冷却拍，定位同一固定槽或纹。运行前段照原确认亮态，末段再把哑边露出，不借用图片的色灯与取景。"
+   ],
+   "acceptance": "同一表面前后可对，哑边只在已确认末拍发生。",
+   "boundary": "未提供图只描述材质；不添加冷却声、温度或新热源。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-material-reference-local-dull-edge-not-retime"
+   },
+   "mode": "素材参考"
+  },
+  {
+   "id": "d-continuation-speech-already-ended-keep-room-tail",
+   "route": "d3",
+   "title": "续片开在那句已经说完之后，只接确认仍存在的室内底声",
+   "when": "具备并授权原片续接；尾帧中原声发言已结束、既定环境声还在，续接常重说尾字或错误全静音。",
+   "steps": [
+    "从尾帧闭口和室内底声的既有响度开始，后续只写已确认的动作；不把旧原话当成继续播的素材。纯新片入口只按连续状态撰写，不声称复用轨。"
+   ],
+   "acceptance": "接点上原话仅完整出现一次，底声无无故重起，动作不重演。",
+   "boundary": "原 C 若锁全静音则不要补空气声；没有续片授权不能提交续接。",
+   "status": "reference-only",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-continuation-speech-already-ended-keep-room-tail"
+   },
+   "mode": "续写",
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+  },
+  {
+   "id": "d-local-residual-light-cannot-track-old-carrier",
+   "route": "d4",
+   "title": "回片余亮跟着旧载体走，只把亮斑接回原地标",
+   "when": "原回片画面与声音已验，唯原设留在台沿的余色错误跟随离镜角色；且有获准局部修画入口。",
+   "steps": [
+    "锁出错时间与表面坐标，保原人物路径、机位及持续时间，只把余色移回已有载体许可区。不能隔离时输出差异与最小改写，不宣称已改原像素。"
+   ],
+   "acceptance": "起终帧和中间帧都能对回同一表面，原人物既不增减动作，也不被拉回。",
+   "boundary": "只用于已确认位置锚定余态；若余效原本随身，不移回地标。",
+   "status": "reference-only",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-local-residual-light-cannot-track-old-carrier"
    },
    "mode": "返修",
    "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"

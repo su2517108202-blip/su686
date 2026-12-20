@@ -1,5 +1,5 @@
 {
- "sourceCommit": "dff0b86c558c876c9339cc2b864f32e677ab74b8",
+ "sourceCommit": "1040c3fbdd1388d46c7a9e48fadcf99a9f73ac85",
  "records": [
   {
    "id": "genre-action-design",
@@ -5054,6 +5054,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "silent-reaching-keeps-visible-gap"
+   }
+  },
+  {
+   "id": "c-ridge-catches-effect-before-shadow-crosses",
+   "route": "c1",
+   "title": "实体停住后，外侧亮纹还在走",
+   "when": "同场同拍要同时读清实体已停止而投影继续移动，视觉刺激会误导为实体继续侵入。",
+   "steps": [
+    "同框保原轮廓、脊边和外侧受光面，先见实质边停住，再看到已经定稿的投影越过。峰值让接触处不被泛光遮掉，切出仍留实体原停点。"
+   ],
+   "acceptance": "暂停能指出实体止点与光影所达的两个位置，不把外侧亮当实际侵入。",
+   "boundary": "投影越界必须原稿有依据，不擅添第二作用或撞击。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-ridge-catches-effect-before-shadow-crosses"
+   }
+  },
+  {
+   "id": "c-release-tension-handle-stays-at-anchored-rest",
+   "route": "c2",
+   "title": "原手卸力不等于脱手，握点继续同位才读得出减力",
+   "when": "原稿某人降低施力却继续扶住同一件物，生产常把减力改成松手或重新抓。",
+   "steps": [
+    "侧景保掌缘与固定接点，再拍原定材料松缓或手腕回正，握点仍延续。下一镜从原手原点继续，不把衣料或光变当换手证据。"
+   ],
+   "acceptance": "逐拍可追同一手和接点，观众同时能读到用力变轻。",
+   "boundary": "只有实际已定释放才写脱手；不新增物件回弹。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-release-tension-handle-stays-at-anchored-rest"
+   }
+  },
+  {
+   "id": "c-one-camera-sees-residue-another-angle-cannot",
+   "route": "c3",
+   "title": "反打里看不到痕，不把痕解释成已经消失",
+   "when": "原稿一处痕一直存在，但反打因既有凹角遮挡不该看见，直接写“没有”会改事实。",
+   "steps": [
+    "首镜给痕及所在侧，反打找共享的固定接缝；用挡住那侧的真实前沿而不是抹掉表面。若角色要确认，等回到原可见侧才让他读痕。"
+   ],
+   "acceptance": "能区分不在取景范围和实物变化，不误报告清零。",
+   "boundary": "无确认复视就不报痕持续到任意未来时点；只保当下已定状态。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-one-camera-sees-residue-another-angle-cannot"
+   }
+  },
+  {
+   "id": "c-fixed-background-worker-survives-short-insert",
+   "route": "c4",
+   "title": "切一记近处证物，再回全景时远处原动作已走到下一拍",
+   "when": "多人镜插一条小证物近镜，原稿远处岗位动作仍在持续；切回常被重置为起势。",
+   "steps": [
+    "插镜前记远处动作已达哪个可见节点，插镜期间按原时窗延续，切回保留相同站位及剩下动作。不要求证物近镜也硬塞远人。"
+   ],
+   "acceptance": "闭眼听不到新的起势声也能从两帧拼回同一进度，脸与岗位不跳。",
+   "boundary": "没确认远动作可同步就不替它推进，又不补台词来报进度。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-fixed-background-worker-survives-short-insert"
+   }
+  },
+  {
+   "id": "c-offscreen-tail-ends-before-confirmed-response",
+   "route": "c6",
+   "title": "原声跨切后先完尾音，听者的原动作不抢成答复",
+   "when": "既定说话人出画后原句仍续，听者一处动作在原声结束之后才成立，剪成同时会改变他的反应。",
+   "steps": [
+    "切点后先保被确认的在听姿态，直到原声尾字完全收住才按原分镜启动动作。让声音和动作顺着同一事件，但不要重写上句或补新的镜外声音。"
+   ],
+   "acceptance": "开声可分同一句的尾部与动作起点，画内听者始终不抢原口型。",
+   "boundary": "原稿其实要求同期行动则不用顺序等待，未知的后续发声不补。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-offscreen-tail-ends-before-confirmed-response"
    }
   }
  ]

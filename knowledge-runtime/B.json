@@ -1,5 +1,5 @@
 {
- "sourceCommit": "dff0b86c558c876c9339cc2b864f32e677ab74b8",
+ "sourceCommit": "1040c3fbdd1388d46c7a9e48fadcf99a9f73ac85",
  "records": [
   {
    "id": "asset-use-design",
@@ -4451,6 +4451,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "soft-edge-expands-hard-base-fixed"
+   }
+  },
+  {
+   "id": "hands-with-covered-sleeve-readable-age",
+   "route": "b1",
+   "title": "脸部遮住时保留腕手比例，不靠临时饰物认人",
+   "when": "同一角色长袖遮脸或手部局部出镜，年龄感已有明确设计。",
+   "steps": [
+    "母图增加同一身份的手掌宽度、指节与手腕过渡小样，场景光只改变明暗。左手右手不镜像早已规定的局部差异。"
+   ],
+   "acceptance": "去掉颜色、看不到脸时仍是同一比例；不额外渲染身体瑕疵。",
+   "boundary": "手腕只作已有身份轮廓，不用它硬编没有设定的年龄差或外伤。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "hands-with-covered-sleeve-readable-age"
+   }
+  },
+  {
+   "id": "single-cap-snap-keeps-fabric-layers",
+   "route": "b2",
+   "title": "帽扣开合只改变边缘立度，不换外套版式",
+   "when": "已定连帽外套在近镜解开原有一枚帽扣，模型容易把帽片换成衣领。",
+   "steps": [
+    "展开样描出扣座和重叠边；扣起态收住哪段褶，打开态让同一边缘垂下，两态都保留原缝线连续性。"
+   ],
+   "acceptance": "两态叠看只有帽沿与扣片变形；无扣衣样不用。",
+   "boundary": "原设明确单独穿脱帽片时，才做可拆组件；普通开扣仍用同一外套。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "single-cap-snap-keeps-fabric-layers"
+   }
+  },
+  {
+   "id": "opaque-label-does-not-change-bottle-fill",
+   "route": "b3",
+   "title": "器壁标签遮住液面时不另画第二条液位",
+   "when": "半透明道具含已定液面，转过不透光旧标签后液位应连续。",
+   "steps": [
+    "母图锁标签边缘、瓶口与底面；做同一液位在标签两边的窗口，遮住时不补液位线。透明区的折射不改变容器内液量。"
+   ],
+   "acceptance": "轮到不透明面时可见信息减少，不把消失当作液体被倒出。",
+   "boundary": "只处理遮住造成的暂不可见，不把倒液造成的真实液位变化画成固定。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "opaque-label-does-not-change-bottle-fill"
+   }
+  },
+  {
+   "id": "reflection-window-aligns-with-closed-passage",
+   "route": "b4",
+   "title": "玻璃反射只显示旧方向，不把反射画成多一扇门",
+   "when": "固定走廊玻璃能映背后的门，但正面空景易生成另一处真实出口。",
+   "steps": [
+    "在同一平面图锁真门、镜面和走廊行走轴；反射层单列同一门的左右翻转与被窗框截断位置，空景不为反射加地面通道。"
+   ],
+   "acceptance": "从侧面能辨真门在哪；没有镜面时不新增倒影提示。",
+   "boundary": "镜中门如果在剧情里确实是新增实体通路，应另标空间联通关系。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "reflection-window-aligns-with-closed-passage"
+   }
+  },
+  {
+   "id": "condensed-droplets-cross-light-not-bounds",
+   "route": "b5",
+   "title": "透射光增强只显露原雾珠，不把雾边扩大",
+   "when": "已登记的玻璃雾珠被现有光照显露，剧情只变照明不增水汽。",
+   "steps": [
+    "母图锁雾区边界和无雾缺口；亮态只表现同一小珠稀密和玻璃映边，暗态沿原外形降低对比，不移动颗粒。"
+   ],
+   "acceptance": "两态对位后只差亮度与可辨度，不扩大效果轮廓。",
+   "boundary": "若原有加湿、结露或蒸散过程，则另登记物态变化，不混入单纯照明。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "condensed-droplets-cross-light-not-bounds"
    }
   }
  ]
