@@ -72,6 +72,7 @@
 - **触发**：原文有资源短缺但开场都在交代背景，且已有一件日常事被直接耽误 → [让短缺先妨碍一件小事，不用开场介绍大危机](#opening-shortage-interrupts-routine)
 - **触发**：原文主角被误当成有权负责的人，而且误认立即妨碍他做原本的事 → [开场先让人物背一次空名，不先解释为什么](#mistaken-authority-interrupts-own-duty)
 - **触发**：主角回到熟悉岗位才发现别人已接过他的工作，原文用长段解释他的失位 → [开场先看见一件工作被旁人做完](#arrive-to-role-already-performed)
+- **触发**：主角的两难来自先把自己的工具借给别人，原文把理由写在大段内心活动里 → [开场借出一件马上用得着的东西，让损失先发生](#lend-needed-tool-before-own-cost)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -135,6 +136,7 @@
 - **触发**：两段场景之间的路程可略，但途中改变了谁来承担下一场的责任 → [省掉路程，不省去抵达前交换的承诺](#skip-journey-preserve-responsibility-handoff)
 - **触发**：同一截止时刻被多次提醒，只有两次实际改变了行动 → [原文的倒计时只剩两次提醒，分别改变两件事](#deadline-reminders-change-different-decisions)
 - **触发**：原文商量过程很长，正式场景只用一个不起眼的预先信号改变行动 → [把会前商量删到只剩会上用得着的暗号](#skip-meeting-retain-prearranged-signal)
+- **触发**：同一件事需先后向两个人解释，只有第二人真的改变决定，但第一人已经根据解释做了事 → [删掉第一次解释，但保留第一次解释造成的行动](#retain-first-explanation-action-not-speech)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -263,6 +265,8 @@
 - **触发**：人物看懂了线索方向却被制度或关系限制，不能直接取证 → [人物不是没看见，而是没资格开那个抽屉](#recognizes-evidence-lacks-access)
 - **触发**：人物表面放手，但原文暗示他仍在等对方改变决定 → [嘴上说随你，手却把唯一的退路留着](#verbal-release-leaves-costly-return-route)
 - **触发**：原文角色当场确认对方并非失信，但并未马上恢复信任 → [误会消除后关系未修好，给最后一句留实际后果](#clarified-misunderstanding-retains-practical-separation)
+- **触发**：原文的人情不能靠一次完整回报解决，当事人只愿意接受其中一部分 → [先把欠的人情还一半，用不对称显示关系](#partial-repayment-leaves-obligation-visible)
+- **触发**：原文称呼重复，但其中一次表明角色公开把对方当成自己阵营 → [两人使用同一个称呼，只保留会改变站位的那一次](#public-title-shifts-physical-alignment)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -342,6 +346,7 @@
 - **触发**：本集人物能拿到申请凭据但不能知道决定，下一集才见结果 → [结尾交出凭据，别把下一集的结果也一起交代](#submission-receipt-not-final-decision)
 - **触发**：本集新证据已经回答发生了什么，但不足以认定唯一责任人 → [真相能揭晓，责任没定，结尾别替人物判案](#confirm-event-withhold-responsibility)
 - **触发**：本集最后一拍具有明确选择权转移，但新决定者在原文还没回答 → [结尾把选择交给沉默的人，不把答案剪出来](#transfer-choice-withhold-answer)
+- **触发**：本集能确认手里的材料并非原件，下集才去寻找真的 → [结尾找到错误版本，不提前给出正确版本](#disprove-copy-withhold-genuine-location)
 
 ## 影视改编案例正文
 
@@ -5333,6 +5338,81 @@
 
 <!-- end:transfer-choice-withhold-answer -->
 
+<a id="lend-needed-tool-before-own-cost"></a>
+### 开场借出一件马上用得着的东西，让损失先发生
+
+**何时选用。** 主角的两难来自先把自己的工具借给别人，原文把理由写在大段内心活动里。
+
+**写法。** 先交代他马上也有同类工作，再写他主动交出唯一工具，最后切自己不得不等待。保留自愿与无奈的区别。
+
+**原创例。** 修鞋匠把店里唯一的长凳搬给门外老人；刚坐下的客人只能再站起来等。
+
+**验收。** 借出和损失之间不需要旁白补因果；不是唯一可用工具就不制造虚假两难。
+
+[出处与证据边界](#source-lend-needed-tool-before-own-cost)（核查用）
+
+<!-- end:lend-needed-tool-before-own-cost -->
+
+<a id="retain-first-explanation-action-not-speech"></a>
+### 删掉第一次解释，但保留第一次解释造成的行动
+
+**何时选用。** 同一件事需先后向两个人解释，只有第二人真的改变决定，但第一人已经根据解释做了事。
+
+**写法。** 第一次不整段演说，留听完后可见的行动或其即时结果；第二次只留不同阻力所需的新话。不能把第一次行动归给第二个人。
+
+**原创例。** 不完整演出库管听完延期原因，只给他把已备货箱重新推回库位；随后给负责人看到撤货后改了提货日期。
+
+**验收。** 看得出两人分别做了什么且没有两次同义讲解；首次告知若涉及独家证据则保留证据。
+
+[出处与证据边界](#source-retain-first-explanation-action-not-speech)（核查用）
+
+<!-- end:retain-first-explanation-action-not-speech -->
+
+<a id="partial-repayment-leaves-obligation-visible"></a>
+### 先把欠的人情还一半，用不对称显示关系
+
+**何时选用。** 原文的人情不能靠一次完整回报解决，当事人只愿意接受其中一部分。
+
+**写法。** 把偿还拆成当场可接受与明确被退回的两样东西，并让退回的一样留给原行动者。以后若再提人情，让未结部分真有后果。
+
+**原创例。** 返乡者拿出当年路费和新衣，邻居把路费收进抽屉，却把新衣袋塞回他手里。
+
+**验收。** 静音看得出还了什么、还欠什么；原作没有债或人情，不硬贴交易逻辑。
+
+[出处与证据边界](#source-partial-repayment-leaves-obligation-visible)（核查用）
+
+<!-- end:partial-repayment-leaves-obligation-visible -->
+
+<a id="public-title-shifts-physical-alignment"></a>
+### 两人使用同一个称呼，只保留会改变站位的那一次
+
+**何时选用。** 原文称呼重复，但其中一次表明角色公开把对方当成自己阵营。
+
+**写法。** 保留关键称呼和它改变的实体站位：叫完谁走到谁身边、让出哪个位置。普通问候可滤掉，不让全部对白都强调关系。
+
+**原创例。** 一向喊姓的领队在合照前第一次叫那人为“搭档”，顺手让开自己旁边的位置。
+
+**验收。** 留下的句子有可见的关系后果；称呼没有变但站位已足够时不强造亲昵称谓。
+
+[出处与证据边界](#source-public-title-shifts-physical-alignment)（核查用）
+
+<!-- end:public-title-shifts-physical-alignment -->
+
+<a id="disprove-copy-withhold-genuine-location"></a>
+### 结尾找到错误版本，不提前给出正确版本
+
+**何时选用。** 本集能确认手里的材料并非原件，下集才去寻找真的。
+
+**写法。** 写清可核实的破绽，末拍让角色停止使用错误材料或改去找证人；不切出真件所在，也不添加造假者身份。
+
+**原创例。** 公会发现门票印了已废的章，把票压在隔离盘而不是投入回收箱，转身去找旧场馆管理员。
+
+**验收。** 看得出否定了什么、下一步为什么改变；破绽只是怀疑时，不把否定说成定论。
+
+[出处与证据边界](#source-disprove-copy-withhold-genuine-location)（核查用）
+
+<!-- end:disprove-copy-withhold-genuine-location -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -6917,6 +6997,31 @@
 
 <a id="source-transfer-choice-withhold-answer"></a>
 ### 结尾把选择交给沉默的人，不把答案剪出来
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-lend-needed-tool-before-own-cost"></a>
+### 开场借出一件马上用得着的东西，让损失先发生
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-retain-first-explanation-action-not-speech"></a>
+### 删掉第一次解释，但保留第一次解释造成的行动
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-partial-repayment-leaves-obligation-visible"></a>
+### 先把欠的人情还一半，用不对称显示关系
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-public-title-shifts-physical-alignment"></a>
+### 两人使用同一个称呼，只保留会改变站位的那一次
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-disprove-copy-withhold-genuine-location"></a>
+### 结尾找到错误版本，不提前给出正确版本
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
