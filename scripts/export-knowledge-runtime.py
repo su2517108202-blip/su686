@@ -13,6 +13,9 @@ import subprocess
 import sys
 import tempfile
 
+sys.dont_write_bytecode = True
+from fantasy_moves import published_video
+
 BOOKS = {'A': 'screen-adaptation-reference.md', **dict.fromkeys('BCD', 'design-reference-library.md')}
 ROUTES = {x + str(i) for x, n in zip('abcd', (4, 5, 6, 5)) for i in range(1, n + 1)}
 MODES = dict(zip(('d1', 'd2', 'd3', 'd4', 'd5'), ('镜头写作', '素材参考', '续写', '返修', '平台或交付专项')))
@@ -173,6 +176,9 @@ def catalog_at(repo, sha):
 
 
 def baseline_files(path):
+    rendered_video, _ = published_video(path)
+    require(rendered_video == (path / "video.md").read_text(encoding="utf-8"),
+            "fantasy moves out of sync: run python3 scripts/fantasy_moves.py")
     chunks = {}
     for filename in BASELINES:
         blob = (path / filename).read_bytes()

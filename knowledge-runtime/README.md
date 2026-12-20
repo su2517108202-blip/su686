@@ -6,6 +6,19 @@
 
 从同一 GitHub 提交读取 `knowledge-runtime/manifest.json` 及所需文件。清单中的 `sourceCommit` 指已审核的公开参考册版本，不是下载清单时选中的提交；清单、卡库与 Markdown 则必须从同一不可变下载提交读取。按 `files[文件名].bytes` 和 `sha256` 校验下载内容。新请求可取新提交，进行中的制作保留已选择的完整版本。续镜、返修和平台专项保留独立模式，不参与普通视频执行稿。
 
+## 玄幻招式工作流
+
+[按类型浏览招式](fantasy-moves-index.md)，[招式库](fantasy-moves.json)是可编辑原稿。每条除了名字，还写媒介、变化过程和可见结果；第四步先看已确认的当前镜头，就算小说换了招式名，只要三方面都对得上，也可以借相近的拍法。借写法不改作品内名称、不添能力或胜负。现场证据不足时使用通用写法，不猜原作设定。
+
+编辑招式只更新 GitHub 内容。现有编号不改、新条目接着排；渲染后的 `video.md` 是程序读取的版本，不直接改文件末尾自动生成的段落：
+
+```sh
+python3 scripts/fantasy_moves.py
+python3 scripts/fantasy_moves.py --check
+python3 scripts/export-knowledge-runtime.py --refresh-baseline --apply
+python3 scripts/export-knowledge-runtime.py --check
+```
+
 ## 后续发布：只新增已经审核的四步方法
 
 自动化先准备两册 Markdown、四类各 5 条的审核清单 `cards.json`（每条为 `[route,id,title,适用场景]`）。只在已经验证候选与待公开正文一致、对应目录都能读到正文后运行。目录写法为：
