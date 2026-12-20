@@ -84,10 +84,11 @@ def move_index(path, count):
     for row in rows:
         groups.setdefault(row["family"], []).append(
             f'- [{row["name"]}](video.md#{row["id"]})：{row["use"]}')
-    head = [f"# 玄幻招式索引｜{count} 招", "",
-            "点名字可读分镜参考、第四步写法和边界。招式名只用于浏览和精确索引，"
-            "改名或无名的镜头仍可按媒介、过程、结果借同类拍法。", "",
-            "[总写法](fantasy-vfx.md) ｜ [编辑源](fantasy-moves.json)"]
+    scene_count = sum(row["family"].startswith("场景特效｜") for row in rows)
+    head = [f"# 招式与场景特效｜{count-scene_count} 招 · {scene_count} 条场景特效", "",
+            "点名称可直接读对应镜头的特效画面、冲击拍和余态。按媒介、过程和结果借拍法，"
+            "不用先有招式名，也不限定题材。", "",
+            "[编辑源](fantasy-moves.json)"]
     for family, entries in groups.items():
         head.extend(["", f"## {family}", "", *entries])
     return "\n".join(head) + "\n"
