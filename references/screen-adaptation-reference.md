@@ -68,6 +68,7 @@
 - **触发**：原文开头连列人物小传，但多个人同时争用同一件公共资源 → [群像开场：让不同人物对同一空位作出不同处置](#shared-scarcity-introduces-ensemble)
 - **触发**：原文开场是一回工作失误，观众不懂这门手艺，单拍慌张看不出失误在哪 → [从失手开场时，先让观众看见原本怎样才算成功](#show-normal-result-before-skilled-failure)
 - **触发**：原文用大段出身交代一个归来者，对他身份的判断本来因人而异 → [开场别让所有人认出同一个人：先写哪段日常被不同程度打断](#returning-visitor-disrupts-routines-asymmetrically)
+- **触发**：原文在人物离开后留下一个真正发生的变化，后面的当事人暂时还不知道这条线索 → [观众先看见的异常，不用让人物回头确认](#viewer-only-change-after-character-leaves)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -127,6 +128,7 @@
 - **触发**：原文回忆既交代已知结果，又藏着唯一能辨认时间的证物 → [保留回忆里的证物，删掉原文已经解释过的结果](#flashback-proof-without-replaying-known-outcome)
 - **触发**：原文用不同称呼区分一件事对两群人的意义，剧本若统一改成标准用语会消掉立场 → [把同一事件的两种称呼留在人物交接里](#two-names-one-object-at-handoff)
 - **触发**：传记、成长线或行业故事以几段成功总结开始，但本集真正要写的是高手暂时无法处理的一种后果 → [原文并列三条成就，先保留维持冲突的那条没做完](#one-past-achievement-proves-ability-not-present-solution)
+- **触发**：原文反复出现同类物件，第一处显示反常，第二处能对照过去，第三处才提供今天发生的实证 → [三个发现解决三个问题，不因物品同类就合拍](#preserve-evidence-by-distinct-conclusions)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -247,6 +249,8 @@
 - **触发**：原著写关键人物姗姗来迟，其迟到真正改变的是别人的可选行动，不只是面子 → [重要决定由缺席者作出：先让别人承担等待的损失](#waiting-for-decision-removes-real-option)
 - **触发**：文书或书信里多处批注都由同一人写，原文把意见来回阅读后才进入决定 → [同一个人留下的三条意见，不是三场讨论：挑会改变最终作品的一条冲突](#editorial-notes-collide-in-one-material-decision)
 - **触发**：原文说大家转而支持某人，但重要结果是旁观者中的一人真正改变了行动 → [真实胜负不写成群众转向：给一个原本中立的人改变下一件事](#one-neutral-person-turns-support-into-an-action)
+- **触发**：原文的身份冲突藏在称谓里，但角色成长不是被第三人喊了新名字 → [角色把两个旧称呼都听见了，选择不沿用其中一个](#character-chooses-own-work-title)
+- **触发**：原文角色答应别人能用某个东西，但实际占有、可用权限和借用承诺不属于同一人 → [口头答应帮忙，不等于现场已经得到许可](#promised-help-versus-delivered-permission)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -322,6 +326,7 @@
 - **触发**：多条人物线在同一地点交错，结尾原文逐人总结但不必逐个交代去向 → [多线结局别替每条线报喜：让共用的一处空间承担不同回音](#shared-place-different-echoes-at-ending)
 - **触发**：人物成长落在重新支配日常，不需要离开家或宣布独立 → [结尾不靠人走远：把一直被代办的事交回本人](#ending-small-agency-returns-to-owner)
 - **触发**：多角色原文结尾并列各自受挫，但最后一段解说把所有原因归给同一位总结者 → [多条失败线同时收束：不强行让同一人得到解释权](#parallel-setbacks-close-without-omniscient-blame)
+- **触发**：原文用看不见的声音收尾，人物只确定声音更清楚或变了节奏，不知道谁在发声 → [片尾只听见线索：把听得到的变化和未知来源分开](#audible-ending-without-source-confirmation)
 
 ## 影视改编案例正文
 
@@ -5013,6 +5018,81 @@
 
 <!-- end:parallel-setbacks-close-without-omniscient-blame -->
 
+<a id="viewer-only-change-after-character-leaves"></a>
+### 观众先看见的异常，不用让人物回头确认
+
+**何时选用。** 原文在人物离开后留下一个真正发生的变化，后面的当事人暂时还不知道这条线索。
+
+**写法。** 留下同一件物或同一处固定位置，先让离开行为结束，再交异常；接下一场时，角色只按原来知道的事行动，不补一句替观众确认。
+
+**原创例。** 修表师熄灯离开后，架上一只尚未上弦的表走了一格；隔天他按惯例先去领工具，没忽然知道表曾启动。
+
+**验收。** 能同时回答「观众看见什么」「谁还不知道」，不把无人目击误判为可删的描写。
+
+[出处与证据边界](#source-viewer-only-change-after-character-leaves)（核查用）
+
+<!-- end:viewer-only-change-after-character-leaves -->
+
+<a id="preserve-evidence-by-distinct-conclusions"></a>
+### 三个发现解决三个问题，不因物品同类就合拍
+
+**何时选用。** 原文反复出现同类物件，第一处显示反常，第二处能对照过去，第三处才提供今天发生的实证。
+
+**写法。** 按每处改变的判断分组；先合同一命题内的重复确认，再分别保留新增加的时间、证据或责任边界。
+
+**原创例。** 三张旧车票中，一张的打孔方向反了，一张证明旧路线曾通车，第三张才带今天的票戳；第一张不能当作今日列车已开行的证明。
+
+**验收。** 逐件拿掉都能说出少了哪项新事实；只是外观近似不构成合并理由。
+
+[出处与证据边界](#source-preserve-evidence-by-distinct-conclusions)（核查用）
+
+<!-- end:preserve-evidence-by-distinct-conclusions -->
+
+<a id="character-chooses-own-work-title"></a>
+### 角色把两个旧称呼都听见了，选择不沿用其中一个
+
+**何时选用。** 原文的身份冲突藏在称谓里，但角色成长不是被第三人喊了新名字。
+
+**写法。** 保留有资格这样叫他的人；发生过具体变化后，让角色自己在一次签收、介绍或对答里改用更准确的称谓。
+
+**原创例。** 展馆同事仍叫她“代班”，她没有争辩，先签完正式值守记录，再用自己的名字向接班人交表。
+
+**验收。** 删掉新称呼仍能看出行动权已变；称谓本身若是锁定的谜底，不提前放出。
+
+[出处与证据边界](#source-character-chooses-own-work-title)（核查用）
+
+<!-- end:character-chooses-own-work-title -->
+
+<a id="promised-help-versus-delivered-permission"></a>
+### 口头答应帮忙，不等于现场已经得到许可
+
+**何时选用。** 原文角色答应别人能用某个东西，但实际占有、可用权限和借用承诺不属于同一人。
+
+**写法。** 留一句必要承诺，紧跟能验真的交接动作或迟迟没有的交接；下一场人物只能依靠真正得到的权限。
+
+**原创例。** 馆员答应替访客找录音室，却只把预约纸递给他，没有交门卡；访客必须先去排队，不凭一句好意直接进门。
+
+**验收。** 观众能区分答应、批准和交付；如果三者原文确实同时完成，不凭空增加手续。
+
+[出处与证据边界](#source-promised-help-versus-delivered-permission)（核查用）
+
+<!-- end:promised-help-versus-delivered-permission -->
+
+<a id="audible-ending-without-source-confirmation"></a>
+### 片尾只听见线索：把听得到的变化和未知来源分开
+
+**何时选用。** 原文用看不见的声音收尾，人物只确定声音更清楚或变了节奏，不知道谁在发声。
+
+**写法。** 写实际听到的声响和人物因此停下、重听或改路线的动作；收在仍挡住视线的边界，不让客观镜头提前给声源、位置移动或原因。
+
+**原创例。** 储物间传来两次更清楚的金属轻击，管理员止住说话把手贴门，门后的来源仍未见；不加脚步逼近的解释。
+
+**验收。** 观众能复述变化，不会把音量变大直接说成某人走近；如原文当场证实声源，就按证据写。
+
+[出处与证据边界](#source-audible-ending-without-source-confirmation)（核查用）
+
+<!-- end:audible-ending-without-source-confirmation -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -6497,6 +6577,31 @@
 
 <a id="source-parallel-setbacks-close-without-omniscient-blame"></a>
 ### 多条失败线同时收束：不强行让同一人得到解释权
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-viewer-only-change-after-character-leaves"></a>
+### 观众先看见的异常，不用让人物回头确认
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-preserve-evidence-by-distinct-conclusions"></a>
+### 三个发现解决三个问题，不因物品同类就合拍
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-character-chooses-own-work-title"></a>
+### 角色把两个旧称呼都听见了，选择不沿用其中一个
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-promised-help-versus-delivered-permission"></a>
+### 口头答应帮忙，不等于现场已经得到许可
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-audible-ending-without-source-confirmation"></a>
+### 片尾只听见线索：把听得到的变化和未知来源分开
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
