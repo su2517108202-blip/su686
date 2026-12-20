@@ -1,5 +1,5 @@
 {
- "sourceCommit": "3195fda5826e7246a2fe9f34440c2a1df595ea8d",
+ "sourceCommit": "977b581318491477ba1e9a61dcaca6da8e456cd1",
  "records": [
   {
    "id": "asset-use-design",
@@ -4291,6 +4291,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "resting-frost-separate-from-outline"
+   }
+  },
+  {
+   "id": "empty-workplace-does-not-recall-previous-owner",
+   "route": "b1",
+   "title": "角色离开后仍可辨认他的旧工作位，不另造第二个他",
+   "when": "同一角色先交接离场，原空间还保有明确属于他工作的站位或原道具，但画内剩别的人。",
+   "steps": [
+    "母图仅锁原角色可跨角度复认的外观，工作位与确需独立的物件另分参考。空工作位参考不含人物；接班者保持本人袖形与穿着，不继承离开人的散件，除非原稿有交接。"
+   ],
+   "acceptance": "有人、离人、接班三态能认同一个工作位与对应持有者；空位不会自动生成已离场的人。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "empty-workplace-does-not-recall-previous-owner"
+   }
+  },
+  {
+   "id": "transient-light-does-not-change-cuff-style",
+   "route": "b2",
+   "title": "袖口晚些沾到同一层光，服装与表面响应分开",
+   "when": "角色的袖口从暗处进入已有光域，服装始终同款；临时亮边常被误做成独立饰条或发光衣。",
+   "steps": [
+    "先锁袖口形状、原边线和未受影响材质，再参照同一主光给短时受光，一处亮边要能对回原缝与作用范围。衣料的原纹在短光内仍可见。"
+   ],
+   "acceptance": "关掉效果后两态叠合仍是同一件袖；亮边不存在于普通姿态，不越到其他衣层。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "transient-light-does-not-change-cuff-style"
+   }
+  },
+  {
+   "id": "two-stable-marks-one-mutable-surface",
+   "route": "b3",
+   "title": "同一件道具有旧边和可变表层，用两个固定点锁住身份",
+   "when": "一件已有道具要在附着物覆盖、局部露出后各出现一次，画面质量变容易带着轮廓和编号都变。",
+   "steps": [
+    "给未变化的两处固定点与原厚度；状态图只换确实变化的区域及其边界，保留被遮点的位置记录。原物、附着层分绑，不把附着面单独编号成道具。"
+   ],
+   "acceptance": "遮掉变化区仍能靠两处原标对上；尺寸、持握点和旧边连续，没有第二件同形物。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "two-stable-marks-one-mutable-surface"
+   }
+  },
+  {
+   "id": "unoccupied-route-preserves-existing-landmark",
+   "route": "b4",
+   "title": "无人过镜的原路线仍留接续地标，不用空景重建新房",
+   "when": "已确认人物经过一段路线后短暂不入镜，下一镜回来时仍需认同一现场，而空景模型容易换出入口和光向。",
+   "steps": [
+    "同一场景母图登记路线上一个既定进方向、一个跨镜地标和原照度区，另给不含人的过渡取景。所有能看见的门、柱和旧纹保持原世界坐标。"
+   ],
+   "acceptance": "有人状态与无人取景能对回同一地标；不给路径增加出口，也不把空位误作新场。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "unoccupied-route-preserves-existing-landmark"
+   }
+  },
+  {
+   "id": "separate-carried-effect-from-location-residual",
+   "route": "b5",
+   "title": "原持有者离镜时，分清携带效果和物件自己还在亮",
+   "when": "已确认特效依附于某人的随身部分，或者原稿另有位置锚定的余效；参考图常把两者混成同一角色影。",
+   "steps": [
+    "单独登记原载体、作用区和离场之后是否还存在。人带走的光附角色原材面；场地确有余效时附在原物或表面并给无人状态，不沿用人形剪影。"
+   ],
+   "acceptance": "去掉原持有者后只剩原稿明确存在的那一层；不让残留倒推出第二施术人、手或器具。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "separate-carried-effect-from-location-residual"
    }
   }
  ]

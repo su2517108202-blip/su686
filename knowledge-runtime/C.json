@@ -1,5 +1,5 @@
 {
- "sourceCommit": "3195fda5826e7246a2fe9f34440c2a1df595ea8d",
+ "sourceCommit": "977b581318491477ba1e9a61dcaca6da8e456cd1",
  "records": [
   {
    "id": "genre-action-design",
@@ -4894,6 +4894,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "speaker-offscreen-tail-does-not-transfer"
+   }
+  },
+  {
+   "id": "after-holder-exits-only-current-anchor",
+   "route": "c1",
+   "title": "人离镜后不再托光：若原稿有余效，只给当前画内载体",
+   "when": "同一次作用先在手或衣物上可见，镜切后该人已经不在范围，原稿只确认留给地面或器件的一点结果。",
+   "steps": [
+    "切前标清人的末位置、末态与真正留下效果的表面；切后保同一世界地标，只给原表面余态，不回拍已经离开的光手。若只有随身效果则允许下一镜干净。"
+   ],
+   "acceptance": "前后能指出退出者和仍在画内的余效来源；不凭场内还有光加上旧角色的身体。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "after-holder-exits-only-current-anchor"
+   }
+  },
+  {
+   "id": "walk-through-fixed-zero-voice-window",
+   "route": "c2",
+   "title": "固定零对白窗口里仍有走位：拆清起步、路径和落脚",
+   "when": "已定一镜不发声且主角必须从已有地标走到另一处，常被写成只列站位或切一下就到末点。",
+   "steps": [
+    "同一镜先看清旧支撑点、经过一处原有可见参照，再给抵达时的停住状态。保持原路径和运动时窗，不能因为没有对白就缩掉经过；原稿锁定全静音时只安排视觉拍点，所有声音继续为空。"
+   ],
+   "acceptance": "静音看明白从哪里经哪里到哪里，人物不会在开幅与末态之间瞬变出现在目的地。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "walk-through-fixed-zero-voice-window"
+   }
+  },
+  {
+   "id": "one-object-reveals-new-state-through-turn",
+   "route": "c3",
+   "title": "只让同一件东西翻出另一态，不切成两件东西互换",
+   "when": "既定物件翻面或褪层后原材质显露，只有一个对象；直接用结果特写容易把过程读成更换道具。",
+   "steps": [
+    "功能证据落镜前保同一旧边或凹点在可追位置，原接触若要求不断，画内拍清跟着转动的真实支点。到另一态再给读一拍，不加来源说明。"
+   ],
+   "acceptance": "能从两个状态找到同一锚点和同一持握路径；方向没被反打误改。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "one-object-reveals-new-state-through-turn"
+   }
+  },
+  {
+   "id": "passerby-not-replacement-at-empty-station",
+   "route": "c4",
+   "title": "近层行人不进旧工位：用一条地线区分经过与接班",
+   "when": "当前广景既有走过的角色，又有早先固定岗位，模型容易把近层过路者塞进刚空出的工位。",
+   "steps": [
+    "用原固定门线或桌角图区分过路线和工作面，保留通过者从何处入画出画，镜尾空工位仍未被接管时不安排新停站。前后背景人物都只完成已定动作。"
+   ],
+   "acceptance": "只看轮廓能指出谁经过、谁留下、哪个位置仍空；不需要旁白解释。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "passerby-not-replacement-at-empty-station"
+   }
+  },
+  {
+   "id": "listener-moves-silently-under-other-voice",
+   "route": "c6",
+   "title": "切听者不复制原人声，也不因他的移动自动补脚步声",
+   "when": "说话者在原镜外续句，画内听者有原定小移位，声音分工至少需要保原句和不要擅加效果。",
+   "steps": [
+    "给发声轨一次连续气口；画内按原顺序拍自然移重、经过固定参照和停住，不绑听者口型。脚步或衣响只按原确认安排，没有就不从步数推音效。"
+   ],
+   "acceptance": "开声能指出同一人只说一次；静音能读出听者真走了几步而非瞬移。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "listener-moves-silently-under-other-voice"
    }
   }
  ]

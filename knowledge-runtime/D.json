@@ -1,5 +1,5 @@
 {
- "sourceCommit": "3195fda5826e7246a2fe9f34440c2a1df595ea8d",
+ "sourceCommit": "977b581318491477ba1e9a61dcaca6da8e456cd1",
  "records": [
   {
    "id": "h3-ref2va-audio-roles",
@@ -4904,6 +4904,93 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "detach-effect-from-listener-mouth-only"
+   },
+   "mode": "返修",
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+  },
+  {
+   "id": "locked-zero-audio-keeps-visible-travel",
+   "route": "d1",
+   "title": "固定无对白的走位不写成摆姿势，逐拍只补原来的运动证据",
+   "when": "普通纯文本视频执行稿；第三步锁了无对白轨、既定走向与时窗，生成容易把已定的移动压成首尾站姿。",
+   "steps": [
+    "在有依据的拍点补原服装或阴影怎样绕过共同地标，前段与落脚不重复。保持既有背景轨与无对白条件；原 C 锁定全静音时所有声音保持原零，不用新的拟音证明运动。"
+   ],
+   "acceptance": "地标和光向没变，画面有过程，已定零对白未因补写而改变。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "locked-zero-audio-keeps-visible-travel"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "do-not-reinstate-gone-effect-holder",
+   "route": "d1",
+   "title": "附着效果脱离画框，就别把原持有人拉回去续光",
+   "when": "普通纯文本执行；原持有人和其效果都已出画，当前镜只确认另一物原有环境反光，模型会附会为同一招式。",
+   "steps": [
+    "明确当前拍没出场的是谁和哪一层附着光，只写已定环境反光在合法载体上的轮廓与大小。不得为了“连续”延续已一并离画的手、影或光源。"
+   ],
+   "acceptance": "当前可见效果能各归原真实载体，无越位人像、重复动作或另发余光。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "do-not-reinstate-gone-effect-holder"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "wet-appearance-keeps-old-worn-corner",
+   "route": "d2",
+   "title": "局部换成潮亮，保留原物上不随状态变化的磨角",
+   "when": "实际图参已给同一道具的常态和表面变化态，D 容易把两张图写成前后不同对象或套用参考角度。",
+   "steps": [
+    "将两参考归同一名称，仅让批准的那一面按 C 变色或湿亮；用原有磨角和边宽绑定身份。正文沿本镜原角度，不复制状态图构图；没有已提供图的入口只描述材料。"
+   ],
+   "acceptance": "对齐两态，未变锚点仍是同一件；新的湿亮范围不越过旧边。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "wet-appearance-keeps-old-worn-corner"
+   },
+   "mode": "素材参考"
+  },
+  {
+   "id": "continue-in-progress-step-no-voice-filler",
+   "route": "d3",
+   "title": "续镜只接在途脚步，不用明显的空口喘气填桥",
+   "when": "具备相同原片续接入口且获准使用，上一段尾帧既定人体运动尚在进行，音轨已确认不新增人声。",
+   "steps": [
+    "锁尾帧已有支撑关系和移动方向；续段按已定时间继续过已登记地标，不能先站定又抬步。无确定发声时保持自然闭口与既定环境轨。"
+   ],
+   "acceptance": "并排尾帧与续镜首拍仍是一次连续运动，同一音轨没有补录喘声；无续片模式不声称拼接。",
+   "boundary": "",
+   "status": "reference-only",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "continue-in-progress-step-no-voice-filler"
+   },
+   "mode": "续写",
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+  },
+  {
+   "id": "restore-fixed-worn-corner-only",
+   "route": "d4",
+   "title": "源片局部把旧磨角改没了，只修该角，不替动作重新设计道具",
+   "when": "原画、音轨与动作已验，唯同一物件固定的磨角在一小段误变，且获准局部修画。",
+   "steps": [
+    "固定原物可确认的参考帧、可见帧段及邻近接触面；只恢复该边原纹和尺寸，不把含同名物的所有画面再过一遍。入口无局部编辑时提供最小必要改写不装已修。"
+   ],
+   "acceptance": "修前后对帧，身份锚点回来，沿边受光与原动作仍同一时轴，不新造永久损伤。",
+   "boundary": "",
+   "status": "reference-only",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "restore-fixed-worn-corner-only"
    },
    "mode": "返修",
    "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
