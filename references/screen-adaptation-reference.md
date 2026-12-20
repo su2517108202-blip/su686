@@ -70,6 +70,7 @@
 - **触发**：原文用大段出身交代一个归来者，对他身份的判断本来因人而异 → [开场别让所有人认出同一个人：先写哪段日常被不同程度打断](#returning-visitor-disrupts-routines-asymmetrically)
 - **触发**：原文在人物离开后留下一个真正发生的变化，后面的当事人暂时还不知道这条线索 → [观众先看见的异常，不用让人物回头确认](#viewer-only-change-after-character-leaves)
 - **触发**：原文有资源短缺但开场都在交代背景，且已有一件日常事被直接耽误 → [让短缺先妨碍一件小事，不用开场介绍大危机](#opening-shortage-interrupts-routine)
+- **触发**：原文主角被误当成有权负责的人，而且误认立即妨碍他做原本的事 → [开场先让人物背一次空名，不先解释为什么](#mistaken-authority-interrupts-own-duty)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -131,6 +132,7 @@
 - **触发**：传记、成长线或行业故事以几段成功总结开始，但本集真正要写的是高手暂时无法处理的一种后果 → [原文并列三条成就，先保留维持冲突的那条没做完](#one-past-achievement-proves-ability-not-present-solution)
 - **触发**：原文反复出现同类物件，第一处显示反常，第二处能对照过去，第三处才提供今天发生的实证 → [三个发现解决三个问题，不因物品同类就合拍](#preserve-evidence-by-distinct-conclusions)
 - **触发**：两段场景之间的路程可略，但途中改变了谁来承担下一场的责任 → [省掉路程，不省去抵达前交换的承诺](#skip-journey-preserve-responsibility-handoff)
+- **触发**：同一截止时刻被多次提醒，只有两次实际改变了行动 → [原文的倒计时只剩两次提醒，分别改变两件事](#deadline-reminders-change-different-decisions)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -255,6 +257,8 @@
 - **触发**：原文角色答应别人能用某个东西，但实际占有、可用权限和借用承诺不属于同一人 → [口头答应帮忙，不等于现场已经得到许可](#promised-help-versus-delivered-permission)
 - **触发**：人物拒绝帮忙但原文留下实际退路，两者同时决定下一步 → [拒绝帮忙之后还留下什么，让关系不只剩一句狠话](#refuse-direct-help-leave-usable-option)
 - **触发**：同一人物事前事后都做同样的手艺，但先前的答复已改变这件事是为谁做的 → [收到答复前后各做一次相同工作，显出承诺变质](#same-craft-changes-recipient-after-answer)
+- **触发**：群体对两位角色口头引用同一规矩，却给了他们不同的处理机会 → [规矩对两个人执行不同，把差别落到同一张表](#same-form-different-chance-to-correct)
+- **触发**：人物看懂了线索方向却被制度或关系限制，不能直接取证 → [人物不是没看见，而是没资格开那个抽屉](#recognizes-evidence-lacks-access)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -332,6 +336,7 @@
 - **触发**：多角色原文结尾并列各自受挫，但最后一段解说把所有原因归给同一位总结者 → [多条失败线同时收束：不强行让同一人得到解释权](#parallel-setbacks-close-without-omniscient-blame)
 - **触发**：原文用看不见的声音收尾，人物只确定声音更清楚或变了节奏，不知道谁在发声 → [片尾只听见线索：把听得到的变化和未知来源分开](#audible-ending-without-source-confirmation)
 - **触发**：本集人物能拿到申请凭据但不能知道决定，下一集才见结果 → [结尾交出凭据，别把下一集的结果也一起交代](#submission-receipt-not-final-decision)
+- **触发**：本集新证据已经回答发生了什么，但不足以认定唯一责任人 → [真相能揭晓，责任没定，结尾别替人物判案](#confirm-event-withhold-responsibility)
 
 ## 影视改编案例正文
 
@@ -5173,6 +5178,81 @@
 
 <!-- end:submission-receipt-not-final-decision -->
 
+<a id="mistaken-authority-interrupts-own-duty"></a>
+### 开场先让人物背一次空名，不先解释为什么
+
+**何时选用。** 原文主角被误当成有权负责的人，而且误认立即妨碍他做原本的事。
+
+**写法。** 先摆出他正在做的本职小事，再让别人把只有负责人能处理的东西塞到面前。保留他如何接或退，不急着交代称呼来源；若原作随后澄清，留可供澄清的动作。
+
+**原创例。** 前台临时代班只想归还雨伞，等候者却把一叠签呈递来。他把笔还过去，伞仍夹在腋下。
+
+**验收。** 观众能分别说出他的原任务和别人误认的任务；不把礼貌称呼硬改成身份误会。
+
+[出处与证据边界](#source-mistaken-authority-interrupts-own-duty)（核查用）
+
+<!-- end:mistaken-authority-interrupts-own-duty -->
+
+<a id="deadline-reminders-change-different-decisions"></a>
+### 原文的倒计时只剩两次提醒，分别改变两件事
+
+**何时选用。** 同一截止时刻被多次提醒，只有两次实际改变了行动。
+
+**写法。** 第一处保留人物因此放弃的常规步骤；第二处保留不得不在两种代价中选的动作。中间删重复报时，仍用同一可识别的时间物维持时间方向。
+
+**原创例。** 烘房关门前，店主先跳过晾凉工序；轮到最后一托盘时，他把自己的订单拉回桌面，先给学徒的那份封箱。
+
+**验收。** 两次提醒分别对应不可互换的决定；原文未给具体时长时不补精确秒数。
+
+[出处与证据边界](#source-deadline-reminders-change-different-decisions)（核查用）
+
+<!-- end:deadline-reminders-change-different-decisions -->
+
+<a id="same-form-different-chance-to-correct"></a>
+### 规矩对两个人执行不同，把差别落到同一张表
+
+**何时选用。** 群体对两位角色口头引用同一规矩，却给了他们不同的处理机会。
+
+**写法。** 给两人同一入口、可比的手续和不同的处理结果。若第一个人的待遇能解释第二个人的抗拒，把它放在抗拒之前；不加主持人替观众总结不公。
+
+**原创例。** 两个人递上同色申请。第一个被递回橡皮当场改，第二个还没伸手，申请纸就被装进退件夹。
+
+**验收。** 对照看得出区别发生在哪个手续；若两份申请先决条件实质不同，保留条件，不制造冤情。
+
+[出处与证据边界](#source-same-form-different-chance-to-correct)（核查用）
+
+<!-- end:same-form-different-chance-to-correct -->
+
+<a id="recognizes-evidence-lacks-access"></a>
+### 人物不是没看见，而是没资格开那个抽屉
+
+**何时选用。** 人物看懂了线索方向却被制度或关系限制，不能直接取证。
+
+**写法。** 把他的识别和克制分别落实，一拍指向要找的位置，一拍写他转向已可使用的渠道。不要让人物装傻，也不要让他明知规则、下一拍仍无代价越过。
+
+**原创例。** 临时档案工认出错放的存根柜，却把摸向抽屉的手收回，先将同号退件条送到登记窗口。
+
+**验收。** 看得出他知道哪里有线索，也知道什么还不能动；原文没有权限问题时不添禁令。
+
+[出处与证据边界](#source-recognizes-evidence-lacks-access)（核查用）
+
+<!-- end:recognizes-evidence-lacks-access -->
+
+<a id="confirm-event-withhold-responsibility"></a>
+### 真相能揭晓，责任没定，结尾别替人物判案
+
+**何时选用。** 本集新证据已经回答发生了什么，但不足以认定唯一责任人。
+
+**写法。** 给证据具体落点，使观看者得到承诺的揭晓；下一个动作只保存证据或当面要求解释，不切疑似角色偷笑来代替责任认定。
+
+**原创例。** 拆开错件包装后，店员看到两张重叠订单标签，能确认发错原因；他把两张都摊给主管，没先喊是谁贴的。
+
+**验收。** 分开复述事实与责任；若原文已经认定责任，别为了留钩子抹掉它。
+
+[出处与证据边界](#source-confirm-event-withhold-responsibility)（核查用）
+
+<!-- end:confirm-event-withhold-responsibility -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -6707,6 +6787,31 @@
 
 <a id="source-submission-receipt-not-final-decision"></a>
 ### 结尾交出凭据，别把下一集的结果也一起交代
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-mistaken-authority-interrupts-own-duty"></a>
+### 开场先让人物背一次空名，不先解释为什么
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-deadline-reminders-change-different-decisions"></a>
+### 原文的倒计时只剩两次提醒，分别改变两件事
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-same-form-different-chance-to-correct"></a>
+### 规矩对两个人执行不同，把差别落到同一张表
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-recognizes-evidence-lacks-access"></a>
+### 人物不是没看见，而是没资格开那个抽屉
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-confirm-event-withhold-responsibility"></a>
+### 真相能揭晓，责任没定，结尾别替人物判案
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
