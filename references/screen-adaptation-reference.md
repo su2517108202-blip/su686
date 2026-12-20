@@ -67,6 +67,7 @@
 - **触发**：原文同时列出多项背景操作，人物这一刻只需要做一个决定 → [介绍规矩只保留必须决定的那一条](#turn-exposition-into-reversible-choice)
 - **触发**：原文开头连列人物小传，但多个人同时争用同一件公共资源 → [群像开场：让不同人物对同一空位作出不同处置](#shared-scarcity-introduces-ensemble)
 - **触发**：原文开场是一回工作失误，观众不懂这门手艺，单拍慌张看不出失误在哪 → [从失手开场时，先让观众看见原本怎样才算成功](#show-normal-result-before-skilled-failure)
+- **触发**：原文用大段出身交代一个归来者，对他身份的判断本来因人而异 → [开场别让所有人认出同一个人：先写哪段日常被不同程度打断](#returning-visitor-disrupts-routines-asymmetrically)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -125,6 +126,7 @@
 - **触发**：原著从两条视角各查了一遍，影视容易双倍复述 → [两个人各查出同一句线索：着重交代他们为何得到不同解释](#compress-why-two-characters-know-same-detail)
 - **触发**：原文回忆既交代已知结果，又藏着唯一能辨认时间的证物 → [保留回忆里的证物，删掉原文已经解释过的结果](#flashback-proof-without-replaying-known-outcome)
 - **触发**：原文用不同称呼区分一件事对两群人的意义，剧本若统一改成标准用语会消掉立场 → [把同一事件的两种称呼留在人物交接里](#two-names-one-object-at-handoff)
+- **触发**：传记、成长线或行业故事以几段成功总结开始，但本集真正要写的是高手暂时无法处理的一种后果 → [原文并列三条成就，先保留维持冲突的那条没做完](#one-past-achievement-proves-ability-not-present-solution)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -243,6 +245,8 @@
 - **触发**：情节真相已经清楚，但两人不是因为掌握的信息不同才闹翻 → [误会解开后，两人仍给同一份事实不同的分量](#shared-truth-different-priorities)
 - **触发**：原文一连写三次同类失手，笑点在越补越偏，而不是随机的倒霉清单 → [无声喜剧的第三次不要再重复：让校正动作成为下一个麻烦](#comic-third-mishap-grows-from-the-fix)
 - **触发**：原著写关键人物姗姗来迟，其迟到真正改变的是别人的可选行动，不只是面子 → [重要决定由缺席者作出：先让别人承担等待的损失](#waiting-for-decision-removes-real-option)
+- **触发**：文书或书信里多处批注都由同一人写，原文把意见来回阅读后才进入决定 → [同一个人留下的三条意见，不是三场讨论：挑会改变最终作品的一条冲突](#editorial-notes-collide-in-one-material-decision)
+- **触发**：原文说大家转而支持某人，但重要结果是旁观者中的一人真正改变了行动 → [真实胜负不写成群众转向：给一个原本中立的人改变下一件事](#one-neutral-person-turns-support-into-an-action)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -317,6 +321,7 @@
 - **触发**：原章收尾已有决定，但后续对手的回应可以成为整集钩子 → [断集落在轮到另一个人选择的时候](#end-when-choice-passes-to-someone-else)
 - **触发**：多条人物线在同一地点交错，结尾原文逐人总结但不必逐个交代去向 → [多线结局别替每条线报喜：让共用的一处空间承担不同回音](#shared-place-different-echoes-at-ending)
 - **触发**：人物成长落在重新支配日常，不需要离开家或宣布独立 → [结尾不靠人走远：把一直被代办的事交回本人](#ending-small-agency-returns-to-owner)
+- **触发**：多角色原文结尾并列各自受挫，但最后一段解说把所有原因归给同一位总结者 → [多条失败线同时收束：不强行让同一人得到解释权](#parallel-setbacks-close-without-omniscient-blame)
 
 ## 影视改编案例正文
 
@@ -4933,6 +4938,81 @@
 
 <!-- end:ending-small-agency-returns-to-owner -->
 
+<a id="returning-visitor-disrupts-routines-asymmetrically"></a>
+### 开场别让所有人认出同一个人：先写哪段日常被不同程度打断
+
+**何时选用。** 原文用大段出身交代一个归来者，对他身份的判断本来因人而异。
+
+**写法。** 让归来者完成一个正常入场动作；安排认识他的人做出克制的实际调整，不认识的人照常办事。在观众需要判断归属前，只交一处确认。
+
+**原创例。** 老裁缝到店取样衣，柜员请他取号，负责归档的人却把二号剪刀移回旧桌，由店主稍后确认那是留给谁的位子。
+
+**验收。** 不用履历也能辨谁可能认得他，而观众不会把尚未确认的身份当定论。
+
+[出处与证据边界](#source-returning-visitor-disrupts-routines-asymmetrically)（核查用）
+
+<!-- end:returning-visitor-disrupts-routines-asymmetrically -->
+
+<a id="one-past-achievement-proves-ability-not-present-solution"></a>
+### 原文并列三条成就，先保留维持冲突的那条没做完
+
+**何时选用。** 传记、成长线或行业故事以几段成功总结开始，但本集真正要写的是高手暂时无法处理的一种后果。
+
+**写法。** 用一项已经达到的成绩交代资格；其余成就不逐项再演。让未了问题损失一个现成选择，逼当事人用不足的条件行动。
+
+**原创例。** 主角只需展示一张已验收的展牌证明会策展；还没拿到借用许可的那件实物，才是今晚没法照常开馆的障碍。
+
+**验收。** 成就不被改成失败，人也不无故降智；删掉履历后仍可说清他何以有资格、又哪里没办法。
+
+[出处与证据边界](#source-one-past-achievement-proves-ability-not-present-solution)（核查用）
+
+<!-- end:one-past-achievement-proves-ability-not-present-solution -->
+
+<a id="editorial-notes-collide-in-one-material-decision"></a>
+### 同一个人留下的三条意见，不是三场讨论：挑会改变最终作品的一条冲突
+
+**何时选用。** 文书或书信里多处批注都由同一人写，原文把意见来回阅读后才进入决定。
+
+**写法。** 把重复意见压成一处实物对照，留下要求之间真正不可同时满足的一组，再由收件人亲手舍弃一个方案。
+
+**原创例。** 馆长既要展板下移让孩子能读，又必须保住地面凸起物的观看空间；布展员不复述来信，移下展板后主动撤掉挡路的架子。
+
+**验收。** 能指出实际冲突和被舍弃的东西；如果不同意见来自独立当事人，不抹掉他们各自的约束来源。
+
+[出处与证据边界](#source-editorial-notes-collide-in-one-material-decision)（核查用）
+
+<!-- end:editorial-notes-collide-in-one-material-decision -->
+
+<a id="one-neutral-person-turns-support-into-an-action"></a>
+### 真实胜负不写成群众转向：给一个原本中立的人改变下一件事
+
+**何时选用。** 原文说大家转而支持某人，但重要结果是旁观者中的一人真正改变了行动。
+
+**写法。** 先演这位旁观者按惯例行事；争议后只让他改变一个自己有权改变的动作，其余人反应保留差异。不用人群突然欢呼替代实际支持。
+
+**原创例。** 旧书摊纠纷解开后，有经验的邻摊不叫好，改为在次日营业表上给新人留出一段共用窗口。
+
+**验收。** 支持有明确对象和后果，不改写其他人仍旧保留的立场；原文锁定大规模反应时不替换成一人。
+
+[出处与证据边界](#source-one-neutral-person-turns-support-into-an-action)（核查用）
+
+<!-- end:one-neutral-person-turns-support-into-an-action -->
+
+<a id="parallel-setbacks-close-without-omniscient-blame"></a>
+### 多条失败线同时收束：不强行让同一人得到解释权
+
+**何时选用。** 多角色原文结尾并列各自受挫，但最后一段解说把所有原因归给同一位总结者。
+
+**写法。** 每线只留一个前文可追的因果结果；若人物并未相见，就从他们各自第一次能处理后果的行动结束，不让某人全知解释。
+
+**原创例。** 因渡船停航，采购员拆开一包现货顶上、来客改签晚班、值守员贴上经核准的停航牌；三人没碰面，也不必凭旁白断言谁害了谁。
+
+**验收。** 各线能说清哪个共同事件改变了什么，不把受损等同于共同立场；尚未证实的责任留白。
+
+[出处与证据边界](#source-parallel-setbacks-close-without-omniscient-blame)（核查用）
+
+<!-- end:parallel-setbacks-close-without-omniscient-blame -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -6392,6 +6472,31 @@
 
 <a id="source-ending-small-agency-returns-to-owner"></a>
 ### 结尾不靠人走远：把一直被代办的事交回本人
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-returning-visitor-disrupts-routines-asymmetrically"></a>
+### 开场别让所有人认出同一个人：先写哪段日常被不同程度打断
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-one-past-achievement-proves-ability-not-present-solution"></a>
+### 原文并列三条成就，先保留维持冲突的那条没做完
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-editorial-notes-collide-in-one-material-decision"></a>
+### 同一个人留下的三条意见，不是三场讨论：挑会改变最终作品的一条冲突
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-one-neutral-person-turns-support-into-an-action"></a>
+### 真实胜负不写成群众转向：给一个原本中立的人改变下一件事
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-parallel-setbacks-close-without-omniscient-blame"></a>
+### 多条失败线同时收束：不强行让同一人得到解释权
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
