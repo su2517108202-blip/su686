@@ -73,6 +73,7 @@
 - **触发**：原文主角被误当成有权负责的人，而且误认立即妨碍他做原本的事 → [开场先让人物背一次空名，不先解释为什么](#mistaken-authority-interrupts-own-duty)
 - **触发**：主角回到熟悉岗位才发现别人已接过他的工作，原文用长段解释他的失位 → [开场先看见一件工作被旁人做完](#arrive-to-role-already-performed)
 - **触发**：主角的两难来自先把自己的工具借给别人，原文把理由写在大段内心活动里 → [开场借出一件马上用得着的东西，让损失先发生](#lend-needed-tool-before-own-cost)
+- **触发**：开头的核心事件是日常清点多出一件物，来源要到后面才查清 → [从清点后多出一件开场，不先交代谁放的](#inventory-extra-item-with-no-home)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -137,6 +138,7 @@
 - **触发**：同一截止时刻被多次提醒，只有两次实际改变了行动 → [原文的倒计时只剩两次提醒，分别改变两件事](#deadline-reminders-change-different-decisions)
 - **触发**：原文商量过程很长，正式场景只用一个不起眼的预先信号改变行动 → [把会前商量删到只剩会上用得着的暗号](#skip-meeting-retain-prearranged-signal)
 - **触发**：同一件事需先后向两个人解释，只有第二人真的改变决定，但第一人已经根据解释做了事 → [删掉第一次解释，但保留第一次解释造成的行动](#retain-first-explanation-action-not-speech)
+- **触发**：寻找过程经过多个熟人，只有一人提供有效路径并要求主角付出代价 → [省掉重复找人，保留找到人的代价](#skip-search-repetition-keep-access-cost)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -267,6 +269,8 @@
 - **触发**：原文角色当场确认对方并非失信，但并未马上恢复信任 → [误会消除后关系未修好，给最后一句留实际后果](#clarified-misunderstanding-retains-practical-separation)
 - **触发**：原文的人情不能靠一次完整回报解决，当事人只愿意接受其中一部分 → [先把欠的人情还一半，用不对称显示关系](#partial-repayment-leaves-obligation-visible)
 - **触发**：原文称呼重复，但其中一次表明角色公开把对方当成自己阵营 → [两人使用同一个称呼，只保留会改变站位的那一次](#public-title-shifts-physical-alignment)
+- **触发**：人物主动了结别人的麻烦，但原文把受益者的不知情留到了后续 → [做了好事却不让当事人知道，旁人也不替他说破](#unseen-help-keeps-beneficiary-ignorant)
+- **触发**：原本答应给某人的机会改给另一人，原受益者仍以旧准备继续 → [同一项承诺换了受益者，给旧对象一个残留动作](#transferred-promise-old-recipient-still-prepared)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -347,6 +351,7 @@
 - **触发**：本集新证据已经回答发生了什么，但不足以认定唯一责任人 → [真相能揭晓，责任没定，结尾别替人物判案](#confirm-event-withhold-responsibility)
 - **触发**：本集最后一拍具有明确选择权转移，但新决定者在原文还没回答 → [结尾把选择交给沉默的人，不把答案剪出来](#transfer-choice-withhold-answer)
 - **触发**：本集能确认手里的材料并非原件，下集才去寻找真的 → [结尾找到错误版本，不提前给出正确版本](#disprove-copy-withhold-genuine-location)
+- **触发**：原文结尾只终止当前安排，两人仍有必须共同做的下一件事 → [结尾撤回一项动作，不等于撤回整段关系](#cancel-arrangement-preserve-other-obligation)
 
 ## 影视改编案例正文
 
@@ -5413,6 +5418,81 @@
 
 <!-- end:disprove-copy-withhold-genuine-location -->
 
+<a id="inventory-extra-item-with-no-home"></a>
+### 从清点后多出一件开场，不先交代谁放的
+
+**何时选用。** 开头的核心事件是日常清点多出一件物，来源要到后面才查清。
+
+**写法。** 先让角色照惯例把已知物逐一归位，再让最后一件没有对应位置；写他为了它中止哪一步，不让不在场的人提前承担责任。
+
+**原创例。** 洗衣店按七个格子挂完七张衣票，夹板上还剩一张同色票；老板收到一半的卷帘重新抬回去。
+
+**验收。** 看出多的是哪件及其影响；若原作有明确交付场，不能随意藏掉交付者。
+
+[出处与证据边界](#source-inventory-extra-item-with-no-home)（核查用）
+
+<!-- end:inventory-extra-item-with-no-home -->
+
+<a id="skip-search-repetition-keep-access-cost"></a>
+### 省掉重复找人，保留找到人的代价
+
+**何时选用。** 寻找过程经过多个熟人，只有一人提供有效路径并要求主角付出代价。
+
+**写法。** 把无新判断的碰壁压到行动痕迹，单独留下交换条件和主角亲自接受的动作；切到找到人时让条件仍然约束他。
+
+**原创例。** 口袋里累了一叠作废站票；最后的售票员肯带他进站，但要求先交还借来的工作证。他把证放进柜台，再随人穿门。
+
+**验收。** 看得出找到了、以及失去了哪种便利；普通过场建议不硬写成交换。
+
+[出处与证据边界](#source-skip-search-repetition-keep-access-cost)（核查用）
+
+<!-- end:skip-search-repetition-keep-access-cost -->
+
+<a id="unseen-help-keeps-beneficiary-ignorant"></a>
+### 做了好事却不让当事人知道，旁人也不替他说破
+
+**何时选用。** 人物主动了结别人的麻烦，但原文把受益者的不知情留到了后续。
+
+**写法。** 先把本人付出的时间或物件交给观众，再让受益者按日常理解结果；避免安排第三者解说造成受益者马上改态度。
+
+**原创例。** 夜班同事先独自补完一叠漏单；早班人员看见空托盘，只以为那天来单少。
+
+**验收。** 明确谁明知在帮、谁只看到结果；原文当面道谢就不改成秘密帮忙。
+
+[出处与证据边界](#source-unseen-help-keeps-beneficiary-ignorant)（核查用）
+
+<!-- end:unseen-help-keeps-beneficiary-ignorant -->
+
+<a id="transferred-promise-old-recipient-still-prepared"></a>
+### 同一项承诺换了受益者，给旧对象一个残留动作
+
+**何时选用。** 原本答应给某人的机会改给另一人，原受益者仍以旧准备继续。
+
+**写法。** 保留转交决定，但别用旁白说“被辜负”；让旧受益者带着并未更新的准备进入同一空间，承诺落差由物件和站位承担。
+
+**原创例。** 老学员拿着练好的开场词站到麦前，却看到老师把夹板和话筒一起交给新来的搭档。
+
+**验收。** 看懂新手接到的是什么、老学员原以为轮到哪里；若原作已经通知旧对象则要写他知情为何仍来。
+
+[出处与证据边界](#source-transferred-promise-old-recipient-still-prepared)（核查用）
+
+<!-- end:transferred-promise-old-recipient-still-prepared -->
+
+<a id="cancel-arrangement-preserve-other-obligation"></a>
+### 结尾撤回一项动作，不等于撤回整段关系
+
+**何时选用。** 原文结尾只终止当前安排，两人仍有必须共同做的下一件事。
+
+**写法。** 明确被撤回的物件、称谓或约定，再保留一件双方仍照做的工作；不要用离场或黑屏暗示全面决裂。
+
+**原创例。** 一方撤下两人的参赛报名表，转身仍把合租铺面第二天的钥匙交给对方。
+
+**验收。** 看得出哪件事中止、哪件事继续；原文如果明确决裂，不能擅自保留合作。
+
+[出处与证据边界](#source-cancel-arrangement-preserve-other-obligation)（核查用）
+
+<!-- end:cancel-arrangement-preserve-other-obligation -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -7022,6 +7102,31 @@
 
 <a id="source-disprove-copy-withhold-genuine-location"></a>
 ### 结尾找到错误版本，不提前给出正确版本
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-inventory-extra-item-with-no-home"></a>
+### 从清点后多出一件开场，不先交代谁放的
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-skip-search-repetition-keep-access-cost"></a>
+### 省掉重复找人，保留找到人的代价
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-unseen-help-keeps-beneficiary-ignorant"></a>
+### 做了好事却不让当事人知道，旁人也不替他说破
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-transferred-promise-old-recipient-still-prepared"></a>
+### 同一项承诺换了受益者，给旧对象一个残留动作
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-cancel-arrangement-preserve-other-obligation"></a>
+### 结尾撤回一项动作，不等于撤回整段关系
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
