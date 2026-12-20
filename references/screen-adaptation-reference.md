@@ -69,6 +69,7 @@
 - **触发**：原文开场是一回工作失误，观众不懂这门手艺，单拍慌张看不出失误在哪 → [从失手开场时，先让观众看见原本怎样才算成功](#show-normal-result-before-skilled-failure)
 - **触发**：原文用大段出身交代一个归来者，对他身份的判断本来因人而异 → [开场别让所有人认出同一个人：先写哪段日常被不同程度打断](#returning-visitor-disrupts-routines-asymmetrically)
 - **触发**：原文在人物离开后留下一个真正发生的变化，后面的当事人暂时还不知道这条线索 → [观众先看见的异常，不用让人物回头确认](#viewer-only-change-after-character-leaves)
+- **触发**：原文有资源短缺但开场都在交代背景，且已有一件日常事被直接耽误 → [让短缺先妨碍一件小事，不用开场介绍大危机](#opening-shortage-interrupts-routine)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -129,6 +130,7 @@
 - **触发**：原文用不同称呼区分一件事对两群人的意义，剧本若统一改成标准用语会消掉立场 → [把同一事件的两种称呼留在人物交接里](#two-names-one-object-at-handoff)
 - **触发**：传记、成长线或行业故事以几段成功总结开始，但本集真正要写的是高手暂时无法处理的一种后果 → [原文并列三条成就，先保留维持冲突的那条没做完](#one-past-achievement-proves-ability-not-present-solution)
 - **触发**：原文反复出现同类物件，第一处显示反常，第二处能对照过去，第三处才提供今天发生的实证 → [三个发现解决三个问题，不因物品同类就合拍](#preserve-evidence-by-distinct-conclusions)
+- **触发**：两段场景之间的路程可略，但途中改变了谁来承担下一场的责任 → [省掉路程，不省去抵达前交换的承诺](#skip-journey-preserve-responsibility-handoff)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -251,6 +253,8 @@
 - **触发**：原文说大家转而支持某人，但重要结果是旁观者中的一人真正改变了行动 → [真实胜负不写成群众转向：给一个原本中立的人改变下一件事](#one-neutral-person-turns-support-into-an-action)
 - **触发**：原文的身份冲突藏在称谓里，但角色成长不是被第三人喊了新名字 → [角色把两个旧称呼都听见了，选择不沿用其中一个](#character-chooses-own-work-title)
 - **触发**：原文角色答应别人能用某个东西，但实际占有、可用权限和借用承诺不属于同一人 → [口头答应帮忙，不等于现场已经得到许可](#promised-help-versus-delivered-permission)
+- **触发**：人物拒绝帮忙但原文留下实际退路，两者同时决定下一步 → [拒绝帮忙之后还留下什么，让关系不只剩一句狠话](#refuse-direct-help-leave-usable-option)
+- **触发**：同一人物事前事后都做同样的手艺，但先前的答复已改变这件事是为谁做的 → [收到答复前后各做一次相同工作，显出承诺变质](#same-craft-changes-recipient-after-answer)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -327,6 +331,7 @@
 - **触发**：人物成长落在重新支配日常，不需要离开家或宣布独立 → [结尾不靠人走远：把一直被代办的事交回本人](#ending-small-agency-returns-to-owner)
 - **触发**：多角色原文结尾并列各自受挫，但最后一段解说把所有原因归给同一位总结者 → [多条失败线同时收束：不强行让同一人得到解释权](#parallel-setbacks-close-without-omniscient-blame)
 - **触发**：原文用看不见的声音收尾，人物只确定声音更清楚或变了节奏，不知道谁在发声 → [片尾只听见线索：把听得到的变化和未知来源分开](#audible-ending-without-source-confirmation)
+- **触发**：本集人物能拿到申请凭据但不能知道决定，下一集才见结果 → [结尾交出凭据，别把下一集的结果也一起交代](#submission-receipt-not-final-decision)
 
 ## 影视改编案例正文
 
@@ -5093,6 +5098,81 @@
 
 <!-- end:audible-ending-without-source-confirmation -->
 
+<a id="opening-shortage-interrupts-routine"></a>
+### 让短缺先妨碍一件小事，不用开场介绍大危机
+
+**何时选用。** 原文有资源短缺但开场都在交代背景，且已有一件日常事被直接耽误。
+
+**写法。** 先拍角色照常操作、第一次拿不到原本会有的结果、接着改用已有替代物。再让旁人的脚步或排队长度说明它并非个人失误；不新增灾情。
+
+**原创例。** 食堂阿姨拿空饭盒排到了窗口，师傅把勺子在桶底刮了一圈，转手将自己的那碗递给后排小孩。
+
+**验收。** 拿掉背景说明仍能看出少了什么、谁先付了代价；若原文只是偶发故障，不上升成系统性短缺。
+
+[出处与证据边界](#source-opening-shortage-interrupts-routine)（核查用）
+
+<!-- end:opening-shortage-interrupts-routine -->
+
+<a id="skip-journey-preserve-responsibility-handoff"></a>
+### 省掉路程，不省去抵达前交换的承诺
+
+**何时选用。** 两段场景之间的路程可略，但途中改变了谁来承担下一场的责任。
+
+**写法。** 把承诺压到出发前最后一个可见交接，下一场第一动作就兑现它。只移动承诺到仍有动机的地方，不把收尾结果搬到决定之前。
+
+**原创例。** 两人不必一路谈谁登记，出门前年长者把访客表交给实习生；切到场馆，实习生第一次站到签名桌前。
+
+**验收。** 两场相邻播放，仍能说出为什么换人和谁答应了；途中反悔本身是事件时不能略掉。
+
+[出处与证据边界](#source-skip-journey-preserve-responsibility-handoff)（核查用）
+
+<!-- end:skip-journey-preserve-responsibility-handoff -->
+
+<a id="refuse-direct-help-leave-usable-option"></a>
+### 拒绝帮忙之后还留下什么，让关系不只剩一句狠话
+
+**何时选用。** 人物拒绝帮忙但原文留下实际退路，两者同时决定下一步。
+
+**写法。** 分清他拒绝代办、担责还是见面，再把留下的帮助变成对方可用的物件或权限。两种态度落在同一场，不用反转台词解释其善意。
+
+**原创例。** 师傅把报名表退回，没替徒弟签名，却拆下自己柜门上的备用钥匙，让对方能连夜练习。
+
+**验收。** 观众能说出一件他确实不做的事和一件他确实留下的事；原文没有退路就不擅加。
+
+[出处与证据边界](#source-refuse-direct-help-leave-usable-option)（核查用）
+
+<!-- end:refuse-direct-help-leave-usable-option -->
+
+<a id="same-craft-changes-recipient-after-answer"></a>
+### 收到答复前后各做一次相同工作，显出承诺变质
+
+**何时选用。** 同一人物事前事后都做同样的手艺，但先前的答复已改变这件事是为谁做的。
+
+**写法。** 保持动作对象和手法一致，只改成果的交付对象或停手时刻。让观众先认出重复，再看懂关系改变；别把答复改成纯转述。
+
+**原创例。** 缝纫师仍把同款袖口压平，上午把衣服放在女儿座位上，下午接到答复后，把它放进借用箱而没有呼唤她。
+
+**验收。** 不靠表情或旁白也能看清同样的手艺何处有了新用途；若前后目的相同就合成一次。
+
+[出处与证据边界](#source-same-craft-changes-recipient-after-answer)（核查用）
+
+<!-- end:same-craft-changes-recipient-after-answer -->
+
+<a id="submission-receipt-not-final-decision"></a>
+### 结尾交出凭据，别把下一集的结果也一起交代
+
+**何时选用。** 本集人物能拿到申请凭据但不能知道决定，下一集才见结果。
+
+**写法。** 用当场确实完成的动作落地本集进展，最后一拍让角色决定怎样拿着凭据等、找人或留在现场。不加系统通知、审批结果或反派镜头暗示已经定局。
+
+**原创例。** 夜班工人从窗口接过盖章回执，原要离开，看到关门时间便拉椅子坐下；没拍办公室里翻阅结果。
+
+**验收。** 观众知道申请交上去了，同时不知道是否获准；若原文已经当场定案不能作假悬念。
+
+[出处与证据边界](#source-submission-receipt-not-final-decision)（核查用）
+
+<!-- end:submission-receipt-not-final-decision -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -6602,6 +6682,31 @@
 
 <a id="source-audible-ending-without-source-confirmation"></a>
 ### 片尾只听见线索：把听得到的变化和未知来源分开
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-opening-shortage-interrupts-routine"></a>
+### 让短缺先妨碍一件小事，不用开场介绍大危机
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-skip-journey-preserve-responsibility-handoff"></a>
+### 省掉路程，不省去抵达前交换的承诺
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-refuse-direct-help-leave-usable-option"></a>
+### 拒绝帮忙之后还留下什么，让关系不只剩一句狠话
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-same-craft-changes-recipient-after-answer"></a>
+### 收到答复前后各做一次相同工作，显出承诺变质
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-submission-receipt-not-final-decision"></a>
+### 结尾交出凭据，别把下一集的结果也一起交代
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
