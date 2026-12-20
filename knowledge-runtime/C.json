@@ -1,5 +1,5 @@
 {
- "sourceCommit": "d871671ab5b957ef7b61d5282361433a69aba075",
+ "sourceCommit": "3195fda5826e7246a2fe9f34440c2a1df595ea8d",
  "records": [
   {
    "id": "genre-action-design",
@@ -4814,6 +4814,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "inner-voice-continues-while-separate-reply-waits"
+   }
+  },
+  {
+   "id": "two-same-color-effects-distinct-contact-timing",
+   "route": "c1",
+   "title": "两股细亮同框，各自碰点的相对时序要分清",
+   "when": "同镜确有两股相近色、来自不同原路径的效果；必须分清谁先产生实际作用，不能靠各补不同色糊弄。",
+   "steps": [
+    "照已定机位同框保留两条来路和各原接点，分开景深层和轮廓宽度。第一股与面相触时并列第二股仍隔开的亮边；第二股到达再显自己的确认反馈。声音只有原定时才绑定对应接触。"
+   ],
+   "acceptance": "暂停第一拍能指一处实接和一处尚未接；合看不把两道并成一股或凭声补事件。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "two-same-color-effects-distinct-contact-timing"
+   }
+  },
+  {
+   "id": "held-object-overshoot-across-edit",
+   "route": "c2",
+   "title": "轻晃过界之后才停：不要把物体的惯性截在剪点",
+   "when": "原动作让已有悬物在作用停止后还越过原线少许，切进特写容易一边写完全静止一边又补起势。",
+   "steps": [
+    "先给固定悬点与原参考线，把运动谁停止、载体余势何时经过线分开。过线的一点余摆以 C 已定幅度为准；同侧切仍接原势，只在下一确认时点停。"
+   ],
+   "acceptance": "从一镜末尾对下一镜首帧，方向、支点与相对幅度没有第二次起摆；不添铃声。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "held-object-overshoot-across-edit"
+   }
+  },
+  {
+   "id": "old-mark-becomes-visible-not-created-by-light",
+   "route": "c3",
+   "title": "确认看到的是借光露出的旧痕，不误剪成当场新伤",
+   "when": "原稿目标是让原先在暗处的已存痕迹突然可见，剪成特效后的新损伤会改因果。",
+   "steps": [
+    "原暗态仍保可认的邻边与旧纹，让原照明或遮挡变化先开启视线；痕是一下被看清而非一路长出。随后才给原角色确认，不补生成原因。"
+   ],
+   "acceptance": "前后可对同一物，光移的是可见性而非伤口位置；原因与时间在画面中未被宣判。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "old-mark-becomes-visible-not-created-by-light"
+   }
+  },
+  {
+   "id": "foreground-effect-preserves-background-role",
+   "route": "c4",
+   "title": "一边是近处主效，一边是远处岗位，不把全场人都拉向焦点",
+   "when": "已定多人场景靠近处局部效果交代变化，远层仍有原任务，构图容易抹去远人或全员被效果吸引。",
+   "steps": [
+    "先定近处能读材料变化的位置，远处原岗位留低对比、稳定轮廓与一项既定动作。允许短转焦看结果，但不把远层误安排成新的发声或集体回头。"
+   ],
+   "acceptance": "主效最强时主要变处和远处有职责者都可读，远人不用开口解释或突然离岗。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "foreground-effect-preserves-background-role"
+   }
+  },
+  {
+   "id": "speaker-offscreen-tail-does-not-transfer",
+   "route": "c6",
+   "title": "发声者已离开，原尾音不替下一镜的人开口",
+   "when": "已定画外尾音落在本镜原处，画面正要进入一个同场未出声人物动作，常被误认尾音属于画内人。",
+   "steps": [
+    "上镜建立一次语气和退场方向；下一镜让原声音尾段只作原空间接续，画内留可见人已定闭口和动作重心变化。先读原声渐消后，才安排如果原稿已经定下的第二次发声。"
+   ],
+   "acceptance": "开声一次发音归同一源，静音能看懂下一镜动作却没有第二人对口型。未知声源不补空间方位。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "speaker-offscreen-tail-does-not-transfer"
    }
   }
  ]

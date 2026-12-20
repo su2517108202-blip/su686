@@ -1,5 +1,5 @@
 {
- "sourceCommit": "d871671ab5b957ef7b61d5282361433a69aba075",
+ "sourceCommit": "3195fda5826e7246a2fe9f34440c2a1df595ea8d",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -6408,6 +6408,86 @@
    "reference": {
     "file": "screen-adaptation-reference.md",
     "anchor": "handoff-ends-here-next-owner-opens-next-task"
+   }
+  },
+  {
+   "id": "open-with-normal-contact-before-missing-response",
+   "route": "a1",
+   "title": "开场先给正常响应，第一次漏响才有意义",
+   "when": "原作以某物第一次没有响应开悬念，但观众不熟悉本来该响什么，只看静止不会读成异常。",
+   "steps": [
+    "在原有动作里保留一次正常触碰与对应短响；随后的同类动作让手和接点照常完成，唯独原声消失。改写只建立可见可听的差，不找人背规则。角色若尚未察觉，先把不同交给观众。"
+   ],
+   "acceptance": "单独看动作能指两次实际接触，开声才能确认异常；没有原设正常对照就不新添一轮事件。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "open-with-normal-contact-before-missing-response"
+   }
+  },
+  {
+   "id": "collapse-resets-preserve-one-unrestored",
+   "route": "a2",
+   "title": "合并恢复动作时，留住仍然没恢复的一项",
+   "when": "原作逐一写好几个局部恢复，只有一个留着旧状态，后段决定必须由它成立，压缩却容易写成全场如初。",
+   "steps": [
+    "将已经恢复的同功能信息归到一处画面，让仍未复位的一项与它同框存在。删去重复确认，保留既定处理者因这一处改为继续等、停手或查验的动作。"
+   ],
+   "acceptance": "不依赖台词能点出哪些已复位、什么未复位以及谁因此改变下一步；不默认留痕证明破坏者仍在。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "collapse-resets-preserve-one-unrestored"
+   }
+  },
+  {
+   "id": "after-two-effects-proof-stays-with-object",
+   "route": "a3",
+   "title": "两股效果都退了，只让被留在原位的东西证明关系改变",
+   "when": "原作已有两股相近效果和一次交换结果，改编容易用谁更亮来宣判胜负，却忘了双方都结束后还需要一件物证。",
+   "steps": [
+    "保留原先两股效果各占的方向，但不在改编提前编排颜色或机位。接到共有效果消退后的既定物件位置，谁去取、谁没有获准动由原事决定。这一拍解决权属或取舍而非另发一次特效。"
+   ],
+   "acceptance": "静音仍能指向收束后的物证；明暗顺序不被误当成输赢或新规则。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "after-two-effects-proof-stays-with-object"
+   }
+  },
+  {
+   "id": "spoken-withdrawal-retained-object-still-held",
+   "route": "a3",
+   "title": "对白宣称已经放下，手里仍留着原物才是客观信息",
+   "when": "原作让角色表面承诺不再介入，但已经确定他仍持有物件或保有实际控制，改编容易只剩口头表态。",
+   "steps": [
+    "原承诺若承担关系功能仍保留，把与承诺相反的那项原事实放到能看清的动作里。镜头证实留在谁手里，不为他宣讲动机；听者如果看不见，不安排立即揭穿。"
+   ],
+   "acceptance": "观众辨得出口头声明和持物事实并存，也能指出听者尚未知情的原因。没有原稿暗中持有就不加。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "spoken-withdrawal-retained-object-still-held"
+   }
+  },
+  {
+   "id": "end-protection-before-remote-consequence",
+   "route": "a4",
+   "title": "终场防护结束，后果从下一处才被人发现",
+   "when": "原作本集的局部防护已经按设定收束，而第二场所发现的直接后果下集才揭晓。",
+   "steps": [
+    "末场兑现这次防护是否保护既定对象，让残留痕迹按原设留在场内；不剪到远处替下集报告。下一集从后果所在位置的第一件原动作切入，人物自己只认当地能看到的东西。"
+   ],
+   "acceptance": "能分别回答本集已经解决什么、下集哪个发现是新信息，不把同一防护再演一遍或发明跨空间因果。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "end-protection-before-remote-consequence"
    }
   }
  ]

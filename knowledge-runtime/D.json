@@ -1,5 +1,5 @@
 {
- "sourceCommit": "d871671ab5b957ef7b61d5282361433a69aba075",
+ "sourceCommit": "3195fda5826e7246a2fe9f34440c2a1df595ea8d",
  "records": [
   {
    "id": "h3-ref2va-audio-roles",
@@ -4820,6 +4820,93 @@
     "anchor": "unequal-proofs-lock-visible-and-not-yet-visible"
    },
    "mode": "镜头写作"
+  },
+  {
+   "id": "passing-shadow-not-position-change",
+   "route": "d1",
+   "title": "特效影过已定结构时边缘停顿，不替主体做额外动作",
+   "when": "纯文本视频执行稿；第三步确认影面沿一个原边经过，原主体在这拍保持姿势，模型却可能连人带物向同方向滑。",
+   "steps": [
+    "同拍只补影的透明度、遮挡先后和旧纹露回，用同一主光对照不动的人物位置。最清处绑定已定结构，不重列镜头时间和人物清单。"
+   ],
+   "acceptance": "原地标和人不动，变化只在影层；未定停顿不额外停。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "passing-shadow-not-position-change"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "one-effect-fades-other-keeps-original-surface",
+   "route": "d1",
+   "title": "一股异象退亮另一股仍稳，分别核对原载体",
+   "when": "纯文本本镜渲染；原定两股不同对象关联的特效，一条应已结束，另一条继续；合并写“亮光渐隐”会把两条一起熄掉。",
+   "steps": [
+    "指出哪条边、依附在哪个既定表面、它怎样退；把继续的一条用稳定形态和一个原反光锚住，光色保持原安排。只有已绑定音效才能分别中止。"
+   ],
+   "acceptance": "同拍看到一条收、一条留以及两个载体，不添新交接或改列后果。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "one-effect-fades-other-keeps-original-surface"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "borrow-frost-grain-not-boundary-direction",
+   "route": "d2",
+   "title": "素材参考只定霜状粗细，镜里的潮边方向仍按第三步",
+   "when": "实际存在图片参考槽的材质绑定；参考画面展示静态霜，而本镜锁了一段运动潮边，复制参考构图会让材质跟着漂。",
+   "steps": [
+    "仅将颗粒尺度和哑亮关系绑定到既有出现余态的那片面，原潮边仍按 C 的方向和边界走；把画深与参考构图拆开。"
+   ],
+   "acceptance": "能指出粒子附着的表面，不把参考角度、方向或额外载体移来；无图的入口不声称已绑定参考。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "borrow-frost-grain-not-boundary-direction"
+   },
+   "mode": "素材参考"
+  },
+  {
+   "id": "continue-one-light-seam-not-old-flash",
+   "route": "d3",
+   "title": "跨段尾帧只有一处亮缝，不还原成上一段的整场闪光",
+   "when": "具备原片续接且已获授权；尾帧原场主体静稳，只剩沿缝一丝旧亮，下段需要保留余光。",
+   "steps": [
+    "锁尾帧原缝、原光向和幕内暗区；续接首拍只继续剩下的一缝亮，按确认的速度停或褪，不重做原效果启亮。若入口只支持新片，返回连续性方向，不假称续接。"
+   ],
+   "acceptance": "末帧与续段首拍同地标同亮度状态，两段之间仅接下一阶段，不重新起效。",
+   "boundary": "",
+   "status": "reference-only",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "continue-one-light-seam-not-old-flash"
+   },
+   "mode": "续写",
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+  },
+  {
+   "id": "detach-effect-from-listener-mouth-only",
+   "route": "d4",
+   "title": "修回片里错跟听者嘴的亮线，只回绑到原发声时点",
+   "when": "画面和声轨已审，仅一个既定发声相关的可见特效发生在听者嘴边，且允许隔离修这一层。",
+   "steps": [
+    "标具体误绑位置、原效果应出现时窗与原载体。可独立修正时只移除错绑与恢复原位置，不重配台词、镜头和所有反应；不能隔离就停在诊断。"
+   ],
+   "acceptance": "修前后比较同帧，真实说话人、听者表演及原声气口一致，错误画面锚点消失。",
+   "boundary": "",
+   "status": "reference-only",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "detach-effect-from-listener-mouth-only"
+   },
+   "mode": "返修",
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
   }
  ],
  "sceneEffectCards": [

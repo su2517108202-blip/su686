@@ -1,5 +1,5 @@
 {
- "sourceCommit": "d871671ab5b957ef7b61d5282361433a69aba075",
+ "sourceCommit": "3195fda5826e7246a2fe9f34440c2a1df595ea8d",
  "records": [
   {
    "id": "asset-use-design",
@@ -4211,6 +4211,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "shared-bench-access-preserves-rest-edge"
+   }
+  },
+  {
+   "id": "mask-role-identity-in-cuff-and-hand-gear",
+   "route": "b1",
+   "title": "相同面部遮挡，不同角色用手部穿着与固定位置分辨",
+   "when": "两名已定角色在原稿同戴类似面罩，近镜多只看手边付物，不能靠露全脸才识别。",
+   "steps": [
+    "锁已有袖端包边、手部装具的穿法及相对关节位置，给相同原中性光下的两种前臂轮廓；相似色不要靠明暗变化替换身份。只加已确认可见信息，不增加饰物。"
+   ],
+   "acceptance": "裁掉脸和台词仍能从穿着与稳定连接分辨两人，原同一组件过反打不换边。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "mask-role-identity-in-cuff-and-hand-gear"
+   }
+  },
+  {
+   "id": "strip-reflection-separate-from-temporary-light",
+   "route": "b2",
+   "title": "反光条既是衣物基底不是特效，叠上余光也不换剪裁",
+   "when": "已确认服装本有一条窄反光带，剧情还会同侧受一段虚构光，生成容易把两者合成长期发光衣。",
+   "steps": [
+    "母图画条带的常态、所在衣缝和普通照度下的面积；同角只附一张既定临时照度状态，保留受光边和暗条未变的一段。将材质与外来影响分图，后续不凭高亮重新制版。"
+   ],
+   "acceptance": "不开剧情光时带仍是同一条衣缝附件；有短光时面积不扩到袖口、脸或没确认的衣层。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "strip-reflection-separate-from-temporary-light"
+   }
+  },
+  {
+   "id": "open-container-separate-inset-from-lid-and-empty-space",
+   "route": "b3",
+   "title": "开后仍要看见原槽底：给盖件和内嵌件独立轮廓",
+   "when": "物件开盖后只确认看到一个内嵌件及空余量，视效会掠过，但母图盖部和嵌件容易长成同一整块。",
+   "steps": [
+    "先锁外沿铰接线、内嵌件的常态占比和原槽底露出的余位，盖开与盖合共用同套结构。另附受光参考只标实际有光到的一侧，不把空余画成发光新物。"
+   ],
+   "acceptance": "两状态对齐同一底槽与盖线，打开能认出内嵌件仍旧且余位确实空；不添机关功能。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "open-container-separate-inset-from-lid-and-empty-space"
+   }
+  },
+  {
+   "id": "wet-dry-one-floor-in-reverse",
+   "route": "b4",
+   "title": "半段湿地不是换场，设同一地板的干湿分区图",
+   "when": "原场景要同镜保留干板与短时受水／潮气一侧，反打容易把走廊整体换成发亮湿景。",
+   "steps": [
+    "定固定地拼、冲突处可站路线及一条能跨镜复认的拼接；干态整景不改，局部状态只在原先规定面内给一张对照。光照变化以同一既有主光为准，不新增开口或水源。"
+   ],
+   "acceptance": "正反打看同一条拼接、同一出入口，亮湿颜色与干区明确不互换。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "wet-dry-one-floor-in-reverse"
+   }
+  },
+  {
+   "id": "resting-frost-separate-from-outline",
+   "route": "b5",
+   "title": "效果褪后还有浅霜，载体阴边和霜边分开成两张",
+   "when": "已确认短亮退去后原物表面会留小浅霜；静态纯形参考常把霜并进轮廓，导致每镜像多一层壳。",
+   "steps": [
+    "原物单独画，锁外边、旧磨痕与中性主光；余霜参考只画原面的一小条，近边以同一磨痕收住。不把活动光团或飞粒压进这张末态参考。"
+   ],
+   "acceptance": "关闭活动层仍可指出霜只在哪一段；原材质和外轮廓始终连续，不补结冰区域。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "resting-frost-separate-from-outline"
    }
   }
  ]
