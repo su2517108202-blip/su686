@@ -66,6 +66,7 @@
 - **触发**：原文说主角像隔着一层玻璃看人，但情节根本没有超自然玻璃 → [内心比喻不是世界设定：把它落实在角色怎么行动](#internal-metaphor-to-observable-rule)
 - **触发**：原文同时列出多项背景操作，人物这一刻只需要做一个决定 → [介绍规矩只保留必须决定的那一条](#turn-exposition-into-reversible-choice)
 - **触发**：原文开头连列人物小传，但多个人同时争用同一件公共资源 → [群像开场：让不同人物对同一空位作出不同处置](#shared-scarcity-introduces-ensemble)
+- **触发**：原文开场是一回工作失误，观众不懂这门手艺，单拍慌张看不出失误在哪 → [从失手开场时，先让观众看见原本怎样才算成功](#show-normal-result-before-skilled-failure)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -123,6 +124,7 @@
 - **触发**：原文逐室描写环境，改编时容易把画面拍成参观 → [旧宅描写很长：先找哪一处会改变人物选择](#cut-description-that-does-not-attach-to-choice)
 - **触发**：原著从两条视角各查了一遍，影视容易双倍复述 → [两个人各查出同一句线索：着重交代他们为何得到不同解释](#compress-why-two-characters-know-same-detail)
 - **触发**：原文回忆既交代已知结果，又藏着唯一能辨认时间的证物 → [保留回忆里的证物，删掉原文已经解释过的结果](#flashback-proof-without-replaying-known-outcome)
+- **触发**：原文用不同称呼区分一件事对两群人的意义，剧本若统一改成标准用语会消掉立场 → [把同一事件的两种称呼留在人物交接里](#two-names-one-object-at-handoff)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -239,6 +241,8 @@
 - **触发**：原著跨度长，第一次见面还不适合说开全部旧事 → [重逢先不谈和好：明确两人眼下还必须合作的目标](#need-kept-after-reconciliation-attempt)
 - **触发**：原文反复强调角色会赴约，但观众看不出第二次许诺比第一次更难 → [把两次口头许诺改成两次不同的准备工序](#promise-escalates-through-irreplaceable-preparation)
 - **触发**：情节真相已经清楚，但两人不是因为掌握的信息不同才闹翻 → [误会解开后，两人仍给同一份事实不同的分量](#shared-truth-different-priorities)
+- **触发**：原文一连写三次同类失手，笑点在越补越偏，而不是随机的倒霉清单 → [无声喜剧的第三次不要再重复：让校正动作成为下一个麻烦](#comic-third-mishap-grows-from-the-fix)
+- **触发**：原著写关键人物姗姗来迟，其迟到真正改变的是别人的可选行动，不只是面子 → [重要决定由缺席者作出：先让别人承担等待的损失](#waiting-for-decision-removes-real-option)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -312,6 +316,7 @@
 - **触发**：上一集已经做完决定，下一集需要找一个画面让代价浮现 → [上一集的后果不要在原地复播：去被影响的一方看](#next-episode-shows-cost-in-different-place)
 - **触发**：原章收尾已有决定，但后续对手的回应可以成为整集钩子 → [断集落在轮到另一个人选择的时候](#end-when-choice-passes-to-someone-else)
 - **触发**：多条人物线在同一地点交错，结尾原文逐人总结但不必逐个交代去向 → [多线结局别替每条线报喜：让共用的一处空间承担不同回音](#shared-place-different-echoes-at-ending)
+- **触发**：人物成长落在重新支配日常，不需要离开家或宣布独立 → [结尾不靠人走远：把一直被代办的事交回本人](#ending-small-agency-returns-to-owner)
 
 ## 影视改编案例正文
 
@@ -4853,6 +4858,81 @@
 
 <!-- end:shared-place-different-echoes-at-ending -->
 
+<a id="show-normal-result-before-skilled-failure"></a>
+### 从失手开场时，先让观众看见原本怎样才算成功
+
+**何时选用。** 原文开场是一回工作失误，观众不懂这门手艺，单拍慌张看不出失误在哪。
+
+**写法。** 不用旁白教流程，只给一份刚通过的成品作对照，再拍主人公的成品偏差和因此失去的机会。
+
+**原创例。** 刚封好的信封得平放进窄格；新学徒贴封口贴歪，纸角翘起塞不进去，发车前最后一格被别人用掉。
+
+**验收。** 观众分得清正常动作、偏差和后果；手艺细节不改变人物真正犯错的原因。
+
+[出处与证据边界](#source-show-normal-result-before-skilled-failure)（核查用）
+
+<!-- end:show-normal-result-before-skilled-failure -->
+
+<a id="two-names-one-object-at-handoff"></a>
+### 把同一事件的两种称呼留在人物交接里
+
+**何时选用。** 原文用不同称呼区分一件事对两群人的意义，剧本若统一改成标准用语会消掉立场。
+
+**写法。** 在同一物件或行动交接时各保留一个称呼，并配不同操作，不另起一场解释两套术语。
+
+**原创例。** 场务叫空地“卸货口”，乐手叫它“下雨也能演的地方”；一人画车位线，另一人搬来立谱架。
+
+**验收。** 观众知道他们谈的是一处，也理解各自在意什么；新称呼不得把同一物误导成不同资产。
+
+[出处与证据边界](#source-two-names-one-object-at-handoff)（核查用）
+
+<!-- end:two-names-one-object-at-handoff -->
+
+<a id="comic-third-mishap-grows-from-the-fix"></a>
+### 无声喜剧的第三次不要再重复：让校正动作成为下一个麻烦
+
+**何时选用。** 原文一连写三次同类失手，笑点在越补越偏，而不是随机的倒霉清单。
+
+**写法。** 建立简单目标，第二次记下主角主动补救，第三次从补救本身推出新麻烦；能看懂后不用写解释笑点的对白。
+
+**原创例。** 想让演示台不晃，助理塞进纸垫；桌腿稳了，台面却倾斜，陈列的圆盒开始滚向台边。
+
+**验收。** 去掉第二次补救，第三次就不能按原样发生；庄重段落没有喜剧许可就不用。
+
+[出处与证据边界](#source-comic-third-mishap-grows-from-the-fix)（核查用）
+
+<!-- end:comic-third-mishap-grows-from-the-fix -->
+
+<a id="waiting-for-decision-removes-real-option"></a>
+### 重要决定由缺席者作出：先让别人承担等待的损失
+
+**何时选用。** 原著写关键人物姗姗来迟，其迟到真正改变的是别人的可选行动，不只是面子。
+
+**写法。** 先演别人等待、已失去的选项和仍剩的一个选择；迟到者出场不补回已经逝去的时间。
+
+**原创例。** 校队管理员没交仓库钥匙，队员先等，再看见补胎摊收起气泵，最后只能推车去会合。
+
+**验收。** 迟到者到场前就看得出代价，而不是靠后来一句“你来晚了”；如果等候没有后果，不拉长这一段。
+
+[出处与证据边界](#source-waiting-for-decision-removes-real-option)（核查用）
+
+<!-- end:waiting-for-decision-removes-real-option -->
+
+<a id="ending-small-agency-returns-to-owner"></a>
+### 结尾不靠人走远：把一直被代办的事交回本人
+
+**何时选用。** 人物成长落在重新支配日常，不需要离开家或宣布独立。
+
+**写法。** 复现早前被别人代办的一件小事，只改拿主意的手是谁；保留世界条件和旧关系仍存在的证据。
+
+**原创例。** 开头每次由父亲量窗帘，末尾女儿自己在旧窗框打尺记尺寸，父亲只把铅笔递过来。
+
+**验收。** 同一地点同一件事就能看出行动权换了人，不必宣告矛盾全解决。
+
+[出处与证据边界](#source-ending-small-agency-returns-to-owner)（核查用）
+
+<!-- end:ending-small-agency-returns-to-owner -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -6287,6 +6367,31 @@
 
 <a id="source-shared-place-different-echoes-at-ending"></a>
 ### 多线结局别替每条线报喜：让共用的一处空间承担不同回音
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-show-normal-result-before-skilled-failure"></a>
+### 从失手开场时，先让观众看见原本怎样才算成功
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-two-names-one-object-at-handoff"></a>
+### 把同一事件的两种称呼留在人物交接里
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-comic-third-mishap-grows-from-the-fix"></a>
+### 无声喜剧的第三次不要再重复：让校正动作成为下一个麻烦
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-waiting-for-decision-removes-real-option"></a>
+### 重要决定由缺席者作出：先让别人承担等待的损失
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-ending-small-agency-returns-to-owner"></a>
+### 结尾不靠人走远：把一直被代办的事交回本人
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
