@@ -1,5 +1,5 @@
 {
- "sourceCommit": "977b581318491477ba1e9a61dcaca6da8e456cd1",
+ "sourceCommit": "dff0b86c558c876c9339cc2b864f32e677ab74b8",
  "records": [
   {
    "id": "asset-use-design",
@@ -4371,6 +4371,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "separate-carried-effect-from-location-residual"
+   }
+  },
+  {
+   "id": "hair-tie-keeps-uniform-back-identity",
+   "route": "b1",
+   "title": "背面剪影相近，靠现有发束固定点识别人物而不换头",
+   "when": "共用制服人物在低明度背面同入镜，已定发束形状可辨却常随外套换掉。",
+   "steps": [
+    "在同一后头坐标标发束起位、轮廓和碰到原领口的位置；不同取景只改变可见遮挡。制服同款不靠加配饰拉开。"
+   ],
+   "acceptance": "同角度缩小查两人差异，反打回正仍能对回发束位置；原稿没有发束差异则不新添。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "hair-tie-keeps-uniform-back-identity"
+   }
+  },
+  {
+   "id": "one-cloth-fold-reveals-underside",
+   "route": "b2",
+   "title": "外衣边卷后露的不是另一件衣：画清背面和原折轴",
+   "when": "已定一件外衣的局部卷折要显出面料背面；浅暗差容易被模型读成第二层内搭。",
+   "steps": [
+    "先锁同一外缘、里表材质与已存在折点；两状态给连续面料通过折处的线，而不在截面增第二套缝线。原服装其余部位继续原样。"
+   ],
+   "acceptance": "站姿图和卷折图能对回同一整片面料；翻面不增加衣层。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "one-cloth-fold-reveals-underside"
+   }
+  },
+  {
+   "id": "empty-clear-shell-keeps-fixed-chips",
+   "route": "b3",
+   "title": "空玻壳不靠新标签辨认：用已有缺口与透视层注册",
+   "when": "同一透明器壳先有已定内容、后须空置；内容去掉后模型常把它当新的光滑容器。",
+   "steps": [
+    "分登记器壳固定小缺角和底边厚度，内容另作原状态；空态仍保同一受光与边线，透明变化不能盖住两个锚点。"
+   ],
+   "acceptance": "去掉内容仍认同一件壳，没有新增标签、容器或新破损。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "empty-clear-shell-keeps-fixed-chips"
+   }
+  },
+  {
+   "id": "one-ground-plan-across-fog-depth",
+   "route": "b4",
+   "title": "同一地标在不同雾深都要对位，不画两套远景",
+   "when": "一处走道浓雾变薄后远处旧柱才能看见，同一地图却容易因雾深产出不同柱距。",
+   "steps": [
+    "先用稳定无雾平面定既有柱、地缝和出口；雾态附无几何改动的可见范围说明，近柱外轮廓保留同一位置。"
+   ],
+   "acceptance": "对照两张时世界地标不移动，远处的区别只是遮见，不多一条路。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "one-ground-plan-across-fog-depth"
+   }
+  },
+  {
+   "id": "soft-edge-expands-hard-base-fixed",
+   "route": "b5",
+   "title": "特效看似展开，预先分清坚硬基座与软边储备",
+   "when": "已有特效置于一件坚硬物边，扩展只有柔边变化，参考图常把底座一并拉宽。",
+   "steps": [
+    "母图锁底座尺寸和两处边记；特效态标原载体和柔边允许到哪，独立图不用变形底座来表现范围。"
+   ],
+   "acceptance": "裁掉柔边两态底座完全相同，不把虚扩写成资产长大。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "soft-edge-expands-hard-base-fixed"
    }
   }
  ]

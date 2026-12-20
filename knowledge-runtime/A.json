@@ -1,5 +1,5 @@
 {
- "sourceCommit": "977b581318491477ba1e9a61dcaca6da8e456cd1",
+ "sourceCommit": "dff0b86c558c876c9339cc2b864f32e677ab74b8",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -6568,6 +6568,86 @@
    "reference": {
     "file": "screen-adaptation-reference.md",
     "anchor": "residual-is-seen-first-by-next-observer"
+   }
+  },
+  {
+   "id": "first-small-use-justifies-retry",
+   "route": "a1",
+   "title": "先兑现一项小用途，异常才有理由被试第二次",
+   "when": "原作开场的异常随后会失灵，读者原已见过它有一项可用能力；直接剪到失灵会把第二次尝试看成无端试运气。",
+   "steps": [
+    "留一次最小的原有成功及实际用途，接回同一人物在下一次主动尝试前的已定目的。不要把小成功加演为完整能力展示。"
+   ],
+   "acceptance": "能解释为什么要再试一次；首次成功不证明射程、画外效果或其他能力。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "first-small-use-justifies-retry"
+   }
+  },
+  {
+   "id": "waiting-remains-object-changes",
+   "route": "a2",
+   "title": "删重复等候，留下等待对象已经换了的那一刻",
+   "when": "人物始终在原地等，但原稿中途从等人变成等已设条件，压缩易误认为他毫无进展。",
+   "steps": [
+    "首次等待保眼下的可见目标，条件改变时拍一件已发生的事让注意转向新对象；删两端各自重复的等候描述。"
+   ],
+   "acceptance": "同一站位前后所等不同，观众能从视线与已发生事判断；没有新条件不补。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "waiting-remains-object-changes"
+   }
+  },
+  {
+   "id": "agreed-sound-only-limits-knowledge",
+   "route": "a3",
+   "title": "让只听见的人遵守约定，不知道物件具体变了什么",
+   "when": "原作分别安排一人亲见变化、一人只听到明示约定声，二人都行动但认识不同。",
+   "steps": [
+    "给亲见者一次能读的实物证据；另一处只保原声和事先约定范围，听者的行动不能包含他没见过的变化细节。"
+   ],
+   "acceptance": "读者能区分实际变化与听者只被授权确认的事情；未知来源不归给新角色。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "agreed-sound-only-limits-knowledge"
+   }
+  },
+  {
+   "id": "one-offer-enables-but-not-decides",
+   "route": "a3",
+   "title": "原决定尚未说出口，关注是谁先给了真正可用的选项",
+   "when": "原作多人给方案，只有一人的既有动作提供能立即使用的条件，逐句留对白容易同权。",
+   "steps": [
+    "摘掉重复提议，先让未生效的方案只保原边界；给真正提供者的一项实际让渡，再写决定者怎么使用。不要把提供条件等同替人作最终决定。"
+   ],
+   "acceptance": "静音能分辨谁开放条件、谁使用、还有什么未决定。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "one-offer-enables-but-not-decides"
+   }
+  },
+  {
+   "id": "local-rejection-not-all-options",
+   "route": "a4",
+   "title": "结尾截在被拒绝的一处入口，不替后集取消所有可能",
+   "when": "上集完成一次尝试及明确的局部拒绝，下集还留着原作另一条可行路径。",
+   "steps": [
+    "把局部失败落在对应入口或机制的可见反馈，保住其他早已存在的选项不被同一镜也写死。"
+   ],
+   "acceptance": "能说明本集哪一步无效，但不需要断言任务整体失败或编新入口。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "local-rejection-not-all-options"
    }
   }
  ]

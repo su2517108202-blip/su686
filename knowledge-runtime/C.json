@@ -1,5 +1,5 @@
 {
- "sourceCommit": "977b581318491477ba1e9a61dcaca6da8e456cd1",
+ "sourceCommit": "dff0b86c558c876c9339cc2b864f32e677ab74b8",
  "records": [
   {
    "id": "genre-action-design",
@@ -4974,6 +4974,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "listener-moves-silently-under-other-voice"
+   }
+  },
+  {
+   "id": "high-lip-stops-low-effect-on-screen",
+   "route": "c1",
+   "title": "扩散先被已有高边截断，不用画面裁切假装停住",
+   "when": "效果从低处走到原有高边必须可见地止住；近镜只看断尾会被误读为出画。",
+   "steps": [
+    "保低处来线、高边的实轮廓和高边后未受影响面同框。最强时给效果停在边内的明确间隙，随后依原稿保持或散去。"
+   ],
+   "acceptance": "无声也能区分效果确实停止和镜框截掉；不新增防护机制。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "high-lip-stops-low-effect-on-screen"
+   }
+  },
+  {
+   "id": "shared-stop-retains-separate-routes",
+   "route": "c2",
+   "title": "群体同时停，仍各自有起步与在途的时间差",
+   "when": "原稿多人到同一时点停在各自位置，先前各自路径不同；简写成全员同步移动会抹掉空间。",
+   "steps": [
+    "留两层参照，优先看主跟拍者的完整在途，其他只保原有入场方向与确认停点。压缩只删重复注释，不把不同落脚变成同一坐标。"
+   ],
+   "acceptance": "能追至少两条已定方向，同时停不等于同时迈步；不添信号声。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "shared-stop-retains-separate-routes"
+   }
+  },
+  {
+   "id": "highlight-gone-outline-still-present",
+   "route": "c3",
+   "title": "反光先没了，原东西还在：留一条不受光的边确认",
+   "when": "某件道具随角度失去高光但并未消失，观众若只盯高光会读成消失招式。",
+   "steps": [
+    "开幅既给既有亮点，也留不靠亮点的实体侧沿。原光离开后让连续轮廓静留一拍，再接既定行动。"
+   ],
+   "acceptance": "亮点离开与实体离开不会混淆；未确认实体常在时不套。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "highlight-gone-outline-still-present"
+   }
+  },
+  {
+   "id": "moving-view-not-moving-occluder",
+   "route": "c4",
+   "title": "看同一路径的反打，先让连续视线明白旧遮挡去了哪",
+   "when": "原机位允许换侧取景，同一人继续平移，遮挡靠新视角才解除，没有实体被移开。",
+   "steps": [
+    "两镜各留一处相同世界地标；反打从原运动进度接，遮挡换在近或远侧，不给遮挡物新动作。"
+   ],
+   "acceptance": "可重建同一空间轴和动作进度，观众不误以为柱被人移动。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "moving-view-not-moving-occluder"
+   }
+  },
+  {
+   "id": "silent-reaching-keeps-visible-gap",
+   "route": "c6",
+   "title": "声音保持全静，紧张落在手与门之间的余隙",
+   "when": "已锁全静音，本镜既定动作是手接近但不接触一处物件；模型常补声或直接触到。",
+   "steps": [
+    "让同一取景保原手边、目标和看得清的细隙；靠近那拍按已定速度，留住最后未接触，不靠响动证明。"
+   ],
+   "acceptance": "看得出动作有进程且未碰；静音条件不因情绪增强被解除。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "silent-reaching-keeps-visible-gap"
    }
   }
  ]

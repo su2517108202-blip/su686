@@ -1,5 +1,5 @@
 {
- "sourceCommit": "977b581318491477ba1e9a61dcaca6da8e456cd1",
+ "sourceCommit": "dff0b86c558c876c9339cc2b864f32e677ab74b8",
  "records": [
   {
    "id": "h3-ref2va-audio-roles",
@@ -4991,6 +4991,93 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "restore-fixed-worn-corner-only"
+   },
+   "mode": "返修",
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+  },
+  {
+   "id": "near-short-effect-far-residue-retains-surface",
+   "route": "d1",
+   "title": "近处短效留在前框，远处尾效仍依原表面缓退",
+   "when": "普通纯文本执行；同拍有近前短效和远处尾态，生成把二者写成一个同时消退的光源。",
+   "steps": [
+    "分别绑定已定载体、前后层、退亮速度；近物退出不自动拉走远表面的旧余光，远处轮廓不越原遮挡。"
+   ],
+   "acceptance": "看得出两层时间差与各自表面，不补新施行者。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "near-short-effect-far-residue-retains-surface"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "zero-sound-fold-step-only-visible-load",
+   "route": "d1",
+   "title": "无声短促折步只补关节与衣缘，别为力度添音",
+   "when": "普通纯文本执行；原分镜同时锁无声、一项短折步和既定收势，不需要新增镜头。",
+   "steps": [
+    "沿原时点只补可见的侧向受力与衣材滞后；短暂峰点是轮廓改变，不添加鞋响、爆声、喘息或环境声。"
+   ],
+   "acceptance": "起落连续，全部声音满足原零配置，未增加落点或位移。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "zero-sound-fold-step-only-visible-load"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "two-look-references-no-new-occlusion",
+   "route": "d2",
+   "title": "两态图参只为同一旧色面的哑亮，不修改遮挡范围",
+   "when": "已提供同一载体的常态与不同照度参考，模型误把参考裁切写成镜内遮挡改变。",
+   "steps": [
+    "只绑定材面光泽差与现有固定边；活动空间、遮挡和角度沿原 C。执行入口无图时，用文字描述，不冒称已导入。"
+   ],
+   "acceptance": "既有材质变化可读，下角可见性没改，左右真方位不互换。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "two-look-references-no-new-occlusion"
+   },
+   "mode": "素材参考"
+  },
+  {
+   "id": "continuation-keeps-current-focus-plane",
+   "route": "d3",
+   "title": "中途换焦续接到已可读的一层，不再从头走焦",
+   "when": "已授权同一原片续接；尾帧确立近物已虚、远物刚可读，延长常把这对焦重新播一遍。",
+   "steps": [
+    "将尾帧现有清晰差作为首拍，保两层位置与已定最终焦点；没有进一步转焦的依据就维持现状。新生成入口仅传达连续状态。"
+   ],
+   "acceptance": "尾首并排无突然虚实互换，不添新镜头运动。",
+   "boundary": "",
+   "status": "reference-only",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "continuation-keeps-current-focus-plane"
+   },
+   "mode": "续写",
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+  },
+  {
+   "id": "remove-misbound-foley-not-mouth",
+   "route": "d4",
+   "title": "只修环境声错贴发声者，不重画本来正确的闭口动作",
+   "when": "回片其余已验，已获准在有独立音轨时修正一处误绑定环境声，不改正式台词。",
+   "steps": [
+    "对齐原事件和音轨时窗；只还原外部已有短声的位置或去掉错误叠声。没有原分轨或可隔离入口就停在差异诊断。"
+   ],
+   "acceptance": "声音次数与归属照原安排，画和对白不存在新的变化。",
+   "boundary": "",
+   "status": "reference-only",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "remove-misbound-foley-not-mouth"
    },
    "mode": "返修",
    "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
