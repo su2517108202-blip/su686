@@ -28,12 +28,12 @@
       "bytes": 3062
     },
     "design.md": {
-      "sha256": "5ed18ba816916bee6f9befd319235380caa9d923bcca6546352780e395ae2b7b",
-      "bytes": 6130
+      "sha256": "f11b4fd2cc2192afa34380ad398553e43208621d67de413816dbcb370fa1919e",
+      "bytes": 6614
     },
     "video.md": {
-      "sha256": "cfcdb6a47d3a680207a93e79703eaeed40f7b9a2e5e5cc8c16073d791fc51976",
-      "bytes": 69125
+      "sha256": "5b333d473165206481430949a4052cd6444344d8d017332a14ac69410c69869f",
+      "bytes": 69720
     }
   }
 }
