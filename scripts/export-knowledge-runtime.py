@@ -197,7 +197,12 @@ def baseline_files(path):
 def validate_knowledge(payload, filename, sha, canon, global_ids):
     letter = filename[0]
     parsed = json.loads(validate_payload(payload, filename))
-    require(set(parsed) == {'sourceCommit','records'} and parsed['sourceCommit'] == sha, f'{filename}: foreign source commit')
+    expected = {'sourceCommit','records'}
+    allowed = expected | ({'sceneEffectCards'} if letter == 'D' else set())
+    require(expected <= set(parsed) <= allowed and parsed['sourceCommit'] == sha, f'{filename}: foreign source commit')
+    if 'sceneEffectCards' in parsed:
+        require(isinstance(parsed['sceneEffectCards'], list) and len(parsed['sceneEffectCards'])<=999,
+                f'{filename}: invalid scene effect cards')
     rows = parsed['records']
     require(isinstance(rows,list) and len(rows)==len(canon), f'{filename}: duplicate or missing canonical entries')
     fields = set(('id','route','title','when','steps','acceptance','boundary','status','reference'))
@@ -220,6 +225,22 @@ def validate_knowledge(payload, filename, sha, canon, global_ids):
     return rows
 
 
+def scene_effect_cards(path):
+    file = path / 'fantasy-moves.json'
+    if not file.is_file():
+        return []
+    # The handbook validator checks ordering, unique aliases and all fields.
+    published_video(path)
+    return json.loads(validate_payload(file.read_bytes(),file.name))
+
+
+def knowledge_artifact(letter, sha, rows, effects):
+    data = {'sourceCommit':sha,'records':rows}
+    if letter=='D' and effects:
+        data['sceneEffectCards']=effects
+    return encode(data,1)
+
+
 def manifest_for(batch, sha, payload):
     return {'schemaVersion':1,'batch':batch,'sourceCommit':sha,'files':{
         filename:describe(payload[filename]) for filename in ARTIFACTS}}
@@ -237,6 +258,9 @@ def checked_release(args, manifest, canon, verify_baseline=True):
         dataset[k] = validate_knowledge(blob, filename, manifest['sourceCommit'], canon[k], ids)
     baseline = baseline_files(args.release)
     if verify_baseline:
+        current_effects = json.loads((args.release/'D.json').read_bytes()).get('sceneEffectCards',[])
+        require(current_effects==scene_effect_cards(args.release),
+                'D.json scene effects changed: use --refresh-baseline to release them')
         require(all(describe(blob)==manifest['files'][fn] for fn,blob in baseline.items()),
                 'editable baseline changed: review it, then explicitly refresh manifest with --refresh-baseline')
     return dataset, baseline
@@ -264,8 +288,15 @@ def run(args):
         require(not args.source_commit or args.source_commit==pin, 'release has different book commit')
         return {}, manifest
     if args.refresh_baseline:
-        manifest = manifest_for(manifest['batch'],pin,{**baseline,**{k+'.json':(path/(k+'.json')).read_bytes() for k in BOOKS}})
-        return {manifest_path:encode(manifest,2)}, manifest
+        present={k+'.json':(path/(k+'.json')).read_bytes() for k in BOOKS}
+        output={}
+        effects=scene_effect_cards(path)
+        if json.loads(present['D.json']).get('sceneEffectCards',[])!=effects:
+            present['D.json']=knowledge_artifact('D',pin,rows['D'],effects)
+            validate_knowledge(present['D.json'],'D.json',pin,canon['D'],set())
+            output[path/'D.json']=present['D.json']
+        manifest=manifest_for(manifest['batch'],pin,{**baseline,**present})
+        return {**output,manifest_path:encode(manifest,2)},manifest
     require(args.source_commit and args.cards and args.batch,'advancing requires --source-commit, --cards and --batch')
     reviewed = checked_manifest(args.cards,5)
     if args.source_commit==pin and args.batch==manifest['batch']:
@@ -278,6 +309,7 @@ def run(args):
     git(repo,'merge-base','--is-ancestor',pin,args.source_commit)
     fresh=catalog_at(repo,args.source_commit)
     payload, ids = {}, set()
+    effects=scene_effect_cards(path)
     for k,book in BOOKS.items():
         previous,new = canon[k],fresh[k]
         batch={slug:entry for slug,entry in reviewed.items() if entry[0][0].upper()==k}
@@ -288,7 +320,7 @@ def run(args):
         for slug,entry in batch.items():
             require(new[slug][:3]==entry,f'{k}: review and pinned text differ: {slug}')
         fn=k+'.json'
-        payload[fn]=encode({'sourceCommit':args.source_commit,'records':rows[k]+[convert(new[slug],slug,book) for slug in batch]},1)
+        payload[fn]=knowledge_artifact(k,args.source_commit,rows[k]+[convert(new[slug],slug,book) for slug in batch],effects)
         validate_knowledge(payload[fn],fn,args.source_commit,new,ids)
     manifest=manifest_for(args.batch,args.source_commit,{**baseline,**payload})
     return {**{path/k:data for k,data in payload.items()},manifest_path:encode(manifest,2)},manifest

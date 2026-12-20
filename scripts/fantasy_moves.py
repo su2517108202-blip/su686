@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render the canonical fantasy cinematography cards into the live D handbook."""
+"""Validate the scene-effect source and render the human-readable case handbook."""
 import argparse
 import json
 from pathlib import Path
@@ -29,11 +29,11 @@ def one_line(value, label, limit):
     return value
 
 
-def published_video(path):
+def published_video(path, with_sections=False):
     original = (path / GUIDE).read_text(encoding="utf-8")
     if not (path / CATALOG).exists():
         require(BEGIN not in original and END not in original, "fantasy move section has no source catalog")
-        return original, 0
+        return (original, 0, []) if with_sections else (original, 0)
     rows = json.loads((path / CATALOG).read_text(encoding="utf-8"))
     require(isinstance(rows, list) and 1 <= len(rows) <= 999, "expected fantasy moves array (1–999)")
     sections, search_names = [], set()
@@ -73,17 +73,17 @@ def published_video(path):
         require(not block.split(END, 1)[1].strip(), "generated block must stay at end of handbook")
     else:
         fixed = original
-    full = fixed.rstrip() + f"\n\n{BEGIN}\n\n" + "\n\n".join(sections) + f"\n\n{END}\n"
-    return full, len(rows)
+    clean = fixed.rstrip() + "\n"
+    return (clean, len(rows), sections) if with_sections else (clean, len(rows))
 
 
 
-def move_index(path, count):
+def move_index(path, count, sections):
     rows = json.loads((path / CATALOG).read_text(encoding="utf-8"))
     groups = {}
     for row in rows:
         groups.setdefault(row["family"], []).append(
-            f'- [{row["name"]}](video.md#{row["id"]})：{row["use"]}')
+            f'- [{row["name"]}](#{row["id"]})：{row["use"]}')
     scene_count = sum(row["family"].startswith("场景特效｜") for row in rows)
     head = [f"# 招式与场景特效｜{count-scene_count} 招 · {scene_count} 条场景特效", "",
             "点名称可直接读对应镜头的特效画面、冲击拍和余态。按媒介、过程和结果借拍法，"
@@ -91,7 +91,7 @@ def move_index(path, count):
             "[编辑源](fantasy-moves.json)"]
     for family, entries in groups.items():
         head.extend(["", f"## {family}", "", *entries])
-    return "\n".join(head) + "\n"
+    return "\n".join(head) + "\n\n" + "\n\n".join(sections) + "\n"
 
 
 def main():
@@ -100,7 +100,7 @@ def main():
     parser.add_argument("--release", type=Path, default=Path(__file__).resolve().parents[1] / "knowledge-runtime")
     args = parser.parse_args()
     try:
-        updated, count = published_video(args.release)
+        updated, count, sections = published_video(args.release, with_sections=True)
         target = args.release / GUIDE
         if args.check:
             require(target.read_text(encoding="utf-8") == updated, "fantasy move sections are stale; render before publishing")
@@ -108,7 +108,7 @@ def main():
             target.write_text(updated, encoding="utf-8")
         if count:
             index = args.release / INDEX
-            expected = move_index(args.release, count)
+            expected = move_index(args.release, count, sections)
             if args.check:
                 require(index.exists() and index.read_text(encoding="utf-8") == expected, "fantasy move index is stale")
             elif not index.exists() or index.read_text(encoding="utf-8") != expected:
