@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {execFileSync} from 'node:child_process';
-import {readFileSync} from 'node:fs';
+import {readFileSync,copyFileSync,mkdtempSync,mkdirSync,rmSync,writeFileSync} from 'node:fs';
+import {join} from 'node:path';
+import {tmpdir} from 'node:os';
 const cli=(...args)=>execFileSync(process.execPath,['scripts/reference-reader.mjs',...args],{encoding:'utf8',stdio:['ignore','pipe','pipe']});
 const parse=(...args)=>JSON.parse(cli(...args));
 test('four stage directories list subcategories without preselection',()=>{
@@ -13,12 +15,29 @@ test('four stage directories list subcategories without preselection',()=>{
   assert.ok(!JSON.stringify(out).includes('案例正文'));
  }
 });
-test('short lists return only titles and triggers, in handbook order',()=>{
+test('short lists return only titles and applicability conditions, in handbook order',()=>{
  const out=parse('list','c4'); assert.equal(out.route,'c4');
  assert.ok(out.entries.length>2);
  assert.ok(out.entries.every(x=>Object.keys(x).sort().join(',')==='id,title,when'));
  const id='darken-distractor-keep-evidence'; assert.ok(out.entries.some(x=>x.id===id));
  const body=cli('read','c4',id);assert.ok(body.includes('铜销'));assert.ok(body.includes('不能压到认不出'));assert.ok(body.endsWith('<!-- end:'+id+' -->\n'));assert.ok(!body.includes('<a id="route-'));
+});
+test('same reader produces identical routing and card bodies for public and frozen old labels',()=>{
+ const root=mkdtempSync(join(tmpdir(),'su686-reference-label-'));
+ try{
+  mkdirSync(join(root,'scripts'));mkdirSync(join(root,'references'));
+  copyFileSync('scripts/reference-reader.mjs',join(root,'scripts/reference-reader.mjs'));
+  for(const book of ['design-reference-library.md','screen-adaptation-reference.md']){
+   const latest=readFileSync('references/'+book,'utf8');
+   assert.match(latest,/^[-*] \*\*适用场景\*\*[：:]/m);
+   assert.doesNotMatch(latest,/^[-*] \*\*触发\*\*[：:]/m);
+   writeFileSync(join(root,'references',book),latest.replace(/^([-*] \*\*)适用场景(?=\*\*[：:])/gm,'$1触发'));
+  }
+  for(const args of [['list','a3'],['list','c4'],['read','c1','contact-before-visible-spread']]){
+   const frozen=execFileSync(process.execPath,['scripts/reference-reader.mjs',...args],{cwd:root,encoding:'utf8'});
+   assert.equal(cli(...args),frozen);
+  }
+ }finally{rmSync(root,{recursive:true,force:true});}
 });
 test('label-free staged materials can be read precisely across A/B/C/D',()=>{
  const ids=[['a1','adapt-child-recording-enters-story-as-family-problem'],['b2','face-surface-state-on-stable-identity'],['c1','settled-effect-before-character-reentry'],['d4','aleph2-background-behind-near-lens-foreground']];

@@ -1,7 +1,7 @@
 import {readFileSync} from 'node:fs';
 const groups={A:['a1','a2','a3','a4'],B:['b1','b2','b3','b4','b5'],C:['c1','c2','c3','c4','c5','c6'],D:['d1','d2','d3','d4','d5']};
 const matchId=/^[a-z0-9][a-z0-9-]*$/u;
-const cardLine=/^[-*] \*\*触发\*\*[:：]\s*(.*?)\s*→\s*\[([^\]\n]+)\]\(#([a-z0-9-]+)\)\s*$/u;
+const cardLine=/^[-*] \*\*(?:适用场景|触发)\*\*[:：]\s*(.*?)\s*→\s*\[([^\]\n]+)\]\(#([a-z0-9-]+)\)\s*$/u;
 const anchorLine=id=>'<a id="'+id+'"></a>';
 function handbook(stage){
  const file=stage==='A'?'screen-adaptation-reference.md':'design-reference-library.md';

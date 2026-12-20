@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "batch": 33,
+  "sourceCommit": "ed886527fed8abe3885f41cc4ea421496b30d258",
+  "files": {
+    "A.json": {
+      "sha256": "171d7f40b16b40590fb3b81dee42a5744ffb525e90cbe7f198e24e5b6077ac40",
+      "bytes": 332157
+    },
+    "B.json": {
+      "sha256": "f91443af8ec5b7a7c24bf874b5da5bc17ece8fa6544764b0201d30f6c968f3aa",
+      "bytes": 268571
+    },
+    "C.json": {
+      "sha256": "65a7ed92ab85057209c0ad8b7ecadf61580248c2d48b78bef44042ad5c7543a2",
+      "bytes": 359704
+    },
+    "D.json": {
+      "sha256": "6333fe949c41e1cd9c740419b6d39ae0164a8ea7704d030583a91378ce3e013c",
+      "bytes": 348421
+    },
+    "source.md": {
+      "sha256": "2a36c8d5c88c6fb8258578da2dce604d8efb51b6d06b5a431a713a16fbf854cf",
+      "bytes": 4774
+    },
+    "assets.md": {
+      "sha256": "1ed7adf133d8ff69ab11923b4ff06357a9a56b2c6e540dd50571037945c03d8b",
+      "bytes": 2758
+    },
+    "design.md": {
+      "sha256": "52ff5515545b435ed87c629e452d15ff7d454e2f72a2997955b62b859da952d6",
+      "bytes": 5619
+    },
+    "video.md": {
+      "sha256": "bca73eb73145e5b19dd423455fa6d8be2ceca5565aa2b5fd8e1e452a0c54a737",
+      "bytes": 5132
+    }
+  }
+}

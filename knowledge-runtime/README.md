@@ -1,0 +1,23 @@
+# 四步可执行内容知识
+
+这里是面向创作应用的公开知识，不是原作品内容，也不需要在制作者电脑上同步。A 对应影视改编，B 对应资产和音色，C 对应分镜，D 对应视频执行稿。四个 Markdown 保存可编辑的本步基础做法；须保留 `## base` 和其他稳定方法编号。JSON 保存从已发布案例整理的适用条件、做法和验收，不包含参考书出处附录、退库旧卡、应用私有信息或制作项目数据。按制作问题读适用条件，不以单词开启。
+
+从同一 GitHub 提交读取 `knowledge-runtime/manifest.json` 及所需文件。清单中的 `sourceCommit` 指已审核的公开参考册版本，不是下载清单时选中的提交；清单、卡库与 Markdown 则必须从同一不可变下载提交读取。按 `files[文件名].bytes` 和 `sha256` 校验下载内容。新请求可取新提交，进行中的制作保留已选择的完整版本。续镜、返修和平台专项保留独立模式，不参与普通视频执行稿。
+
+## 后续发布：只新增已经审核的四步方法
+
+自动化先准备两册 Markdown、四类各 5 条的审核清单 `cards.json`（每条为 `[route,id,title,适用场景]`）。只在已经验证候选与待公开正文一致、对应目录都能读到正文后运行。目录写法为：
+
+```markdown
+- **适用场景**：一个明确的制作问题 → [方法标题](#stable-method-id)
+```
+
+先保留只改两册的审核提交，取完整提交 SHA，再把知识包写入后续发布提交。若需一次公开更新，可让这两个本地提交一次 push；应用只消费最终提交中的完整知识包。旧提交中使用“触发”的历史目录仍可读取，但新行不再使用该名称。
+
+```sh
+python3 scripts/export-knowledge-runtime.py --batch "$BATCH" --source-commit "$REVIEWED_BOOKS_SHA" --cards "$REVIEWED_CARDS"
+python3 scripts/export-knowledge-runtime.py --batch "$BATCH" --source-commit "$REVIEWED_BOOKS_SHA" --cards "$REVIEWED_CARDS" --apply
+python3 scripts/export-knowledge-runtime.py --check --source-commit "$REVIEWED_BOOKS_SHA"
+```
+
+预览不会写文件；同一批再次执行不会重写。保持目录、稳定锚点和正文对应，已发布条目变化要另外人工审核，不能在增量导入时覆盖。知识包的维护不改创作程序、不动既有项目。单独审校基础 Markdown 后才使用 `python3 scripts/export-knowledge-runtime.py --refresh-baseline --apply` 更新清单，再使用 `--check` 校验。此工具不访问网络、不提交和不发布。
