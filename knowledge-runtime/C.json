@@ -1,5 +1,5 @@
 {
- "sourceCommit": "ed886527fed8abe3885f41cc4ea421496b30d258",
+ "sourceCommit": "d35bc6d7fc665aa5667f7866244a4e7b53c7c955",
  "records": [
   {
    "id": "genre-action-design",
@@ -4654,6 +4654,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "reverse-frame-listener-while-speaker-continues"
+   }
+  },
+  {
+   "id": "light-passes-but-contact-alone-leaves-evidence",
+   "route": "c1",
+   "title": "亮区扫过门下，只让真实接触留下短变化",
+   "when": "第三步必须分清异象经过和真正接触是两拍，观众要看到哪个既有点才让结果成立。",
+   "steps": [
+    "同一机位保门下接点及未被扫变的原边，先给亮区沿原路经过但没有结果，等接触那拍只让接点的原有材质变化成立；主亮留在发生变化的窄区。画面错误的亮雾不能遮掉真正触点。"
+   ],
+   "acceptance": "倒带能逐一找出经过、接触、留下局部结果三拍；原稿不留痕就不撰造余光。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "light-passes-but-contact-alone-leaves-evidence"
+   }
+  },
+  {
+   "id": "second-platform-takes-load-before-first-retracts",
+   "route": "c2",
+   "title": "两扇面交替承着同一物，先拍第二扇确实托到",
+   "when": "已定临时承托从一扇平面换到另一扇，两者相同材质，镜头容易提前撤掉原支撑或把对象落下两次。",
+   "steps": [
+    "决定一个同时看得出两处承托的斜侧框；让原承托延续到第二面接触物底，接点成立后一拍才撤原支撑。相同颜色用边角、原刻线与受力姿态区分；在收幅记录谁留在实接位置。"
+   ],
+   "acceptance": "暂停交接瞬间仍看得出同一物，有连续承托，不用剪辑遮掩物体超前转移。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "second-platform-takes-load-before-first-retracts"
+   }
+  },
+  {
+   "id": "fixed-mark-compares-opposite-side-chip",
+   "route": "c3",
+   "title": "已见到一只缺角，只给观众一次能证实另一侧没缺的换位",
+   "when": "原作的物证只在一个侧边破损，观众第一次所见也许只是前景遮挡；判定关系需要从另一现有机位看清。",
+   "steps": [
+    "第一镜只允许“看见缺口样的形状”，固定一处物体不随镜头转的标识。第二视点对回标识再拍另一侧边缘连续，漏出的真实证据只定位哪面缺，不说明怎么缺。"
+   ],
+   "acceptance": "能用同件物的固定标辨认前后视图，观众不依赖台词判哪侧的缺口真实。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "fixed-mark-compares-opposite-side-chip"
+   }
+  },
+  {
+   "id": "three-person-two-eyelines-before-reverse",
+   "route": "c4",
+   "title": "三人两条眼线先立起来，观众不把侧席当对白对象",
+   "when": "同框三人中原说话者朝第三人开口，侧席虽然更靠镜头，却只是听者或观察者。",
+   "steps": [
+    "开幅给说话人躯干与眼线朝向、目标者回望线及侧席原来在做的事。至少留一次三点可辨的同时关系，才切发言反应；如果眼线不够明确，先改取景角度，不把所有人转成面对镜头。"
+   ],
+   "acceptance": "静音能指谁对谁说，侧席不凭出现更多就获得对白或改原行为。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "three-person-two-eyelines-before-reverse"
+   }
+  },
+  {
+   "id": "voice-continues-occluder-reveals-evidence-before-listener",
+   "route": "c6",
+   "title": "对白已在走，先让遮挡腾出证物，再给听者的动作",
+   "when": "已确认原对白留在画外继续，镜头要由前层遮挡显出物证与听者回应，而非重新拍说话人的嘴。",
+   "steps": [
+    "保留同一声的气口和原位置，证物只在原镜位留出空隙时显出；给一拍能读的原线索，再由原定动作明确听者作了什么。听者仍闭口时不新增口型，遮挡不突消。"
+   ],
+   "acceptance": "只听有一条连续发声；静音能先辨证物暴露，再辨听者反应，而非对口型。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "voice-continues-occluder-reveals-evidence-before-listener"
    }
   }
  ]

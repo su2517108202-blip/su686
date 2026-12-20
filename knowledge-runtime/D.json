@@ -1,5 +1,5 @@
 {
- "sourceCommit": "ed886527fed8abe3885f41cc4ea421496b30d258",
+ "sourceCommit": "d35bc6d7fc665aa5667f7866244a4e7b53c7c955",
  "records": [
   {
    "id": "h3-ref2va-audio-roles",
@@ -4645,6 +4645,93 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "repair-cross-cut-voice-only"
+   },
+   "mode": "返修",
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+  },
+  {
+   "id": "material-bound-contact-light-not-full-frame",
+   "route": "d1",
+   "title": "已定一次接触，亮边止在有资格变化的材质上",
+   "when": "第三步锁定一个接触点和两边不同材质，补写容易把沿边窄亮涂到同框所有物面。",
+   "steps": [
+    "在已有接触拍补材质与光边：谁的窄边先一闪、哪侧表面保持原色，最清楚时让背景旧纹仍可作对照。只补渲染证据，程序已绑定的接触顺序不重说。"
+   ],
+   "acceptance": "不看示例也能在画面上指出受影响范围；原 C 未给余光就不强加。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "material-bound-contact-light-not-full-frame"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "listener-occlusion-does-not-reset-voice",
+   "route": "d1",
+   "title": "前层细遮挡落在听者身上，不跟原声一起换轨",
+   "when": "第三步原声继续而画面在听者，当前机位前有既定物边遮住耳侧，文字模型常把遮挡当成发声者变化。",
+   "steps": [
+    "当拍只写视线能读出的听者局部及遮挡何时经过，声音顺既定轨、原句和气口继续。不得说遮挡也遮蔽音轨，除非第三步明确有物理隔声。"
+   ],
+   "acceptance": "图、声两轨各守已定内容，听者不是话源，原声也不会因同帧看不见而重开。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "listener-occlusion-does-not-reset-voice"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "one-curve-grain-highlight-no-borrowed-mirror",
+   "route": "d2",
+   "title": "参考图只给“弧边刮光”的质感，不带它的第二个反光面",
+   "when": "已确认素材角色与场景、只借图参的一处材质光泽；示例背景带镜墙，模型容易把那块镜墙挪进当前外景。",
+   "steps": [
+    "将参考仅绑定到已识别的曲面材质；说明既定主光方向下反光沿曲面微移，背景保持自身照明和几何。只用实际提供的图片参考模式；纯文本本轮只写效果，不能声称提供了图。"
+   ],
+   "acceptance": "画内仍只有本场原反射载体，弧面的质感借到了但没添空间或第二光源。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "one-curve-grain-highlight-no-borrowed-mirror"
+   },
+   "mode": "素材参考"
+  },
+  {
+   "id": "continue-held-load-not-second-lift",
+   "route": "d3",
+   "title": "到了下一段接现有负重，不再次让承重者做起势",
+   "when": "有授权原片延长，已有上一段末帧的明显负重关系，续段不需要再上肩或拿起一次。",
+   "steps": [
+    "把末帧已确认支撑作为起幅，固定承点、手和仍在途中的晃幅；只写已定减缓或继续的余势。只供具备原片续接的现有入口，纯文本新镜只核 C 交接不称为续片。"
+   ],
+   "acceptance": "并排末帧与首拍能看出同一承点和原时序；没有重复交付的起手。",
+   "boundary": "",
+   "status": "reference-only",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "continue-held-load-not-second-lift"
+   },
+   "mode": "续写",
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+  },
+  {
+   "id": "repair-evidence-occlusion-only",
+   "route": "d4",
+   "title": "从已回片只修证物的一条遮挡边，不动整张脸与全镜",
+   "when": "已通过实体身份、原语音和镜位，但一个确认可见的关键证物被生成回片局部前景遮多，已经明确授权局部修画且手头有原片。",
+   "steps": [
+    "先标同镜正确的遮挡最小范围、受影响帧及不要动的邻接主体；仅在当前确有局部视频修复/合成工作流时修该区。当前入口只能重生成时，停在诊断和最小改写，不冒称保存了其他像素。"
+   ],
+   "acceptance": "以原视频和修前后同帧核，目标证物角可见，其余身份与声音不漂。",
+   "boundary": "",
+   "status": "reference-only",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "repair-evidence-occlusion-only"
    },
    "mode": "返修",
    "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"

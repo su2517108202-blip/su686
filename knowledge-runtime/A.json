@@ -1,5 +1,5 @@
 {
- "sourceCommit": "ed886527fed8abe3885f41cc4ea421496b30d258",
+ "sourceCommit": "d35bc6d7fc665aa5667f7866244a4e7b53c7c955",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -6248,6 +6248,86 @@
    "reference": {
     "file": "screen-adaptation-reference.md",
     "anchor": "accepted-handoff-condition-still-open"
+   }
+  },
+  {
+   "id": "viewer-first-new-mark-across-bend",
+   "route": "a1",
+   "title": "观众先看见多了一道痕，角色只能从旧处看过去",
+   "when": "原作把较早一次环境变化交给观众，而角色的视线已被转角或手里的事挡住；重排容易把观众先知改成角色已经看见。",
+   "steps": [
+    "先用一档能看清两侧的普通状态建立角色眼下所在处，原动作把他带离有效视线之后，才露出那一道既有新痕。等角色回事时，他先复查其站位所及的原表面；不把镜头给观众的证据直接送成人物判断。"
+   ],
+   "acceptance": "不靠旁白也能标出“观众先知道的一件事”和人物当前仍不知道的一件事。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "viewer-first-new-mark-across-bend"
+   }
+  },
+  {
+   "id": "last-probe-selects-existing-route",
+   "route": "a2",
+   "title": "末次试探改变的是下一段路，不必再讲全部试错",
+   "when": "原作多次尝试同一件事，只有末次让人物改走已有的一条路；前段信息重复，但原有转向没有交代依据就会像瞬移。",
+   "steps": [
+    "保留一次可见的原限制，直接接末次试探产生的不同结果；由这一结果改掉下一项行动，不用同伴复述失败过程。只删同功能试探，若早先一试产生独立代价则留。"
+   ],
+   "acceptance": "验收只看“什么原因让他换路”，答得出后再删任何多余说明；不擅加另一条通道。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "last-probe-selects-existing-route"
+   }
+  },
+  {
+   "id": "only-holder-can-make-decision-visible",
+   "route": "a3",
+   "title": "同场两人争一句话，只让有控制权者当场落实",
+   "when": "原作争执里两个人同意一个结果，却只有其中一人掌握转交关键物件或开闭既有装置的实际权力。",
+   "steps": [
+    "保留需要说出口的那一句承诺或拒绝；接着给当时有权的人一次原有实际动作，另一人用原定等待、撤手或位移表明接受范围。删去两人轮流宣布决定，不把权力分给没做动作的人。"
+   ],
+   "acceptance": "静音也能认出谁实际改变了局面；去掉发言者姓名则仍可通过动作复核。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "only-holder-can-make-decision-visible"
+   }
+  },
+  {
+   "id": "same-exhibit-divergent-acts-before-proof",
+   "route": "a3",
+   "title": "先证实物证相同，再留两人相反读法",
+   "when": "原作让两个角色面对同一实物证据，但各拿不同的既有经验推断，后续才判真，改编容易把二人拍成看见两个不同东西。",
+   "steps": [
+    "让同一可辨特征在两人的观察中始终完整，优先用相反去取动作呈现各自决定；必要台词仅保留能说明其立场的内容。第一场不给偏向一人的客观异象或补证。"
+   ],
+   "acceptance": "能指出共用的是哪一件东西、哪些是两人的取舍、哪个真因仍无定论。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "same-exhibit-divergent-acts-before-proof"
+   }
+  },
+  {
+   "id": "next-episode-shows-downstream-echo-not-replay",
+   "route": "a4",
+   "title": "把同一变化的回声交给下集，不重演本集末拍",
+   "when": "原作跨集后先从另一处见到同一结果的局部影响，改编容易重复上集的关键完成动作。",
+   "steps": [
+    "本集在已经闭合的动作上收；下集从第二处的现有局部反应开始，让新人物依当时可见证据做一项原决定。不给本集旧动作第二次发生，也不让第二处人物自动知道第一处原因。"
+   ],
+   "acceptance": "去掉上集回放仍能从局部变化进戏；只读本集不需要下集替它宣布是否完成。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "next-episode-shows-downstream-echo-not-replay"
    }
   }
  ]

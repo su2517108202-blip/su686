@@ -1,5 +1,5 @@
 {
- "sourceCommit": "ed886527fed8abe3885f41cc4ea421496b30d258",
+ "sourceCommit": "d35bc6d7fc665aa5667f7866244a4e7b53c7c955",
  "records": [
   {
    "id": "asset-use-design",
@@ -4051,6 +4051,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "thin-layer-sheds-not-core"
+   }
+  },
+  {
+   "id": "hat-brim-anchor-to-ear-under-occlusion",
+   "route": "b1",
+   "title": "同角色戴帽后只露薄侧面，锁住帽沿和耳点的遮挡关系",
+   "when": "现有两角度中同角色戴帽，帽沿在一镜挡眼，在另一镜露眉；模型容易换脸或让帽随曝光改高度。",
+   "steps": [
+    "母图固定帽沿下缘、高低差和耳上接近点的几何关系；补同一中性灯下一个露眉角、一个挡眼角，不把明暗交给新造型。只把会进画的外段锁为识别标。"
+   ],
+   "acceptance": "两角帽沿先对耳点再查发际，遮挡改变但头型、帽高和角色身份不漂移；不给无关人加帽。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "hat-brim-anchor-to-ear-under-occlusion"
+   }
+  },
+  {
+   "id": "temporary-sleeve-compression-at-door",
+   "route": "b2",
+   "title": "厚袖挤过门侧时布面暂皱，门内工作服母图不变",
+   "when": "同一人既在原服装参考中正立，又要连续拍原设侧身过窄门；贴近门边的皱褶容易变成长期剪裁改变。",
+   "steps": [
+    "母图保袖筒长度、接缝和松量，另定门侧临时压皱沿哪一条原接缝扩散、离门后回到原态。只在确实受限一侧加局部状态，不把人体比例交给门框变形。"
+   ],
+   "acceptance": "正立、过门、离门轮廓可对回原袖；门材、人体与服装仍各是原物。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "temporary-sleeve-compression-at-door"
+   }
+  },
+  {
+   "id": "contact-pad-lights-base-not-cup-interior",
+   "route": "b3",
+   "title": "发光杯底必须接触隔片才能亮，同一杯的底与内壁别同时换",
+   "when": "同一杯需要放在桌、手中及指定隔片上出现；原稿只确认接触指定片时杯底的亮纹。",
+   "steps": [
+    "定杯口、底足和已有纹位的中性参考，另给看得见实际接点的“落片亮底”局部。杯内与其他表面照原材质；落桌或提起态不能继承仅此接触才有的亮纹。"
+   ],
+   "acceptance": "三种状态叠看器型不变，指定接触时只有杯底局部发亮，其他时段没有图像自带的亮纹。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "contact-pad-lights-base-not-cup-interior"
+   }
+  },
+  {
+   "id": "one-entry-two-echo-paths",
+   "route": "b4",
+   "title": "回声廊的原墙线不动，给两个可分辨的声程空间",
+   "when": "同一入口的近回声与旧拐角的远回声要被观众区别，但只有入口会露脸，空景容易另画出一扇门。",
+   "steps": [
+    "空景锁直墙转角、入口框、连续地线；再以原视角裁出最近反射面和远处拐弯后的可见界。用同一空景说明哪些位置只听不见，不把远声源画成场内新人物。"
+   ],
+   "acceptance": "正反打对得上同一墙线和一个入口；未确认真实声程不补分贝与距离。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "one-entry-two-echo-paths"
+   }
+  },
+  {
+   "id": "contact-residual-not-in-base-map",
+   "route": "b5",
+   "title": "截断后的温色只留原压点，不把残光烙进整件底图",
+   "when": "异象已设一段短作用和终止后的一个局部余色，旧图容易把整件物的表面当作常亮。",
+   "steps": [
+    "先保原底材及稳定边标，另用同一材面同角度给动态态和小余色态各一图；余色跟压点走，边缘由原纹界约束，不随其他部位复制。原底图不预烙该变化。"
+   ],
+   "acceptance": "关掉活动层仍能指出余色唯一起点；不存在已知压点时，不错做成新触点或纹位。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "contact-residual-not-in-base-map"
    }
   }
  ]
