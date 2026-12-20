@@ -7,6 +7,20 @@ from pathlib import Path
 CATALOG = "fantasy-moves.json"
 GUIDE = "video.md"
 INDEX = "fantasy-moves-index.md"
+BROWSE_PAGES = {
+    "move": ("cases-moves.md", "招式"),
+    "scene": ("cases-scenes.md", "场景"),
+    "effect": ("cases-effects.md", "纯特效"),
+}
+
+
+def case_kind(row):
+    family=row["family"]
+    if family.startswith("场景特效｜"):
+        return "scene"
+    if family.startswith("纯特效｜"):
+        return "effect"
+    return "move"
 BEGIN = "<!-- BEGIN GENERATED FANTASY MOVES -->"
 END = "<!-- END GENERATED FANTASY MOVES -->"
 TEXT = {"name": "招式名", "family": "类型", "use": "用途", "staging": "第三步参考",
@@ -80,18 +94,28 @@ def published_video(path, with_sections=False):
 
 def move_index(path, count, sections):
     rows = json.loads((path / CATALOG).read_text(encoding="utf-8"))
-    groups = {}
-    for row in rows:
-        groups.setdefault(row["family"], []).append(
-            f'- [{row["name"]}](#{row["id"]})：{row["use"]}')
-    scene_count = sum(row["family"].startswith("场景特效｜") for row in rows)
-    head = [f"# 招式与场景特效｜{count-scene_count} 招 · {scene_count} 条场景特效", "",
-            "点名称可直接读对应镜头的特效画面、冲击拍和余态。按媒介、过程和结果借拍法，"
-            "不用先有招式名，也不限定题材。", "",
-            "[编辑源](fantasy-moves.json)"]
-    for family, entries in groups.items():
-        head.extend(["", f"## {family}", "", *entries])
-    return "\n".join(head) + "\n\n" + "\n\n".join(sections) + "\n"
+    by_kind = {key: [] for key in BROWSE_PAGES}
+    for row, section in zip(rows, sections):
+        by_kind[case_kind(row)].append((row, section))
+    assert sum(len(group) for group in by_kind.values()) == count
+    head = ["# 招式、场景与纯特效案例", "",
+            "三类案例都从同一套数据浏览，不是独立提示词。不用先有招式名，也不限定题材。", "",
+            "[编辑源](fantasy-moves.json)", ""]
+    products={}
+    for kind, (filename,label) in BROWSE_PAGES.items():
+        records=by_kind[kind]
+        head.extend([f"## {label}｜{len(records)} 条", "",f"[打开{label}正文页]({filename})", ""])
+        for row,_ in records:
+            head.append(f'- <a id="{row["id"]}"></a>[{row["name"]}]({filename}#{row["id"]})：{row["use"]}')
+        head.append("")
+        human_sections=[]
+        for row,section in records:
+            _,body=section.split("\n\n",1)
+            _,body=body.split("\n\n",1)  # The display heading already gives the case name.
+            human_sections.append(f'<a id="{row["id"]}"></a>\n\n## {row["name"]}\n\n'+body)
+        products[filename]=f"# {label}案例｜{len(records)} 条\n\n[返回总目录]({INDEX})\n\n"+\
+            "\n\n".join(human_sections)+"\n"
+    return {INDEX:"\n".join(head).rstrip()+"\n",**products}
 
 
 def main():
@@ -107,12 +131,13 @@ def main():
         elif target.read_text(encoding="utf-8") != updated:
             target.write_text(updated, encoding="utf-8")
         if count:
-            index = args.release / INDEX
-            expected = move_index(args.release, count, sections)
-            if args.check:
-                require(index.exists() and index.read_text(encoding="utf-8") == expected, "fantasy move index is stale")
-            elif not index.exists() or index.read_text(encoding="utf-8") != expected:
-                index.write_text(expected, encoding="utf-8")
+            for filename,expected in move_index(args.release,count,sections).items():
+                target_index=args.release/filename
+                if args.check:
+                    require(target_index.is_file() and target_index.read_text(encoding="utf-8")==expected,
+                            f"{filename}: case index is stale")
+                elif not target_index.is_file() or target_index.read_text(encoding="utf-8")!=expected:
+                    target_index.write_text(expected,encoding="utf-8")
         print(f"Fantasy moves: {count}; sections {'verified' if args.check else 'rendered'}.")
     except (OSError, ValueError, IndexError) as exc:
         parser.exit(1, f"Fantasy moves refused: {exc}\n")

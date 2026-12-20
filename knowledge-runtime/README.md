@@ -19,6 +19,15 @@ python3 scripts/export-knowledge-runtime.py --refresh-baseline --apply
 python3 scripts/export-knowledge-runtime.py --check
 ```
 
+## 独立特效设计：资料如何转为镜头条目
+
+- [VFX Apprentice：效果的时机与间距](https://www.vfxapprentice.com/blog/the-soul-of-effects-what-is-timing-in-vfx)启发我们把起势、峰值和衰减分开。最强拍可以是突然停止或留出的空白，不要求加亮。
+- [Riot 的视觉特效创作课](https://www.riotgames.com/en/artedu/visual-effects)强调效果要读得清、看得出属于哪个主体；我们用作校对轮廓、区域和视觉重心的方法，不沿用其游戏设定。
+- [ActionVFX：烟雾合成与布光](https://www.actionvfx.com/blog/how-to-composite-atmospheric-smoke-fog)用来核对已有光源怎样照到雾、前后遮挡怎么成立；没有据此添加烟雾、灯具或损坏。
+- [Runway 的视频提示词写作说明](https://help.runwayml.com/hc/en-us/articles/47313737321107-Text-to-Video-Prompting-Guide)用来区分镜头运动与主体、环境运动，再把同一时间段写清，不照搬品牌参数或示例台词。
+
+据此写成原创条目，不移植课程原文。招式说动作如何改变局势；场景说空间让观众看见什么；纯特效说同一画面里的光、形、边界、节奏和余态如何被看懂。三者分开浏览，同镜确有两种证据时才合用；具体做法只在 [案例库](fantasy-moves-index.md)，母提示不收这些正文。
+
 ## 后续发布：只新增已经审核的四步方法
 
 自动化先准备两册 Markdown、四类各 5 条的审核清单 `cards.json`（每条为 `[route,id,title,适用场景]`）。只在已经验证候选与待公开正文一致、对应目录都能读到正文后运行。目录写法为：
