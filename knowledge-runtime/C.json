@@ -1,5 +1,5 @@
 {
- "sourceCommit": "d35bc6d7fc665aa5667f7866244a4e7b53c7c955",
+ "sourceCommit": "d871671ab5b957ef7b61d5282361433a69aba075",
  "records": [
   {
    "id": "genre-action-design",
@@ -4734,6 +4734,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "voice-continues-occluder-reveals-evidence-before-listener"
+   }
+  },
+  {
+   "id": "scene-handoff-one-state-difference-per-lane",
+   "route": "c1",
+   "title": "连续分镜快速交接：只交首尾状态差，不把上镜重导一遍",
+   "when": "本场相邻镜已定且需要快速交接，下一镜只要承接仍在进行的变化与可见判据",
+   "steps": [
+    "各用一句交明上镜尾态、这镜首拍、唯一变化与结束证据，外加一条不能改的同画参照；对白和镜位若已冻结只标继续或不变，不拷贝整段。状态没变的镜头只交仍须可见的一处，确有断点才回读原镜，不让压缩替代核对。"
+   ],
+   "acceptance": "并排首尾能对上同一蓝缝和车轮；速度不同也不回放前轮越线，读不清状态差时补证据，不加例子里的新动作。",
+   "boundary": "只沿已确认的分镜和实际可用参考，不改已有事实、对应时窗或声源；没有证据就不补。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "scene-handoff-one-state-difference-per-lane"
+   }
+  },
+  {
+   "id": "pass-marker-distinguishes-finished-from-almost",
+   "route": "c2",
+   "title": "快交接前留一帧够看的已通过，不让几乎通过冒充完成",
+   "when": "角色已经把物件移到一个已确认门槛之外，但上镜若剪在遮挡物边，会让观众不知它是否彻底通过",
+   "steps": [
+    "过关前后都保持一处横向参照和物件靠后的一角；只用靠后那角正式越过作为可见完成证据，再按原定动作交镜。不加余音、卡点发光或监看者报结果来代替真实位置。"
+   ],
+   "acceptance": "冻结交镜点能同时指到整件物的末角和仍看得见的黑线；若只见领先边，本镜没有证成已通过。",
+   "boundary": "只沿已确认的分镜和实际可用参考，不改已有事实、对应时窗或声源；没有证据就不补。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "pass-marker-distinguishes-finished-from-almost"
+   }
+  },
+  {
+   "id": "silent-wide-proves-a-specific-open-gap",
+   "route": "c3",
+   "title": "安静大景：让观众先量到那段空位仍在",
+   "when": "安静的大景承担空间可通行或两物仍分离的证明，原稿没有新动作，剪辑又容易把等待当成无用空镜",
+   "steps": [
+    "同框留能量出距离的两个固定端和完整间隙；保持已有环境动静，观众一旦看清关系便交下一拍。不要让镜头为了动去寻找别处，画外部分也不据此宣告全场为空。"
+   ],
+   "acceptance": "静音能指要看的是两脚之间那块砖，不是气氛；剪掉景前景后，仍能说出具体哪一段空着，不能断言别处没人。",
+   "boundary": "只沿已确认的分镜和实际可用参考，不改已有事实、对应时窗或声源；没有证据就不补。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "silent-wide-proves-a-specific-open-gap"
+   }
+  },
+  {
+   "id": "moving-object-after-occlusion-keeps-lane-not-screen-side",
+   "route": "c3",
+   "title": "遮挡后方向像换了，靠道上两个不同的点认回原车道",
+   "when": "同一动体通过短遮挡后换机位，画面左右可能反转，但没有更换路线或使对象瞬移的剧情",
+   "steps": [
+    "先定世界中的先后点，不拿屏幕左右替代路径：遮挡前保一个路线进入点，后镜同时保原路线末端及不在该路上的第二对照。后镜从已经通过的进度接，若只剩一个点而会误认则暂保旧机位。"
+   ],
+   "acceptance": "拿走角色台词也能按进入点、末端与旁轨三处交叉对认；左右反转不被读作改道或重新出发。",
+   "boundary": "只沿已确认的分镜和实际可用参考，不改已有事实、对应时窗或声源；没有证据就不补。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "moving-object-after-occlusion-keeps-lane-not-screen-side"
+   }
+  },
+  {
+   "id": "inner-voice-continues-while-separate-reply-waits",
+   "route": "c6",
+   "title": "确属心声时，别让画里的等候变成被问话",
+   "when": "原稿明确标记一条内心声音与稍后的外部应答，画内有并不听见前者的人，容易被编成提前对答",
+   "steps": [
+    "在分镜列把两条声音分别标为内心与实际发声，先给心声期间人物原来的行为和旁人不变的任务；实际出声时才画对话建立，不能用旁人转头解释心声。未明确的声源不擅分。"
+   ],
+   "acceptance": "闭音能看到同一个抄录动作持续；看音轨能指哪一条不进入场内听觉、哪一条之后才可以回应。",
+   "boundary": "只沿已确认的分镜和实际可用参考，不改已有事实、对应时窗或声源；没有证据就不补。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "inner-voice-continues-while-separate-reply-waits"
    }
   }
  ]

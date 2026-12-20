@@ -1,5 +1,5 @@
 {
- "sourceCommit": "d35bc6d7fc665aa5667f7866244a4e7b53c7c955",
+ "sourceCommit": "d871671ab5b957ef7b61d5282361433a69aba075",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -6328,6 +6328,86 @@
    "reference": {
     "file": "screen-adaptation-reference.md",
     "anchor": "next-episode-shows-downstream-echo-not-replay"
+   }
+  },
+  {
+   "id": "ready-opening-shows-unused-return-margin",
+   "route": "a1",
+   "title": "开场先看见还能撤回，后来观众才读得懂主动封住退路",
+   "when": "原作写人物有一条合法撤回办法，开场却主要解释风险，最终动作的代价容易被误看成意外。",
+   "steps": [
+    "把开场落到正在办理的一项动作，借人物本来就会核对的一处余量表现仍能撤回。后面只在已定选择发生时，让同一余量因他的动作消失；呈现谁让它消失，不给角色补一段回顾。"
+   ],
+   "acceptance": "静音能确认选择前还有哪项选项、主角何时主动放弃；没读规则的人也不误会成被夺走。",
+   "boundary": "只适用于原稿明确存在并最终放弃的撤回条件；物件离手本身不证明永久失权。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "ready-opening-shows-unused-return-margin"
+   }
+  },
+  {
+   "id": "keep-count-only-when-stage-changes",
+   "route": "a2",
+   "title": "省掉反复计数，只留进度从可继续变成必须停的分界",
+   "when": "原作反复报告数次办理进度，只有其中一次令原方案必须停，删太干净又像角色突然反悔。",
+   "steps": [
+    "先把第一次进度附着在原任务的一次实操上，再找原作已设的分界，落实为对象状态不再允许继续的那个变化。其间只留会改变路径的独立步骤；角色采取停工或交接动作之后不再补一轮报数。"
+   ],
+   "acceptance": "观众能分别指出进度证据与停下的依据，而且这次停不靠一句“够了”才成立。",
+   "boundary": "计数若在原稿承担时间条件、隐藏证词或独立代价，不能用一次格满替代。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "keep-count-only-when-stage-changes"
+   }
+  },
+  {
+   "id": "offer-route-and-receiver-finds-obstruction",
+   "route": "a3",
+   "title": "一人给路，另一人沿它看到阻碍：让关系从意见变成合作",
+   "when": "原作两人意见相左，却要合作检查同一条已存在的路线；复述双方理由占了原本应有的第一次协作。",
+   "steps": [
+    "让提出走法的人给出原有可执行动作或指向，不抢做第二人的工作。另一人按自己的位置实际完成核对并回来改变行动，把合作成立写在动作交接上。分清第二人确认的是障碍，而非全盘接受对方判断。"
+   ],
+   "acceptance": "去掉争论仍能看出谁给了可实行的路、谁确认了什么；结果不是二人突然观点一致。",
+   "boundary": "不添加合作所用道具、路径或新同盟；维持各自知情范围。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "offer-route-and-receiver-finds-obstruction"
+   }
+  },
+  {
+   "id": "silence-keeps-choice-open-until-original-act",
+   "route": "a3",
+   "title": "把沉默和拒绝分开：等原定动作真正关掉一个选项",
+   "when": "原作一人被问后暂不答应，真实拒绝发生在另一项既定行为，镜头容易把沉默剪成已经拒绝。",
+   "steps": [
+    "先在他没回答时保留尚能成立的两种安排，不用旁观者的解说替他定态度。等原定行为确实改变一个选项，再将被改变的对象给观众一拍，并让提问者按当时可见信息调整。"
+   ],
+   "acceptance": "前后分别能读出“尚未答”和“一个选项已关闭”，早一拍不偷跑结果。",
+   "boundary": "不把心声写成他人听见；有沉默但无明确行为结果的原稿继续留白。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "silence-keeps-choice-open-until-original-act"
+   }
+  },
+  {
+   "id": "handoff-ends-here-next-owner-opens-next-task",
+   "route": "a4",
+   "title": "本集拍到交接落地，下一集跟着真正有新任务的人起步",
+   "when": "原作的集尾既证明原人物完成，也把责任送给另一人；剪辑容易在交付未成立时停住，只靠下集补验收。",
+   "steps": [
+    "先用同一物或记录的原接点证明交接已经落地，不省接者的原动作。最后一眼给下一任务的已设条件而不是重复交付；下集从接者第一次独立处理这个条件开始，不把上集交付再拍一次。"
+   ],
+   "acceptance": "只看本集能判断物和责任都到哪里；下集的第一动作有独立任务，不是同一次递手重播。",
+   "boundary": "不把试收改成交割完成、不让下一位凭交接道具自动知道原稿未交代的事实。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "handoff-ends-here-next-owner-opens-next-task"
    }
   }
  ]

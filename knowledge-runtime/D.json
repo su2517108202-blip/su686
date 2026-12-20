@@ -1,5 +1,5 @@
 {
- "sourceCommit": "d35bc6d7fc665aa5667f7866244a4e7b53c7c955",
+ "sourceCommit": "d871671ab5b957ef7b61d5282361433a69aba075",
  "records": [
   {
    "id": "h3-ref2va-audio-roles",
@@ -4735,6 +4735,91 @@
    },
    "mode": "返修",
    "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+  },
+  {
+   "id": "add-surface-evidence-without-retelling-bound-travel",
+   "route": "d1",
+   "title": "动作路程已绑定，D 只说材质在那一刻怎么证实它到了",
+   "when": "当前镜头动作与时间已在分镜确定，泛用提示里的补充文字只需交一个可见的落点材质判据。通用文本视频提示词入口，不绑定厂商或模型",
+   "steps": [
+    "只写受看的那一小块在哪一拍变清、原来哪一处仍同色，避免再下达走几步、怎样运镜的重复指令。只借原有光照和接触，不把显露写成产生，也不创作声源。"
+   ],
+   "acceptance": "与上游并读，只有一个主动作和一个时间归属，新增的是观众看到什么，不是第二次位移。",
+   "boundary": "只沿已确认的分镜和实际可用参考，不改已有事实、对应时窗或声源；没有证据就不补。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "add-surface-evidence-without-retelling-bound-travel"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "quiet-wide-resist-generic-ambient-motion-filler",
+   "route": "d1",
+   "title": "静的大景允许一直静，别为了“视频感”填一层动作",
+   "when": "原定安静宽镜仅交代范围或等待，没有第二个环境活动或有资格显露的材料变化。通用文本视频提示词入口，不绑定厂商或模型",
+   "steps": [
+    "使用正向可见状态写清范围中最需要读的关系，守已有声音预算。不要列一整行飞尘、树摆、灯闪与推镜来证明是视频；若只有一处原定底动，不拓展到其他表面。"
+   ],
+   "acceptance": "去掉通用气氛形容词后仍有唯一的可读关系，且没有原分镜之外的运动与声轨。",
+   "boundary": "只沿已确认的分镜和实际可用参考，不改已有事实、对应时窗或声源；没有证据就不补。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "quiet-wide-resist-generic-ambient-motion-filler"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "inner-track-keep-physical-speaker-silent-until-later",
+   "route": "d1",
+   "title": "同一角色先想后说，句读相似不授权合并音轨",
+   "when": "分镜分别锁定同一人物的原心声和之后实际发声，文本示例容易把它们串成一次现场连续台词。通用文本视频提示词入口，不绑定厂商或模型",
+   "steps": [
+    "按已有音轨注明内心不驱动画内唇形、实际语句到指定时点才由同一人发出；如果声像没有指定不要自创滤波。画内动作继续照 C，不为证明心声加嘴动或给他人察觉。"
+   ],
+   "acceptance": "只有实际发声段有口型；同音色不等于同一次声源，不新造音效或保证模型能精确分轨。",
+   "boundary": "只沿已确认的分镜和实际可用参考，不改已有事实、对应时窗或声源；没有证据就不补。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "inner-track-keep-physical-speaker-silent-until-later"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "show-remaindering-same-corner-not-duplicate-arrival",
+   "route": "d1",
+   "title": "后镜只留同一角的既有末态，不用再写物件刚刚来到",
+   "when": "前后镜已经锁定同物同位的交接，D 的新增正文只需展示继承状态，不能写成再到一次或按前镜重置。通用文本视频提示词入口，不绑定厂商或模型",
+   "steps": [
+    "以旧角标与旧接缝定位同一物，开篇就是上镜末态；如果本镜无新动作，写哪一侧可见、另一侧仍被遮，而不是用到达动词给一个新起势。只处理普通镜头衔接，不许把写法解释成支持原片续写。"
+   ],
+   "acceptance": "连续看得到同一末态，没有第二次推出、停靠或生成能力承诺。",
+   "boundary": "只沿已确认的分镜和实际可用参考，不改已有事实、对应时窗或声源；没有证据就不补。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "show-remaindering-same-corner-not-duplicate-arrival"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "unequal-proofs-lock-visible-and-not-yet-visible",
+   "route": "d1",
+   "title": "只看到下面一线空隙，不把它扩大成整件悬空",
+   "when": "镜头由遮挡侧仅证明物体一角与底座分开，另一侧仍不可见，后文容易把局部证据夸大。通用文本视频提示词入口，不绑定厂商或模型",
+   "steps": [
+    "句子先限定哪一条边和哪块背景能在当前机位共见，只写这条可读间隔。其他支点不言可见，更不宣告不存在；若原稿后来才揭晓，在该镜保持未知。"
+   ],
+   "acceptance": "输出里没有“完全悬空”或其他边的位置；能读出当前的小证据，也保住后镜揭晓。",
+   "boundary": "只沿已确认的分镜和实际可用参考，不改已有事实、对应时窗或声源；没有证据就不补。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "unequal-proofs-lock-visible-and-not-yet-visible"
+   },
+   "mode": "镜头写作"
   }
  ],
  "sceneEffectCards": [

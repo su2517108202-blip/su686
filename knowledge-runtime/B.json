@@ -1,5 +1,5 @@
 {
- "sourceCommit": "d35bc6d7fc665aa5667f7866244a4e7b53c7c955",
+ "sourceCommit": "d871671ab5b957ef7b61d5282361433a69aba075",
  "records": [
   {
    "id": "asset-use-design",
@@ -4131,6 +4131,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "contact-residual-not-in-base-map"
+   }
+  },
+  {
+   "id": "coat-silhouette-shows-role-before-front-turn",
+   "route": "b1",
+   "title": "人物必须背身先做工：从肩线和衣长认职责，不靠胸口徽记",
+   "when": "角色第一次出场朝远侧作业，必须让观众先读出是哪种工作角色，原有胸牌在这一取景看不见。",
+   "steps": [
+    "先列出原本不同职责所需的两种实际动作，再按旧服装惯例选两个背面能看见、互不挤压身体的结构差别，如肩部活动余量和下摆避开操作面。保留统一年代、单位和主色，固定这些剪影标志，不用小字或改脸。"
+   ],
+   "acceptance": "用背影剪影、相同主光和无文字缩略图复核能区分两个用途；转正面仍是原设计。",
+   "boundary": "服装差别只来自原稿已知职责和已确认穿法；群演不拆独立编号或音色。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "coat-silhouette-shows-role-before-front-turn"
+   }
+  },
+  {
+   "id": "laden-coat-pocket-deforms-only-on-carry-side",
+   "route": "b2",
+   "title": "衣袋装到原件后才坠：固定袋口，单列受重形变",
+   "when": "同一件外套既要空身正面又要拍只在一侧衣袋里带着已有物件，过镜容易让袋口换位置或两侧同时鼓。",
+   "steps": [
+    "在母图锁袋口两端与衣侧缝的位置和原垂坠，另给装入原件后的同一角度局部；重物只改变袋底和一条附近折线，不改变袋口、另一侧或外衣长。此前空袋、此后取出都沿用母图。"
+   ],
+   "acceptance": "三态对齐袋口与侧缝，只有原携物侧的局部承重状态改变。",
+   "boundary": "不追加口袋、携带物或永久剪裁；剧情没设携带的一侧不推断。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "laden-coat-pocket-deforms-only-on-carry-side"
+   }
+  },
+  {
+   "id": "outer-layer-removal-keeps-inner-work-role-readable",
+   "route": "b2",
+   "title": "脱外层还要读懂工作身份：把常用结构留在原内层",
+   "when": "人物因既定进出气候或工作动作移除外层，不能让换衣剪成换人，主要工作辨识点又可能全部画在外层。",
+   "steps": [
+    "锁两个贯穿外层穿与脱的特征：已有内层领口和其工作动作真正用到的一处结构。给穿外层时的可见局部与脱外层后的全貌两态；外层应有独立固定去向，不把腰带、贴身物或袖型跟着删。"
+   ],
+   "acceptance": "两态同人，已有身份锚点至少一处能对回；外层去掉不连带改变内层结构。",
+   "boundary": "不将标志新增到内层，不发明外层去向；原稿未脱则用遮挡保留，不强安排动作。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "outer-layer-removal-keeps-inner-work-role-readable"
+   }
+  },
+  {
+   "id": "task-knee-compression-preserves-hem-order",
+   "route": "b2",
+   "title": "蹲检不是换裤脚：让膝部受压时叠穿顺序仍清楚",
+   "when": "人物一段工作要从站立改成短蹲，已有裤腿外边与里边的层次对剧情辨认有用，挤皱后容易上下颠倒。",
+   "steps": [
+    "母图锁两层的固定接缝、露边高低与实际闭合位置；蹲姿参考只允许受压处产生折线，已确认露出的内沿续着原方向。姿态回立后折线消退，不把蹲皱画成永远卷边。"
+   ],
+   "acceptance": "站蹲对照能指两层同一接缝及露边方向；画面没有多出一圈内层或错误翻面。",
+   "boundary": "只记录拍得到的工作姿态；不增加护具、伤情、纹样或新的套层。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "task-knee-compression-preserves-hem-order"
+   }
+  },
+  {
+   "id": "shared-bench-access-preserves-rest-edge",
+   "route": "b4",
+   "title": "共用工作台一边操作一边等：空景先留真的可达边",
+   "when": "同一工作台要拍一人在原侧处理东西、另一人从对位等待，现有空景容易把两边都画得能操作或都遮死。",
+   "steps": [
+    "先标场面确认的操作边、阻挡边、两侧人脚可站位置与一个固定角点；另外给等待侧眼线看得到的范围，不补新口。工作面留原动作所需的一段通路，等待面可有原遮挡但不阻断已知抬眼方向。"
+   ],
+   "acceptance": "正和反的母图能指同一角点、同一操作面，换镜后等待者没有莫名获得操作权限或新站位。",
+   "boundary": "不重设计设备、改出入口或凭布景增加第二个工位。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "shared-bench-access-preserves-rest-edge"
    }
   }
  ]
