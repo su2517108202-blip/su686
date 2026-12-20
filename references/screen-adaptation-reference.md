@@ -84,6 +84,7 @@
 - **适用场景**：原文说同一机关的反向操作无效，首次出现时观众必须从动作看懂方向差，而不是先听规则课 → [先拍错误方向无效，再让正确方向出现可见回报](#failed-direction-working-direction)
 - **适用场景**：原作把较早一次环境变化交给观众，而角色的视线已被转角或手里的事挡住；重排容易把观众先知改成角色已经看见 → [观众先看见多了一道痕，角色只能从旧处看过去](#viewer-first-new-mark-across-bend)
 - **适用场景**：原作写人物有一条合法撤回办法，开场却主要解释风险，最终动作的代价容易被误看成意外 → [开场先看见还能撤回，后来观众才读得懂主动封住退路](#ready-opening-shows-unused-return-margin)
+- **适用场景**：原作以某物第一次没有响应开悬念，但观众不熟悉本来该响什么，只看静止不会读成异常 → [开场先给正常响应，第一次漏响才有意义](#open-with-normal-contact-before-missing-response)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -159,6 +160,7 @@
 - **适用场景**：原文写在场的人不敢表态，只有一名已知角色先让出位置，后续群体态度仍未达成共识 → [人群里的第一处松动，只替那一个人完成选择](#one-person-opens-room-not-crowd-consensus)
 - **适用场景**：原作多次尝试同一件事，只有末次让人物改走已有的一条路；前段信息重复，但原有转向没有交代依据就会像瞬移 → [末次试探改变的是下一段路，不必再讲全部试错](#last-probe-selects-existing-route)
 - **适用场景**：原作反复报告数次办理进度，只有其中一次令原方案必须停，删太干净又像角色突然反悔 → [省掉反复计数，只留进度从可继续变成必须停的分界](#keep-count-only-when-stage-changes)
+- **适用场景**：原作逐一写好几个局部恢复，只有一个留着旧状态，后段决定必须由它成立，压缩却容易写成全场如初 → [合并恢复动作时，留住仍然没恢复的一项](#collapse-resets-preserve-one-unrestored)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -311,6 +313,8 @@
 - **适用场景**：原作让两个角色面对同一实物证据，但各拿不同的既有经验推断，后续才判真，改编容易把二人拍成看见两个不同东西 → [先证实物证相同，再留两人相反读法](#same-exhibit-divergent-acts-before-proof)
 - **适用场景**：原作两人意见相左，却要合作检查同一条已存在的路线；复述双方理由占了原本应有的第一次协作 → [一人给路，另一人沿它看到阻碍：让关系从意见变成合作](#offer-route-and-receiver-finds-obstruction)
 - **适用场景**：原作一人被问后暂不答应，真实拒绝发生在另一项既定行为，镜头容易把沉默剪成已经拒绝 → [把沉默和拒绝分开：等原定动作真正关掉一个选项](#silence-keeps-choice-open-until-original-act)
+- **适用场景**：原作已有两股相近效果和一次交换结果，改编容易用谁更亮来宣判胜负，却忘了双方都结束后还需要一件物证 → [两股效果都退了，只让被留在原位的东西证明关系改变](#after-two-effects-proof-stays-with-object)
+- **适用场景**：原作让角色表面承诺不再介入，但已经确定他仍持有物件或保有实际控制，改编容易只剩口头表态 → [对白宣称已经放下，手里仍留着原物才是客观信息](#spoken-withdrawal-retained-object-still-held)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -402,6 +406,7 @@
 - **适用场景**：集尾同一动作办结本集任务，同时暴露另一件已存在但未解决的条件，容易把两种结果混成任务失败 → [明确交付已完成，把还欠的一项留在交接之后](#accepted-handoff-condition-still-open)
 - **适用场景**：原作跨集后先从另一处见到同一结果的局部影响，改编容易重复上集的关键完成动作 → [把同一变化的回声交给下集，不重演本集末拍](#next-episode-shows-downstream-echo-not-replay)
 - **适用场景**：原作的集尾既证明原人物完成，也把责任送给另一人；剪辑容易在交付未成立时停住，只靠下集补验收 → [本集拍到交接落地，下一集跟着真正有新任务的人起步](#handoff-ends-here-next-owner-opens-next-task)
+- **适用场景**：原作本集的局部防护已经按设定收束，而第二场所发现的直接后果下集才揭晓 → [终场防护结束，后果从下一处才被人发现](#end-protection-before-remote-consequence)
 
 ## 影视改编案例正文
 
@@ -6303,6 +6308,81 @@
 
 <!-- end:handoff-ends-here-next-owner-opens-next-task -->
 
+<a id="open-with-normal-contact-before-missing-response"></a>
+### 开场先给正常响应，第一次漏响才有意义
+
+**何时选用。** 原作以某物第一次没有响应开悬念，但观众不熟悉本来该响什么，只看静止不会读成异常。
+
+**写法。** 在原有动作里保留一次正常触碰与对应短响；随后的同类动作让手和接点照常完成，唯独原声消失。改写只建立可见可听的差，不找人背规则。角色若尚未察觉，先把不同交给观众。
+
+**原创例。** 单手将两件原件归架，第一件到底有一记木响；第二件同样到底，守候者背对架面，听者不要自动偷看。
+
+**验收。** 单独看动作能指两次实际接触，开声才能确认异常；没有原设正常对照就不新添一轮事件。
+
+[出处与证据边界](#source-open-with-normal-contact-before-missing-response)（核查用）
+
+<!-- end:open-with-normal-contact-before-missing-response -->
+
+<a id="collapse-resets-preserve-one-unrestored"></a>
+### 合并恢复动作时，留住仍然没恢复的一项
+
+**何时选用。** 原作逐一写好几个局部恢复，只有一个留着旧状态，后段决定必须由它成立，压缩却容易写成全场如初。
+
+**写法。** 将已经恢复的同功能信息归到一处画面，让仍未复位的一项与它同框存在。删去重复确认，保留既定处理者因这一处改为继续等、停手或查验的动作。
+
+**原创例。** 三片原幕边恢复垂落，靠内侧的一条旧褶仍拧向外；修复者没有出门而是回到原台沿等下一步。
+
+**验收。** 不依赖台词能点出哪些已复位、什么未复位以及谁因此改变下一步；不默认留痕证明破坏者仍在。
+
+[出处与证据边界](#source-collapse-resets-preserve-one-unrestored)（核查用）
+
+<!-- end:collapse-resets-preserve-one-unrestored -->
+
+<a id="after-two-effects-proof-stays-with-object"></a>
+### 两股效果都退了，只让被留在原位的东西证明关系改变
+
+**何时选用。** 原作已有两股相近效果和一次交换结果，改编容易用谁更亮来宣判胜负，却忘了双方都结束后还需要一件物证。
+
+**写法。** 保留原先两股效果各占的方向，但不在改编提前编排颜色或机位。接到共有效果消退后的既定物件位置，谁去取、谁没有获准动由原事决定。这一拍解决权属或取舍而非另发一次特效。
+
+**原创例。** 两道浅环原都照到空盘，光退干净，原料件还留在左手够不到的一侧；右侧人按原设先锁定自己的位置。
+
+**验收。** 静音仍能指向收束后的物证；明暗顺序不被误当成输赢或新规则。
+
+[出处与证据边界](#source-after-two-effects-proof-stays-with-object)（核查用）
+
+<!-- end:after-two-effects-proof-stays-with-object -->
+
+<a id="spoken-withdrawal-retained-object-still-held"></a>
+### 对白宣称已经放下，手里仍留着原物才是客观信息
+
+**何时选用。** 原作让角色表面承诺不再介入，但已经确定他仍持有物件或保有实际控制，改编容易只剩口头表态。
+
+**写法。** 原承诺若承担关系功能仍保留，把与承诺相反的那项原事实放到能看清的动作里。镜头证实留在谁手里，不为他宣讲动机；听者如果看不见，不安排立即揭穿。
+
+**原创例。** 人说以后不再接收，已定一片归档牌却仍被掌根压在桌侧，对面人只听见台词。
+
+**验收。** 观众辨得出口头声明和持物事实并存，也能指出听者尚未知情的原因。没有原稿暗中持有就不加。
+
+[出处与证据边界](#source-spoken-withdrawal-retained-object-still-held)（核查用）
+
+<!-- end:spoken-withdrawal-retained-object-still-held -->
+
+<a id="end-protection-before-remote-consequence"></a>
+### 终场防护结束，后果从下一处才被人发现
+
+**何时选用。** 原作本集的局部防护已经按设定收束，而第二场所发现的直接后果下集才揭晓。
+
+**写法。** 末场兑现这次防护是否保护既定对象，让残留痕迹按原设留在场内；不剪到远处替下集报告。下一集从后果所在位置的第一件原动作切入，人物自己只认当地能看到的东西。
+
+**原创例。** 遮帘在本集原位落下，帘后的书匣未受损；下集开在侧廊工作者发现挂线缺一段，关系仍按原作后续揭开。
+
+**验收。** 能分别回答本集已经解决什么、下集哪个发现是新信息，不把同一防护再演一遍或发明跨空间因果。
+
+[出处与证据边界](#source-end-protection-before-remote-consequence)（核查用）
+
+<!-- end:end-protection-before-remote-consequence -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -8187,6 +8267,31 @@
 
 <a id="source-handoff-ends-here-next-owner-opens-next-task"></a>
 ### 本集拍到交接落地，下一集跟着真正有新任务的人起步
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-open-with-normal-contact-before-missing-response"></a>
+### 开场先给正常响应，第一次漏响才有意义
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-collapse-resets-preserve-one-unrestored"></a>
+### 合并恢复动作时，留住仍然没恢复的一项
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-after-two-effects-proof-stays-with-object"></a>
+### 两股效果都退了，只让被留在原位的东西证明关系改变
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-spoken-withdrawal-retained-object-still-held"></a>
+### 对白宣称已经放下，手里仍留着原物才是客观信息
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-end-protection-before-remote-consequence"></a>
+### 终场防护结束，后果从下一处才被人发现
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
