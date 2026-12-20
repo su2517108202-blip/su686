@@ -74,6 +74,7 @@
 - **触发**：主角回到熟悉岗位才发现别人已接过他的工作，原文用长段解释他的失位 → [开场先看见一件工作被旁人做完](#arrive-to-role-already-performed)
 - **触发**：主角的两难来自先把自己的工具借给别人，原文把理由写在大段内心活动里 → [开场借出一件马上用得着的东西，让损失先发生](#lend-needed-tool-before-own-cost)
 - **触发**：开头的核心事件是日常清点多出一件物，来源要到后面才查清 → [从清点后多出一件开场，不先交代谁放的](#inventory-extra-item-with-no-home)
+- **触发**：原文开篇需要让观众知道一个人越界，但不宜马上宣布他的真实身份 → [先拍角色把不该在这里的东西归还](#return-misplaced-object-establish-access)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -139,6 +140,7 @@
 - **触发**：原文商量过程很长，正式场景只用一个不起眼的预先信号改变行动 → [把会前商量删到只剩会上用得着的暗号](#skip-meeting-retain-prearranged-signal)
 - **触发**：同一件事需先后向两个人解释，只有第二人真的改变决定，但第一人已经根据解释做了事 → [删掉第一次解释，但保留第一次解释造成的行动](#retain-first-explanation-action-not-speech)
 - **触发**：寻找过程经过多个熟人，只有一人提供有效路径并要求主角付出代价 → [省掉重复找人，保留找到人的代价](#skip-search-repetition-keep-access-cost)
+- **触发**：原文多次重做同件工作，失败表面重复，但损失逐次变化 → [两次返工各留一次不同的损失](#rework-retain-different-losses)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -271,6 +273,8 @@
 - **触发**：原文称呼重复，但其中一次表明角色公开把对方当成自己阵营 → [两人使用同一个称呼，只保留会改变站位的那一次](#public-title-shifts-physical-alignment)
 - **触发**：人物主动了结别人的麻烦，但原文把受益者的不知情留到了后续 → [做了好事却不让当事人知道，旁人也不替他说破](#unseen-help-keeps-beneficiary-ignorant)
 - **触发**：原本答应给某人的机会改给另一人，原受益者仍以旧准备继续 → [同一项承诺换了受益者，给旧对象一个残留动作](#transferred-promise-old-recipient-still-prepared)
+- **触发**：角色当众维护同伴，但原文后来仍反对同伴的决定 → [替人挡住问题，不等于同意他的做法](#protect-peer-without-endorsing-decision)
+- **触发**：角色把物交给别人代保管，原文没有转让使用或丢弃的权限 → [换了保管人，不要换掉谁有处置权](#custody-not-disposal-right)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -352,6 +356,7 @@
 - **触发**：本集最后一拍具有明确选择权转移，但新决定者在原文还没回答 → [结尾把选择交给沉默的人，不把答案剪出来](#transfer-choice-withhold-answer)
 - **触发**：本集能确认手里的材料并非原件，下集才去寻找真的 → [结尾找到错误版本，不提前给出正确版本](#disprove-copy-withhold-genuine-location)
 - **触发**：原文结尾只终止当前安排，两人仍有必须共同做的下一件事 → [结尾撤回一项动作，不等于撤回整段关系](#cancel-arrangement-preserve-other-obligation)
+- **触发**：原文结尾不是揭秘，而是人物改变公开主张，原先押上的东西因此失去 → [结尾让改口付出一个看得见的代价](#retraction-pays-visible-cost)
 
 ## 影视改编案例正文
 
@@ -5493,6 +5498,81 @@
 
 <!-- end:cancel-arrangement-preserve-other-obligation -->
 
+<a id="return-misplaced-object-establish-access"></a>
+### 先拍角色把不该在这里的东西归还
+
+**何时选用。** 原文开篇需要让观众知道一个人越界，但不宜马上宣布他的真实身份。
+
+**写法。** 先给本来允许他做的工作，再让他发现越界物并按习惯归还。用归还去处提示空间规则，不另造门禁或监视者。
+
+**原创例。** 花房学徒把出现在育苗桌上的正式展签放回办公室门口，手伸到门内一步，脚却没跨进去。
+
+**验收。** 看得出哪里能进、哪里不能进，但仍不必知道谁放了展签；明示身份本就是原文钩子时不藏。
+
+[出处与证据边界](#source-return-misplaced-object-establish-access)（核查用）
+
+<!-- end:return-misplaced-object-establish-access -->
+
+<a id="rework-retain-different-losses"></a>
+### 两次返工各留一次不同的损失
+
+**何时选用。** 原文多次重做同件工作，失败表面重复，但损失逐次变化。
+
+**写法。** 合并无新增信息的工序。第一轮只给失去材料，后一轮只给因此失去的时机或合作；别两次都拍材料摔坏。
+
+**原创例。** 第一块玻璃尺寸错了，被放进废件筐；后一版刚装好，来取货的车已经驶走。
+
+**验收。** 拿掉任一失败拍都会丢掉不同后果；如果只是同一损失重复发生，只留代表一次。
+
+[出处与证据边界](#source-rework-retain-different-losses)（核查用）
+
+<!-- end:rework-retain-different-losses -->
+
+<a id="protect-peer-without-endorsing-decision"></a>
+### 替人挡住问题，不等于同意他的做法
+
+**何时选用。** 角色当众维护同伴，但原文后来仍反对同伴的决定。
+
+**写法。** 第一场明确挡的是搅局、公开羞辱或不当追问；第二场私下让他拒绝签字、退回提案或提出条件。保留两种行为各自对象。
+
+**原创例。** 班长把围观的人请离排练室，转身仍把搭档新改的舞台表从自己签字格上移开。
+
+**验收。** 同一观众能说出他保护了谁、并没有批准什么；原文既未维护也未反对时不生造双面立场。
+
+[出处与证据边界](#source-protect-peer-without-endorsing-decision)（核查用）
+
+<!-- end:protect-peer-without-endorsing-decision -->
+
+<a id="custody-not-disposal-right"></a>
+### 换了保管人，不要换掉谁有处置权
+
+**何时选用。** 角色把物交给别人代保管，原文没有转让使用或丢弃的权限。
+
+**写法。** 用封存位置、单独钥匙或交给谁的限定动作表示权限仍在原处；下一场让保管人按约定保护而非擅用。保留原文真正的操控动作。
+
+**原创例。** 修琴师把琴寄在邻铺，当面把箱扣合上、钥匙带走；邻铺老板只移到离地架。
+
+**验收。** 静音能区分谁照看、谁能打开；若原文确实授权使用，不凭空限制。
+
+[出处与证据边界](#source-custody-not-disposal-right)（核查用）
+
+<!-- end:custody-not-disposal-right -->
+
+<a id="retraction-pays-visible-cost"></a>
+### 结尾让改口付出一个看得见的代价
+
+**何时选用。** 原文结尾不是揭秘，而是人物改变公开主张，原先押上的东西因此失去。
+
+**写法。** 把改口前的立场压缩到一处既有行动；改口后立即给可承担的损失，例如撤签、离席或主动交回权限。不要用道歉独白替代已发生的后果。
+
+**原创例。** 店主承认报价写错，当众取回已盖自己印的单据，把仅剩的一张优惠券交还给客户。
+
+**验收。** 看得出说法变了、当场失去了什么；原作尚未兑现的代价不要提前算作已付。
+
+[出处与证据边界](#source-retraction-pays-visible-cost)（核查用）
+
+<!-- end:retraction-pays-visible-cost -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -7127,6 +7207,31 @@
 
 <a id="source-cancel-arrangement-preserve-other-obligation"></a>
 ### 结尾撤回一项动作，不等于撤回整段关系
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-return-misplaced-object-establish-access"></a>
+### 先拍角色把不该在这里的东西归还
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-rework-retain-different-losses"></a>
+### 两次返工各留一次不同的损失
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-protect-peer-without-endorsing-decision"></a>
+### 替人挡住问题，不等于同意他的做法
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-custody-not-disposal-right"></a>
+### 换了保管人，不要换掉谁有处置权
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-retraction-pays-visible-cost"></a>
+### 结尾让改口付出一个看得见的代价
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
