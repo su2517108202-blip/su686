@@ -65,6 +65,7 @@
 - **触发**：章末要保留同一符号不确定性，影视特写容易把正确答案提前宣布 → [原文符号尚未解开：保留一次错误但合理的解读](#uncertain-symbol-preserve-failed-reading)
 - **触发**：原文说主角像隔着一层玻璃看人，但情节根本没有超自然玻璃 → [内心比喻不是世界设定：把它落实在角色怎么行动](#internal-metaphor-to-observable-rule)
 - **触发**：原文同时列出多项背景操作，人物这一刻只需要做一个决定 → [介绍规矩只保留必须决定的那一条](#turn-exposition-into-reversible-choice)
+- **触发**：原文开头连列人物小传，但多个人同时争用同一件公共资源 → [群像开场：让不同人物对同一空位作出不同处置](#shared-scarcity-introduces-ensemble)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -121,6 +122,7 @@
 - **触发**：原著从两个人嘴里重复同一分歧，短剧不需要复述双方观点 → [两段争论说同一事：留一项没对齐的操作](#parallel-dialogues-one-observable-disagreement)
 - **触发**：原文逐室描写环境，改编时容易把画面拍成参观 → [旧宅描写很长：先找哪一处会改变人物选择](#cut-description-that-does-not-attach-to-choice)
 - **触发**：原著从两条视角各查了一遍，影视容易双倍复述 → [两个人各查出同一句线索：着重交代他们为何得到不同解释](#compress-why-two-characters-know-same-detail)
+- **触发**：原文回忆既交代已知结果，又藏着唯一能辨认时间的证物 → [保留回忆里的证物，删掉原文已经解释过的结果](#flashback-proof-without-replaying-known-outcome)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -235,6 +237,8 @@
 - **触发**：原著先道歉后慢慢重建信任，影视压成一句原谅会丢掉人物距离 → [道歉发生了，关系别在同一拍修好](#apology-with-restoration-not-instant-forgiveness)
 - **触发**：原文中人物加入团体却仍抗拒旧称号，压成一句答应容易抹平冲突 → [同意一起做事，不等于认同被安排的身份](#someone-accepts-place-without-accepting-role)
 - **触发**：原著跨度长，第一次见面还不适合说开全部旧事 → [重逢先不谈和好：明确两人眼下还必须合作的目标](#need-kept-after-reconciliation-attempt)
+- **触发**：原文反复强调角色会赴约，但观众看不出第二次许诺比第一次更难 → [把两次口头许诺改成两次不同的准备工序](#promise-escalates-through-irreplaceable-preparation)
+- **触发**：情节真相已经清楚，但两人不是因为掌握的信息不同才闹翻 → [误会解开后，两人仍给同一份事实不同的分量](#shared-truth-different-priorities)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -307,6 +311,7 @@
 - **触发**：长篇换章复述已知真相，短剧容易片头重播上一集 → [上集揭晓后，下集从谁还不知道开始](#next-episode-does-not-repeat-revealed-information)
 - **触发**：上一集已经做完决定，下一集需要找一个画面让代价浮现 → [上一集的后果不要在原地复播：去被影响的一方看](#next-episode-shows-cost-in-different-place)
 - **触发**：原章收尾已有决定，但后续对手的回应可以成为整集钩子 → [断集落在轮到另一个人选择的时候](#end-when-choice-passes-to-someone-else)
+- **触发**：多条人物线在同一地点交错，结尾原文逐人总结但不必逐个交代去向 → [多线结局别替每条线报喜：让共用的一处空间承担不同回音](#shared-place-different-echoes-at-ending)
 
 ## 影视改编案例正文
 
@@ -4773,6 +4778,81 @@
 
 <!-- end:need-kept-after-reconciliation-attempt -->
 
+<a id="shared-scarcity-introduces-ensemble"></a>
+### 群像开场：让不同人物对同一空位作出不同处置
+
+**何时选用。** 原文开头连列人物小传，但多个人同时争用同一件公共资源。
+
+**写法。** 先让资源短缺成为可见事实，让每个人第一回合只做一个不同的处置动作；后面再交代为何。
+
+**原创例。** 暴雨中临时排练室只剩一个空椅，老师让给迟到学生，家长用书包占住它，校工搬来修好的矮凳搁在门边。
+
+**验收。** 三个人的差异来自对同一资源的实际处置，不靠字幕或个人介绍；没有共享瓶颈就不套。
+
+[出处与证据边界](#source-shared-scarcity-introduces-ensemble)（核查用）
+
+<!-- end:shared-scarcity-introduces-ensemble -->
+
+<a id="flashback-proof-without-replaying-known-outcome"></a>
+### 保留回忆里的证物，删掉原文已经解释过的结果
+
+**何时选用。** 原文回忆既交代已知结果，又藏着唯一能辨认时间的证物。
+
+**写法。** 只把可用于当前判断的时间证据移进现在；如果结果与证物第一次出现不可分，再保留短回忆。
+
+**原创例。** 观众已见哥哥离家，不再闪回离别；妹妹在旧礼盒底看到闭店前最后一张盘点签，才知道他并非第二天才回来。
+
+**验收。** 不看回忆也能理解眼前推断，同时仍知道推断从哪个细节来；证物不足时不让角色说得确定。
+
+[出处与证据边界](#source-flashback-proof-without-replaying-known-outcome)（核查用）
+
+<!-- end:flashback-proof-without-replaying-known-outcome -->
+
+<a id="promise-escalates-through-irreplaceable-preparation"></a>
+### 把两次口头许诺改成两次不同的准备工序
+
+**何时选用。** 原文反复强调角色会赴约，但观众看不出第二次许诺比第一次更难。
+
+**写法。** 第一次呈现随时能撤回的准备；第二次保留对方当下不可替代的投入或选择，让缺席真正会改变后果。
+
+**原创例。** 第一次她在台历上留空，第二次把仅剩的一卷冲印纸预裁成约定的尺寸，另一场订单就得重排。
+
+**验收。** 静音看得出第二次许诺比第一次多付了什么，动作不夸大原文的代价。
+
+[出处与证据边界](#source-promise-escalates-through-irreplaceable-preparation)（核查用）
+
+<!-- end:promise-escalates-through-irreplaceable-preparation -->
+
+<a id="shared-truth-different-priorities"></a>
+### 误会解开后，两人仍给同一份事实不同的分量
+
+**何时选用。** 情节真相已经清楚，但两人不是因为掌握的信息不同才闹翻。
+
+**写法。** 不再增加一轮证据攻防；把同一事实摆平，让两人的下一件事显示不同价值排序。
+
+**原创例。** 两人都明白停演为了避雨；剧团经理先退票，领舞却先去给坐了一夜车的孩子找小厅排练。
+
+**验收。** 不用再藏真相，观众仍能理解冲突为何延续；如核心分歧本来就是谁撒谎，先处理事实。
+
+[出处与证据边界](#source-shared-truth-different-priorities)（核查用）
+
+<!-- end:shared-truth-different-priorities -->
+
+<a id="shared-place-different-echoes-at-ending"></a>
+### 多线结局别替每条线报喜：让共用的一处空间承担不同回音
+
+**何时选用。** 多条人物线在同一地点交错，结尾原文逐人总结但不必逐个交代去向。
+
+**写法。** 让人物留下一件与前段呼应、彼此不冲突的改变；用空间如何被重新使用交代已经确定的结果。
+
+**原创例。** 关闭的渡口不挂人物去向字幕。班长把锁交还，修船匠从售票透窗递出新报名表，孩子最后只把靠岸绳卷好。
+
+**验收。** 三条人物线有不同回音，不让一个道具代替三个人的选择；重要未决问题仍要明示。
+
+[出处与证据边界](#source-shared-place-different-echoes-at-ending)（核查用）
+
+<!-- end:shared-place-different-echoes-at-ending -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -6182,6 +6262,31 @@
 
 <a id="source-need-kept-after-reconciliation-attempt"></a>
 ### 重逢先不谈和好：明确两人眼下还必须合作的目标
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-shared-scarcity-introduces-ensemble"></a>
+### 群像开场：让不同人物对同一空位作出不同处置
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-flashback-proof-without-replaying-known-outcome"></a>
+### 保留回忆里的证物，删掉原文已经解释过的结果
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-promise-escalates-through-irreplaceable-preparation"></a>
+### 把两次口头许诺改成两次不同的准备工序
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-shared-truth-different-priorities"></a>
+### 误会解开后，两人仍给同一份事实不同的分量
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-shared-place-different-echoes-at-ending"></a>
+### 多线结局别替每条线报喜：让共用的一处空间承担不同回音
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
