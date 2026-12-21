@@ -1,5 +1,5 @@
 {
- "sourceCommit": "892d4d4dc40dd6f7cd7c6b80aa21cedf27d8e87d",
+ "sourceCommit": "02e97e8f8ee331a9846395c28a0e6365f41ca169",
  "records": [
   {
    "id": "genre-action-design",
@@ -6037,6 +6037,91 @@
     "anchor": "s48-close-epic-beat-with-comparable-human-witness"
    },
    "example": "远景的云线回缩，切回门边同一人；他试着推开半扇门，开幅仍被移位横梁挡住。"
+  },
+  {
+   "id": "s49-state-and-bearing-bridge",
+   "route": "c1",
+   "title": "用一物一向接住上一段",
+   "when": "下一段需承接余效且主角跨段换构图。",
+   "steps": [
+    "总控为相邻片段共享保留物、余效状态及主角相对方向三项；子智能体可以自选景别和动作节拍，不能随意搬动物。"
+   ],
+   "acceptance": "换景别不换地理关系；段头不抹去上一段余态。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s49-state-and-bearing-bridge"
+   },
+   "example": "前段石灯半暗，主角在灯外侧面向桥。次段反打改屏幕方向，仍从灯外侧看见他望桥。"
+  },
+  {
+   "id": "s49-speech-image-executes-other-axis",
+   "route": "c2",
+   "title": "说话不中断，去看听者做了什么",
+   "when": "同一句话尚未说完而画面需要交代行动线索。",
+   "steps": [
+    "话声从原说话人连续过切；切到动作的选择或证据点，避开无内容的点头，返回可由动作完成驱动。"
+   ],
+   "acceptance": "不看说话人口型也能看懂这句为什么有分量。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s49-speech-image-executes-other-axis"
+   },
+   "example": "“灯一灭就别回头”后半句铺在另一个人伸袖护住将熄的灯芯上，拇指松开发烫灯罩才切回。"
+  },
+  {
+   "id": "s49-edit-free-plan-beat-not-coverage",
+   "route": "c4",
+   "title": "总控只锁戏剧节点，子镜自选展示",
+   "when": "并发分镜的具体设计不应被粗排代写完。",
+   "steps": [
+    "总控派发前态、可见变化、末态和邻段界面，不发分镜数量或台词账；回收只纠真正的因果断漏，局部补写不要求整集重排。"
+   ],
+   "acceptance": "剪掉重作的开篇说明，段间仍能衔接。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s49-edit-free-plan-beat-not-coverage"
+   },
+   "example": "走廊一段须从封门到露出通风孔，分镜可选透门缝、听声再过肩或跟手找孔。"
+  },
+  {
+   "id": "s49-reaction-source-hero-bearing",
+   "route": "c1",
+   "title": "群体反应用不同方向不丢主角轴",
+   "when": "奇观剥离主角近景后仍要认出他相对奇观的位置。",
+   "steps": [
+    "用主角看向同一瞄点的方向接切，反拍至少保留对象侧的地标或响应方位；群像必要时用远景，非必要不让四个表演者抢一镜。"
+   ],
+   "acceptance": "透过不动的地标重新找到主角和亮源。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s49-reaction-source-hero-bearing"
+   },
+   "example": "灯桥骤亮时先见主角仰向缺檐，再由廊内一瞥看缺檐背面的亮纹，不切无地标的随机脸。"
+  },
+  {
+   "id": "s49-residue-only-transport",
+   "route": "c5",
+   "title": "按余态进入后续，不再播峰值",
+   "when": "同一件光学事件已在上段达峰。",
+   "steps": [
+    "前段明确能留下哪层，后段从既定衰减程度起；没有因果要求时不把峰值重播一遍，若跨度不明可用同物近景证明已过去。"
+   ],
+   "acceptance": "叠接时不见光源复燃和无故重复的冲击。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s49-residue-only-transport"
+   },
+   "example": "前段光潮越过横栏照满远墙；后段只剩栏底细亮和两线热影，角色抓已变暗的栏杆。"
   }
  ]
 }

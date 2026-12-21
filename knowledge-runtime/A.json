@@ -1,5 +1,5 @@
 {
- "sourceCommit": "892d4d4dc40dd6f7cd7c6b80aa21cedf27d8e87d",
+ "sourceCommit": "02e97e8f8ee331a9846395c28a0e6365f41ca169",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -7891,6 +7891,91 @@
     "anchor": "s48-end-state-return-to-ordinary-measure"
    },
    "example": "开场商贩必须把门外石镇压在布帘上。祭场归静后他收起石镇，帘子只受早风轻动，第一次让孩子自己掀门。"
+  },
+  {
+   "id": "s49-evidence-disproved-by-return",
+   "route": "a1",
+   "title": "用失败的回证把误判拍出来",
+   "when": "证据第一次出现支持错误结论但后来由同一现象推翻。",
+   "steps": [
+    "先让角色按第一眼证据行动；回看同一物在新条件下的反应，让观众先看到原解释不成立，再给角色反应。不新增解释台词。"
+   ],
+   "acceptance": "让观众只看门缝的两次相反表现，也能理解为什么重新拿钥匙。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s49-evidence-disproved-by-return"
+   },
+   "example": "门缝喷出白汽，巡守以为内室着火而弃钥匙。窗外一声落闸后，同一门缝改为向内吸纸灰，他才捡回钥匙。"
+  },
+  {
+   "id": "s49-spectacle-answers-earlier-failure",
+   "route": "a2",
+   "title": "用相同尝试显出力量越级",
+   "when": "原作让角色对同类阻碍前后各试一次。",
+   "steps": [
+    "保留第一次能触到却未越过的边界和第二次越过的证据，不拿色彩或招名替代进阶；只保留原作已经写出的代价。"
+   ],
+   "acceptance": "两次屏幕证据能直接比较，不依赖旁白报境界。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s49-spectacle-answers-earlier-failure"
+   },
+   "example": "前段石环只离地一指便落回凹印，末段同一凹印空着，石环悬至窄桥齐高。"
+  },
+  {
+   "id": "s49-spoken-command-tested-in-picture",
+   "route": "a3",
+   "title": "命令说在前，证据发生在别处",
+   "when": "有人发号施令但执行方式才是场面的新信息。",
+   "steps": [
+    "不要让两人的正反打承载整段；保留决定不可取代的半句，将后半句盖在执行者改变保护对象的动作上。"
+   ],
+   "acceptance": "关掉解释台词仍看得懂挡板实际护住了谁。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s49-spoken-command-tested-in-picture"
+   },
+   "example": "长官说“守住灯”，画面却见守灯人把唯一的挡板立到撤离的孩子前，灯在后景灭去。"
+  },
+  {
+   "id": "s49-surviving-embossed-status",
+   "route": "a4",
+   "title": "把余效写成事实而不是气氛",
+   "when": "异象退去后原作留有会影响下一次动作的余痕。",
+   "steps": [
+    "区分可即时退去的照明与必须传到下一段的材质或地形状态；把后续动作受影响的事实写入改编，不规定滤镜和机位。"
+   ],
+   "acceptance": "下一段行动受同一余痕影响，删除它会改变因果。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s49-surviving-embossed-status"
+   },
+   "example": "火线灭了，刻掉半截的浮字仍不能辨认；继任者摸到残字才停手。"
+  },
+  {
+   "id": "s49-exit-before-impact-free-design",
+   "route": "a3",
+   "title": "以选择先于大场面保留设计自由",
+   "when": "同一后果前原作允许不同的可见行动过程。",
+   "steps": [
+    "只锁人物为何改变选择和哪个结果必须出现，留路程、遮挡和表演给分镜；不要把原作一笔拆成强制镜号清单。"
+   ],
+   "acceptance": "前因后果不改，两个不同画面方案都讲得通。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s49-exit-before-impact-free-design"
+   },
+   "example": "学徒先放开保命铃去扶湿墙，下一段可从铃落地或他扶墙失力起，但不能先倒墙再补选择。"
   }
  ]
 }

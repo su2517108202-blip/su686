@@ -1,5 +1,5 @@
 {
- "sourceCommit": "892d4d4dc40dd6f7cd7c6b80aa21cedf27d8e87d",
+ "sourceCommit": "02e97e8f8ee331a9846395c28a0e6365f41ca169",
  "records": [
   {
    "id": "h3-ref2va-audio-roles",
@@ -6022,6 +6022,96 @@
    "mode": "续写",
    "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
    "example": "前镜白弧已散，下一镜只有滚向阶下的三道碎影，亮度跟原环境一道落回去，人物循同一侧看。"
+  },
+  {
+   "id": "s49-preserve-absolute-stage-after-camera-reverse",
+   "route": "d1",
+   "title": "反打换左右，人物不换位置",
+   "when": "分镜确定反打且人物与余效有明确世界方位。",
+   "steps": [
+    "把绝对地标、人物相对关系和画幅描述一起写到首次入镜处；跨段不靠单一“左”传递，最后一句只写可见动作落点。"
+   ],
+   "acceptance": "反打前后世界方位和承光面一致。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s49-preserve-absolute-stage-after-camera-reverse"
+   },
+   "example": "镜头在门内反看，主角在断灯与外廊之间，烫亮只照向门一侧，主角肩线仍朝外廊。",
+   "mode": "镜头写作"
+  },
+  {
+   "id": "s49-spill-surface-outlives-emitter-selectively",
+   "route": "d2",
+   "title": "主效退场后只留合法余效",
+   "when": "主效已消失但分镜指定承载表面仍发光。",
+   "steps": [
+    "明确哪个材质存留以及其他物不再被照亮；低亮下限与时间变化用具体区域来写，避免把消失的源描述成继续打光。"
+   ],
+   "acceptance": "亮处最后收成原镜允许的局部余光。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s49-spill-surface-outlives-emitter-selectively"
+   },
+   "example": "悬弧离画，青釉只在凹槽余一丝反亮，手背和外墙已回原暗；细亮顺槽末端灭。",
+   "mode": "素材参考"
+  },
+  {
+   "id": "s49-distant-rights-vocal-bridge",
+   "route": "d1",
+   "title": "在异地画面延续同一条声音",
+   "when": "对白续过切镜且画面换去看执行动作。",
+   "steps": [
+    "写上一镜声音延续、说话者不入画、眼前动作与环境声相对比例；不让可见人物代说，也不补一段新的对白。"
+   ],
+   "acceptance": "画面里的人绝不替门外的人动嘴。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s49-distant-rights-vocal-bridge"
+   },
+   "example": "“别把灯交出去”从门外延续，镜中巡卫捂住灯芯不动嘴，最后一个字下落时只剩布碰铜响。",
+   "mode": "镜头写作"
+  },
+  {
+   "id": "s49-energy-reveals-coordinate-after-dark",
+   "route": "d1",
+   "title": "黑下去之后用回照确定方位",
+   "when": "闪光曾遮住主体而下一拍须看清人在哪里。",
+   "steps": [
+    "先以固定边界短暂加光定位，再恢复主体轮廓；峰值与副照不同步，每层都连到实际承光面。"
+   ],
+   "acceptance": "看得见人物从亮幕后的哪个位置出现。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s49-energy-reveals-coordinate-after-dark"
+   },
+   "example": "灰幕骤亮遮住人的五官；灰退时仅台阶立边亮两格，第三格前重新显出主角的手。",
+   "mode": "镜头写作"
+  },
+  {
+   "id": "s49-single-delivery-inherited-effect",
+   "route": "d2",
+   "title": "把三步交付写成一段可直接投递画面",
+   "when": "分镜动作与环境余态俱在但视频稿容易删前态。",
+   "steps": [
+    "逐段保留各自已定前态、动作、接触后果和下一段接点并自然交织，去掉资产解释、内部稿和重复摘要，不删任何可见因果。"
+   ],
+   "acceptance": "直接投递一稿，所有原定的可见动作和落点都在。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s49-single-delivery-inherited-effect"
+   },
+   "example": "不写“旧灯是场景资产”，而写“旧灯只剩下沿暖辉；手越过灯影时松开绳端，绳扣留在第三阶”。",
+   "mode": "素材参考"
   }
  ],
  "sceneEffectCards": [
@@ -23653,6 +23743,120 @@
    ],
    "resultClues": [
     "光沿过去后阴角回到斜形旧影"
+   ]
+  },
+  {
+   "id": "fx-910",
+   "aliases": [],
+   "family": "招式｜契约反噬",
+   "name": "缚光留印",
+   "use": "体现术式已结束但已定代价跟随施力者跨段。",
+   "staging": "让两个环和近侧井栏同时入画；环尽再跟半步，留护腕与栏的相对位置。",
+   "writing": "悬空青环内层碎成细白线，外层平贴护腕压成一圈棱纹；地面回照同破纹一起退掉。人物退过井栏时只有护腕在冷亮，不在脚下重新亮环。",
+   "boundary": "只用在原镜已有施力者退位和印记回附的情形，不凭此添加反噬。",
+   "mediumClues": [
+    "双层环纹悬在两人之间"
+   ],
+   "processClues": [
+    "内环破散而外环缩到施力者护腕"
+   ],
+   "resultClues": [
+    "护腕上的亮纹随施力者退过井栏"
+   ]
+  },
+  {
+   "id": "fx-911",
+   "aliases": [],
+   "family": "招式｜空间对调",
+   "name": "渡位照骨",
+   "use": "表现既定换位真实改变站位而非相机错觉。",
+   "staging": "起镜留石床下垂链条为中线，同拍两门，不在换位瞬间切景。",
+   "writing": "门框正面由紫转薄蓝，先过门的是人物冷白边线，旧位置仅一帧残丝。亮纹缩回框外沿后，人的衣角在对侧落定，鞋尖仍对石床；链条硬影不偏。",
+   "boundary": "不用作瞬移教学或新增能力；只有原镜明确交换两侧时使用。",
+   "mediumClues": [
+    "两座隔着石床的半透明门框"
+   ],
+   "processClues": [
+    "两门内的发光轮廓相交换但暗角划痕不动"
+   ],
+   "resultClues": [
+    "人物站在另一门旁且鞋尖向石床"
+   ]
+  },
+  {
+   "id": "fx-912",
+   "aliases": [],
+   "family": "场景特效｜长时烧灼",
+   "name": "玄砖蓄余",
+   "use": "把场景自己的蓄光和大面反射拆成前后两拍，方便跨段承接。",
+   "staging": "斜拍转角，留三枚底孔顶端不动；下一段可换景别但底孔数不变。",
+   "writing": "蓝火把转角壁整面扫亮，火尖过砖后上沿归黑。底孔内部依次变暗，最深孔中只剩乳白点，微弱暖边沿砖下缝缩成短线，不照亮相邻地面。",
+   "boundary": "只用于已指定转角及砖缝有余热或余光的景，不默认每种光会留下发光。",
+   "mediumClues": [
+    "峡道沿壁错钉的旧冷砖"
+   ],
+   "processClues": [
+    "上升蓝火越过后三块下孔由亮转暗"
+   ],
+   "resultClues": [
+    "同一转角底沿只剩背光火芯"
+   ]
+  },
+  {
+   "id": "fx-913",
+   "aliases": [],
+   "family": "场景特效｜空景视差",
+   "name": "雾港底窗",
+   "use": "用上卷与固定低参照同时交代空间的纵向变化。",
+   "staging": "保持石面与窗群不移动，先让观众识别灯桩断头，再出现雾层。",
+   "writing": "珍珠雾从窗下进，窗沿先在雾心散白；雾脊卷上拱顶后光只留在拱背，第二层断灯桩由下沿露出来。窗下恢复干冷，顶部余雾才散。",
+   "boundary": "只适用原景已有雾层与高低分区，不增加怪物或施术者。",
+   "mediumClues": [
+    "岩港低处的拱窗群"
+   ],
+   "processClues": [
+    "珍珠色雾层从窗间向弧顶反卷"
+   ],
+   "resultClues": [
+    "第二层灯桩从原低位渐渐露出"
+   ]
+  },
+  {
+   "id": "fx-914",
+   "aliases": [],
+   "family": "纯特效｜发光载体交接",
+   "name": "杏漆余芯",
+   "use": "处理大范围照明退去和局部载体自发小光的不同寿命。",
+   "staging": "固定手背与弯槽贴近的侧机位，先拍反光离开再看余芯。",
+   "writing": "杏黄漆薄边先塌成半透明灰，宽光从手背撤去。针尖大的暖芯只留在槽弯最深处，顺弯向内缩，最后与底色混成一层暗红，不再描出人物轮廓。",
+   "boundary": "若分镜没有持光材料，改写为普通反光随源离开，不存火种。",
+   "mediumClues": [
+    "抹在凹槽里的暗杏色透明漆层"
+   ],
+   "processClues": [
+    "前方主亮熄灭后漆内余辉从边缘退入弯处"
+   ],
+   "resultClues": [
+    "暗弯还能见到一粒暖芯而手背已失去回光"
+   ]
+  },
+  {
+   "id": "fx-915",
+   "aliases": [],
+   "family": "纯特效｜异向余光",
+   "name": "雾上降银",
+   "use": "区分余光的实际载体与接收面，让跨镜方向不跟着人物重置。",
+   "staging": "同一画面保留雾面上沿和真正的凹地缝，袖边仅作峰值对照。",
+   "writing": "上层薄雾先透过一条窄银边，沿原路线继续右滑；下层不跟动，凹土只映出断续线，衣边银亮先归成冷灰。雾缘出画后凹土细线依次放暗。",
+   "boundary": "只借既有余辉和承光面的关系，不新增不同方向的独立法术。",
+   "mediumClues": [
+    "两层相叠的石灰色薄雾"
+   ],
+   "processClues": [
+    "银白余辉沿上沿右移而下沿回照在凹地停止"
+   ],
+   "resultClues": [
+    "主体袖缘复暗但地面凹处还留断续细线"
    ]
   }
  ]

@@ -1,5 +1,5 @@
 {
- "sourceCommit": "892d4d4dc40dd6f7cd7c6b80aa21cedf27d8e87d",
+ "sourceCommit": "02e97e8f8ee331a9846395c28a0e6365f41ca169",
  "records": [
   {
    "id": "asset-use-design",
@@ -5406,6 +5406,91 @@
     "anchor": "s48-acoustic-identity-versus-state-suppression"
    },
    "example": "守门人的音色仍偏干，末字仍收短；疲惫态只是起声慢、音量弱，不改成苍老沙音。"
+  },
+  {
+   "id": "s49-unchanged-hero-under-two-lights",
+   "route": "b1",
+   "title": "为失去主光后的主角留识别锚",
+   "when": "主角连续经过强双色回照和断暗。",
+   "steps": [
+    "选发型外轮廓或服装真实凸起做一项稳定识别特征，回照是拍摄状态，不造第二角色资产；音色不因光变而重设计。"
+   ],
+   "acceptance": "取消临时颜色后仍能认出同一人。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s49-unchanged-hero-under-two-lights"
+   },
+   "example": "逆光时靠左侧不齐领口认人，暗处仍保留同一剪影，嘴边青照不变成肤色。"
+  },
+  {
+   "id": "s49-same-fabric-after-spill",
+   "route": "b2",
+   "title": "显出原布料受余效后的次态",
+   "when": "既有服装接过瞬时效应且会带入下一段。",
+   "steps": [
+    "只注明附着位置、范围及是否改形；能由同一资产变状态便不新做整套，避免瞬态投光入定妆底色。"
+   ],
+   "acceptance": "换段后只保留确实残留的形态。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s49-same-fabric-after-spill"
+   },
+   "example": "薄披风仅朝光一面的两根缝线被照亮；一次退色后只需留右下角褶皱。"
+  },
+  {
+   "id": "s49-scar-on-specific-side-of-prop",
+   "route": "b3",
+   "title": "给道具的伤痕定朝向",
+   "when": "同件道具两面入镜而伤痕不能互换。",
+   "steps": [
+    "用把手、孔列等内生构造标记受损面；纹理暂存而非分化道具名，不把作用面照成镜像贴图。"
+   ],
+   "acceptance": "反面与正面的伤痕落在同一实体面。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s49-scar-on-specific-side-of-prop"
+   },
+   "example": "双眼铜片只有靠长柄孔侧压陷，换到背面后依旧对应长柄孔。"
+  },
+  {
+   "id": "s49-source-off-space-still-readable",
+   "route": "b4",
+   "title": "让场景不依赖特效亮着才成立",
+   "when": "分段前后景物受光发生剧变。",
+   "steps": [
+    "同一个场景留一条常在的可辨轮廓和一个落脚地标；把色温和局部回照当场态，拒绝生成两份不相干的布景。"
+   ],
+   "acceptance": "关闭光效后两端仍能识别同一地点。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s49-source-off-space-still-readable"
+   },
+   "example": "古井停止发光后仍找得到歪向西廊的两段木梁；井边白石缺角保持朝巷口。"
+  },
+  {
+   "id": "s49-voice-evidence-over-occlusion",
+   "route": "b5",
+   "title": "把被遮挡的说话与音色身份分开",
+   "when": "发声者在遮挡后说话同时镜头看真实执行。",
+   "steps": [
+    "保留角色声音的音高和咬字习惯，在本镜另写距离或遮挡变化；不将镜内滤波固化成角色音色。"
+   ],
+   "acceptance": "换出镜画面后仍听得出同一说话者。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s49-voice-evidence-over-occlusion"
+   },
+   "example": "传令人的短促齿音不变，关门时先被门板削去高频，开门恢复。"
   }
  ]
 }
