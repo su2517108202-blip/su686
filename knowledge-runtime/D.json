@@ -1,5 +1,5 @@
 {
- "sourceCommit": "1040c3fbdd1388d46c7a9e48fadcf99a9f73ac85",
+ "sourceCommit": "e36e01c8fe292b85c1f66fac98f0d28b74b32c24",
  "records": [
   {
    "id": "h3-ref2va-audio-roles",
@@ -5165,6 +5165,93 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "d-local-residual-light-cannot-track-old-carrier"
+   },
+   "mode": "返修",
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+  },
+  {
+   "id": "d-late-peek-reveals-only-approved-material-back",
+   "route": "d1",
+   "title": "镜尾仅露原材里面一线，不趁露出顺手补完背面",
+   "when": "普通纯文本执行；当前计划只露旧材料折内的一截，生成容易提前把整个背面摆正。",
+   "steps": [
+    "用原角度把可见性变化写在已有折缘，让原主光只照许可的短段，未见的部位仍遮住。输出只补在已经指定的短拍。"
+   ],
+   "acceptance": "镜尾确有一段新可见，仍不预演下一镜大范围揭晓。",
+   "boundary": "不得改镜位、原折角、范围或推断未见材质。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-late-peek-reveals-only-approved-material-back"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "d-surface-ripple-does-not-travel-with-camera-pan",
+   "route": "d1",
+   "title": "机位与水纹同动时，水纹仍按旧岸条纹辨方向",
+   "when": "普通纯文本执行；已定横摇且水面残纹也移动，合写画面向左会让物面移动方向翻错。",
+   "steps": [
+    "写明水纹相对已确认岸边纹路怎么走，再写同一帧中岸边整体投影按 C 出画的方向；不要按屏幕左右推翻世界动线。"
+   ],
+   "acceptance": "逐帧核世界锚点仍读得到原运动方向，就算两者屏幕上看似同向也不交叉。",
+   "boundary": "原机位、世界方向和终点都不改；不另添岸上运动或水响。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-surface-ripple-does-not-travel-with-camera-pan"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "d-reference-density-not-new-effect-color",
+   "route": "d2",
+   "title": "只借图参的颗粒疏密，不把它的主色套给原场",
+   "when": "实际给了效果图参；要借颗粒随位置稀释的质感，但图参色相与当前镜确认的主色不同。",
+   "steps": [
+    "只绑定原效果边和粒度比，保已定色相、主光和有效范围；密处仍留可辨的原对象轮廓。纯文本入口只读材质文字，不声称使用参考图。"
+   ],
+   "acceptance": "面色没被参考替换，仍能读出批准的粒层疏密差。",
+   "boundary": "不新增粒源、涂层或参考背景；不更改原峰值。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-reference-density-not-new-effect-color"
+   },
+   "mode": "素材参考"
+  },
+  {
+   "id": "d-continuation-keep-camera-already-in-motion-no-soft-start",
+   "route": "d3",
+   "title": "尾帧机位已在移动，续段不插一次新的缓起",
+   "when": "具备并授权原片续接；尾帧已在既定速度下沿原路线移动，生成续段常从固定机位再次启动。",
+   "steps": [
+    "续接沿原轨迹当前相位写交接，让同一近侧地标继续原来相对画框的遮挡进程；按 C 才改变速度。新片入口只提供状态，不冒充接原视频。"
+   ],
+   "acceptance": "尾首并排除原已定变化外没有停顿、抖一下或二次拉镜。",
+   "boundary": "只用确认的相位和方向，不猜数值、机材或加速。",
+   "status": "reference-only",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-continuation-keep-camera-already-in-motion-no-soft-start"
+   },
+   "mode": "续写",
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+  },
+  {
+   "id": "d-repair-ambient-reflection-wrong-frame-one-region",
+   "route": "d4",
+   "title": "回片反出已经缺席的物件，只修那一格反光",
+   "when": "成片动作与实际空间已验，独一处反光误出现不该可见的物件，已授权在可隔离时局部处理。",
+   "steps": [
+    "标在哪一镜哪片反面哪段时间，锁未错的邻面、演员、音轨与原真实主光；仅恢复该面本来允许反出的内容。若无隔离入口，只留诊断和最小改写。"
+   ],
+   "acceptance": "确缺席的物件不再反出，邻接反射和原镜动作对帧不漂。",
+   "boundary": "反光物确实在原设可见路径时不抹去；不新画替代物。",
+   "status": "reference-only",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-repair-ambient-reflection-wrong-frame-one-region"
    },
    "mode": "返修",
    "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"

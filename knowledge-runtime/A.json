@@ -1,5 +1,5 @@
 {
- "sourceCommit": "1040c3fbdd1388d46c7a9e48fadcf99a9f73ac85",
+ "sourceCommit": "e36e01c8fe292b85c1f66fac98f0d28b74b32c24",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -6728,6 +6728,86 @@
    "reference": {
     "file": "screen-adaptation-reference.md",
     "anchor": "two-identical-answers-different-commitment"
+   }
+  },
+  {
+   "id": "physical-route-dates-flashback",
+   "route": "a1",
+   "title": "回看不靠年代字幕：由同一路径尚未封住辨认前后",
+   "when": "原稿以同一路径在封闭前后两次出现来交代回忆与现在。",
+   "steps": [
+    "先在当下给已封的原入口，再切回旧时同方向经过；用仍然存在的地标锁地点，用入口状态区别先后。"
+   ],
+   "acceptance": "不看字幕能认出同一地点和不同状态。",
+   "boundary": "不要添加封闭原因，也不把真有差异的地点合成一处。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "physical-route-dates-flashback"
+   }
+  },
+  {
+   "id": "collapse-checks-keep-sample-swap",
+   "route": "a2",
+   "title": "合并检查轮次，留一次决定性的换样",
+   "when": "原作几次读数内容重复，只有中途换样才解释最后数值。",
+   "steps": [
+    "保留一次读法和结果；省掉无变化的重复，将换样动作和来源明确留在最后读数之前。"
+   ],
+   "acceptance": "能指出前后读的是不同样品而非设备乱跳。",
+   "boundary": "原稿未换样时不能用此法补解释，也不合并承担不同证据的早轮。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "collapse-checks-keep-sample-swap"
+   }
+  },
+  {
+   "id": "mistaken-location-correction-through-return",
+   "route": "a3",
+   "title": "先按误判走一小段，再让人物凭原线索折返",
+   "when": "原稿人物走错方向后从原来线索发现错误，误判本身影响选择。",
+   "steps": [
+    "给错误方向一个可见行动；用原稿已有的反证使人物改变脚步，不把两段都写成解说。"
+   ],
+   "acceptance": "能指出他依据什么走，又依据什么退回。",
+   "boundary": "不能让人物知道只有观众才看见的标记。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "mistaken-location-correction-through-return"
+   }
+  },
+  {
+   "id": "courtesy-reply-vs-open-exit",
+   "route": "a3",
+   "title": "不让礼貌答复替代同意，拍清仍留着的退出动作",
+   "when": "原稿人物客气回应，却继续执行尚未撤销的离开安排。",
+   "steps": [
+    "保留离开准备中最不易误读的一项，把答复放在这项动作进行时，不新增拒绝台词。"
+   ],
+   "acceptance": "静音能看出他仍在离开；有声也不把礼貌读成确认。",
+   "boundary": "若原稿已转为参加，不能擅自改作拒绝或暗讽。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "courtesy-reply-vs-open-exit"
+   }
+  },
+  {
+   "id": "end-with-carried-missing-pair",
+   "route": "a4",
+   "title": "收尾不替人物补齐：用缺一边的成对物让代价继续",
+   "when": "本集目标达成但原作留下一件缺失的成对物，缺口有后续作用。",
+   "steps": [
+    "先拍任务确实做成，再让剩余一件随人物带走；只交代缺失，不插一镜推断另一件去向。"
+   ],
+   "acceptance": "观众能同时说清得到什么与缺什么。",
+   "boundary": "不添加缺口象征，也不把已确认去向改成悬案。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "end-with-carried-missing-pair"
    }
   }
  ]

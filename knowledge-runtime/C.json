@@ -1,5 +1,5 @@
 {
- "sourceCommit": "1040c3fbdd1388d46c7a9e48fadcf99a9f73ac85",
+ "sourceCommit": "e36e01c8fe292b85c1f66fac98f0d28b74b32c24",
  "records": [
   {
    "id": "genre-action-design",
@@ -5134,6 +5134,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-offscreen-tail-ends-before-confirmed-response"
+   }
+  },
+  {
+   "id": "c-second-color-zone-keeps-first-pulse-endpoint",
+   "route": "c1",
+   "title": "同一面先后亮两区，中间暗带用来证明并未连通",
+   "when": "已定一次效果先后照两个互不相通的局部，整面渐亮会把它误成连续传播。",
+   "steps": [
+    "把两个已定亮区及中间同材暗带纳入同一角度。第一处峰值出现时第二处仍暗；第二处起效时中间纹理依旧可辨，符合原稿才让首区退亮。"
+   ],
+   "acceptance": "前后各有一次亮区变化，中间没有补桥，两区位置可对回。",
+   "boundary": "不要增设屏障、二次发声或两侧不同光源。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-second-color-zone-keeps-first-pulse-endpoint"
+   }
+  },
+  {
+   "id": "c-rigid-corner-follows-pivot-not-screen-translation",
+   "route": "c2",
+   "title": "同一硬物绕既有角转，别把前后都写成平移",
+   "when": "已定大物转过窄位，观众要分辨是就地转向还是整件挪走。",
+   "steps": [
+    "先让固定转点和远端在同一个斜侧框内，照原动作让远端走弧，转点仍对原世界标。保留真实余量，末幅标远端落在原定哪侧。"
+   ],
+   "acceptance": "观众能指出哪一角没挪、哪一头走了弧；静音不误读成整物滑行。",
+   "boundary": "没有已定支点不新增合页、操作者或精确转角。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-rigid-corner-follows-pivot-not-screen-translation"
+   }
+  },
+  {
+   "id": "c-comparison-size-uses-same-depth-reference",
+   "route": "c3",
+   "title": "两样东西看着一样大，换侧只为证实是不是同一深度造成",
+   "when": "故事需要分清真实大小差和前后遮挡造成的假等大，首镜不能立即下结论。",
+   "steps": [
+    "首镜允许近物与远物短暂齐宽；用原稿允许的侧角和共享横向标尺，使二者深度各自可读，再比较原轮廓。不拿机位变化当对象膨缩。"
+   ],
+   "acceptance": "两镜能对回同一参照，第二镜澄清的是大小关系，不增加第三件物。",
+   "boundary": "不发明精确尺寸；没有验证几何关系时只保外观未定。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-comparison-size-uses-same-depth-reference"
+   }
+  },
+  {
+   "id": "c-held-wide-front-and-back-lines-take-turns",
+   "route": "c4",
+   "title": "窄景有两排人，别靠让后排同步踮脚才看清",
+   "when": "原段需要同时保两排人物位置，实际关键动作属于后层，但前层也不该离场。",
+   "steps": [
+    "保原机位批准的侧斜空间，利用已有肩间空隙和站位高度让后层动作读出。前层在已定位置继续原活动，让可见间隙自然时序出现，不组织集体让路。"
+   ],
+   "acceptance": "关键动作可追且前后角色数量、原任务与站位没有重排。",
+   "boundary": "若原机位毫无合法视线，不把身体透视；在分镜阶段提可用备选取景。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-held-wide-front-and-back-lines-take-turns"
+   }
+  },
+  {
+   "id": "c-bell-same-place-louder-by-opening-window",
+   "route": "c6",
+   "title": "开窗后同一声音更清楚，别让观众误以为声源到了窗下",
+   "when": "原稿开闭改变听感但声源不移动，需把声变指向遮挡改变而不是来人。",
+   "steps": [
+    "先用原确认听感和原窗边建立遮挡，开幅发生时维持同一声源和节奏，只在已定时窗改变其清晰度；听者按原设反应，不扫未知方向。"
+   ],
+   "acceptance": "观众能看出改变了声音路径而非声源位置，原声不重复起拍。",
+   "boundary": "未知声音不补源与距离；原 C 无音色转变就不添加。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-bell-same-place-louder-by-opening-window"
    }
   }
  ]

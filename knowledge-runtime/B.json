@@ -1,5 +1,5 @@
 {
- "sourceCommit": "1040c3fbdd1388d46c7a9e48fadcf99a9f73ac85",
+ "sourceCommit": "e36e01c8fe292b85c1f66fac98f0d28b74b32c24",
  "records": [
   {
    "id": "asset-use-design",
@@ -4531,6 +4531,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "condensed-droplets-cross-light-not-bounds"
+   }
+  },
+  {
+   "id": "hood-shadow-not-change-jawline",
+   "route": "b1",
+   "title": "兜帽阴影可变，露出的下颌轮廓不能跟着换",
+   "when": "同一角色要用兜帽正背参考，内缘投影易被画成人脸轮廓。",
+   "steps": [
+    "在人脸母图固定下颌与耳下转折，再另画帽缘投影边，不把投影变成轮廓线。"
+   ],
+   "acceptance": "两张叠线能区分轮廓和阴影。",
+   "boundary": "不用增加露出量来强行辨认已经完全被挡住的脸。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "hood-shadow-not-change-jawline"
+   }
+  },
+  {
+   "id": "pocket-flap-matches-actual-insertion-side",
+   "route": "b2",
+   "title": "手从袋口进，不从翻盖铰边穿进去",
+   "when": "同一外套翻盖口袋要有取放参考，袋口和装饰盖容易混读。",
+   "steps": [
+    "留衣身、翻盖缝和真实开口三处同位关系；近图分别示意翻盖盖住与掀起，只画已定口袋容积。"
+   ],
+   "acceptance": "不看手也能指出哪边开、哪边固定。",
+   "boundary": "没设实用袋的装饰贴片不补可开口。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "pocket-flap-matches-actual-insertion-side"
+   }
+  },
+  {
+   "id": "threaded-lid-change-seam-only",
+   "route": "b3",
+   "title": "旋开的盖离开槽，瓶肩等固定接缝别一起松开",
+   "when": "同一器物有外盖和不能拆的瓶肩接缝，开态容易把两条边都抬起。",
+   "steps": [
+    "母图分别标固定瓶肩和可动盖边；开态给盖子独立位置，瓶身保留原肩线、瓶口与标签三点。"
+   ],
+   "acceptance": "开合叠看移动件只有盖；瓶肩高度和表面旧迹不跳。",
+   "boundary": "不画真实拆卸构造；仅用于虚构道具造型。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "threaded-lid-change-seam-only"
+   }
+  },
+  {
+   "id": "steps-join-same-level-at-oblique-angle",
+   "route": "b4",
+   "title": "异角度台阶先锁平台高差，不能拿侧面当新层",
+   "when": "既定平台和台阶跨正斜两个空景，要分辨同一平台不是两个楼层。",
+   "steps": [
+    "一张平面加一条高程线锁顶沿、踏步方向与起点；两角都保留同一端的扶边或墙接缝作定位。"
+   ],
+   "acceptance": "正斜图回贴到同一高程；踏步数不因透视变化。",
+   "boundary": "原文没设具体数量可只锁一致，不凭方法硬加台阶。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "steps-join-same-level-at-oblique-angle"
+   }
+  },
+  {
+   "id": "surface-highlight-passes-occluder-not-object",
+   "route": "b5",
+   "title": "移动亮带经过遮挡会中断，载体纹样留原处",
+   "when": "既有亮带掠过静置表面并被既有遮挡切断，易把亮带当浮在前景。",
+   "steps": [
+    "分别登记现有表面纹样、遮挡边与亮带的可见区域；两图保纹样和遮挡固定，只让亮带进入下一块可照表面。"
+   ],
+   "acceptance": "撤掉照明层后，墙纹坐标不变、遮挡物仍在。",
+   "boundary": "只有原定光线可移动时才用，不另造扫描机制。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "surface-highlight-passes-occluder-not-object"
    }
   }
  ]
