@@ -1,5 +1,5 @@
 {
- "sourceCommit": "486c32667747fe3e1a9cc98c99b0e326bf062de0",
+ "sourceCommit": "176aa6acbce0a6008c0e9ca6fcd923eb42b19205",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -8316,6 +8316,91 @@
     "anchor": "s53-exit-fight-by-new-problem"
    },
    "example": "木偶终于夺回在台上争抢的发条，却听见台下原有的报幕声，下一拍先把发条接回演出用的计时架。"
+  },
+  {
+   "id": "s54-keep-image-and-owner-separate",
+   "route": "a1",
+   "title": "先保留可见异象，再揭示异象归谁",
+   "when": "原文先让角色看见异常倒影，后面才知道是谁留下的。",
+   "steps": [
+    "改编保留倒影出现、人物察觉、来源揭晓三个不同的事实；第一场只写能看到和能验证的事，不替人物归因。"
+   ],
+   "acceptance": "异象和来源首次被看见的时刻分别可指出，前段没有提前公布答案。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s54-keep-image-and-owner-separate"
+   },
+   "example": "窗户上倒影多出一把椅子。守馆人回头数椅子，没有说出陌生来客；后来他亲眼看到是谁把椅子移出反光区。"
+  },
+  {
+   "id": "s54-plot-running-cost-in-changes",
+   "route": "a2",
+   "title": "能力反复使用时，让代价逐次改变行动",
+   "when": "连用同一种虚构能力后，人物失去的是不同程度的行动余地。",
+   "steps": [
+    "只选原文确有差别的两三次使用，写它如何改变下一次的决定；同样的视觉前奏不用重复。"
+   ],
+   "acceptance": "各次使用不靠人物报数也可区别，而且后一行动确实受到上一次的影响。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s54-plot-running-cost-in-changes"
+   },
+   "example": "第一次使旧城钟停摆，修钟人尚能读出分针；下一次刻度也消失，她转去找纸面时刻表，不再空等钟响。"
+  },
+  {
+   "id": "s54-held-voice-absent-cause",
+   "route": "a3",
+   "title": "场外声音先改在场人的行为",
+   "when": "原稿里看不见的来电人只提供一个关键信息。",
+   "steps": [
+    "写来电改变哪个在场人的行为，并保留原文的声音来源。画面不必跟去对方房间，除非原作要给观众另一条独立证据。"
+   ],
+   "acceptance": "不看见发声的人也懂行为为什么变；听到的不是在场人物新加的一句。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s54-held-voice-absent-cause"
+   },
+   "example": "广播说库房暂不开放，入口的人收回半伸出的证明，把刚才排在最前的访客记进名单。"
+  },
+  {
+   "id": "s54-identity-confirmed-by-second-clue",
+   "route": "a4",
+   "title": "认人需要第二个证据时，不提前确认",
+   "when": "原作人物因服装相似误认身份，还需要别的证据才脱离误会。",
+   "steps": [
+    "前段把服装相似和人物猜测分开写；保留后续纠正证据以及谁先看见。别用角色名或肯定叙述在前段盖章。"
+   ],
+   "acceptance": "可复述误认根据和纠正根据，服装本身未被写成充分证据。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s54-identity-confirmed-by-second-clue"
+   },
+   "example": "披短斗篷的人被错当成送信员；对方递上的空册没有约定的折页，守门人才收回签章。"
+  },
+  {
+   "id": "s54-quiet-consequence-replaces-rereading",
+   "route": "a4",
+   "title": "长段内心判断只外化此刻能成立的一条",
+   "when": "一段犹豫同时涉及几种猜想，但原文只证实了其中一个。",
+   "steps": [
+    "保留马上改变选择的证据，把未证实的东西留作后续悬念；不补旁白逐项宣判。"
+   ],
+   "acceptance": "当下行动可读，未证实的两种可能没有被影视稿冒充成事实。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s54-quiet-consequence-replaces-rereading"
+   },
+   "example": "收货人想过丢货、换箱、送错，最后只有存根和箱口编号对得上。他把已经拨出的责问电话挂掉，改打登记处。"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "sourceCommit": "486c32667747fe3e1a9cc98c99b0e326bf062de0",
+ "sourceCommit": "176aa6acbce0a6008c0e9ca6fcd923eb42b19205",
  "records": [
   {
    "id": "asset-use-design",
@@ -5831,6 +5831,91 @@
     "anchor": "s53-contrast-indoor-outdoor-clothing-shoes"
    },
    "example": "巡堤人雨靴有宽胶边、裤脚塞进筒内；室内换平底软靴和直落长裤。两套都保留前襟习惯略偏左的衣式，但不把宽胶边带进室内软靴。"
+  },
+  {
+   "id": "s54-wardrobe-outer-shell-off-state",
+   "route": "b2",
+   "title": "先确定外衣脱下后露出哪套衣服",
+   "when": "同一场戏会脱外层，而参考只画了穿戴完整状态。",
+   "steps": [
+    "用一套定稿描述遮住与露出的部位；如果露出的结构会入镜，再给同一套内搭的必要细节。区分状态差异与换装。"
+   ],
+   "acceptance": "穿与脱保持同一套里衣、鞋和个人标记；镜头不需要看见的背面不用补板。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s54-wardrobe-outer-shell-off-state"
+   },
+   "example": "列车值班员脱下及胯油布外套，里面仍是原本只露领座的斜纹工服；看清袖口有两道旧压线，胸袋不在换衣时换边。"
+  },
+  {
+   "id": "s54-accessory-anchor-vs-loose-edge",
+   "route": "b2",
+   "title": "饰品要画出连接点和自由端",
+   "when": "角色首饰需要在转身时摆动，却在三视图里换了固定位置。",
+   "steps": [
+    "定饰品的结构、挂在服装或皮肤的哪一处、哪端摆动，再对齐不同角度。动作镜用同一连接关系，不让饰物悬漂或穿层。"
+   ],
+   "acceptance": "从三面能追到同一固定点；摆动的末端不变成新饰品。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s54-accessory-anchor-vs-loose-edge"
+   },
+   "example": "肩链穿在左领座的两枚暗扣之间，挂坠悬在下端。背面只看到被领座挡住的扣尾，不再补一条绕颈金链。"
+  },
+  {
+   "id": "s54-face-shape-hair-volume-side-back",
+   "route": "b2",
+   "title": "发型三面按同一体积和发际线设计",
+   "when": "正面发量厚而侧背突然变成贴头，人物看起来换了头型。",
+   "steps": [
+    "先定束点、发包方向和发际线关系，脸部特写负责眼鼻骨相，正侧背的发体参考只承接能从该角度看见的结构。"
+   ],
+   "acceptance": "四视能画出同一束发轮廓；新增角度不用第二张独立脸来猜造型。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s54-face-shape-hair-volume-side-back"
+   },
+   "example": "法庭译员以窄侧缝收拢发束，后脑有偏低的单结；侧面留鬓角薄层，背面只见扁结与向下两条短发尾。"
+  },
+  {
+   "id": "s54-wear-marks-as-local-not-material",
+   "route": "b2",
+   "title": "局部旧痕和整件材质分开设计",
+   "when": "题材环境艰苦而资产图把整身高级裁剪改成同一片粗纹。",
+   "steps": [
+    "先保留原角色阶层与服装构造，旧损只落在有摩擦来源的接触处；未磨损处仍按已选面料的纤维、压线、光泽表现。"
+   ],
+   "acceptance": "远看有原定剪裁；近看能解释损耗位置，受损程度没有改写人物身份。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s54-wear-marks-as-local-not-material"
+   },
+   "example": "赶路的剧团经理穿紧织深灰精纺礼服，右肘外侧有帐杆蹭过的浅白线，左胸折边仍像刚压过；不把两袖全部换作麻袋纹。"
+  },
+  {
+   "id": "s54-voice-profile-baseline-vs-acted-read",
+   "route": "b2",
+   "title": "把稳定音色和一场戏的表演分开登记",
+   "when": "同一角色试了哭和怒两段后被当成两个声线。",
+   "steps": [
+    "登记长期的音区、共鸣和字尾习惯；把本次发声压力、停连、音量落到试听文案或单场表演，不因换衣换音色。"
+   ],
+   "acceptance": "两个情绪版本互换回中性试听时仍认得同一人，角色不因语气被重新编号。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s54-voice-profile-baseline-vs-acted-read"
+   },
+   "example": "一位常压低收尾的女修表演认栽时放慢首句，急赶同伴时加快中段；低部共鸣和薄而清楚的尾音仍属于同一个声线。"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "sourceCommit": "486c32667747fe3e1a9cc98c99b0e326bf062de0",
+ "sourceCommit": "176aa6acbce0a6008c0e9ca6fcd923eb42b19205",
  "records": [
   {
    "id": "h3-ref2va-audio-roles",
@@ -6471,6 +6471,96 @@
     "anchor": "d-residue-falloff-fabric-and-floor"
    },
    "example": "改前「灰尘随着他走远」；改后「袖缘的一层薄粉随袖摆晃，门槛脚边的那片浅灰仍铺在原地，不再冒起」。",
+   "mode": "镜头写作"
+  },
+  {
+   "id": "s54-reply-carries-on-listener-hands",
+   "route": "d1",
+   "title": "一人说话时把镜头给听者的动作",
+   "when": "台词已经属于画外一人，而本镜看的是另一人的反应。",
+   "steps": [
+    "按原编排写说话者标记、画外方向、原句和听者的动作。画面里听者不抢口型；结束后留其实际反应，不让画外人重新说一遍。"
+   ],
+   "acceptance": "对照原分镜能逐句定位声音归属，画面不需要补上没设计的说话人正脸。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s54-reply-carries-on-listener-hands"
+   },
+   "example": "画外右侧的馆长说「别开盒」；镜头贴在修复师手指和盒缝上，手指停止掀盖，修复师没有开口。",
+   "mode": "镜头写作"
+  },
+  {
+   "id": "s54-write-camera-for-reveal-not-tour",
+   "route": "d1",
+   "title": "运镜只为揭出被遮住的关键信息",
+   "when": "需要从遮挡边缘看到已经在分镜里确定的证物。",
+   "steps": [
+    "写清遮挡物、镜头移向、证物首次露出以及停在哪；确认开场不先把证物拍满。"
+   ],
+   "acceptance": "遮挡到露出的过程连起来；不另加扫描全屋或拿起证物。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s54-write-camera-for-reveal-not-tour"
+   },
+   "example": "镜头从桌腿后向左滑半步，碎信封的红角先露，停在有折痕的印戳边；手没有碰上去。",
+   "mode": "镜头写作"
+  },
+  {
+   "id": "s54-effects-occupy-contact-not-behind",
+   "route": "d2",
+   "title": "把顶峰亮点放在双方真正作用的位置",
+   "when": "双方正面对抗时同一接触有反馈，旧稿却把两团亮光挂在人物背后。",
+   "steps": [
+    "沿已定的施力方向说明双方的发力部位、共同作用面、亮度何时顶到峰和回照哪里；局部亮点不是独立的新招。"
+   ],
+   "acceptance": "能在停帧指出中间作用面；移除假光后还看得出双方用力而非原地站人。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s54-effects-occupy-contact-not-behind"
+   },
+   "example": "两扇透明屏障在两人之间抵住，白线只沿咬合边顶亮，左边人掌侧一闪，右边人袖口反光后被屏障藏回。",
+   "mode": "素材参考"
+  },
+  {
+   "id": "s54-wardrobe-detail-under-frame-actual-view",
+   "route": "d1",
+   "title": "按镜头能看到的资产细节写，不复述整板",
+   "when": "提交参考图有正侧背和细节窗，而镜头只看到斜后方。",
+   "steps": [
+    "引用已绑定资产并指出当前画面可见的识别部分。不要复制整套服装目录、画板标签或图中印字，更不要补看不见的正脸和鞋底。"
+   ],
+   "acceptance": "把画框覆盖住未入镜区域，文本仍与能见内容逐项对应。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s54-wardrobe-detail-under-frame-actual-view"
+   },
+   "example": "斜后半身只写包肩下方的两道压线和低发结；领前扣存在但此镜不见，也不在视频里新增三视图版式。",
+   "mode": "镜头写作"
+  },
+  {
+   "id": "s54-carry-one-sound-past-picture-cut",
+   "route": "d1",
+   "title": "画面切走以后保留上一镜音尾，不重起事件",
+   "when": "原分镜指定旧事件的声音余尾覆盖新画面。",
+   "steps": [
+    "在切点两侧分别标注声音的起点和余尾，旧声只衰减；新镜画面按原计划演，不重播旧事件也不加第二次同样音头。"
+   ],
+   "acceptance": "播放顺序里只有一个声头，能辨清第二镜发生的是新的动作而不是第二次事件。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s54-carry-one-sound-past-picture-cut"
+   },
+   "example": "大门在上一镜合上有一下闷响；切到灯下手背时还有短残响，手背松开后收静，画外没有第二次扣门。",
    "mode": "镜头写作"
   }
  ],

@@ -1,5 +1,5 @@
 {
- "sourceCommit": "486c32667747fe3e1a9cc98c99b0e326bf062de0",
+ "sourceCommit": "176aa6acbce0a6008c0e9ca6fcd923eb42b19205",
  "records": [
   {
    "id": "genre-action-design",
@@ -6462,6 +6462,91 @@
     "anchor": "c-residue-follows-surface-boundary"
    },
    "example": "门扇已闭，石灰落到门槛外侧留下薄白线，换视角仍是该线，空中浮尘更少而不再扬起。"
+  },
+  {
+   "id": "s54-eye-line-shifts-before-cut",
+   "route": "c1",
+   "title": "视线先指出画外位置再揭示内容",
+   "when": "人物突然察觉画外动静，但不想用正脸对白解释。",
+   "steps": [
+    "先确定他视线从什么地方移向哪个画外方向，交代注意力转移时原动作有没有停；下一镜可揭示被看对象，若要悬念就只保留方向和反应。"
+   ],
+   "acceptance": "观众知道异常来自哪一侧；回看前一镜没有提前看到锁舌。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s54-eye-line-shifts-before-cut"
+   },
+   "example": "巡展者的手还夹着签字纸，笔尖停住，他从桌沿右侧移目至左后门；下一镜才露出门上未落下的锁舌。"
+  },
+  {
+   "id": "s54-same-direction-reset-with-landmark",
+   "route": "c2",
+   "title": "换景别时用同一个地标重新定位双方",
+   "when": "镜头从局部回到全景后，两边角色位置容易颠倒。",
+   "steps": [
+    "在近景留一个可以和全景对上的固定物；恢复全景先让观众看到地标与双方的相对位置，必要时通过明确运动越轴。"
+   ],
+   "acceptance": "剪在不同景别仍认得两人的站位；除非镜头带观众跨过去，否则不倒左右关系。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s54-same-direction-reset-with-landmark"
+   },
+   "example": "侧面特写中门柱上的缺角在右边；拉回全景，柱脚在同一方位，守门人与访客分立柱前后，没有交换站位。"
+  },
+  {
+   "id": "s54-stall-with-visible-shared-object",
+   "route": "c3",
+   "title": "两人同时变力，从同一物体看出先后",
+   "when": "动作里存在短暂僵持，但两边都写成不动的正面表情。",
+   "steps": [
+    "先写可见的共同接触物和施力方向。用它的微小先变标出哪边抢到主动，再安排另一人如何应对。"
+   ],
+   "acceptance": "静音也能分辨是同一架子，两人的动作都响应那次位移。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s54-stall-with-visible-shared-object"
+   },
+   "example": "两名台工一左一右撑住斜开的布景架；架脚先向左磨出半寸，右侧人随即收脚并抬高肩，不让边框落地。"
+  },
+  {
+   "id": "s54-block-pose-into-landing-state",
+   "route": "c4",
+   "title": "段尾落点写成可直接承接的身体状态",
+   "when": "上段结束的是跨越或落地，下段容易重新起跳。",
+   "steps": [
+    "段尾写清双脚落在哪一侧、手里还拿什么、惯性消到哪里；下一段接动作余态，不复演起势。"
+   ],
+   "acceptance": "拼接没有重复腾空或凭空掉了手中物，上一段没结束的动作只继续一次。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s54-block-pose-into-landing-state"
+   },
+   "example": "送画的人跨过断开的展台边框，左脚落在暗条外，右脚还屈着，双手始终护箱；下段从右脚落稳、箱角停止抖动开始。"
+  },
+  {
+   "id": "s54-keep-earlier-effect-as-ambient",
+   "route": "c6",
+   "title": "环境余光与人物身上的新动作分开编排",
+   "when": "前段留下的场光还在，后段新动作不负责发出这道光。",
+   "steps": [
+    "把余光的固定位置、残留强度和与镜头的关系先登记；演员进出它的照射范围才发生回照，不能让光跟人移动。"
+   ],
+   "acceptance": "余光没有追着人跑，也没有给新动作附会成招式。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s54-keep-earlier-effect-as-ambient"
+   },
+   "example": "门槛还留一线绿光，抬箱的人肩头经过时短暂亮起，走出门槛后反光消失，绿线仍贴地。"
   }
  ]
 }
