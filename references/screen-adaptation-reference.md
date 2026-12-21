@@ -97,6 +97,7 @@
 - **适用场景**：原稿以普通操作失败开场，观众该先知道结果异常而非知道谁造成 → [开场先拍一个做不成的日常动作，不把原因先说破](#s46-opening-ordinary-action-refused-by-object)
 - **适用场景**：出场异能的价值只在它改变同一件事的截止条件 → [大招出场先留一项原本来不及的正事](#s47-ordinary-timer-before-enlarged-power)
 - **适用场景**：局势已变但主角缺席，群体用一声惊呼代替了实际结果 → [群众的声音留给能独立看到结果的见证人](#s48-chorus-only-after-independent-witness)
+- **适用场景**：证据第一次出现支持错误结论但后来由同一现象推翻 → [用失败的回证把误判拍出来](#s49-evidence-disproved-by-return)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -185,6 +186,7 @@
 - **适用场景**：原稿描写了多种配件和陈设，后文却只用其中一处特征认回一件实物 → [删零碎道具前做一次替换检查，只保留不能换掉的证据](#s46-prop-substitution-audit-retains-indispensable-evidence)
 - **适用场景**：几次展示同一能力但其中一次失败建立了后文才能利用的边界 → [压缩多次试招时，保留一次明确的例外](#s47-misleading-power-forecast-keep-counterexample)
 - **适用场景**：原作的大动作有代价，而改编把代价第一次解释塞在高潮里 → [把高潮的代价放回上游同一条已见规则](#s48-predeclared-cost-not-new-rule-at-climax)
+- **适用场景**：原作让角色对同类阻碍前后各试一次 → [用相同尝试显出力量越级](#s49-spectacle-answers-earlier-failure)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -363,6 +365,8 @@
 - **适用场景**：交接的是能力的使用权而非能力本身改变，后文关系要靠两任持有者的用法对照 → [能力交到第二人手上，用同一道题辨别谁在做主](#s47-borrowed-authority-use-same-rule-after-transfer)
 - **适用场景**：消失者事后重现，现场还残留与其相似的投影 → [残影与生还证据分成两个叙事动作](#s48-remnant-is-not-proof-survivor)
 - **适用场景**：两方僵持已明，可原作反转在于压力转移，不是更亮或更大 → [对手换施力目标时用具体对象重置风险](#s48-opponent-changes-target-before-scale)
+- **适用场景**：有人发号施令但执行方式才是场面的新信息 → [命令说在前，证据发生在别处](#s49-spoken-command-tested-in-picture)
+- **适用场景**：同一后果前原作允许不同的可见行动过程 → [以选择先于大场面保留设计自由](#s49-exit-before-impact-free-design)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -467,6 +471,7 @@
 - **适用场景**：上一集末人物对线索已有推断，下一集要等新的现场证据才能证实或推翻 → [跨集只继承已经看见的事，不把人物的猜测升格成事实](#s46-episode-boundary-isolate-inference-from-confirmation)
 - **适用场景**：上一集主特效已给过高潮，下集的一个具体出入选择依赖它留下的结果 → [下一集别复演大招，先让余下的结果改变一条路](#s47-victory-evidence-leads-to-new-access-not-repeated-peak)
 - **适用场景**：胜负已经交代，还缺一句或一个动作说明多年规则的终止 → [终场用原先的普通量尺把胜负落回生活](#s48-end-state-return-to-ordinary-measure)
+- **适用场景**：异象退去后原作留有会影响下一次动作的余痕 → [把余效写成事实而不是气氛](#s49-surviving-embossed-status)
 
 ## 影视改编案例正文
 
@@ -7433,6 +7438,81 @@
 
 <!-- end:s48-end-state-return-to-ordinary-measure -->
 
+<a id="s49-evidence-disproved-by-return"></a>
+### 用失败的回证把误判拍出来
+
+**何时选用。** 证据第一次出现支持错误结论但后来由同一现象推翻。
+
+**写法。** 先让角色按第一眼证据行动；回看同一物在新条件下的反应，让观众先看到原解释不成立，再给角色反应。不新增解释台词。
+
+**验收。** 让观众只看门缝的两次相反表现，也能理解为什么重新拿钥匙。
+
+**原创例。** 门缝喷出白汽，巡守以为内室着火而弃钥匙。窗外一声落闸后，同一门缝改为向内吸纸灰，他才捡回钥匙。
+
+[出处与证据边界](#source-s49-evidence-disproved-by-return)（核查用）
+
+<!-- end:s49-evidence-disproved-by-return -->
+
+<a id="s49-spectacle-answers-earlier-failure"></a>
+### 用相同尝试显出力量越级
+
+**何时选用。** 原作让角色对同类阻碍前后各试一次。
+
+**写法。** 保留第一次能触到却未越过的边界和第二次越过的证据，不拿色彩或招名替代进阶；只保留原作已经写出的代价。
+
+**验收。** 两次屏幕证据能直接比较，不依赖旁白报境界。
+
+**原创例。** 前段石环只离地一指便落回凹印，末段同一凹印空着，石环悬至窄桥齐高。
+
+[出处与证据边界](#source-s49-spectacle-answers-earlier-failure)（核查用）
+
+<!-- end:s49-spectacle-answers-earlier-failure -->
+
+<a id="s49-spoken-command-tested-in-picture"></a>
+### 命令说在前，证据发生在别处
+
+**何时选用。** 有人发号施令但执行方式才是场面的新信息。
+
+**写法。** 不要让两人的正反打承载整段；保留决定不可取代的半句，将后半句盖在执行者改变保护对象的动作上。
+
+**验收。** 关掉解释台词仍看得懂挡板实际护住了谁。
+
+**原创例。** 长官说“守住灯”，画面却见守灯人把唯一的挡板立到撤离的孩子前，灯在后景灭去。
+
+[出处与证据边界](#source-s49-spoken-command-tested-in-picture)（核查用）
+
+<!-- end:s49-spoken-command-tested-in-picture -->
+
+<a id="s49-surviving-embossed-status"></a>
+### 把余效写成事实而不是气氛
+
+**何时选用。** 异象退去后原作留有会影响下一次动作的余痕。
+
+**写法。** 区分可即时退去的照明与必须传到下一段的材质或地形状态；把后续动作受影响的事实写入改编，不规定滤镜和机位。
+
+**验收。** 下一段行动受同一余痕影响，删除它会改变因果。
+
+**原创例。** 火线灭了，刻掉半截的浮字仍不能辨认；继任者摸到残字才停手。
+
+[出处与证据边界](#source-s49-surviving-embossed-status)（核查用）
+
+<!-- end:s49-surviving-embossed-status -->
+
+<a id="s49-exit-before-impact-free-design"></a>
+### 以选择先于大场面保留设计自由
+
+**何时选用。** 同一后果前原作允许不同的可见行动过程。
+
+**写法。** 只锁人物为何改变选择和哪个结果必须出现，留路程、遮挡和表演给分镜；不要把原作一笔拆成强制镜号清单。
+
+**验收。** 前因后果不改，两个不同画面方案都讲得通。
+
+**原创例。** 学徒先放开保命铃去扶湿墙，下一段可从铃落地或他扶墙失力起，但不能先倒墙再补选择。
+
+[出处与证据边界](#source-s49-exit-before-impact-free-design)（核查用）
+
+<!-- end:s49-exit-before-impact-free-design -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -9642,6 +9722,31 @@
 
 <a id="source-s48-end-state-return-to-ordinary-measure"></a>
 ### 终场用原先的普通量尺把胜负落回生活
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s49-evidence-disproved-by-return"></a>
+### 用失败的回证把误判拍出来
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s49-spectacle-answers-earlier-failure"></a>
+### 用相同尝试显出力量越级
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s49-spoken-command-tested-in-picture"></a>
+### 命令说在前，证据发生在别处
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s49-surviving-embossed-status"></a>
+### 把余效写成事实而不是气氛
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s49-exit-before-impact-free-design"></a>
+### 以选择先于大场面保留设计自由
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
