@@ -1,6 +1,6 @@
 # 四步可执行内容知识
 
-这里是面向创作应用的公开知识，不是原作品内容，也不需要在制作者电脑上同步。A 对应影视改编，B 对应资产和音色，C 对应分镜，D 对应视频执行稿。四个 Markdown 保存可编辑的本步基础做法；须保留 `## base` 和其他稳定方法编号。JSON 保存从已发布案例整理的适用条件、做法和验收，不包含参考书出处附录、退库旧卡、应用私有信息或制作项目数据。按制作问题读适用条件，不以单词开启。
+这里是面向创作应用的公开知识，不是原作品内容，也不需要在制作者电脑上同步。A 对应影视改编，B 对应资产和音色，C 对应分镜，D 对应视频执行稿。四个 Markdown 保存可编辑的本步基础做法；须保留 `## base` 和其他稳定方法编号。JSON 保存从已发布案例整理的适用条件、做法、验收和已发布的原创对照（有则保留），不包含参考书出处附录、退库旧卡、应用私有信息或制作项目数据。按制作问题读适用条件，不以单词开启。
 
 [招式与场景特效](fantasy-moves-index.md)统一按本镜机制借用。具体画面、光影、冲击拍和余态在每条的「第四步写法」正文，不另开一份运行说明。
 
@@ -45,3 +45,10 @@ python3 scripts/export-knowledge-runtime.py --check --source-commit "$REVIEWED_B
 ```
 
 预览不会写文件；同一批再次执行不会重写。保持目录、稳定锚点和正文对应，已发布条目变化要另外人工审核，不能在增量导入时覆盖。知识包的维护不改创作程序、不动既有项目。单独审校基础 Markdown 后才使用 `python3 scripts/export-knowledge-runtime.py --refresh-baseline --apply` 更新清单，再使用 `--check` 校验。此工具不访问网络、不提交和不发布。
+
+
+## 查阅原创对照
+
+分别打开 [A 改编](A.json)、[B 资产](B.json)、[C 分镜](C.json)、[D 视频](D.json)，按稳定编号定位。相关内容在[影视改编参考册](../references/screen-adaptation-reference.md)和[设计参考册](../references/design-reference-library.md)。`example` 和 `counterexample` 来自发布清单固定版本中的原创教学说明。没写例子的条目只保留原做法，不从影视原文、资料摘录或视频中填充。匹配的例子只借写法，不是当前作品的剧情。
+
+`python3 scripts/export-knowledge-runtime.py --refresh-examples --apply` 可补齐已公开的原创对照，不改变原方法、分类、条目数量与特效库，之后用 `--check` 核对。

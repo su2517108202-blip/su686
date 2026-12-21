@@ -772,7 +772,8 @@
     "file": "design-reference-library.md",
     "anchor": "side-track-match-pace-anchor-world"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "已定维修廊桥中景：右手提灯的巡检员沿南栏朝画右走，右侧袖口白线不换边，人物前方预留空间。写「摄影机在南栏外与巡检员平行向画右前进，起幅和落幅都见同一侧脸，速度跟步行接近、机位到人物的距离大体不变。走过第一根近窗竖框时它由右向左短掠，远处屋顶缓移；同一轨道直行不绕人，墙不折叠，手中灯随步伐而不是镜头摆。到有缺口的第二根竖框之前按已定节奏收住」。若场景没有可信的近边，只保同行，不增柱硬造视差；重要读数或接触被柱挡住则用已有切镜方案，不悄悄改 C。验收看首、中、末：方向和人大小是否保持；近窗与远屋位移量的差异是否来自视差；栏杆和袖口是否仍同一处、同一侧。"
   },
   {
    "id": "ark25-clean-motion-carrier-before-local-insert",
@@ -790,7 +791,8 @@
     "anchor": "ark25-clean-motion-carrier-before-local-insert"
    },
    "mode": "返修",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "科幻档案室已有批准底片：机械助手打开箱盖，再把带浅缺口的蓝色陶片放到右下旧卡槽，原动作、构图和缺口须保；唯一新增的是一片非人形薄导片，从画左按原批准短弧落到左槽，落稳后不弹起。旧写“把这张带红箭头示意和底片一起传，照线飞，不要显示箭头”。改用实际有权使用的自作低成本预演或干净动作参考，先查首中末没有绘图线、不穿过手、到位方向能与母图对齐；如必须由方舟试参考生成，这一步只做导片与轨迹，不交正式演员表演与声音。编辑时写“视频 1 是唯一待编辑片；视频 2 只提供导片由左抬起、向下落槽并停稳的运动，不借其中人物、灯光、机位或声音。底片的主角动作及右侧陶片不变，导片终点只在原左槽”。几何或文字必须逐帧准确时优先轨迹合成，不在两次模型结果都改动时继续抽；原轨保留、按需要另验，不默认让参考视频音轨进入成片。验收阶段分别核查轨迹、接触、前后层遮挡、是否残留红线及原底片动作，不以只在末帧出现目标物当成功。"
   },
   {
    "id": "camera-late-target-time-scoped-reveal",
@@ -808,7 +810,8 @@
     "file": "design-reference-library.md",
     "anchor": "camera-late-target-time-scoped-reveal"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "科技高架站已经批准 8 秒一镜：地面巡检员在左、左下黄方桩在近景，屋顶接应人必须到第 6 秒才被观众看到，两人台词不变。旧写“镜头对着两名巡检员和屋顶缓摇，最后拍接应人”容易把两人同时放进首帧。改写为三段同一方位：“0–4 秒，从地面巡检员及黄方桩定住起幅；只给地面人，屋顶接应人此时不在画内。4–6 秒，摄影机保持原机位向右上缓摇，先让同一黄桩向近侧画缘移出，再过原屋檐，不在途中先给接应人的轮廓或倒影。约 6 秒按原分镜首次露出屋顶接应人；6–8 秒停在屋檐与该人可识别的落幅，人物没有抢在摇动前走出来。既定台词归属与时窗不改。”如果实际分镜是人物从遮挡后走出，而不是本来已站在画外，忠实写那个动作；“画外不见”不等于“不存在”。首帧画面输入只保起幅中确实可见的人，若平台支持并已授权后续状态参考，在实际附件角色注明“仅用于揭示之后的身份／外观”，不为了给模型看就把人合进首帧；不能分配时优先经准分镜拆成可获得的阶段参考或另切，不许承诺仅写时码就保证实现。验收分别问“开头是谁、第一次看到谁的时间、镜头为什么转、停在哪里”，不能以末帧有对的人掩盖他提早露面。"
   },
   {
    "id": "runway-kling-custom-shot-roles-prop-state",
@@ -909,7 +912,8 @@
     "anchor": "kling4-edit-repeat-reveal-event-gate"
    },
    "mode": "返修",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "老资料片中同事第一次拉灰抽屉找回执，只露分格和旧白签，原样推回。尾镜第二次经过固定红扣拉开时，要在左后空格新增一只折角黑信封，旧白签在右前格必须可读，原来无台词且不开新灯。差写“参考视频，在抽屉里放黑信封，风格电影”。改写：“编辑 @Video1。首次拉开与完全推回的过程维持原样，首次空格不出现新物。仅当尾镜第二次拉开，固定红扣与前沿分离、原左后空格刚露出时，随原抽屉边可见 @Image1 的折角黑信封，平放在左后格；右前格旧白签不被遮，手、拉法、抽屉外板、机位与原尾幅不变。信封形态只由图1决定，不新增说话、音乐或回闪。”挂载标签按当前真实槽位，不能把网页 @ 号、尺寸或限制照搬 API。用同一选定片源和实际入口做前后对照；没获得提交授权不调用生成。"
   },
   {
    "id": "ark-seedance20-orbit-reveal-face-on-cue",
@@ -949,7 +953,8 @@
     "file": "design-reference-library.md",
     "anchor": "runway-crash-zoom-on-readable-look"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "玄幻镇灯亭既有石兽侧卧，右爪压在三角裂缝外，原剧本只让它把视线从门外移到门缝，不许起身。“开幅中近景，三角裂缝与右爪仍同框，石兽先看门外。它开始转眼朝门缝时，沿既定同侧视线方向快速收紧一次，到能见双眼和一小截原裂缝的位置立刻停，留到视线落定；右爪仍压原处，石兽不起身，不补发光或新表情。”裂缝必须持续当因果证据而窄近景保不住时，优先收至中近景而非大特写；没强制它始终入幅的镜头，也要保开幅和结尾身份、视线方向及同侧。这里只写原创提示词，未生成。"
   },
   {
    "id": "omni-duration-one-motion-reference",
@@ -1272,7 +1277,8 @@
     "anchor": "kling-o3-end-frame-or-multiprompt"
    },
    "mode": "平台或交付专项",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "： 修复师打开古钟侧门，接镜必须与一张带刻痕的齿轮图严格对位。首尾帧版写“她把盖门慢慢托开，阴影退出，刻痕露全后停住”，对照出口构图；若切点更重要而尾图只是示意，则用 O3 首帧 + 3 秒托门、3 秒阴影离开刻痕、2 秒停住，验段点与末尾可读性，不要求末帧复刻参考图。读取提交预览时确认两种参数从不共存。"
   },
   {
    "id": "veo-reference-eight-seconds-editable-four",
@@ -1293,7 +1299,8 @@
     "anchor": "veo-reference-eight-seconds-editable-four"
    },
    "mode": "平台或交付专项",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "： 参考案卷管理员形象，把抽屉拉开、拾起旧票并露出角标的动作写在前约 4 秒；角标可读后手稳在案边，眼睛仍看票，窗帘轻动，余段不追加转头或台词。剪辑核对从开头到有效出点能否保住“拉开→拾起→角标可读”；若角标到第 6 秒才看清，不把 4 秒处裁成一个无结果镜头。"
   },
   {
    "id": "seedance25-approved-draft-enhance",
@@ -1314,7 +1321,8 @@
     "anchor": "seedance25-approved-draft-enhance"
    },
    "mode": "平台或交付专项",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "： 女邮差扶住被风吹开的门，先稳门再递信，收件人确实接住才切。若 480p 已读得出两个动作却看不清信封压纹，可选增强；若手尚未碰门信就飞过去，重写起手和交接，不能在增强时多塞一句。记下已选草稿和确认时刻，增强片复查手、门和信在切点的状态。"
   },
   {
    "id": "h3-max-approved-prompt-expansion-baseline",
@@ -1335,7 +1343,8 @@
     "anchor": "h3-max-approved-prompt-expansion-baseline"
    },
    "mode": "镜头写作",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "： 灯塔巡检员先扣紧透明罩，再转灯舵；灯束只在舵指向海口后亮起，最后停在海图上同一个遮挡区。若结果自动先亮灯再碰罩，用原稿和不扩写设置保留基线；两段都看“扣紧→转动→发亮”是否可见，不因更亮更炫就判断改写更对。"
   },
   {
    "id": "seedance2-bitrate-compression-not-motion",
@@ -1356,7 +1365,8 @@
     "anchor": "seedance2-bitrate-compression-not-motion"
    },
    "mode": "平台或交付专项",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "： 桌边固定机位，手沿细格布边平移木尺，现有镜头姿势与速度都正确。先用源文件逐帧看，区分格线边缘断续的编码噪点和格纹本身错位；只有前者疑似压缩时才对照输出，验收格线可读且木尺动作未变。"
   },
   {
    "id": "runway-product-swap-hand-view-continuity",
@@ -1376,7 +1386,8 @@
     "anchor": "runway-product-swap-hand-view-continuity"
    },
    "mode": "返修",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "： 商铺演示员提起竹编手提篮，稍转侧身并放回台面。把道具换成同高同提梁位置的藤篮，准备正、侧面并保留清晰的原篮图；不要换成抱持式木箱。验收提梁与手的位置、转侧时纹样方向、落台接触和落下后的停留，任何一拍像穿手或漂浮都不能算通过。"
   },
   {
    "id": "happywan-extension-or-new-reference",
@@ -1396,7 +1407,8 @@
     "anchor": "happywan-extension-or-new-reference"
    },
    "mode": "续写",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "： 原片停在钟楼值守员的左手压住活页账本、右手正朝抽屉伸去。续镜正文写“左手仍压在翘起的纸角，右手接着向内拉开抽屉，停在木柄刚露出的地方”；如果把手形状非指定参考不可，则另做带图的抽屉特写，原片保留。验收接点手位与速度未重置、色温和构图不跳，且新出现的道具不会为了兼顾它而重演前半。"
   },
   {
    "id": "firefly-editor-frames-versus-motion-reference",
@@ -1418,7 +1430,8 @@
     "anchor": "firefly-editor-frames-versus-motion-reference"
    },
    "mode": "续写",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "： 收尾须切到后镜同一张桌牌：保留写好桌牌位置的尾帧，提示写“相机从柜沿缓慢右移，右移时前方空杯先向左掠过，桌牌最后固定在右侧三分线”，不写“完全复制参考摄影路线”。如果要的是与前镜绕同一弧线，就改走 Motion reference，末尾只要求桌牌重回右侧并后接可控的落版。验收先看必保项，再比较另一项是否够用；没开启的输入不要写成已传给模型。"
   },
   {
    "id": "luma-api-orbit-subject-anchor",
@@ -1439,7 +1452,8 @@
     "anchor": "luma-api-orbit-subject-anchor"
    },
    "mode": "续写",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "： 选列表可用的 “camera orbit left”，文字写：“展柜里的木鸟始终朝着展厅门口；镜头起幅从木鸟正面略偏右看过去，沿弧线绕向它的左侧，前景柜角掠过画面，最后露出左翼的三颗白点。”检查门口与柜角发生相对位移，白点是换机位才显露，而不是木鸟转身或画面裁切放大。"
   },
   {
    "id": "veo-negative-field-not-storyboard",
@@ -1460,7 +1474,8 @@
     "anchor": "veo-negative-field-not-storyboard"
    },
    "mode": "续写",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "： 主提示写“采访镜头固定在胸口以上，窗边受访者放下水杯后开口说话，背后公告栏的原纸不动”；负向字段列“底部字幕条、说话人姓名贴、动画贴纸”。不要写“任何文字”，否则连必须保留的公告纸也可能受影响。验收同时看公告纸是否保留、是不是又多出标题贴，不为示范而调用模型。"
   },
   {
    "id": "veo-motion-only-static-baseline",
@@ -1481,7 +1496,8 @@
     "anchor": "veo-motion-only-static-baseline"
    },
    "mode": "续写",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "已批图中裁缝的左手按着布边。提示写“左手仍压在桌沿，右手把布向自己拉半截；机位沿桌边小幅向右，桌角先掠过，布褶在停手后慢慢落平”。不重述服装颜色、店面美术和光影风格，也不因为拉布就另外增加风。验收袖口与桌角仍匹配原图，且真正发生拉布，不拿一次人物外观一致替代动作核查。"
   },
   {
    "id": "runway-last-frame-without-extend",
@@ -1502,7 +1518,8 @@
     "anchor": "runway-last-frame-without-extend"
    },
    "mode": "续写",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "上一镜到指尖按住电梯按钮、门仍闭合。新段用这帧开场：“指腹保持压在按钮上，按钮环亮起；门缝随即扩大，镜头保持原高度，不回到走廊拉远重拍。”对缝看按下是否只发生一次、门是否没有无故回关；若有持续铃声，在剪辑轨守住原时间。此例未调用模型。"
   },
   {
    "id": "general-visible-resistance-three-states",
@@ -1758,7 +1775,8 @@
     "file": "design-reference-library.md",
     "anchor": "general-cut-with-paused-hand"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "弱句：换近景继续递杯。实写：前镜切在杯底尚未离掌心；近景先见她拇指仍压住杯缘，接手者托住杯底后，交杯的人才松开。"
   },
   {
    "id": "general-offframe-response-pressure",
@@ -1777,7 +1795,8 @@
     "file": "design-reference-library.md",
     "anchor": "general-offframe-response-pressure"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "弱句：门外脚步逼近，他紧张。实写：画外鞋底擦地一声；镜头不离领料员，他停住盖章，手腕仍悬在纸上，等声音退去才抬眼。"
   },
   {
    "id": "general-light-reveal-first-surface",
@@ -1796,7 +1815,8 @@
     "file": "design-reference-library.md",
     "anchor": "general-light-reveal-first-surface"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "弱句：光扫过画面，她发现划痕。实写：侧光先从桌前沿滑过，随后贴到盒盖，凸起边线一闪；她手指停在盒盖上方，没有碰上去。"
   },
   {
    "id": "general-foreground-mask-exit-on-same-side",
@@ -1814,7 +1834,8 @@
     "file": "design-reference-library.md",
     "anchor": "general-foreground-mask-exit-on-same-side"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "弱句：人从柱后走出来。实写：她从左向右走，灰柱依次挡住提袋、肩、鞋；右侧先露出同一只提袋与右脚，步速没变，灰柱不动。"
   },
   {
    "id": "general-two-person-image-one-wearer",
@@ -1833,7 +1854,8 @@
     "file": "design-reference-library.md",
     "anchor": "general-two-person-image-one-wearer"
    },
-   "mode": "素材参考"
+   "mode": "素材参考",
+   "example": "弱句：两人参照合照。实写：合照只取左侧周理员的深灰短外套，以肩线和领口为准；右侧人物不作参考。另一人仍用已登记的孟师傅褐色围裙。"
   },
   {
    "id": "general-one-line-before-reaction-cut",
@@ -4201,7 +4223,8 @@
     "anchor": "luma-reframe-keep-truth-inside-original"
    },
    "mode": "返修",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "：旧：‘横屏重做档案递件场面，放大周围，电影感。’ 新：‘原竖幅居中保留人物、蓝本与手指交接，不重排。左右新区域仅延伸同面灰砖墙、低矮桌沿和左窗已存在的软阴影，砖缝沿原透视接续，两边不增人物、门牌、字符或手。’ 若 9:16 原片不缩裁、满高适配 16:9，源只占约 31.6% 的画宽，不为有意义的 68.4% 缺场景赌补画。"
   },
   {
    "id": "seedance-greenscreen-lock-performance-add-physics",
@@ -5097,7 +5120,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-shadow-turn-follows-only-approved-mask"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "挡片向原定一侧转过，墙上窄影滑离砖缝；墙角原反光和画框都不动，影停在已定边内。"
   },
   {
    "id": "d-existing-hold-ended-made-visible-by-empty-contact",
@@ -5114,7 +5138,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-existing-hold-ended-made-visible-by-empty-contact"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "两指移离已有盘口，原主光短时从缝里露出；旧盘仍坐实台面，不随指走也不弹跳。"
   },
   {
    "id": "d-material-reference-local-dull-edge-not-retime",
@@ -5131,7 +5156,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-material-reference-local-dull-edge-not-retime"
    },
-   "mode": "素材参考"
+   "mode": "素材参考",
+   "example": "前拍仍有原窄暖亮，后拍只在同一刻线边显出参考的哑质，石面其它区域不换色。"
   },
   {
    "id": "d-continuation-speech-already-ended-keep-room-tail",
@@ -5149,7 +5175,8 @@
     "anchor": "d-continuation-speech-already-ended-keep-room-tail"
    },
    "mode": "续写",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "接段人已闭口，原走廊的低背景声接在同一处；桌边手只续完原收回动作，不再念末句。"
   },
   {
    "id": "d-local-residual-light-cannot-track-old-carrier",
@@ -5167,7 +5194,8 @@
     "anchor": "d-local-residual-light-cannot-track-old-carrier"
    },
    "mode": "返修",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "余色只贴原台沿旧缺口，随离场人移动的误光层撤掉；肩部动作、原音与切点保持。"
   },
   {
    "id": "d-late-peek-reveals-only-approved-material-back",
@@ -5184,7 +5212,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-late-peek-reveals-only-approved-material-back"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "折缘短移后，粗哑里侧在原窄缝里露一线；外侧原纹还顶着遮挡，画面没取得背面全貌。"
   },
   {
    "id": "d-surface-ripple-does-not-travel-with-camera-pan",
@@ -5201,7 +5230,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-surface-ripple-does-not-travel-with-camera-pan"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "原浪纹仍向木岸靠拢；摇镜时岸上缺结向画框边移动，水纹不从岸线反退。"
   },
   {
    "id": "d-reference-density-not-new-effect-color",
@@ -5218,7 +5248,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-reference-density-not-new-effect-color"
    },
-   "mode": "素材参考"
+   "mode": "素材参考",
+   "example": "只借近密远疏的粒层，颜色仍按原定暖灰；在原表面边内逐散，参考图的蓝底不出场。"
   },
   {
    "id": "d-continuation-keep-camera-already-in-motion-no-soft-start",
@@ -5236,7 +5267,8 @@
     "anchor": "d-continuation-keep-camera-already-in-motion-no-soft-start"
    },
    "mode": "续写",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "近柱沿仍在从同一侧退出，前几帧保持这个退出势头；原远墙略移，镜头不重新静止再启动。"
   },
   {
    "id": "d-repair-ambient-reflection-wrong-frame-one-region",
@@ -5254,7 +5286,8 @@
     "anchor": "d-repair-ambient-reflection-wrong-frame-one-region"
    },
    "mode": "返修",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "只去掉柜玻璃左上角误现的旧灯罩，原演员袖影与邻面受光保留，柜外实景不改。"
   },
   {
    "id": "d-edge-shadow-phasing-avoids-new-world-source",
@@ -5271,7 +5304,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-edge-shadow-phasing-avoids-new-world-source"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "原桌边纹从亮转浅暗再复亮，暗带只越过已有短段，画框中无人新入。"
   },
   {
    "id": "d-short-flare-preserve-readable-prop-angle",
@@ -5288,7 +5322,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-short-flare-preserve-readable-prop-angle"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "原短光在扣边最薄处过一瞬，缺角底的暗轮廓仍清；余亮退回同一边。"
   },
   {
    "id": "d-reference-knit-direction-not-reassign-garment-side",
@@ -5305,7 +5340,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-reference-knit-direction-not-reassign-garment-side"
    },
-   "mode": "素材参考"
+   "mode": "素材参考",
+   "example": "只借粗经细纬的小反光；原袋仍在原侧缝下面，不移植参考衣上的口袋。"
   },
   {
    "id": "d-continuation-fluid-rest-respects-wet-dry-line",
@@ -5323,7 +5359,8 @@
     "anchor": "d-continuation-fluid-rest-respects-wet-dry-line"
    },
    "mode": "续写",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "起幅水线已贴原第二级，阶鼻哑边仍干；没有新的体积变化，或按新段的原定后势接。"
   },
   {
    "id": "d-repair-brief-duplicate-cast-edge-only",
@@ -5341,7 +5378,8 @@
     "anchor": "d-repair-brief-duplicate-cast-edge-only"
    },
    "mode": "返修",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "墙边只去除误多出的第二条灰袖，原角色袖口、脚下位和底声都照旧。"
   },
   {
    "id": "d-screen-status-color-does-not-light-subject-key",
@@ -5358,7 +5396,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-screen-status-color-does-not-light-subject-key"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "小窗旧色由淡蓝收成灰白，边框和窗旁手的原暖光不动；无新增界面内容。"
   },
   {
    "id": "d-water-bead-breaks-not-new-liquid-source",
@@ -5375,7 +5414,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-water-bead-breaks-not-new-liquid-source"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "已在台面的水滴擦过旧细槽，亮边分成两粒仍在现有湿区，槽上方没有第二滴。"
   },
   {
    "id": "d-reference-gloss-highlight-use-not-logo",
@@ -5392,7 +5432,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-reference-gloss-highlight-use-not-logo"
    },
-   "mode": "素材参考"
+   "mode": "素材参考",
+   "example": "只借上缘反光由亮到哑的柔边，原杯口薄度照旧，参考红记不出场。"
   },
   {
    "id": "d-continue-timer-display-already-at-confirmed-boundary",
@@ -5410,7 +5451,8 @@
     "anchor": "d-continue-timer-display-already-at-confirmed-boundary"
    },
    "mode": "续写",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "原小盘显示在尾帧已静止，接段仍对同一刻线；人按既定动作离开，不让数字再次跳动。"
   },
   {
    "id": "d-local-repair-tool-display-reflects-second-symbol",
@@ -5428,7 +5470,8 @@
     "anchor": "d-local-repair-tool-display-reflects-second-symbol"
    },
    "mode": "返修",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "左边原指示保持，右边错误复制的同色亮形回到原暗状态；玻面纹理和人物经过动作不改。"
   },
   {
    "id": "d-pause-cut-after-breath-not-new-visible-exhale",
@@ -5445,7 +5488,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-pause-cut-after-breath-not-new-visible-exhale"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "原窗台细线始终不变，他的手平放在固定木边；停顿内不冒气息，按既定时点才切。"
   },
   {
    "id": "d-confirmed-overhead-glint-defines-current-eyeline-only",
@@ -5462,7 +5506,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-confirmed-overhead-glint-defines-current-eyeline-only"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "窗梁上端只闪过原设的一线，眉眼略抬，入画面积仍看不见梁后的东西。"
   },
   {
    "id": "d-use-approved-rough-wall-reference-not-its-crack",
@@ -5479,7 +5524,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-use-approved-rough-wall-reference-not-its-crack"
    },
-   "mode": "素材参考"
+   "mode": "素材参考",
+   "example": "沿用本墙连续边，原白漆微起伏压出一线柔亮；参考上的暗裂不迁移，不提前现异变。"
   },
   {
    "id": "d-continue-settled-loose-paper-one-corner-still-in-air",
@@ -5497,7 +5543,8 @@
     "anchor": "d-continue-settled-loose-paper-one-corner-still-in-air"
    },
    "mode": "续写",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "纸面压在原桌纹上，右近角仍微离面，按原方向回贴；边上旧折线不换。"
   },
   {
    "id": "d-local-repair-pupil-not-turn-entire-head",
@@ -5515,7 +5562,8 @@
     "anchor": "d-local-repair-pupil-not-turn-entire-head"
    },
    "mode": "返修",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "保原下巴与肩对着门，短时瞳向回到原柜边；眼外肤质、受光和台词保持。"
   },
   {
    "id": "d-dust-slips-off-only-approved-side-after-stop",
@@ -5532,7 +5580,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-dust-slips-off-only-approved-side-after-stop"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "原盒已停在台边，边沿的小尘沿现有斜面一侧滑落，盒盖和盒脚没有再动。"
   },
   {
    "id": "d-two-existing-surfaces-keep-aligning-after-refocus",
@@ -5549,7 +5598,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-two-existing-surfaces-keep-aligning-after-refocus"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "后面的原刻槽渐清，前面环口变柔但仍高于原台线，二者对位没移动。"
   },
   {
    "id": "d-reference-edge-glare-not-inherit-mirror-subject",
@@ -5566,7 +5616,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-reference-edge-glare-not-inherit-mirror-subject"
    },
-   "mode": "素材参考"
+   "mode": "素材参考",
+   "example": "只借玻边粗粒把亮分成细段，玻中不照出参考人影，原近侧墙边还是唯一实背景。"
   },
   {
    "id": "d-continuation-cast-already-out-leave-empty-margin",
@@ -5584,7 +5635,8 @@
     "anchor": "d-continuation-cast-already-out-leave-empty-margin"
    },
    "mode": "续写",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "首拍门边已空，原次要人物仍按既定位置弯身拾件；没有刚离镜者的袖口掠回。"
   },
   {
    "id": "d-local-repair-scope-screen-text-wrong-blank-area",
@@ -5602,7 +5654,8 @@
     "anchor": "d-local-repair-scope-screen-text-wrong-blank-area"
    },
    "mode": "返修",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "清掉原木牌上唯一误字，旧木纹与边缘阴影连续不变；手从框前经过的遮挡照旧。"
   },
   {
    "id": "d-foreground-becomes-slight-silhouette-not-total-blackout",
@@ -5619,7 +5672,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-foreground-becomes-slight-silhouette-not-total-blackout"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "近人肩内压暗成一条旧轮廓，后桌原砝码和桌纹仍可辨，近层只留原窄边光。"
   },
   {
    "id": "d-equipment-door-shuts-light-sliver-not-indicator-off",
@@ -5636,7 +5690,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-equipment-door-shuts-light-sliver-not-indicator-off"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "侧板合上，原门边细白被盖到只剩一点，板上旧纹还在；箱里情况没有新揭示。"
   },
   {
    "id": "d-reference-handheld-light-rough-falloff-no-new-beam-axis",
@@ -5653,7 +5708,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-reference-handheld-light-rough-falloff-no-new-beam-axis"
    },
-   "mode": "素材参考"
+   "mode": "素材参考",
+   "example": "原手灯亮面沿地板旧缝向外变暗；借参考的软落边，不把灯挂上方，也不添可见光柱。"
   },
   {
    "id": "d-continue-mid-opening-only-unopened-gap-changes",
@@ -5671,7 +5727,8 @@
     "anchor": "d-continue-mid-opening-only-unopened-gap-changes"
    },
    "mode": "续写",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "原门先已有半扇视野，首拍那条露出的地砖没有再被盖，门只按既定方向继续余程。"
   },
   {
    "id": "d-repair-only-silent-profile-mistimed-caption",
@@ -5689,7 +5746,8 @@
     "anchor": "d-repair-only-silent-profile-mistimed-caption"
    },
    "mode": "返修",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "清掉原听者侧面旁误出现的一行字，头发边、原墙纹和原声时窗不变。"
   },
   {
    "id": "d-finish-shadow-during-pause-without-object-move",
@@ -5706,7 +5764,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-finish-shadow-during-pause-without-object-move"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "改前「暗影掠过人」；改后「双脚仍落在原砖缝两侧，门框投下的影边从左鞋尖滑到砖缝另一端，鞋与衣摆始终不移」"
   },
   {
    "id": "d-ordered-audience-applause-in-background-zone",
@@ -5723,7 +5782,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-ordered-audience-applause-in-background-zone"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "改前「他拿着夹页，掌声还在」；改后「画外舞台右侧的旧掌声照常延续；镜头里的双手分别握紧夹页两边，没有跟拍」"
   },
   {
    "id": "d-visible-object-expire-without-shared-material-expire",
@@ -5740,7 +5800,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-visible-object-expire-without-shared-material-expire"
    },
-   "mode": "素材参考"
+   "mode": "素材参考",
+   "example": "改前「金属盒外观转变」；改后「黄贴纸的卷角离开盒盖后垂到侧边；刚露的盒盖仍是原灰底，两道旧划痕接着盒角」"
   },
   {
    "id": "d-exact-crease-carryover-not-repeated-cause",
@@ -5758,7 +5819,8 @@
     "anchor": "d-exact-crease-carryover-not-repeated-cause"
    },
    "mode": "续写",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "改前「手抓住袖子拉紧布料，然后抬臂」；改后「袖口内侧仍收着上镜留下的斜褶；他维持原手位抬臂，褶线随抬臂向肘弯走」"
   },
   {
    "id": "d-only-loose-bead-stops-not-attached-charm",
@@ -5776,7 +5838,8 @@
     "anchor": "d-only-loose-bead-stops-not-attached-charm"
    },
    "mode": "返修",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "改前「红珠滑到鞋边」；改后「地面那粒脱落红珠滚到鞋外侧停住；扣环上系住的三粒始终随衣角原位摆动」"
   },
   {
    "id": "d-render-white-hot-spine-amber-flame-sheath",
@@ -5793,7 +5856,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-render-white-hot-spine-amber-flame-sheath"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "改前「金色火光闪过石门」；改后「掌根前的白热线顶住去向，外层金橙翻成扇骨沿轴展开，赤色焰缘从扇尖往回翻；扇骨迎上石门前才亮到最强，飞光碎屑随外围折向两侧」"
   },
   {
    "id": "d-firelight-bounce-on-fixed-character-and-set",
@@ -5810,7 +5874,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-firelight-bounce-on-fixed-character-and-set"
    },
-   "mode": "素材参考"
+   "mode": "素材参考",
+   "example": "改前「金焰照亮所有东西」；改后「火纹过人前侧，右眼一点金白反点闪出，原暗丝袖的褶脊接连升暖，背墙木框只在朝手一沿浮起细光；扇面滑过后先灭眼中亮点，木框回旧色」"
   },
   {
    "id": "d-define-flare-air-layer-and-subject-silhouette",
@@ -5827,7 +5892,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-define-flare-air-layer-and-subject-silhouette"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "改前「满屏炫光烟雾然后消失」；改后「镜头掠过右缘时镜面短划一条银紫纹，离开亮源便收窄；柱后雾还停在梁下，紫白锋仍沿走廊掠进，锋尾退去才让近处栏杆重新露全」"
   },
   {
    "id": "d-space-before-contact-then-flatten-the-luminous-edge",
@@ -5844,7 +5910,8 @@
     "file": "design-reference-library.md",
     "anchor": "d-space-before-contact-then-flatten-the-luminous-edge"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "改前「光闪一下铁片就掉落」；改后「铁片斜飞过第三根栏木，前缘迎上橙色弧面；弧面在铁片上沿凹出一道窄口，再从两角分开，铁片失去原速度，沿既定方向掉落」"
   },
   {
    "id": "d-continue-crest-from-current-radius-into-visible-payoff",
@@ -5862,7 +5929,8 @@
     "anchor": "d-continue-crest-from-current-radius-into-visible-payoff"
    },
    "mode": "续写",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "改前「切广景，蓝光重新冲出」；改后「切到院门外，现有蓝环已经越过第二层阶，前两阶仍收着淡蓝，环边沿原来同心方向推到院角才凝亮；边缘退净，已开的石窗保持原位」"
   },
   {
    "id": "s48-two-energy-layers-cross-not-mix",
@@ -5879,7 +5947,8 @@
     "file": "design-reference-library.md",
     "anchor": "s48-two-energy-layers-cross-not-mix"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "左侧棱状白边向内崩下一格，右侧暗红丝边沿同一道接缝向外铺开；两方边界保持有黑缝可辨。"
   },
   {
    "id": "s48-glare-reveals-result-before-fog",
@@ -5896,7 +5965,8 @@
     "file": "design-reference-library.md",
     "anchor": "s48-glare-reveals-result-before-fog"
    },
-   "mode": "素材参考"
+   "mode": "素材参考",
+   "example": "金线压到左肋，左侧亮缘收薄，金属面上的折纹先横露一格，然后灰从折纹后方向前扩散。"
   },
   {
    "id": "s48-contrast-shadow-motion-before-full-brightness",
@@ -5913,7 +5983,8 @@
     "file": "design-reference-library.md",
     "anchor": "s48-contrast-shadow-motion-before-full-brightness"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "偏低的白沿先抽短扶手下的硬影，侧木仍黑；白沿跨过去之后扶手阴影回到先前尺度。"
   },
   {
    "id": "s48-physical-scale-lock-over-break-within-shot",
@@ -5930,7 +6001,8 @@
     "file": "design-reference-library.md",
     "anchor": "s48-physical-scale-lock-over-break-within-shot"
    },
-   "mode": "镜头写作"
+   "mode": "镜头写作",
+   "example": "冻板仍相对锁扣占原来宽度，只有相触一边裂开；两端都不膨胀，开缝后的粉尘沿锁扣右侧离开。"
   },
   {
    "id": "s48-handoff-force-stays-directional-over-cut",
@@ -5948,7 +6020,8 @@
     "anchor": "s48-handoff-force-stays-directional-over-cut"
    },
    "mode": "续写",
-   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。",
+   "example": "前镜白弧已散，下一镜只有滚向阶下的三道碎影，亮度跟原环境一道落回去，人物循同一侧看。"
   }
  ],
  "sceneEffectCards": [

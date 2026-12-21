@@ -395,7 +395,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "levitation-gap-before-loss-and-ground-response"
-   }
+   },
+   "example": "墨色碑片原悬在断线石台上，缺口对着台面一枚方铆。0–2秒石底与铆之间留一指宽冷亮缝，值守人原左手平举；2–3秒左腕按原动作松下，碑的一角先下去，缝变窄但仍见，不加闪电；3–4秒同缺口旁的底角压住已有方台，缝从这里消失，薄灰才从方铆旁往两边摊开，另一侧台角和旁边人鞋保持可读；末拍只见碑斜靠原台，值守人退半步按原稿继续。若原稿说尘里没看清落哪，就停在第二拍加已定遮挡并删落定，不能让烟凭空替观众作证。"
   },
   {
    "id": "seam-repair-contact-core-and-quiet-trail",
@@ -460,7 +461,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "settled-effect-before-character-reentry"
-   }
+   },
+   "example": "：魔法造纸坊干纸絮已经从槽里喷满房间；只需证明学徒仍守在闸柄。固定斜广角，后窗横格和画右红陶罐保留，左下柄原位。峰值纸絮贴过镜头但不抹掉前后空间；先留半拍，纸团落成低丘、后窗重见但左侧人没露；同一只手扶着始终没换位的闸柄，左肩顺手撑起，把局部纸絮顶成小脊，絮屑掉回原堆。后镜从已经撑起接，留肩边纸絮和闸柄，不清空地面、不再演一遍。若镜长挤，删炫光和额外飞片，不删落地余态与原位的锚。"
   },
   {
    "id": "retain-one-affected-surface",
@@ -476,7 +478,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "retain-one-affected-surface"
-   }
+   },
+   "example": "两列水滴先都在玻璃上往下滑。作用过去后上部恢复流动，只有贴窗格的一列暂时向上拉成线；停在那里切，不叠另一个飞光。"
   },
   {
    "id": "visible-delay-in-one-frame",
@@ -492,7 +495,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "visible-delay-in-one-frame"
-   }
+   },
+   "example": "铸字厂关门后薄纸帘没有动，指针再跳一格，纸帘底边才从右端开始抬升。"
   },
   {
    "id": "effects-occlude-proximate-source-only",
@@ -508,7 +512,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "effects-occlude-proximate-source-only"
-   }
+   },
+   "example": "展箱里白光只覆盖靠玻璃的指尖，后墙竖线仍然清楚；亮度回落，人物才把手从玻璃上收回来。"
   },
   {
    "id": "stunned-actor-one-moving-reference",
@@ -524,7 +529,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "stunned-actor-one-moving-reference"
-   }
+   },
+   "example": "听见诊室叫了旧姓名，角色动作停在半扣外套，指尖渐紧；近处滚轮椅仍滑出画面，空调声没断。"
   },
   {
    "id": "local-cue-before-wide-effect",
@@ -540,7 +546,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "local-cue-before-wide-effect"
-   }
+   },
+   "example": "脚边灯盘先少一格玻璃反光，角色抬手，切远景灯带沿同方向逐段熄到走廊尽头。"
   },
   {
    "id": "effect-moves-around-a-fixed-edge",
@@ -556,7 +563,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "effect-moves-around-a-fixed-edge"
-   }
+   },
+   "example": "门外流动雾压到关闭的木门，只有下缘窄缝挤进一条，门板的暗色仍完整。"
   },
   {
    "id": "practical-effects-end-on-object-not-frame",
@@ -572,7 +580,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "practical-effects-end-on-object-not-frame"
-   }
+   },
+   "example": "冷雾退过镜面，最后一小片露出原有划痕后才切；演员袖口上的水珠依然留着。"
   },
   {
    "id": "effect-starts-before-feedback-follows-later",
@@ -588,7 +597,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "effect-starts-before-feedback-follows-later"
-   }
+   },
+   "example": "近桌台灯下白纸先突然显蓝，修书人收手；架后同伴听到椅脚声才探头，第二层亮处随后铺到地面。"
   },
   {
    "id": "effect-visibility-dependent-on-background-motion",
@@ -604,7 +614,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "effect-visibility-dependent-on-background-motion"
-   }
+   },
+   "example": "烘干架后墙直线经过暖气上方短暂发颤，上下线段原位置，纸片轮廓没被特效覆盖。"
   },
   {
    "id": "surface-reaction-trails-source-with-a-limit",
@@ -620,7 +631,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "surface-reaction-trails-source-with-a-limit"
-   }
+   },
+   "example": "假想冰晶沿玻璃边蔓到纸夹处停止，右侧玻璃仍通透，纸夹背后没有凭空生长。"
   },
   {
    "id": "puddle-response-only-on-wet-contact",
@@ -636,7 +648,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "puddle-response-only-on-wet-contact"
-   }
+   },
+   "example": "等车人绕道踏干板，快递员跨进井盖旁的凹水，只有那一步抛出水滴打在袋底。"
   },
   {
    "id": "gust-separates-light-paper-from-stable-mass",
@@ -652,7 +665,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "gust-separates-light-paper-from-stable-mass"
-   }
+   },
+   "example": "漏窗一阵风把贴纸卷走，夹板留在原地，角色追视的是落在门边的纸角。"
   },
   {
    "id": "mist-clears-leaves-local-waterline",
@@ -940,7 +954,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "sound-motion-contact-and-tail"
-   }
+   },
+   "example": "：旧“抽屉关上，响起很震撼的金属音”。C：“旧档案柜抽屉滑到原有限位，面板与柜框齐平，手停推。”若只允许一下同步声，D：“抽屉碰到限位时，只响一次短促碰声。”若已有已授权的本地分层混音，滑轨摩擦只在移动时有，触点响一次，此后无持续摩擦。验收先静音标移动和到位帧，再在允许的音轨上听触点是否被已有声音盖过、是否重复；不要用最大峰替代接触定位。"
   },
   {
    "id": "costume-motion-two-drivers",
@@ -1153,7 +1168,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "soft-limb-pad-load-release"
-   }
+   },
+   "example": "三脚软胶搬运球拎着已认可的灰匣穿过黄线，硬地接缝不可动、三根短足的根部都留在原三角位，无需增加眼睛或灯。0–1.5 秒拍斜侧中低景，右前软足还在空中呈圆垂，左侧足垫以扁宽底压在黄线前的同一点；1.5–2.5 秒同一右前足在黄线外侧触硬地，先看见底贴上，再见足缘向外摊一圈，左足还没离地；2.5–4 秒重心交过去，左足离地后才收回圆胶滴，右前落脚不能跟着滑，也不让未参与的后足同步鼓起。放下匣子若原剧本未写，这一镜不加。B 只补同一脚垫的圆垂、压宽两状态小图及原三脚接点示意；C 把离地回形交给下一拍，不用满地震波。D 写“右前脚先触原硬地再压宽，左脚接触点保留到松开；地面不凹陷”，不承诺精确力学或物理生成。验收逐拍问是足在变，还是地在变；能指出当前哪足支撑、哪足离地，截取着地点与黄线的距离应在同一承重段不滑。"
   },
   {
    "id": "prop-offer-support-below-live-core",
@@ -1234,7 +1250,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "maintain-direction-across-vanishing"
-   }
+   },
+   "example": "演员向场右迈入蒸汽帘，下一视角以地砖边作为轴线，让他从画面左入、继续奔向右侧检票口。"
   },
   {
    "id": "reverse-view-lock-unique-vertical-mark",
@@ -1250,7 +1267,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "reverse-view-lock-unique-vertical-mark"
-   }
+   },
+   "example": "楼梯转角固定一根比其余栏杆高的立柱：正拍它挡住人物半身，反拍它落在同一人物背后，位置没有换层。"
   },
   {
    "id": "threshold-first-step-before-reverse",
@@ -1266,7 +1284,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "threshold-first-step-before-reverse"
-   }
+   },
+   "example": "送花人左脚踩进室内一侧的湿脚垫，屋主看到鞋印才撤后半步；反打垫上的这一处鞋印仍在前景，谁让出的空间很清楚。"
   },
   {
    "id": "overhead-position-then-acting-height",
@@ -1282,7 +1301,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "overhead-position-then-acting-height"
-   }
+   },
+   "example": "俯拍标两人共用铜尺，桌面高度沿铜尺切过去，先看到谁撤手，再看到对面迟到的目光。"
   },
   {
    "id": "pan-with-reading-stop-not-object-speed",
@@ -1298,7 +1318,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "pan-with-reading-stop-not-object-speed"
-   }
+   },
+   "example": "图书管理员横移一排档案盒，镜头先随手，到露出缺号间距时略停，再跟手推入新盒。"
   },
   {
    "id": "relocate-with-a-ground-plane-landmark",
@@ -1314,7 +1335,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "relocate-with-a-ground-plane-landmark"
-   }
+   },
+   "example": "送货人经过一块缺角砖才左转；反拍门边仍见同一缺角，而脚底已朝砖缝另一条轴线。"
   },
   {
    "id": "pan-around-occluder-preserve-same-focus-plane",
@@ -1330,7 +1352,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "pan-around-occluder-preserve-same-focus-plane"
-   }
+   },
+   "example": "主角一直停在壁灯旁，镜头从模糊栏杆后横移，先藏住再显出她，看清的平面始终是脸与手里的开信刀形纸刀。"
   },
   {
    "id": "plan-portrait-foreground-before-wide-reveal",
@@ -1346,7 +1369,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "plan-portrait-foreground-before-wide-reveal"
-   }
+   },
+   "example": "前景修鞋人肩贴门框右边，扩大后右边仍见同一门框，工作桌从画面左侧逐渐进入。"
   },
   {
    "id": "turn-corner-reveal-with-sightline-height",
@@ -1362,7 +1386,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "turn-corner-reveal-with-sightline-height"
-   }
+   },
+   "example": "矮柜边露出一截红线，眼平拐过门框才发现它系在老收据上；低机位不抢先显示柜面。"
   },
   {
    "id": "foot-slowdown-before-turning-back",
@@ -1378,7 +1403,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "foot-slowdown-before-turning-back"
-   }
+   },
+   "example": "她走到车棚拐角，听见门卫读出旧称，右脚先停稳，外侧肩才撤回，下一镜视线追到门卫。"
   },
   {
    "id": "temporary-support-frees-one-working-hand",
@@ -1394,7 +1420,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "temporary-support-frees-one-working-hand"
-   }
+   },
+   "example": "把分装箱一边搭上售票台，左臂还挡住底边，右手才去拿掉卡住箱口的号码牌。"
   },
   {
    "id": "operator-brakes-before-cart-comes-to-rest",
@@ -1410,7 +1437,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "operator-brakes-before-cart-comes-to-rest"
-   }
+   },
+   "example": "走廊书箱小车被值班员举掌叫停，推车者先推杆抬腕收力，车沿还向前滑一截，再和地砖缝相齐后停稳。"
   },
   {
    "id": "stalled-opening-resumes-after-grip-change",
@@ -1426,7 +1454,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "stalled-opening-resumes-after-grip-change"
-   }
+   },
+   "example": "徽章收纳盒盖卡在内衬，右手第一次抬到半指停住，左手压住盒底后右手顺侧缘取出。"
   },
   {
    "id": "serving-tray-two-hand-weight-transfer",
@@ -1785,7 +1814,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "dust-missing-shape-discovery"
-   }
+   },
+   "example": "：守门人开柜，先看到横板角上积灰，镜头略偏露出干净的方印；手摸到方印边才顿住。静音核对空位与积灰是否同框、推镜时痕迹是否稳。"
   },
   {
    "id": "pan-ahead-to-unseen-sound",
@@ -1817,7 +1847,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "frame-space-on-weight-shift"
-   }
+   },
+   "example": "： 修表师回答客户时仍站在柜后；听见学徒压低声音认领那块表，他先抽回撑柜的手，眼睛转向左侧。镜头略让出左边柜门，当他跨到学徒身边就停；学徒始终没挪，柜门边线仍在。静音回看三张关键姿态，应看出修表师主动从柜内走出来，不是学徒走近，也不是镜头先空等。看不清就先补扶手松开这拍，不加甩镜。"
   },
   {
    "id": "existing-footage-plants-missing-payoff-evidence",
@@ -1833,7 +1864,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "existing-footage-plants-missing-payoff-evidence"
-   }
+   },
+   "example": "： 结尾要靠茶馆老窗半开时木牌的影子刚好遮住记号。可从晨间现有窗框、整理木牌两个镜头借出短段，接一个桌面补画，让影子自然扫过标记一次，不提前解释之后为何有用。试读时，第一次看能指出木牌会投影；到结尾才理解用意，且没有误以为早场已有人刻意掩盖。"
   },
   {
    "id": "two-planes-delay-notice",
@@ -1849,7 +1881,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "two-planes-delay-notice"
-   }
+   },
+   "example": "诊所门口，护工在左前景收伞。雨水甩净后，他把伞沿放低；右后景候诊者隔着玻璃把手里的号码牌反扣。护工抬眼时已经错过那个动作。"
   },
   {
    "id": "plausible-wrong-read-then-evidence",
@@ -1865,7 +1898,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "plausible-wrong-read-then-evidence"
-   }
+   },
+   "example": "先见门槛上一串湿点，以为有人进来；等视线跟到上檐才见水沿滴下来，滴点正对门槛。两处都在原场，人物改去关上窗而不是追出门。"
   },
   {
    "id": "doorframe-occluded-reaction-after-result",
@@ -1881,7 +1915,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "doorframe-occluded-reaction-after-result"
-   }
+   },
+   "example": "展厅门内看不到管理员的脸，先见挂签从门内滑到白砖上，再切走廊侧，看他已收回手、盯着没来取签的人。"
   },
   {
    "id": "reaction-reveal-after-focus-rack",
@@ -1897,7 +1932,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "reaction-reveal-after-focus-rack"
-   }
+   },
+   "example": "窗口前的人把传票递出，白纸掠过前景；纸一落，焦点转到后排，原本扶门的人已把指尖蜷回去。"
   },
   {
    "id": "audience-first-character-confirmation-frame",
@@ -1913,7 +1949,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "audience-first-character-confirmation-frame"
-   }
+   },
+   "example": "顾客埋头找零钱，观众在柜台下已经看到失卡跟收银员纸夹露出同一角。收银员抽夹时卡边刮响，顾客才抬眼，拇指还停在半分出的硬币上。"
   },
   {
    "id": "repeat-sound-identifies-source",
@@ -1929,7 +1966,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "repeat-sound-identifies-source"
-   }
+   },
+   "example": "校工听见近两响、隔一拍第三响后放下杯；窗外三只铁桶被雨滴敲出同样节奏。"
   },
   {
    "id": "show-two-readings-before-confirming-one",
@@ -1945,7 +1983,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "show-two-readings-before-confirming-one"
-   }
+   },
+   "example": "走廊湿鞋印可来自打扫或有人回来；直到开门后门内侧门垫也留同样断纹，才排除只擦外面的解释。"
   },
   {
    "id": "three-object-inventory-one-difference",
@@ -1961,7 +2000,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "three-object-inventory-one-difference"
-   }
+   },
+   "example": "夜巡时三盏一模一样的灯都按座向左，次日其中一盏灯把影子投向右侧，角色看见才停住。"
   },
   {
    "id": "cover-object-order-reveal-intent",
@@ -1977,7 +2017,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "cover-object-order-reveal-intent"
-   }
+   },
+   "example": "桌上有纸带、相框和旧门牌；把门牌包裹在相框背后并封好时，才看出主人打算把两件都带走。"
   },
   {
    "id": "change-focus-to-discover-remaining-quantity",
@@ -1993,7 +2034,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "change-focus-to-discover-remaining-quantity"
-   }
+   },
+   "example": "柜员指尖掠过排空的小抽屉，抽屉边都有编号印痕；镜头最后落在唯一顶住她手指的最后一枚号码牌。"
   },
   {
    "id": "dont-hide-info-behind-abstract-blur",
@@ -2009,7 +2051,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "dont-hide-info-behind-abstract-blur"
-   }
+   },
+   "example": "邮单一开始被压在圆杯底，只露邮局栏；杯被端起，签收名字随完整纸面露出，不用整张画面虚化。"
   },
   {
    "id": "shared-object-asymmetric-angle-of-knowledge",
@@ -2025,7 +2068,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "shared-object-asymmetric-angle-of-knowledge"
-   }
+   },
+   "example": "两人都看见行李箱躺在椅上；靠窗的人看见面向自己的修补缝，门边的人仍只见光面。"
   },
   {
    "id": "same-silhouette-revealed-through-use",
@@ -2041,7 +2085,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "same-silhouette-revealed-through-use"
-   }
+   },
+   "example": "半露的圆环像握柄，移开布帘才见演员把它套在卷轴上当止滑圈；缺口仍在同一侧。"
   },
   {
    "id": "turn-evidence-through-existing-light-strip",
@@ -2057,7 +2102,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "turn-evidence-through-existing-light-strip"
-   }
+   },
+   "example": "靠门的条光只照出钥匙牌一端，主角旋转牌片后读到背面的刻字，灯源没换。"
   },
   {
    "id": "expired-ticket-proof-not-current-admission",
@@ -2494,7 +2540,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "flat-reframe-keep-painted-plane"
-   }
+   },
+   "example": "水墨纸片风的巡堤人读出手中原刻痕，左手和青色双折伞保持同一边，背后左门旧斜缺和右边竖梁是原画，其相对几何不换。0–1.5 秒先用同侧的半身让观众认门与人；1.5–2.5 秒从原画坐标沿手和刻痕的方向轻收幅，允许裁掉最外边框，但看得到的斜缺与梁不得长出新侧面、交换遮挡次序，不拉伸刻痕；2.5–4 秒停在能读出处的画幅，原窗内人物不走位，只有已经批准的拇指轻抬。B 不为这镜补建门背；若同一平面且要精确，授权的高分辨原图或同视点合成源可做等比重取景，画幅安全区先验；若人物离开原画平面并遮住另一物，转相应空间方案。D 写“保同一正侧视角，缓慢收取原画范围至手与表情；背景共用同一纸面，不横向绕、不开出门后景”，不写驱动模型用特定焦段而许诺无视差。验收：各抽首中末，看同一条门缝的方向、梁遮挡关系和刻痕仍可对上，观众理解成更容易看原动作，不是穿过门口进了新地方。不是模型实测。"
   },
   {
    "id": "whip-pan-land-new-answer-same-space",
@@ -2510,7 +2557,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "whip-pan-land-new-answer-same-space"
-   }
+   },
+   "example": "站房里修灯员已经依照剧本看向画右的旧观察窗，压力盘的指针已停在低位。开头取他的中近景，已批准的侧目先发生；机位留在原侧，紧接着向右快速横摇，左侧画框边缘作为与平面墙的短过渡，模糊只覆盖中间的空墙；到原窗右侧的铜标附近减速，把同一压力盘和低位指针拍清，再留一拍。压力盘在镜头开始前就已停住，别让甩过去才触发指针、不要新加响声或补一道闪光。若 9:16 落幅切掉原窗，先站近盘一点仍保一处窗框斜缺；若落幅和读数不能同镜稳定，以侧目硬切保信息。B 提供原站房可见墙段和读数近图；C 锁方向、甩出点及第一帧可读依据；D 写清“侧目后，原地向右快速摇转，短暂扫过空墙；到原压力盘立即停稳，先前已在低位的指针可辨”，不靠写“强烈晃动、极致冲击”充节奏。"
   },
   {
    "id": "aerial-to-ground-three-scales-one-route",
@@ -2526,7 +2574,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "aerial-to-ground-three-scales-one-route"
-   }
+   },
+   "example": "修仙送药人在盐谷要进三孔石闸，旧俯视图已设定右侧羊肠路、两条平行盐沟、闸边缺角红旗。① 高位大远景：先认两沟夹着地脊，沿既有地脊短移，在三孔闸仍处右侧时停；人物脸不必看清。② 中尺度斜俯：同一右侧三孔闸和缺角红旗辨得出，保留由画左下通向闸口的路，不改变分岔。③ 地面低位：只靠近已经拍板的路，把原旗留在可辨的位置，拍角色对应既定入闸动作或药袋落点；不增设另一扇闸，也不用羽毛和光束硬遮地理不一致。若高远景和地面都能读出同一入口与方向，优先省中景；若高位只能辨地形、低位只能辨近物，就留中景负责空间翻译。B 只交一张共用俯视母图，以及该路线的远端/中段/脚下取景卡；C 先选每一景的读点、方向和切点，必要时取已定路段，不拉长航拍当氛围；D 按同版镜号写，不把三段糅成穿越光效。验收静音看两次：第一遍指出去哪里，第二遍能用原闸、旗和分岔把地面接回俯视。"
   },
   {
    "id": "worm-eye-fixed-opening-figures-enter-edge",
@@ -2542,7 +2591,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "worm-eye-fixed-opening-figures-enter-edge"
-   }
+   },
+   "example": "科技维修槽，原剧已定外侧只有一名检修员先看，第二名随后在另一侧探头；槽内人还没获准听到对白。C 挑槽底正仰，先给矩形上口、左下角原缺扣及一块空的顶灯反光；左侧来人先用额头和工帽半边挡住左缘，等这一眼被认出才让右侧的眼和鼻梁越过右缘，中央亮带不完全封死，槽壁和缺扣不滑、不变成扭曲洞口。若两个人的身份是这一拍的信息，至少留一处够读脸或服装标志的灰面，别只给两个同形逆光团；身份需保密时反向只留轮廓。B 用原开口母图与两侧探入位置标注，不多画坑口；D 写“相机在槽底直向上、起幅先空、左来再右、只从边缘逐步遮灯，原缺扣和中间一线亮区保持”。9:16 若挤没第二侧，先改批准的取景比例或把反应分镜，不把人放反方向。验收：不听声也能回忆先前哪一边空、第一人从哪一侧进入、最后还剩多少上方空间。"
   },
   {
    "id": "crane-back-up-over-shoulder-drop-reveal",
@@ -2558,7 +2608,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "crane-back-up-over-shoulder-drop-reveal"
-   }
+   },
+   "example": "科技塔检修员已经站在狭窄上层端台，人物凝视下面的白灯，不动、不讲话。0–1 秒右肩后三分之四近取景，左缘保一小截原有黄缺口栏杆，只看雾和下方一团虚白。1–3 秒相机仍在同侧，沿不穿栏的有效路径退远、略抬，从肩外依次露出原脚下断台边、端台与下一层的真实高度差；人物没有倒退、换边或漂浮。3–5 秒减速停住，画内同见靴底踩原端台、黄缺口栏杆、下一层白灯；白灯处于原批准位置，不让雾吞没落幅，也不给另一个新地标。B 只给已定母图同一立面与上下两级位置；C 画肩、脚沿、下层灯的首中末；D 写“人物位置不动；摄影机同侧后移兼抬高；肩外渐露脚沿；上层驻足点与下层灯同框停稳”，不要用“镜头拉开一点，科技感”省略落幅。若批准空间容不下机位线、只有平面图或模型偷移脚点，则用同侧肩后近景接已批准全景，不靠生成未定几何。验收是落幅能指出人物站在哪、原灯在下一层哪里，不以运动幅度作为冲击力。"
   },
   {
    "id": "axial-roll-upright-fixed-world-anchor",
@@ -2574,7 +2625,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "axial-roll-upright-fixed-world-anchor"
-   }
+   },
+   "example": "旧水塔里女工刚从原侧卧位张眼，原稿不许房间移动；第一拍以她视线看原黄左门柱、低在其下的黑磨痕和红灭火盒，画框轻微右低；第二拍机位不前进、不绕人、同一画心上的门与红盒只随整个取景回正；第三拍门柱竖直停半拍，正好看清原同事手里没有掉下的油灯，再按原稿接回客观机位。世界内门、盒、重力、同事和原台词不改变；光照方向不转，油灯没有无故晃响。从“房间旋转扶正，镜头越靠越近”改为“仅画框绕视线回正，原红盒相对门柱距离和大小守住、回正后停”，不用另生世界效果。若原稿需真看见人物跌倒和落地而非她的主观，只用客观机位，不套此条。"
   },
   {
    "id": "repeated-reading-window-moving-world",
@@ -2640,7 +2692,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "reflection-geometry-before-reveal-pan"
-   }
+   },
+   "example": "：夜店员走近柜台，直到压在柜角的旧玻璃框恰好照到侧门，脚才落住；视线偏过去后镜头跟过去交出站在门边的人。拿掉框偏转角后，应该看不见，不能透明穿墙。"
   },
   {
    "id": "fixed-two-shot-withdraw-and-return",
@@ -2720,7 +2773,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "crane-crowd-to-held-evidence"
-   }
+   },
+   "example": "： 旧车站临时物资登记，从二层扶栏望见两队人隔着服务台排队。下降至靠旧蓝柱的登记员，保住她右袖与腰侧右手是连着的，最后沿袖口停在她拇指压住的缺角铜牌；其他人仍按原方向排队，不突然冻结。把三张关键帧给没读剧本的人看，应能指出铜牌属于谁、在台哪一侧；若需靠旁白才能说明持有人，拉长中位，不只放大尾帧。"
   },
   {
    "id": "landmark-twice-around-occluder",
@@ -2736,7 +2790,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "landmark-twice-around-occluder"
-   }
+   },
+   "example": "画面左缘的旧钟有破一角的上框。守夜人沿柜台绕到钟后，切到柜台另一端时，先看见那处缺角和钟脚旁黄色方砖；他的右脚踩过该砖后才看清脸。中间不再插一段已走过的路。"
   },
   {
    "id": "merge-prop-evidence-and-reaction",
@@ -2752,7 +2807,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "merge-prop-evidence-and-reaction"
-   }
+   },
+   "example": "登记员把钥匙扣推到前景亮处，手停；中景同伴才看见号码，扶着柜沿没接。按原有视线在同一镜内从扣子转到停住的手；号码太小才给独立镜。"
   },
   {
    "id": "handover-foreground-position",
@@ -2768,7 +2824,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "handover-foreground-position"
-   }
+   },
+   "example": "合唱排练前排领唱一直挡住老师的谱架；老师把谱架转给临时领唱，旧领唱向后让出完整一步，镜头不动。"
   },
   {
    "id": "hold-body-weight-through-prop-loss",
@@ -2784,7 +2841,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "hold-body-weight-through-prop-loss"
-   }
+   },
+   "example": "撤走垫在长凳下的木楔时凳面一斜，撑在上面的人肘先下坠，再用桌沿稳住，桌边水杯颤了一下。"
   },
   {
    "id": "bodyweight-handoff-before-release",
@@ -2800,7 +2858,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "bodyweight-handoff-before-release"
-   }
+   },
+   "example": "店员搀老人从长椅站起，肘先压住店员前臂，右掌再落到柜面，腕线上移后店员才缓缓抽手。"
   },
   {
    "id": "reweight-after-interrupted-departure",
@@ -2816,7 +2875,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "reweight-after-interrupted-departure"
-   }
+   },
+   "example": "妹妹听见旧小名时前脚仍朝出口，后脚却压实，一寸寸把栏门拉回来。"
   },
   {
    "id": "actor-rhythm-changes-after-mistake",
@@ -2832,7 +2892,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "actor-rhythm-changes-after-mistake"
-   }
+   },
+   "example": "收银员原本按两拍折收据，察觉说错名字后第一折偏了，停一拍把角按平，再抬眼递回。"
   },
   {
    "id": "small-action-reads-despite-crowd-tempo",
@@ -2848,7 +2909,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "small-action-reads-despite-crowd-tempo"
-   }
+   },
+   "example": "乘客鱼贯伸手刷卡，主角把卡举到一半停住，前人继续走开，留下身侧一掌宽的视缝，看清她把卡转向背面。"
   },
   {
    "id": "prop-resistance-reveals-decision-in-two-movements",
@@ -2864,7 +2926,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "prop-resistance-reveals-decision-in-two-movements"
-   }
+   },
+   "example": "取退货单时纸先卡在夹板上，他拉出来后本能要撕，却自己松开，把平展纸放回柜台。"
   },
   {
    "id": "wait-for-real-weight-before-release",
@@ -2880,7 +2943,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "wait-for-real-weight-before-release"
-   }
+   },
+   "example": "年轻人接来装满手稿的纸箱，箱底落侧掌后手肘沉了一下，他才抬眼问要不要全搬。"
   },
   {
    "id": "play-hesitation-as-rhythm-with-the-other-person",
@@ -2896,7 +2960,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "play-hesitation-as-rhythm-with-the-other-person"
-   }
+   },
+   "example": "甲肩膀随吸气略抬，乙同时把唯一保温杯推到二人中线；甲把话咽回去，先把杯盖松一圈。"
   },
   {
    "id": "move-past-observation-window-occlusion",
@@ -2912,7 +2977,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "move-past-observation-window-occlusion"
-   }
+   },
+   "example": "维修员横移到观察窗右侧才看见水槽刻度，左位只能看到上沿和盖板。"
   },
   {
    "id": "move-eye-height-to-seated-decision-maker",
@@ -2928,7 +2994,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "move-eye-height-to-seated-decision-maker"
-   }
+   },
+   "example": "坐着的录音员掌握播出键，站着的主持人只能等；转到座位高度，画面留住主持人搭着的桌角。"
   },
   {
    "id": "side-by-side-whisper-receiver",
@@ -2944,7 +3011,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "side-by-side-whisper-receiver"
-   }
+   },
+   "example": "公开评画时两位志愿者并肩等评分，左边的人稍朝右肩偏头，右邻手中签到纸短停，远侧评委仍看图。"
   },
   {
    "id": "over-table-oblique-keeps-actor-effort",
@@ -2960,7 +3028,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "over-table-oblique-keeps-actor-effort"
-   }
+   },
+   "example": "糊信封时半身还坐在案边，右腕从前臂连到折线，两边材料收拢后仍看得见肘部放松。"
   },
   {
    "id": "similar-carriage-windows-establish-separation",
@@ -3171,7 +3240,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "world-change-cutaway-material-proof-return-wide"
-   }
+   },
+   "example": "原稿已定：封印解开后同一古谷解冻，见过的原石桥和右岸缺口照旧；人物不做第二次施法。第一幅宽景保旧桥与右岸缺口，暖光可以先进入，但仍保在原稿先后顺序。第二幅近取同处桥脚的旧刻线和朝下冰壳，拍原剧情批准的细证据，比如霜壳离开原缝、露出深石面并留一滴顺旧缝下行的水；只给一个能判断状态的动作，不做新火光、字幕、解说或改刻线。第三幅回看仍认得桥、缺口和水位的宽景，桥脚入暖、两岸开放范围按原剧情，没解冻到的位置别擅自全亮。B 复用地形母图和同一冰壳局部的前后两态；C 写明宽幅交范围、近幅交实体证据及切回的识别锚；D 各镜保各自状态，根据需要把色移留给后期，别用滤镜替代冰壳、刻线和滴水的实际状态。验收：把三幅统一灰度，若还说不出是解冻而非转暖调，改那一拍物证；如果确切位置不该同一，宽幅不得谎认同处。"
   },
   {
    "id": "moving-carrier-threshold-inside-to-outside",
@@ -3187,7 +3257,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "moving-carrier-threshold-inside-to-outside"
-   }
+   },
+   "example": "既定滑车载抄表员从白盐巷滑到露台，原稿刹车在出洞后，不加腾空。乘员右手始终抓原弯铜扶杆、眼睛看前方；下一画幅车行方向穿向偏左的梯形亮口，画面右边门腿浅缺角在切前露一拍，轨条仍清楚；接露台左侧远景，同一缺角随外侧视角落在门腿对应位置，蓝车从该口向外沿原弯轨走，不从端面另一侧凭空出现；先见车过门，再按原剧情制动，不新增对白、白帧和爆尘。如果外景第一帧只给车在远处，应把落点靠回洞口或补两幅之间的廉价桥接，而不是改原地形。"
   },
   {
    "id": "found-motion-cross-time-cut",
@@ -3203,7 +3274,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "found-motion-cross-time-cut"
-   }
+   },
+   "example": "：现在拧停坏留声机的手向左；过去祖父同向收起同一个转盘。切后留旧漆与新窗框的差异。让人指出哪一镜到了过去，以及想到过去是因为什么。"
   },
   {
    "id": "reverse-path-world-transition",
@@ -3235,7 +3307,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "dark-shot-light-evidence-before-face"
-   }
+   },
+   "example": "： 灯塔储物间只有侧窗飞进一条雾光；检修员位于窗边阴影，先把手里断掉一齿的钥匙举进窄光带。拇指确认断口后，她将钥匙收回胸前，自己前倾半步，窗光才擦过下眼睑，眼神从核对变成停住。静音看三帧先能指出哪件物变了、再看到谁认出来；如果前后只有亮暗跳变而读不出伸手与前倾，就改站位，不用爆闪或凭空增灯。"
   },
   {
    "id": "quiet-route-to-crowded-arrival",
@@ -3251,7 +3324,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "quiet-route-to-crowded-arrival"
-   }
+   },
+   "example": "： 两个孩子在钟楼下碰头，远处纸灯已经越过院墙；以同一朝向越过拱门后切手递灯杆、脚避开一截彩绳、脸上扫过一片暖灯，最后在同伴看见最大的灯时停一拍。静音审一遍，应画得出入口方向，也能指明哪一刻情绪从期待变成亲眼看见；去掉任意两张同类型灯笼特写，节奏不应反而变清楚。"
   },
   {
    "id": "flashback-return-on-unfinished-table-action",
@@ -3267,7 +3341,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "flashback-return-on-unfinished-table-action"
-   }
+   },
+   "example": "： 四人桌边争执时一人说“我没拿过那枚章”，姐姐把茶杯推到桌中央，杯底碰到章盒。插入前夜同一盒内已经空掉的一眼，回到现在以杯沿停住和对面问“那盒呢？”完成应答。检查读者能分清谁否认、空盒发生在何时、闪回只证实章不在而不证明窃取者。试剪丢掉回桌动作时若像跳到新场，就先修回来，不加解释旁白。"
   },
   {
    "id": "protect-performance-repair-background-continuity",
@@ -3283,7 +3358,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "protect-performance-repair-background-continuity"
-   }
+   },
+   "example": "： 园圃工人读到撤园公告的瞬间抬手又放下，最好的那次拍摄缺了上一镜穿过花坛的独轮推车。安排同机位补录推车在墙根缓缓经过，保持在人物身后、不越过手臂。连看前后两镜，既确认推车行进无折返，也确认目光仍落在放手那一刻。"
   },
   {
    "id": "ending-bare-consequence-assembly",
@@ -3299,7 +3375,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "ending-bare-consequence-assembly"
-   }
+   },
+   "example": "老店关张的尾段原有告别、收拾、三次回望。先只连“店主最后把钥匙交给新租客”“自己从门内走到外侧，把手从招牌上收回”“新租客在他走远后亮起第一盏灯”。若冷读者还以为店主只是出门买东西，补上交接时原有的一句“以后你开门”，其余回望仍不补。原结局与人物决断不改。"
   },
   {
    "id": "mid-force-cut-without-rewind",
@@ -3315,7 +3392,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "mid-force-cut-without-rewind"
-   }
+   },
+   "example": "窗手推开卡住的玻璃，前镜结束于玻璃抵住半开的挡块，手还压住。后镜从另侧见挡块被顶偏后继续开，不再把原先闭合重推一遍。"
   },
   {
    "id": "replay-same-event-new-viewpoint",
@@ -3331,7 +3409,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "replay-same-event-new-viewpoint"
-   }
+   },
+   "example": "第一次从取件窗口左侧只见柜员合上抽屉；第二次站到走廊右侧，借抬起的同一窗板看见他先把一张待处理卡推到外沿。"
   },
   {
    "id": "transition-overlap-gesture-not-completion",
@@ -3347,7 +3426,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "transition-overlap-gesture-not-completion"
-   }
+   },
+   "example": "上一场展柜合上；下一场同方向落下的是食堂餐盘，金属落桌轻响替了锁扣声，餐盘后是全新的环境。"
   },
   {
    "id": "wait-compressed-by-state-delta",
@@ -3363,7 +3443,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "wait-compressed-by-state-delta"
-   }
+   },
+   "example": "候诊者指尖压在热饮杯盖上，旁边窗沿有一浅道水线；切同一窗沿的水线缩短，再回杯子已不冒汽，指尖还在杯盖同一槽位。"
   },
   {
    "id": "time-jump-through-absent-owner",
@@ -3379,7 +3460,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "time-jump-through-absent-owner"
-   }
+   },
+   "example": "闭摊前奶奶把蓝围巾挂门旁；跳到开市的反向人流，挂钩只剩围巾压出的皱，桌上少摆一份早餐。"
   },
   {
    "id": "cut-between-routines-interrupted-same-count",
@@ -3395,7 +3477,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "cut-between-routines-interrupted-same-count"
-   }
+   },
+   "example": "公共楼道报时灯闪第三下，楼上还在系鞋带，切楼下看到同一闪光的墙面反射，管理员正把垫子抖开。"
   },
   {
    "id": "foreground-sound-exit-frame-to-new-location",
@@ -3411,7 +3494,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "foreground-sound-exit-frame-to-new-location"
-   }
+   },
+   "example": "缝纫机声随工坊卷帘降下退到远处，切车棚雨滴砸金属顶，先露挡雨帘形状，再接近处滴答。"
   },
   {
    "id": "step-foley-rhythm-changes-surface-at-cut",
@@ -3427,7 +3511,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "step-foley-rhythm-changes-surface-at-cut"
-   }
+   },
+   "example": "雨靴离开空心木桥，切至同只脚踩向石阶，咚声止而石面水响起。"
   },
   {
    "id": "reverse-cut-on-completed-lid-closure",
@@ -3443,7 +3528,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "reverse-cut-on-completed-lid-closure"
-   }
+   },
+   "example": "工作台前盖扣咔一声，下镜盒沿已经平，收件人只在封口放一张透明签。"
   },
   {
    "id": "cut-on-look-stopping-with-fresh-stimulus",
@@ -3459,7 +3545,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "cut-on-look-stopping-with-fresh-stimulus"
-   }
+   },
+   "example": "码头远望的角色眼睛在画左固定，下一镜从楼梯间脚铃摇响起，先见独特的灰蓝防滑条，再露去敲门的人。"
   },
   {
    "id": "same-paging-voice-new-receiver",
@@ -3475,7 +3562,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "same-paging-voice-new-receiver"
-   }
+   },
+   "example": "候船室先听开船通知，切到外头维护房的桌面小喇叭，窄声道续半句，工人放下手里的螺母。"
   },
   {
    "id": "one-moving-marker-aligns-simultaneous-views",
@@ -3491,7 +3579,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "one-moving-marker-aligns-simultaneous-views"
-   }
+   },
+   "example": "前镜腕部压下闸杆，门外同一杆的短尾刚露出时切过来，下一镜只用短尾继续下降确认时点。"
   },
   {
    "id": "time-jump-through-later-pickup",
@@ -3507,7 +3596,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "time-jump-through-later-pickup"
-   }
+   },
+   "example": "午前仓管把校好的一组卷筒排在架顶；切到窗光退后，晚班只拿走其中唯一绑麻带的一卷。"
   },
   {
    "id": "reorient-only-after-visible-crossing",
@@ -3523,7 +3613,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "reorient-only-after-visible-crossing"
-   }
+   },
+   "example": "导览员贴着展台背边走到左端，始终经过那条白地砖，再从新侧与游客对视。"
   },
   {
    "id": "broadcast-to-room-one-voice-cut",
@@ -3964,7 +4055,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "perform-texture-on-glyph-change"
-   }
+   },
+   "example": "修仙藏书阁旧刻印要在原铜牌上显出既定“开卷”；外圈像黏蜡收拢并回弹，中央原缺边和同一个挂钉不能摇，不给守印者新台词，也不添音乐。先画 ① 铜牌旧形、外圈只在左下凸起；② 同一凸起拖出一小条、短暂出现唯一一处气泡破开；③ 外圈归稳、原“开卷”能读。声音三层分权：口播或既有原声不动；拟音只在第二拍短促贴变形，稳定后不要继续冒泡；若现场本无环境声需求不另铺底。为“蜡黏拉”试一个有短粘连尾的拟音，别统一给 UI 电子叮声；而角色手指真的碰牌时，另保当时原接触声，不借气泡代替。B 交既定字形和外圈两张关键状态；C 标清该响的具体一处和可读窗口；D 可写“左下外圈蜡状贴在铜牌上拉长，单个小泡破开后外圈收住，原字稳定清楚”，精确同步或必须逐字无误用授权后期分层，不能承诺模型按帧生声。验收先静音找唯一活动边与原字；再开声核拟音只归属于可见变化，能听清原句，不把牌写成真正漏液。"
   },
   {
    "id": "guarded-listener-prop-boundary-in-conversation",
@@ -3980,7 +4072,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "guarded-listener-prop-boundary-in-conversation"
-   }
+   },
+   "example": "档案室里，业务员绕着桌角热情介绍，审核员原先已拿着一块灰夹板，按原剧情她先保留意见，到对方把原文件放稳才点头。C 三拍：① 给业务员手势更大和略前探；切入审核员时仍是原左手扶板，夹板保持胸骨以下，无需把它一抬到眼睛前；眼睛只从对方移到空着的落件位置，右手指尖沿原板边收紧。② 用同侧两人构图交真实距离和原桌角；近处板边替听者留出一层，但不替她把板当盾拍，也不让业务员跨越原边界或挡住她的脸。③ 文件在原处落稳后，审核员只把原板沿降半掌、点头；不添台词、不把同意提前。若剧本未要求松动，就保原握位，仅留视线反应。B 只交原已定道具与原手的前后姿态，不重画人物主脸。D 对每人写“允许动哪部分、何时变、哪只手和什么不动”，别一句“两个角色情绪都很激动”。验收把对白静音也能分出主动与谨慎，交谈两人的位置和同一块夹板没跳，动作结束前没有越权改变关系。"
   },
   {
    "id": "cross-material-gesture-echo-same-geography",
@@ -4030,7 +4123,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "rigid-mask-reaction-visible-stop"
-   }
+   },
+   "example": "：瓷面看门人磨钥匙时听到孩子没回来，钥匙停在半圈，面具慢慢向空凳偏。消音看头、肩、手同框，固定笑脸不变也能说出何时听懂。"
   },
   {
    "id": "preparation-gesture-choice-reversal",
@@ -4046,7 +4140,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "preparation-gesture-choice-reversal"
-   }
+   },
+   "example": "：钟表匠出门前顺畅上紧要送的表，看到礼盒旧徽记只剩下徒弟那一半，再上表只转半圈，然后把礼盒放回桌面。静音看片的人要能指出他为什么停、最后走没走。"
   },
   {
    "id": "listener-checks-contradiction-without-exposure",
@@ -4142,7 +4237,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "shared-task-after-wounding-line"
-   }
+   },
+   "example": "： 散场后两人照例把展板搬回储藏间。甲托起自己一端，乙半拍后才抬；进门时顺势一起避开门槛，放下后甲把手留在板沿，乙只把门挂好，没有回身。关掉声音也应能看出他们仍能配合工作、但前一场的话没被收回；若被读成冷战升级或彻底和解，先改收尾的停留和视线，不补解释对白。"
   },
   {
    "id": "conversation-replies-stop-landing",
@@ -4158,7 +4254,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "conversation-replies-stop-landing"
-   }
+   },
+   "example": "： 闭店的修琴铺里，学徒每报一项正常维修，店长就敲一下笔盖接话；报到一把上周已经退回的琴，他照样提起笔却没敲，拨弦的店外声也恰好停下。学徒继续翻页，店长却按住收琴簿。验收先静音：应能看出何时不再是闲聊；再开声：音效只放大那一下空拍，不提前替观众宣布反转。"
   },
   {
    "id": "dialogue-preparation-before-confession-hold",
@@ -4174,7 +4271,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "dialogue-preparation-before-confession-hold"
-   }
+   },
+   "example": "： 夜班结束前，学徒在画外解释钥匙为什么还没交，画面先留在师傅收拾抽屉的手上；听见“我过了桥才发现”时师傅停下，镜头随后回到两人同框。学徒把钥匙推回去才承认“我没敢进门”，不抢切反打，等师傅决定接不接。只听音轨要能跟住同一说话人；静音要能看出从敷衍到等待的动作变化。"
   },
   {
    "id": "observable-animal-response-cues",
@@ -4190,7 +4288,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "observable-animal-response-cues"
-   }
+   },
+   "example": "： 搬家当天，孩子把旧围巾放入打开的纸箱。狗从过道探头，先看孩子，再低头把下巴放在露出箱沿的围巾上；切回孩子压箱盖的手停住，把围巾留下。若反应镜被删，孩子的停手像无因；若动作过大撞翻整个箱子，反而夺走了孩子的选择。"
   },
   {
    "id": "inanimate-object-as-listener",
@@ -4206,7 +4305,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "inanimate-object-as-listener"
-   }
+   },
+   "example": "： 告别值班室时，两个夜班同事给旧挂钟留了一张交班表。近景里新人问“今天也走得慢？”他抬眼向上等，同框可见秒针已停；老同事顺着他的视线看过去，仍把表压在钟下，自己接话“明天我来调”。静音也应读出他们在等钟，不是在看墙上另一处；秒针不因戏剧需要突然跳动。"
   },
   {
    "id": "choose-line-coverage-for-turning-word",
@@ -4222,7 +4322,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "choose-line-coverage-for-turning-word"
-   }
+   },
+   "example": "： 店长说“柜子是我锁的，你不用替我解释”。版本一从头拍店长；版本二让店长在同框里说话，镜内学徒听见“我”时才放下已经举到一半的钥匙，句尾留在那个动作上。若选择第二版，前一镜先让钥匙进入同一只手；后一镜不能又从原高度开始。验收看谁承担责任、学徒因哪个词停下，不用靠闪回或把台词切成两份才能解释。"
   },
   {
    "id": "listener-half-beat-after-interrupted-speech",
@@ -4238,7 +4339,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "listener-half-beat-after-interrupted-speech"
-   }
+   },
+   "example": "帐房说“那只箱子不是给……”半路停住。切到伙计，手已摸到箱扣却还没抬；他等了半拍，才把箱子悄悄往自己脚边挪。"
   },
   {
    "id": "break-routine-keep-head-down",
@@ -4254,7 +4356,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "break-routine-keep-head-down"
-   }
+   },
+   "example": "店员前两次都把外送单夹进门边。第三张上手时，里间有人说下班后要查门边柜；他照常捻纸角，手到离夹子一指处停下，改把纸放进自己的围布口袋，没抬眼。"
   },
   {
    "id": "same-source-through-a-view-change",
@@ -4270,7 +4373,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "same-source-through-a-view-change"
-   }
+   },
+   "example": "缝纫机在玻璃隔间里持续嗒嗒声；镜头切到隔间外时逐渐变闷，节拍没停，也没有又响一次开机。等待的人从手背放松显示听熟那声音。"
   },
   {
    "id": "exit-crowd-through-a-motivated-gap",
@@ -4286,7 +4390,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "exit-crowd-through-a-motivated-gap"
-   }
+   },
+   "example": "送餐员开门通过，旁边人退半步扶盘，主角侧肩贴着墙从那个间隙退出队伍。"
   },
   {
    "id": "unseen-partners-timed-by-audible-work",
@@ -4302,7 +4407,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "unseen-partners-timed-by-audible-work"
-   }
+   },
+   "example": "墙这边的人在钉画框，听见另一边拉开桌抽屉便停住，等滑轨合拢后按原节奏续钉。"
   },
   {
    "id": "room-activity-quietens-in-causal-order",
@@ -4318,7 +4424,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "room-activity-quietens-in-causal-order"
-   }
+   },
+   "example": "排练室管理员关掉台侧节拍器，领奏者先停手，后排顺着停下，离得远的小号手仍收完手里一段。"
   },
   {
    "id": "swallowed-interruption-without-audible-word",
@@ -4670,7 +4777,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "light-passes-but-contact-alone-leaves-evidence"
-   }
+   },
+   "example": "帘底浅亮先经过门边，触到原钩下缘才留一线微亮，旁边木纹没变。"
   },
   {
    "id": "second-platform-takes-load-before-first-retracts",
@@ -4686,7 +4794,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "second-platform-takes-load-before-first-retracts"
-   }
+   },
+   "example": "木盘从柜台齐平移到侧翼，盘底压在侧翼旧白线之后，柜台小托板才收回。"
   },
   {
    "id": "fixed-mark-compares-opposite-side-chip",
@@ -4702,7 +4811,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "fixed-mark-compares-opposite-side-chip"
-   }
+   },
+   "example": "柜门盖头第一眼像双角都破；沿已定轴换侧后看两个铆钉，原右侧被遮，左侧的缺口仍在。"
   },
   {
    "id": "three-person-two-eyelines-before-reverse",
@@ -4718,7 +4828,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "three-person-two-eyelines-before-reverse"
-   }
+   },
+   "example": "木桌右侧人隔原桌角问后位，近席继续按着单页，只有后位抬眼接住。"
   },
   {
    "id": "voice-continues-occluder-reveals-evidence-before-listener",
@@ -4734,7 +4845,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "voice-continues-occluder-reveals-evidence-before-listener"
-   }
+   },
+   "example": "原发声延续，近肩移出一线，柜角上的淡裂先读清，听者这时停住已经伸出的手。"
   },
   {
    "id": "scene-handoff-one-state-difference-per-lane",
@@ -4750,7 +4862,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "scene-handoff-one-state-difference-per-lane"
-   }
+   },
+   "example": "门厅上镜尾态是推车前轮已经越过蓝缝，后轮还在外侧；下镜同侧起幅保蓝缝和两轮位置，只看后轮过线，末拍两个轮子都在线内。蓝缝、机位轴线和推车方向不重选。"
   },
   {
    "id": "pass-marker-distinguishes-finished-from-almost",
@@ -4766,7 +4879,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "pass-marker-distinguishes-finished-from-almost"
-   }
+   },
+   "example": "收伞架推进侧柜，最前腿早已进柜；保柜底短黑线，到后腿完全越过再切柜外角色继续整理。原稿不关门，不为了结束好看补关门。"
   },
   {
    "id": "silent-wide-proves-a-specific-open-gap",
@@ -4782,7 +4896,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "silent-wide-proves-a-specific-open-gap"
-   }
+   },
+   "example": "石厅里已定两扇屏风不合，固定宽景同时留左屏脚、右屏脚和两脚之间始终连着的半块地砖；没有新增尘光。下一镜沿原路进入，演员无需当场解释。"
   },
   {
    "id": "moving-object-after-occlusion-keeps-lane-not-screen-side",
@@ -4798,7 +4913,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "moving-object-after-occlusion-keeps-lane-not-screen-side"
-   }
+   },
+   "example": "送布卷的小车先到中轨缺钉边，被立柱挡一拍；反侧看去它仍在中轨，驶过末端起翘处，旁轨白块在小车后面没有被越过。"
   },
   {
    "id": "inner-voice-continues-while-separate-reply-waits",
@@ -4814,7 +4930,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "inner-voice-continues-while-separate-reply-waits"
-   }
+   },
+   "example": "柜前她心里一问，抄录人继续沿已定线划过一格。稍后她确实开口，把已经要递出的票搁到柜边；抄录人才按原稿抬头应答。"
   },
   {
    "id": "two-same-color-effects-distinct-contact-timing",
@@ -4830,7 +4947,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "two-same-color-effects-distinct-contact-timing"
-   }
+   },
+   "example": "前层细光先贴边，后层较宽的淡影仍隔着同一木格；第二拍它才照到另一条原纹。"
   },
   {
    "id": "held-object-overshoot-across-edit",
@@ -4846,7 +4964,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "held-object-overshoot-across-edit"
-   }
+   },
+   "example": "既定小铃挂点不动，牵扯消失后边沿还稍过一条槽纹，侧视接镜从同一偏角回落。"
   },
   {
    "id": "old-mark-becomes-visible-not-created-by-light",
@@ -4862,7 +4981,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "old-mark-becomes-visible-not-created-by-light"
-   }
+   },
+   "example": "遮板原按设定滑开，斜亮露出踏板旧凹边，凹缩轮廓与初见的一小段暗边对得上。"
   },
   {
    "id": "foreground-effect-preserves-background-role",
@@ -4878,7 +4998,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "foreground-effect-preserves-background-role"
-   }
+   },
+   "example": "前栏油亮退到原边，远袖仍沿原轨整理挂片，只在俯斜一瞬能看见两个层位并存。"
   },
   {
    "id": "speaker-offscreen-tail-does-not-transfer",
@@ -4894,7 +5015,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "speaker-offscreen-tail-does-not-transfer"
-   }
+   },
+   "example": "原声音继续说完最后一字，门里接镜的人只把手贴回旧桌沿，仍不说话。"
   },
   {
    "id": "after-holder-exits-only-current-anchor",
@@ -4910,7 +5032,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "after-holder-exits-only-current-anchor"
-   }
+   },
+   "example": "人握着原亮件穿出门侧；现镜只读已设停在石缝边的一道哑亮，没有手伸回或新光团。"
   },
   {
    "id": "walk-through-fixed-zero-voice-window",
@@ -4926,7 +5049,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "walk-through-fixed-zero-voice-window"
-   }
+   },
+   "example": "候门人从原墙缝抬脚，沿台边经过旧空架，最后停在浅窗前；整段从头到尾不新增发声。"
   },
   {
    "id": "one-object-reveals-new-state-through-turn",
@@ -4942,7 +5066,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "one-object-reveals-new-state-through-turn"
-   }
+   },
+   "example": "面上哑层一掀，侧缺口始终在同一手拇指下；泛亮只出现在新显面，不多一件一样的东西。"
   },
   {
    "id": "passerby-not-replacement-at-empty-station",
@@ -4958,7 +5083,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "passerby-not-replacement-at-empty-station"
-   }
+   },
+   "example": "近层经过旧木脚从右侧离去，里面原座不被占；远人沿原岗位收手，两种动作不共享方向。"
   },
   {
    "id": "listener-moves-silently-under-other-voice",
@@ -4974,7 +5100,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "listener-moves-silently-under-other-voice"
-   }
+   },
+   "example": "画外仍说原尾句，听者闭口挪到原标旁，完成的动作只有挪步与收住；地面声音不替对面发言。"
   },
   {
    "id": "high-lip-stops-low-effect-on-screen",
@@ -4990,7 +5117,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "high-lip-stops-low-effect-on-screen"
-   }
+   },
+   "example": "淡光爬过矮槽，在原凸沿下收成短线，凸沿后干面保持哑色。"
   },
   {
    "id": "shared-stop-retains-separate-routes",
@@ -5006,7 +5134,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "shared-stop-retains-separate-routes"
-   }
+   },
+   "example": "近人刚过座背时远人已到原柱外；原信号后两处各停，近远仍分明。"
   },
   {
    "id": "highlight-gone-outline-still-present",
@@ -5022,7 +5151,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "highlight-gone-outline-still-present"
-   }
+   },
+   "example": "锡边照过时最亮，光斑撤走后同一缺口仍与桌纹相邻。"
   },
   {
    "id": "moving-view-not-moving-occluder",
@@ -5038,7 +5168,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "moving-view-not-moving-occluder"
-   }
+   },
+   "example": "接镜后柱不挡袖了，但柱底仍落同一格；人继续升起的原手已过檐下。"
   },
   {
    "id": "silent-reaching-keeps-visible-gap",
@@ -5054,7 +5185,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "silent-reaching-keeps-visible-gap"
-   }
+   },
+   "example": "手在旧门扣前停住，暗隙仍透出门板纹，整框无新增声音。"
   },
   {
    "id": "c-ridge-catches-effect-before-shadow-crosses",
@@ -5070,7 +5202,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-ridge-catches-effect-before-shadow-crosses"
-   }
+   },
+   "example": "灰槽内一团薄辉卡在凸脊内侧，远面的细倒光越过线，外侧原细砂未动。"
   },
   {
    "id": "c-release-tension-handle-stays-at-anchored-rest",
@@ -5086,7 +5219,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-release-tension-handle-stays-at-anchored-rest"
-   }
+   },
+   "example": "扶住书架的人卸掉前顶力，前袖斜褶放松，拇指仍贴原角。"
   },
   {
    "id": "c-one-camera-sees-residue-another-angle-cannot",
@@ -5102,7 +5236,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-one-camera-sees-residue-another-angle-cannot"
-   }
+   },
+   "example": "正侧镜见柜内浅划痕；另一侧只见柜沿延伸，痕所在凹边完全被挡。"
   },
   {
    "id": "c-fixed-background-worker-survives-short-insert",
@@ -5118,7 +5253,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-fixed-background-worker-survives-short-insert"
-   }
+   },
+   "example": "门房已收过架上半叠纸；近镜看旧印半拍，回全景他只收下半叠，不重新把手伸向第一张。"
   },
   {
    "id": "c-offscreen-tail-ends-before-confirmed-response",
@@ -5134,7 +5270,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-offscreen-tail-ends-before-confirmed-response"
-   }
+   },
+   "example": "原尾音还在，门内的人手停桌沿；声收净后一拍才把既有钥匙往自己这侧拨。"
   },
   {
    "id": "c-second-color-zone-keeps-first-pulse-endpoint",
@@ -5150,7 +5287,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-second-color-zone-keeps-first-pulse-endpoint"
-   }
+   },
+   "example": "看旧面板两角小灯先后泛青，中间磨砂格始终哑，亮区各有停点。"
   },
   {
    "id": "c-rigid-corner-follows-pivot-not-screen-translation",
@@ -5166,7 +5304,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-rigid-corner-follows-pivot-not-screen-translation"
-   }
+   },
+   "example": "工位的旧长板绕靠住地垫的一角偏开，远端跨过浅槽，接点仍在地垫旧污边。"
   },
   {
    "id": "c-comparison-size-uses-same-depth-reference",
@@ -5182,7 +5321,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-comparison-size-uses-same-depth-reference"
-   }
+   },
+   "example": "两个旧罩在门口看似等宽，侧角读到前罩靠前一格，原后罩大口仍落在同一条旧横木后。"
   },
   {
    "id": "c-held-wide-front-and-back-lines-take-turns",
@@ -5198,7 +5338,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-held-wide-front-and-back-lines-take-turns"
-   }
+   },
+   "example": "两名近席仍按原样整理桌沿，后座从两肩间露出已定递件动作，只读得到手和原受件边。"
   },
   {
    "id": "c-bell-same-place-louder-by-opening-window",
@@ -5214,7 +5355,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-bell-same-place-louder-by-opening-window"
-   }
+   },
+   "example": "旧钟音在窗扇掀开时透清，窗边线实际让开；原远处响处按设定仍不动。"
   },
   {
    "id": "c-residual-lines-not-starting-signal",
@@ -5230,7 +5372,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-residual-lines-not-starting-signal"
-   }
+   },
+   "example": "操作者放下原灯，柜侧亮纹从远边退回旧角；另一人只看留痕，不再次躲开。"
   },
   {
    "id": "c-push-along-slope-static-brake-stays",
@@ -5246,7 +5389,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-push-along-slope-static-brake-stays"
-   }
+   },
+   "example": "原木盒沿旧斜槽上行，浅色止件一直在顶线，盒底抵它才收住。"
   },
   {
    "id": "c-read-hole-from-fixed-empty-cutout",
@@ -5262,7 +5406,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-read-hole-from-fixed-empty-cutout"
-   }
+   },
+   "example": "旧料架右槽裸露底纹，左槽仍放着原件；看过的人只按原稿收回拿物的手。"
   },
   {
    "id": "c-two-usable-exits-one-by-eye-one-by-body",
@@ -5278,7 +5423,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-two-usable-exits-one-by-eye-one-by-body"
-   }
+   },
+   "example": "领头者斜看侧门，衣襟和步向仍朝正门，身后队伍从同一旧标经过。"
   },
   {
    "id": "c-one-sound-covers-pause-but-offscreen-action-uncertain",
@@ -5294,7 +5440,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-one-sound-covers-pause-but-offscreen-action-uncertain"
-   }
+   },
+   "example": "等候者手放在已定布边，短声持续，他仍按原稿停一拍，未辨来源。"
   },
   {
    "id": "c-sci-fi-panel-lead-effect-late",
@@ -5310,7 +5457,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-sci-fi-panel-lead-effect-late"
-   }
+   },
+   "example": "检修窗原图标先变亮，抽屉仍在轨中；看见它贴到原止线，验收者才收走原核对单。"
   },
   {
    "id": "c-shared-table-folds-fabric-with-unfolded-corner",
@@ -5326,7 +5474,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-shared-table-folds-fabric-with-unfolded-corner"
-   }
+   },
+   "example": "餐桌原左角被压成一道短折，右角仍垂在桌腿前，对面人继续拿起原先那只杯。"
   },
   {
    "id": "c-repeat-line-on-floor-proves-which-drawer",
@@ -5342,7 +5491,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-repeat-line-on-floor-proves-which-drawer"
-   }
+   },
+   "example": "桌脚投影跨左格旁的旧地痕；手按原动作拉左格，近镜仍留同侧外边，右格不动。"
   },
   {
    "id": "c-seated-standing-person-exchange-item-at-height",
@@ -5358,7 +5508,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-seated-standing-person-exchange-item-at-height"
-   }
+   },
+   "example": "站者隔桌把原票递给坐者，桌沿一直低于站者肘、贴近坐者前臂，两人没换位置。"
   },
   {
    "id": "c-visible-source-stops-after-heard-delay-existing-room",
@@ -5374,7 +5525,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-visible-source-stops-after-heard-delay-existing-room"
-   }
+   },
+   "example": "原旧门吸已经贴合，走廊里余音退完之后，近人方才按原稿把纸从桌上拿走。"
   },
   {
    "id": "c-tension-after-vfx-falls-compare-unchanged-response",
@@ -5390,7 +5542,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-tension-after-vfx-falls-compare-unchanged-response"
-   }
+   },
+   "example": "台面不再同时亮，原扣件仍保持被顶开的角度，旁边未受影响的扣件照旧贴平。"
   },
   {
    "id": "c-silent-transfer-starts-before-object-arrives",
@@ -5406,7 +5559,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-silent-transfer-starts-before-object-arrives"
-   }
+   },
+   "example": "架车还没推到窗下，接人先伸手并停；原箱沿旧轨进入，直到箱侧实际触掌才改重心。"
   },
   {
    "id": "c-suspense-material-evidence-no-view-into-closed-compartment",
@@ -5422,7 +5576,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-suspense-material-evidence-no-view-into-closed-compartment"
-   }
+   },
+   "example": "门底水汪少了一小角，原砖缝露出；她只看门下，门板仍合，里面无画面。"
   },
   {
    "id": "c-compressed-view-boxes-do-not-confuse-discrete-door-gaps",
@@ -5438,7 +5593,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-compressed-view-boxes-do-not-confuse-discrete-door-gaps"
-   }
+   },
+   "example": "两扇门在走廊尽头初看像一扇，他沿自己那边走过露一线后门，仍停在近门外的旧铜线前。"
   },
   {
    "id": "c-two-quiet-aftermath-actors-recover-at-different-times",
@@ -5454,7 +5610,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-two-quiet-aftermath-actors-recover-at-different-times"
-   }
+   },
+   "example": "两人都还在旧座位，一人先把压住的纸边抚平；隔桌的后来才把目光移回来，谁都不说话。"
   },
   {
    "id": "c-match-frame-turn-off-two-effect-domains",
@@ -5470,7 +5627,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-match-frame-turn-off-two-effect-domains"
-   }
+   },
+   "example": "柱侧原细辉先露出哑石纹，帘片上的亮只随原折痕减弱，帘片本身没被拉走。"
   },
   {
    "id": "c-door-motion-pauses-then-returns-before-contact",
@@ -5486,7 +5644,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-door-motion-pauses-then-returns-before-contact"
-   }
+   },
+   "example": "木门轻回，门边距原框仍有一线，第一个折返方向仍可从底部地缝判断。"
   },
   {
    "id": "c-two-checkers-see-the-line-but-not-the-same-segment",
@@ -5502,7 +5661,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-two-checkers-see-the-line-but-not-the-same-segment"
-   }
+   },
+   "example": "前窗人看到亮线到旧柱前，后窗人仅见它在己侧已停止，柱中段仍不可见。"
   },
   {
    "id": "c-camera-pause-while-cast-keeps-crossing",
@@ -5518,7 +5678,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-camera-pause-while-cast-keeps-crossing"
-   }
+   },
+   "example": "镜头停在门柱对齐的地方，人仍从前层走到原桌侧，待桌沿遮住原鞋尖才停。"
   },
   {
    "id": "c-overlapping-room-tone-does-not-cover-first-informed-look",
@@ -5534,7 +5695,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-overlapping-room-tone-does-not-cover-first-informed-look"
-   }
+   },
+   "example": "原大厅声照常，他读到旧凭据后把悬在半途的手收回；排队人没因此全转头。"
   },
   {
    "id": "c-physical-smear-shows-direction-between-flashes",
@@ -5550,7 +5712,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-physical-smear-shows-direction-between-flashes"
-   }
+   },
+   "example": "侧板第一下反亮后，一线湿印仍贴原旧漆；第二下在固定另一处发亮，旧印位置不动。"
   },
   {
    "id": "c-cart-turn-keeps-separate-front-and-back-path",
@@ -5566,7 +5729,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-cart-turn-keeps-separate-front-and-back-path"
-   }
+   },
+   "example": "小车前端沿桌脚外侧拐，车尾还和旧门框并行，下一拍才随方向改斜。"
   },
   {
    "id": "c-need-light-difference-between-tested-and-untested-side",
@@ -5582,7 +5746,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-need-light-difference-between-tested-and-untested-side"
-   }
+   },
+   "example": "检修者只读外板一列旧凹纹连续，拐角后仍被原墙遮住，不声明背面同样完好。"
   },
   {
    "id": "c-visible-side-step-crosses-fixed-screen-column",
@@ -5598,7 +5763,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-visible-side-step-crosses-fixed-screen-column"
-   }
+   },
+   "example": "前镜鞋尖刚到柱脚前缝；反打仍露脚尖尚未越旧缝，下一拍才随原迈步通过。"
   },
   {
    "id": "c-fixed-interval-room-tone-no-new-door-cue",
@@ -5614,7 +5780,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-fixed-interval-room-tone-no-new-door-cue"
-   }
+   },
+   "example": "走廊底声不变，门下细线按已定动作变宽，近人随后看向那一侧，不作听声反应。"
   },
   {
    "id": "c-competing-cues-use-confirmed-information",
@@ -5630,7 +5797,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-competing-cues-use-confirmed-information"
-   }
+   },
+   "example": "走廊响起既定铃声，管理员仍盯桌上印记的断口；镜头从手指让开的桌面完整拍到断口，他随后才停笔"
   },
   {
    "id": "c-pace-parallel-seam-at-visible-progress",
@@ -5646,7 +5814,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-pace-parallel-seam-at-visible-progress"
-   }
+   },
+   "example": "推开重木门，前段止于门缘过第一道地砖缝、手掌仍贴边；后段从同一门缝和手位继续，才露出里面的空间"
   },
   {
    "id": "c-do-not-catalog-fleeting-incidental-objects",
@@ -5662,7 +5831,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-do-not-catalog-fleeting-incidental-objects"
-   }
+   },
+   "example": "角色挽袖露出暗色环边，镜头仍跟手把门掩住，不加戒指特写；等它确实被用来认人时再保证其外观"
   },
   {
    "id": "c-foreground-crossing-inside-the-blocking-not-an-edit",
@@ -5678,7 +5848,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-foreground-crossing-inside-the-blocking-not-an-edit"
-   }
+   },
+   "example": "店员在擦柜台，顾客的纸袋短遮下半幅；露回时手已擦过原水印一边，而不是重摆回起点"
   },
   {
    "id": "c-intended-withheld-word-is-acted-not-extra-dialogue",
@@ -5694,7 +5865,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-intended-withheld-word-is-acted-not-extra-dialogue"
-   }
+   },
+   "example": "同伴低头找钥匙时，她胸口已起一口气，口唇没发声，见对方手还在抖，又把目光转回窗上"
   },
   {
    "id": "c-white-hot-core-inside-colored-flame-contour",
@@ -5710,7 +5882,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-white-hot-core-inside-colored-flame-contour"
-   }
+   },
+   "example": "纸鹤引路的山祠里，术者抬掌推出已定气流；掌缘白亮的一截先收紧，琥珀焰锋向左右舒开、顺气流滑过立柱，白核短促前跃，焰边才在原路径退尽"
   },
   {
    "id": "c-fantasy-splash-light-follows-elevation-and-surface-angle",
@@ -5726,7 +5899,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-fantasy-splash-light-follows-elevation-and-surface-angle"
-   }
+   },
+   "example": "井沿浮起既定紫焰，井砖短亮一圈，临井人的织带外侧随后显出紫丝，最远的檐下只亮靠井一条细边；源头升过镜高，井砖先回暗"
   },
   {
    "id": "c-cross-camera-flare-separate-from-world-volume",
@@ -5742,7 +5916,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-cross-camera-flare-separate-from-world-volume"
-   }
+   },
+   "example": "穿洞霞线一直照着远侧薄雾，人物擦过近景暗壁；镜头侧滑过洞口亮源时画面上缘横过藕紫短耀纹，角度一过短纹消失，远处霞线还斜穿石阶"
   },
   {
    "id": "c-physical-target-not-hidden-inside-magic-front",
@@ -5758,7 +5933,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-physical-target-not-hidden-inside-magic-front"
-   }
+   },
+   "example": "滑入廊桥的铜轮撞到已定的青色弧幕；先跨过两道板缝才触到青边，最近轮缘把弧幕压弯，光沿轮面分过两边，铜轮带着原重量在挡位前停实"
   },
   {
    "id": "c-crest-opens-by-scale-then-return-to-proof",
@@ -5774,7 +5950,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-crest-opens-by-scale-then-return-to-proof"
-   }
+   },
+   "example": "山门仪式先亮起手边纹路的一角；纹路越过门槛后拉开到院中，紫金流纹环绕已定石圈，最强只在合环一瞬；光退，回守门者松开的手和已经打开的同一道门"
   },
   {
    "id": "s48-hold-collision-target-through-visible-material-change",
@@ -5790,7 +5967,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "s48-hold-collision-target-through-visible-material-change"
-   }
+   },
+   "example": "侧景先让两股弧边压在铜环两侧，环内孔确实变窄后，镜头才读到外墙反光向远处跑；不猜新增爆点。"
   },
   {
    "id": "s48-focus-switch-after-local-force-resolves",
@@ -5806,7 +5984,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "s48-focus-switch-after-local-force-resolves"
-   }
+   },
+   "example": "悬针折向侧壁，折角定住后转焦到后景长布；长布同侧依序压平，明确是同一方向的余波。"
   },
   {
    "id": "s48-near-reflection-maps-far-contact",
@@ -5822,7 +6001,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "s48-near-reflection-maps-far-contact"
-   }
+   },
+   "example": "固定浅水中先见双弧接缝，之后石槛折痕从近景正面露出。水纹使倒影摇晃，石槛本身不因此摆动。"
   },
   {
    "id": "s48-effect-front-trailing-space-different-persistence",
@@ -5838,7 +6018,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "s48-effect-front-trailing-space-different-persistence"
-   }
+   },
+   "example": "雾里的亮弧撤掉，侧墙折下来的木楔仍倾斜，下一段先接木楔在原侧缓慢滑落。"
   },
   {
    "id": "s48-close-epic-beat-with-comparable-human-witness",
@@ -5854,7 +6035,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "s48-close-epic-beat-with-comparable-human-witness"
-   }
+   },
+   "example": "远景的云线回缩，切回门边同一人；他试着推开半扇门，开幅仍被移位横梁挡住。"
   }
  ]
 }

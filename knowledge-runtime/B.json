@@ -1003,7 +1003,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "overgrown-room-same-floorplan-state-overlays"
-   }
+   },
+   "example": "旧温室原左侧矮门有一个凹口、窗下旧角柜右边有黄铜缺扣，地面正中原来就有三条方砖。B 出一套同平面母图，普通态和蔓生态共用这些点；蔓生态只增加左墙下沿、前景两束有锚定的叶和一条压过第一块方砖外缘的根，不让阔叶塞死左门到柜间的原通道。若拍 9:16，从矮门到柜画一条许可通道，并给起幅、破叶中幅、侧见柜三个可见性框；过门时近叶可遮一部分墙，不遮凹口和脚下起点。D 写“同一温室；靠左门的地砖路径保留，藤附墙角和第一块砖外缘；窗下原角柜和黄铜缺扣不换位。人物只走已批路线。”先用无色粗板检验开场看得出原房、沿途确有空间、终点仍是原柜；光色与材质待空间通过再加。"
   },
   {
    "id": "single-mouth-corner-contained-expression-reference",
@@ -1019,7 +1020,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "single-mouth-corner-contained-expression-reference"
-   }
+   },
+   "example": "旧茶馆记账员获准在对手没看见时勾一下左嘴角，人物右眉断痕和左耳铜扣是已固定设定，不添台词。B 先复用原主脸的镜向及中性原图，再给同一光向、同一焦段感、同一构图的两帧表演小图：① 嘴角左侧刚提，唇线仍闭合，邻近脸颊仅微提；② 同一嘴角放回，鼻尖、下巴轮廓、眉痕与耳扣均可对应。标“角色左”，另注明在该机位落在画面哪侧，不翻图猜侧别。供设计核对的局部参考不要另造一张脸或常态三视图附多张脸；若视频入口需要身份参考仍以用户已选唯一主脸为准，仅在明确支持并获准的入口提交局部姿态。C 规定在哪个目光节点开始、哪一拍收回；D 写“视线按原路径，唇仍合拢，仅角色左嘴角抬起少许，近颊轻跟后复位，对侧不夸张张开”，别用“笑裂、鬼魅笑、五官变形”。验收从首中末对照只看变化范围；不要声称资产本身证明了台词、情绪动机或模型一致性。"
   },
   {
    "id": "related-magic-one-grammar-distinct-silhouettes",
@@ -1040,7 +1042,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "related-magic-one-grammar-distinct-silhouettes"
-   }
+   },
+   "example": "修仙水门同一门派已有两式，原剧「封旱气」和「验水位」没有互相打斗。共用硬边双线、底端同一三角铆点，锁已定门洞和右侧木桩；封式在既有触发后形成平顶闭框，顶中央横梁不被光晕吞；验式只留朝上开口的两条短竖线，中央现有刻度依原时窗可辨，绝不闭成框。先以相同灰度和尺寸做一张双方形态卡，再给相同机位的两张带环境预览；两式用同色也能分，别让背景另冒一个同款形。C 要“验式后才读水位”时在读数拍压低散粒，不新增一次施法；D 写共同锚和不同的轮廓约束，把颜色留作辅证。验收把图转灰缩到手机预览大小，只看轮廓能指出家族相同和功能不同；若看不出，先改缺口或开闭，不靠增亮解决。科幻设备可同样用同家族状态图标，不把特效新增为新的功能或真实设备指示协议。"
   },
   {
    "id": "dense-field-blocking-patch-before-scatter",
@@ -1060,7 +1063,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "dense-field-blocking-patch-before-scatter"
-   }
+   },
+   "example": "修仙药圃，原情节是学徒在黄药草里停下拾起浅青玉签，导师留在原站位看。两份同机位资料：① 布局层只画原有缓坡与缺角石、学徒右膝落点、玉签原位置、身后导师，留从镜头看向右手与玉签所需的一掌低草区；② 成品布局沿用相同地面轮廓与地标，两侧和中远景再铺密黄药草，前景高草只压画缘，低草区仍有零星短草，不做挖空方洞。首拍先让人看懂学徒要去哪里；中拍离手指与玉签最近的草不穿过两者；末拍玉签在同一右手离地，缺角石仍在同方位，导师不提前动。若要让观众看清某根草真实受力，再为接触单独做草梗的首中末状态，不让整体风的运动抢主动作。布局草图供内部定镜，交最终图片模型时明确要完成背景，不把代理颜色、轮廓说明、网格或标注带进出图。先验两份同机位的静帧，删掉草后还能守住接触位置，加回草后仍能一眼看清拾取发生在哪里，再写提示词。和 C6 群演窗口的区别是这里要交同位置的场景资产及两种细节密度；和 D2 粗模区别是这里不要求把草图直接提交视频模型。"
   },
   {
    "id": "floor-kneel-skirt-support-contact-states",
@@ -1093,7 +1097,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "prop-familiar-shell-hidden-working-face"
-   }
+   },
+   "example": "港口新学徒照惯例拿起台边的木制报潮筒，原定后面才发现内有倒着爬的潮纹。外侧图留右侧月牙缺口、短木握把、原黑色铆钉和手心可接的落点，从过肩仍像普通筒；对口近图仍留同一缺口在画面右侧，壳沿围住暗口，青色潮纹只贴在内壁逆着木纹向上，不爬上外壁。学徒右手原握位抬起，开口朝向镜头才切近，不把筒画成两件或另加发光机关。另一案拿外壳透明化提前展示，适合介绍原理，不适合此处保留发现，所以选前案。关声音检查三拍：认物→同手一抬→同缺口还在而内侧有异状；远景归档只画外观，不把内壁当永久发光表面。"
   },
   {
    "id": "surface-fx-two-read-zones-one-door",
@@ -1110,7 +1115,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "surface-fx-two-read-zones-one-door"
-   }
+   },
+   "example": "原定封卷柜本镜只显示“封存中”，柜门不开。底板保住右下缺角、双竖铆和原把手。周缘乙字曲边跑一次窄青线后灭，中上方三瓣刻记直到原工序红印离开台面才由暗变弱金，停拍可读；下边三角缺口始终不亮。角色原右手短遮把手旁边时，边线一起被遮；相机只保原侧前角，不因记号发亮改冷暖。另一案让整个面统一闪一下，适合无须读两层的气氛，不适合此处，观众会把周边亮一下当成中上状态已更新。不要新增开门、语音或全局照明。"
   },
   {
    "id": "glossy-prop-turntable-fixed-marks-moving-reflections",
@@ -1343,7 +1349,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "bark-face-grain-direction"
-   }
+   },
+   "example": "：石魄族的矿纹从颧骨绕到耳后再汇入后脑。同族只改分叉数；核正侧背的同一条边是否接得上，缩小后还能认出眼睛。"
   },
   {
    "id": "makeshift-costume-one-silhouette",
@@ -1359,7 +1366,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "makeshift-costume-one-silhouette"
-   }
+   },
+   "example": "：伙计扮壁画里的灰鲤，用灰毡配两根竖竹，上侧角形相同，但留出布结、袖口和鞋尖。看缩图的人应能分别说出扮谁、怎么知道是扮的。"
   },
   {
    "id": "entry-display-inner-work-wear",
@@ -1375,7 +1383,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "entry-display-inner-work-wear"
-   }
+   },
+   "example": "：伞坊门厅窗下置三组裸伞骨，内室矮凳留实际压绸的沟痕，两区靠半开的门连通。静音看入口能认行当，走进屋才知道仍在做。"
   },
   {
    "id": "weather-constrained-bounce-shaft",
@@ -1391,7 +1400,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "weather-constrained-bounce-shaft"
-   }
+   },
+   "example": "：白盐驿站朝晒面开斜井，正午先亮井底石壁，转角工作台只收到墙面反光。用反打看一次：亮井、受光墙、较暗台面应能互相解释，不随相机换方向。"
   },
   {
    "id": "shared-energy-pattern-distinct-light-roles",
@@ -1407,7 +1417,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "shared-energy-pattern-distinct-light-roles"
-   }
+   },
+   "example": "：驿站的塔芯照亮拱顶，袖扣只见轮廓，车轿纹路在夹层内流动。遮住塔芯后若拱顶仍被袖扣照亮，说明照明责任混了。"
   },
   {
    "id": "armored-appearance-free-joint",
@@ -1619,7 +1630,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "compare-materials-on-one-test-form"
-   }
+   },
+   "example": "： 盐晶引路灵有圆拱面和方形下颌，脸颊暗裂是认它的证据。两版只改透亮区域：甲让全身发透，乙只让拱背乳白透光，下颌与暗裂不透。以同角度和同灯位对照两版，再挪到剧中侧逆光验证；缩到镜头预计大小仍能看到方颌和裂缝，才定材质。两版都丢方颌就先调透光区，不换已定轮廓。"
   },
   {
    "id": "creature-primary-animal-load-path",
@@ -1635,7 +1647,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "creature-primary-animal-load-path"
-   }
+   },
+   "example": "： 瓦脊寻铃兽获准有两片薄背鳍，但只在屋瓦间移步、不起飞。参照松鼠的攀附姿态：前爪落在同侧瓦脊，后腿压低承重再跃到下一块瓦；背鳍随脊线折贴、只在停稳后松开，最外侧那片缺角不换边。三幅无纹理轮廓若看起来是鳍托着它悬空，先改鳍展开时机，不加飞光。"
   },
   {
    "id": "miniature-shoe-flex-zone",
@@ -1651,7 +1664,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "miniature-shoe-flex-zone"
-   }
+   },
+   "example": "： 矮个送信员要在窗沿踮脚看信箱，保砖红鞋面、右前端旧划痕和一圈暗底；近平踩鞋面平顺，踮脚时只有前脚掌上方出现一道浅弧折，外侧划痕仍贴在同一块鞋片。若折痕吃掉划痕，挪折角或减鞋面厚度，不把旧划痕随手移去另一只、也不把短鞋改成长靴。"
   },
   {
    "id": "prop-repair-patch-vs-fresh-chip",
@@ -1667,7 +1681,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "prop-repair-patch-vs-fresh-chip"
-   }
+   },
+   "example": "： 红色投信匣左下角早用米白补料填过一条细缝，刚擦碰的漆片只在它旁边露出灰金属，灰泥仍压在未被碰到的提手槽里。把擦碰前后用同角度叠看，只有露底区改变；盲看可区分先前的填补和刚发生的擦碰，不能仅凭痕迹判断是谁碰的。"
   },
   {
    "id": "cloth-pattern-follows-cut-panels",
@@ -1683,7 +1698,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "cloth-pattern-follows-cut-panels"
-   }
+   },
+   "example": "： 海图抄绘员的靛青短褂，胸前细灰条竖向，曲臂时袖条沿上臂转折；领缘是独立的斜裁滚条，只有前襟重叠边两侧细线对齐。先看平站，再看抬手把纸递给人：领口还是同一条斜滚边，肩缝两边方向可不同，袖口不能凭空换成宽条。"
   },
   {
    "id": "repeat-environment-module-refine-contact",
@@ -1699,7 +1715,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "repeat-environment-module-refine-contact"
-   }
+   },
+   "example": "： 山谷温室三座塔都沿用三角舷窗和腰部两条引水管，检测塔比其余塔多一个短检修平台。远镜能找到它；近镜保留三角窗与双管，只给平台上角色拉开的检修盖添铰链、握边和开盖空间。将近镜按统一视角缩回远景，检查盖子没有挤到窗或跨到隔壁塔。"
   },
   {
    "id": "shared-device-distinct-role-habits",
@@ -1715,7 +1732,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "shared-device-distinct-role-habits"
-   }
+   },
+   "example": "： 两人轮用一台旧渡口终端查同一班次。值守员贴纸标住左下常用开关，先压键再等屏幕变绿；临时调度员从桌面已置顶的班次入口直达，同样看到绿灯与同一条延时状态。盲看既能确认是同一设备、读到同一事实，也能看出哪个人才有长期使用的痕迹；换角色年龄而不改动作，习惯判断仍应成立。"
   },
   {
    "id": "painted-scene-material-depth-layers",
@@ -1731,7 +1749,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "painted-scene-material-depth-layers"
-   }
+   },
+   "example": "： 纸灯修补铺，近处工作台切口和折痕清晰，台面影边像一笔干刷；中景纸盒只留折边，远处木架和灯影退成两层淡墨。出一张日间、一张夜间，同一折痕与层距应稳定，换光不变材质也不吞针孔。"
   },
   {
    "id": "identity-marks-versus-temporary-dirt",
@@ -1747,7 +1766,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "identity-marks-versus-temporary-dirt"
-   }
+   },
+   "example": "： 潮汐图书馆的鳞纹管理员右颊有三枚紧邻耳侧的浅色旧鳞，淋到湿砖水后左袖肘部沾一簇灰泥，擦过只在肘缝留一点干痕。对照干净、沾污、擦后各状态，右颊三枚旧鳞的位置和间距不变，唯一可变的是肘部的附着痕。"
   },
   {
    "id": "reflective-visor-fit-delayed-face",
@@ -1763,7 +1783,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "reflective-visor-fit-delayed-face"
-   }
+   },
+   "example": "： 高山邮站的巡场员戴铅灰色面罩，左耳后短轴接入同一皮领，闭合时只反出库前长条窗，贴近也看不到眼睛；揭晓时面罩从左侧短轴抬起，面沿和领口位置不变。先比窗左亮、窗右亮两个参考：亮条会移，边沿和遮脸范围不移；再查开启时短轴仍在同处。"
   },
   {
    "id": "live-costume-to-stylized-cut",
@@ -1779,7 +1800,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "live-costume-to-stylized-cut"
-   }
+   },
+   "example": "： 真人照上的旧棉马甲套给头大、肩窄的动画街坊：肩线小幅外扩，留出胳膊与袖窿之间的缝隙；斜门襟仍从右肩向左腰收，下摆刚到腰线。先做无纹纯色正侧剪影，看是窄马甲还是大衣；成立后只补斜襟边缘的粗针线，不把参考照的每个褶子贴到身上。"
   },
   {
    "id": "natural-shape-to-garment-panels",
@@ -1795,7 +1817,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "natural-shape-to-garment-panels"
-   }
+   },
+   "example": "： 水库管理员的礼服借河蚌意象：肩两侧浅弧对应贝壳边缘，腰封以下是普通呢料，只有领里织出淡灰到粉白的珠光，不配实体贝壳。转身时呢料下摆仍折叠，近景才看清领里。分别看全身与领口：全身仍是礼服，领口才有河蚌联想，去掉设定标题也不读成硬甲。"
   },
   {
    "id": "ordinary-prop-scaled-to-new-use",
@@ -1811,7 +1834,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "ordinary-prop-scaled-to-new-use"
-   }
+   },
+   "example": "： 笔筒里的普通软木塞放大后被借作水上落脚处。两态都保留上宽下窄的轮廓和顶边的旧缺口；大态给出鞋底落在平顶的尺度，遇水先斜再回正，暗水里浅棕顶面仍可辨。检查远景先认出软木塞、近景再看脚踩在哪里，不给它凭空添船舷。"
   },
   {
    "id": "room-threshold-concealed-life",
@@ -1827,7 +1851,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "room-threshold-concealed-life"
-   }
+   },
+   "example": "修鞋学徒的桌上按师傅规矩摆着鞋楦和刷子，入口看得清。左侧固定抽屉背面夹着一张用到折角发白的舞步图，站在门口看不见；从桌内侧拉开并翻起内衬时才见整张，鞋楦和刷子不挪动。验收一张入口正视、一张抽屉开启的细节：观众应认出是同一张桌子，也知道线索何时才露出。"
   },
   {
    "id": "one-way-prop-contact-surface",
@@ -1843,7 +1868,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "one-way-prop-contact-surface"
-   }
+   },
+   "example": "老阅览室归还匣按正面看像双向开口，侧视能看到一边浅挡片、一边长斜槽；纸档只能从长槽滑到底，反向先被挡片顶住。"
   },
   {
    "id": "source-sound-leak-without-sightline",
@@ -1859,7 +1885,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "source-sound-leak-without-sightline"
-   }
+   },
+   "example": "收发室与编号室之间有封死的大观察窗；未封的是左下存取盒后的狭缝。人必须蹲到盒边才听见对面柜盖响，站着从窗前看仍只见自己倒影。"
   },
   {
    "id": "removable-layer-stable-cuff",
@@ -1875,7 +1902,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "removable-layer-stable-cuff"
-   }
+   },
+   "example": "木偶维修员进工间时外搭短围布，右侧两扣闭合，下方始终露出左袖一条靛蓝补缝；离开后围布拿在手里，补缝仍正对腕侧，里面衣襟不重排。"
   },
   {
    "id": "torn-proof-two-matching-edges",
@@ -1891,7 +1919,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "torn-proof-two-matching-edges"
-   }
+   },
+   "example": "仓栈的蓝色收据撕成两段，上片有偏左的斜尖，下片有对应尖口；一道淡蓝横线在合缝两侧连续。把下片旋转一百八十度时色线好像接近，斜尖却顶到另一侧的位置。"
   },
   {
    "id": "stable-body-through-wardrobe-change",
@@ -1907,7 +1936,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "stable-body-through-wardrobe-change"
-   }
+   },
+   "example": "修钟人换上围裙值夜，但他仍是窄肩、站立时习惯前倾。对照图保留这个身形，围裙只改变胸以下的硬挺轮廓；围裙不是改变骨架的理由。"
   },
   {
    "id": "corner-anchors-define-occlusion",
@@ -1923,7 +1953,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "corner-anchors-define-occlusion"
-   }
+   },
+   "example": "值班走廊转角外是红色管夹，内侧第一扇门有矮玻璃。入口可见管夹却看不见玻璃，过折角才看到门；两张参考不把红管夹搬入门旁。"
   },
   {
    "id": "fold-line-controls-paper-reveal",
@@ -1939,7 +1970,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "fold-line-controls-paper-reveal"
-   }
+   },
+   "example": "店门口纸条上部写日期，折痕以下才写换班人。夹起时只露日期；从右侧掀开，才见换班人。折线跨过空白，不动纸的正反关系。"
   },
   {
    "id": "effect-surface-boundary",
@@ -1955,7 +1987,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "effect-surface-boundary"
-   }
+   },
+   "example": "旧镜框内侧的雾纹贴在玻璃左下，木边仍干燥。正视给附着范围，侧视能看出雾纹没独立飘远；把镜子移出画面，雾纹不在墙上另挂一块。"
   },
   {
    "id": "neutral-line-voice-contrast",
@@ -1971,7 +2004,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "neutral-line-voice-contrast"
-   }
+   },
+   "example": "两位阅览员都读「把单子放这儿」：一位字头轻但尾音松开，另一位平稳起声、句末短收；不拿一人喊叫另一人低声当声纹区分。"
   },
   {
    "id": "cross-age-structural-anchors",
@@ -1987,7 +2021,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "cross-age-structural-anchors"
-   }
+   },
+   "example": "幼年与成年保留左耳尖的自然小缺角和略偏右的下巴线，成年才有更宽的肩和更低的站姿重心。"
   },
   {
    "id": "same-threshold-light-on-both-sides",
@@ -2003,7 +2038,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "same-threshold-light-on-both-sides"
-   }
+   },
+   "example": "琴房暖光只能从门内右上角抹过灰砖线，走廊顶灯只打亮外侧把手；分别从琴房和走廊看，灰砖线仍贯穿门洞。"
   },
   {
    "id": "lookalike-props-silhouette-id",
@@ -2019,7 +2055,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "lookalike-props-silhouette-id"
-   }
+   },
+   "example": "两把纸扇都旧，一把外骨形成方角，另一把外骨上端收圆；主人经常握住扇轴，区别放在外骨另一端。"
   },
   {
    "id": "emission-separate-from-prop-outline",
@@ -2035,7 +2072,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "emission-separate-from-prop-outline"
-   }
+   },
+   "example": "街边报时牌只让镂空刻线发琥珀光；背壳仍为哑铁，关灯刻线仍是凹口，玻璃反光由所在场景决定。"
   },
   {
    "id": "voice-identity-and-playback-medium",
@@ -2051,7 +2089,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "voice-identity-and-playback-medium"
-   }
+   },
+   "example": "值日老师说完总在词尾收短，并在转折前吸气；旧录音变窄变涩，但收短和吸气位置仍在。"
   },
   {
    "id": "garment-load-point-stands-at-rest",
@@ -2067,7 +2106,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "garment-load-point-stands-at-rest"
-   }
+   },
+   "example": "报幕员披厚织斗篷，重量压在双肩而非喉口；领扣周围只有轻折，主要褶线从肩头向下牵到衣角。"
   },
   {
    "id": "matching-window-across-opposite-rooms",
@@ -2083,7 +2123,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "matching-window-across-opposite-rooms"
-   }
+   },
+   "example": "花房外廊的窄窗把笼格影投到地面，里侧备料室只在水壶背阴侧收到白墙反光。"
   },
   {
    "id": "paired-prop-identify-by-allowed-orientation",
@@ -2099,7 +2140,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "paired-prop-identify-by-allowed-orientation"
-   }
+   },
+   "example": "两只借用的铜压纸一只侧壁抛成弧肚，一只保留阶状脚；一旦平视桌面也能从桌边压出的轮廓区分。"
   },
   {
    "id": "practical-emission-unlit-control-frame",
@@ -2115,7 +2157,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "practical-emission-unlit-control-frame"
-   }
+   },
+   "example": "旧值班按钮熄时是灰白磨砂面；按下后只有边缘细环发亮，指节先亮，台面再出现一小条反光。"
   },
   {
    "id": "register-voice-stage-distance-separately",
@@ -2131,7 +2174,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "register-voice-stage-distance-separately"
-   }
+   },
+   "example": "女管理员短收尾、字头清楚。门外同一句只减清晰度、加窄门缝的反射，仍听得出收尾习惯。"
   },
   {
    "id": "uniform-alteration-visible-in-motion",
@@ -2147,7 +2191,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "uniform-alteration-visible-in-motion"
-   }
+   },
+   "example": "两名值夜司机同款藏青夹克，老员把右后腰磨穿处做成内补，外侧只有稳定的梯形白缝痕；另一件保持原缝。车窗只露肩时不硬用这条线认人。"
   },
   {
    "id": "drawer-partial-reveal-three-states",
@@ -2163,7 +2208,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "drawer-partial-reveal-three-states"
-   }
+   },
+   "example": "修鞋柜抽屉第一止点只露装扣子的白盘；再开三指宽才看到盘后侧夹着的寄存号码牌。三状态都保留左轨旧划痕，用来识别同一抽屉。"
   },
   {
    "id": "path-specific-window-visibility",
@@ -2179,7 +2225,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "path-specific-window-visibility"
-   }
+   },
+   "example": "温室靠窗道能从卖花窗口看见脚步和身影，靠苗床道有矮布帘只露鞋尖。资产固定窗底高度和帘子末端，转到室内不会凭空从中间开出口。"
   },
   {
    "id": "glass-normal-and-anomalous-reflections",
@@ -2195,7 +2242,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "glass-normal-and-anomalous-reflections"
-   }
+   },
+   "example": "公交候车亭玻璃，真手把帽子摘下，正常反光随动；只有玻璃右下角映出的蓝色车票仍捏在对应虚像里。玻璃缝为效果边界，不让虚像越过实柱。"
   },
   {
    "id": "borrowed-garment-fixed-size",
@@ -2211,7 +2259,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "borrowed-garment-fixed-size"
-   }
+   },
+   "example": "小徒弟借掌柜的短围裙，斜口袋右角的红缝线不变；掌柜身上到大腿中段，徒弟身上盖住膝。只通过背后抽绳固定，不另造童装尺寸。"
   },
   {
    "id": "reversible-coat-shared-seams",
@@ -2227,7 +2276,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "reversible-coat-shared-seams"
-   }
+   },
+   "example": "灰橙双面外套翻面后，袖口黑包边和左肩补丁背线仍指向原衣。"
   },
   {
    "id": "detachable-parts-separate-custody",
@@ -2243,7 +2293,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "detachable-parts-separate-custody"
-   }
+   },
+   "example": "木字匣右槽的月牌被拿走，槽位仍留月牙形压痕，其余两块版保持原位。"
   },
   {
    "id": "permanent-room-movable-dressing",
@@ -2259,7 +2310,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "permanent-room-movable-dressing"
-   }
+   },
+   "example": "教室展前两列折桌，收场后只有粉尘里的桌脚方框，后墙右下裂砖不变。"
   },
   {
    "id": "fabric-glint-not-emission",
@@ -2275,7 +2327,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "fabric-glint-not-emission"
-   }
+   },
+   "example": "制服袖口银线正视为暗，斜窗光扫过才短亮，不照亮旁人手背。"
   },
   {
    "id": "localized-costume-damage-instance",
@@ -2291,7 +2344,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "localized-costume-damage-instance"
-   }
+   },
+   "example": "花桶泼湿卖花人右前裙摆，颜色止于原缝上缘，左袖和发髻不变。"
   },
   {
    "id": "material-family-distinguishes-light-native",
@@ -2307,7 +2361,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "material-family-distinguishes-light-native"
-   }
+   },
+   "example": "墨绿漆挂牌硬反一条长亮边，墨绿围裙只亮经纬细斑，漆角可见同色掉漆边。"
   },
   {
    "id": "prop-label-movement-range",
@@ -2323,7 +2378,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "prop-label-movement-range"
-   }
+   },
+   "example": "档案盒外的蓝条移走，底下不是白洞而是旧胶半透明层，盒角旧划痕不变。"
   },
   {
    "id": "scene-reachable-height-by-role",
@@ -2339,7 +2395,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "scene-reachable-height-by-role"
-   }
+   },
+   "example": "杂货店最上层塑料筐，店员能从地面取，孩子只能摸到低层隔板；正侧图共同保留台阶位置。"
   },
   {
    "id": "effect-residue-distinct-from-active-form",
@@ -2355,7 +2412,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "effect-residue-distinct-from-active-form"
-   }
+   },
+   "example": "蓝色雾从玻璃退掉后表面只余一小片凝结纹，不再反投蓝光；角色擦去中心，边缘仍留在原点。"
   },
   {
    "id": "costume-closure-carries-timing",
@@ -2371,7 +2429,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "costume-closure-carries-timing"
-   }
+   },
+   "example": "赶班者第一颗扣了、第二颗还捏在指尖，后镜外套依然敞开下半截，不凭空间切换自动扣齐。"
   },
   {
    "id": "costume-folds-designed-around-sitting",
@@ -2387,7 +2446,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "costume-folds-designed-around-sitting"
-   }
+   },
+   "example": "裁缝坐靠矮凳时，长围裙只折在左膝，右侧露出皮尺口袋；起身后折线自然垂开。"
   },
   {
    "id": "two-states-readable-by-negative-space",
@@ -2403,7 +2463,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "two-states-readable-by-negative-space"
-   }
+   },
+   "example": "墨盒的转扣移走后只留一个菱形孔和两点磨痕；盒盖其余暗纹不动。"
   },
   {
    "id": "standing-seating-plan-same-public-space",
@@ -2419,7 +2480,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "standing-seating-plan-same-public-space"
-   }
+   },
+   "example": "社区长桌离壁灯最近的位始终为一号，主角第二次只换至靠过道的四号，空位仍露原椅。"
   },
   {
    "id": "effect-cast-shadow-softness-reference",
@@ -2435,7 +2497,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "effect-cast-shadow-softness-reference"
-   }
+   },
+   "example": "发光玻璃盒照到桌上铅笔，近处铅笔影边紧，拉开后边缘发散；两张对照仍从同一盒朝外投光。"
   },
   {
    "id": "proximity-role-hands-distinct-from-face",
@@ -2451,7 +2514,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "proximity-role-hands-distinct-from-face"
-   }
+   },
+   "example": "陶工右拇指有日常沾的浅白泥痕，同伴能在递杯的局部镜里凭左手既有绿色窄戒认出接杯人。"
   },
   {
    "id": "headwear-contact-hair-free-outline",
@@ -2467,7 +2531,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "headwear-contact-hair-free-outline"
-   }
+   },
+   "example": "旧软帽压伏左侧发根，脱下后只左边留短压痕，右侧原卷发不突然拉直。"
   },
   {
    "id": "disambiguate-similar-switches-by-travel",
@@ -2483,7 +2548,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "disambiguate-similar-switches-by-travel"
-   }
+   },
+   "example": "一只旋钮只左右旋，邻边圆键只向内按，二者的黑底槽都不变。"
   },
   {
    "id": "real-window-and-practical-light-directions",
@@ -2499,7 +2565,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "real-window-and-practical-light-directions"
-   }
+   },
+   "example": "白天仓库左窗照到右墙，夜间关窗后右墙只有近桌台灯暖斑，不冒出相反方向的新月光口。"
   },
   {
    "id": "effect-on-surface-vs-volume-thickness",
@@ -2515,7 +2582,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "effect-on-surface-vs-volume-thickness"
-   }
+   },
+   "example": "发亮粉笔痕贴在潮地面，低机位沿地缝延伸，只地面有色，不变成一层悬空光带。"
   },
   {
    "id": "identity-face-state-not-different-person",
@@ -2531,7 +2599,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "identity-face-state-not-different-person"
-   }
+   },
+   "example": "邮差抿嘴忍笑和真的笑，唇形变宽但鼻梁和右脸浅痣位置不变，发际线也不改。"
   },
   {
    "id": "fabric-layers-anchored-under-crosswind",
@@ -2547,7 +2616,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "fabric-layers-anchored-under-crosswind"
-   }
+   },
+   "example": "内衬背心跟腰线不动，外罩薄纱只在左后下摆抬起；停风后回到同一侧褶线。"
   },
   {
    "id": "prop-carrier-shape-under-real-load",
@@ -2563,7 +2633,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "prop-carrier-shape-under-real-load"
-   }
+   },
+   "example": "布袋装进三本书后底边变平，提带扯成窄弧；落地后提带沿原缝方向倒下，红标签不移。"
   },
   {
    "id": "room-reflected-zone-is-not-buildable-floor",
@@ -2579,7 +2650,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "room-reflected-zone-is-not-buildable-floor"
-   }
+   },
+   "example": "排练室镜中能看到对墙的红门，地面格线在镜脚终止；实际走路路线只通向镜子左侧窄门。"
   },
   {
    "id": "light-effect-color-not-independent-of-surface",
@@ -2595,7 +2667,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "light-effect-color-not-independent-of-surface"
-   }
+   },
+   "example": "浅围裙中间染出钴蓝散斑，深釉柜只在转角泛窄蓝边，暗部维持原色。"
   },
   {
    "id": "keep-body-proportions-when-posture-changes",
@@ -2611,7 +2684,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "keep-body-proportions-when-posture-changes"
-   }
+   },
+   "example": "老书匠坐起时肩会回开，戴眼镜的耳根、上臂长度和鞋码仍同一套资产。"
   },
   {
    "id": "wardrobe-multipoint-closure-interacting-with-layer",
@@ -2627,7 +2701,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "wardrobe-multipoint-closure-interacting-with-layer"
-   }
+   },
+   "example": "戏服只解腰侧布带，右肩扣仍在，内层束腰不会敞开；裙摆仅靠解开的右胯侧松落。"
   },
   {
    "id": "prop-translucent-contents-different-fill-states",
@@ -2643,7 +2718,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "prop-translucent-contents-different-fill-states"
-   }
+   },
+   "example": "修花室绿色量杯半满，放回时液面仍在第二道刻度线；手倾杯但水未出时，水面仍相对地面水平。"
   },
   {
    "id": "define-scene-people-route-vs-delivery-route",
@@ -2659,7 +2735,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "define-scene-people-route-vs-delivery-route"
-   }
+   },
+   "example": "演员小门通窄楼梯，宽手推车门的门槛齐平直通储藏柜，中间仍隔同一段木栅栏。"
   },
   {
    "id": "effect-color-by-activation-interval",
@@ -2675,7 +2752,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "effect-color-by-activation-interval"
-   }
+   },
+   "example": "玻璃标记待机几乎无色，启动仅边缘有暖光，收尾边缘先暗，中心不补蓝色装饰。"
   },
   {
    "id": "character-dual-workwear-separate-silhouette-vs-identity",
@@ -2691,7 +2769,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "character-dual-workwear-separate-silhouette-vs-identity"
-   }
+   },
+   "example": "白天电台档案员短袖加臂套、钥匙挂左腰；夜间河畔值守穿长雨斗篷，右手从胸口高袋取便签，同一个人仍习惯轻内扣肩。"
   },
   {
    "id": "work-projection-preserves-human-identity",
@@ -2707,7 +2786,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "work-projection-preserves-human-identity"
-   }
+   },
+   "example": "助理投影脸颊有蓝边，但平直短眉和偏分发线仍和本人相同；回办公室本人没有蓝边。"
   },
   {
    "id": "reversible-coat-construction-anchors",
@@ -2723,7 +2803,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "reversible-coat-construction-anchors"
-   }
+   },
+   "example": "青绿面翻成灰面，衣摆仍到胯上，左领缺角没消失；灰面的插袋改从下方伸手。"
   },
   {
    "id": "old-label-adhesive-beneath-new-registration",
@@ -2739,7 +2820,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "old-label-adhesive-beneath-new-registration"
-   }
+   },
+   "example": "仓库抽屉换了新编号，露出原标签更宽的黄边；现用编号贴得平，不让黄边化成第二张现用标签。"
   },
   {
    "id": "wind-direction-through-window-and-cloth",
@@ -2755,7 +2837,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "wind-direction-through-window-and-cloth"
-   }
+   },
+   "example": "车间只开高窗右扇，桌上垂条侧移，远处帘脚晚一点抬起，玻璃镇纸稳定。"
   },
   {
    "id": "afterglow-versus-contact-imprint",
@@ -2771,7 +2854,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "afterglow-versus-contact-imprint"
-   }
+   },
+   "example": "戏台印章按下时有短暂白圈；光灭后只剩半截压痕和细粉，不反照人的脸。"
   },
   {
    "id": "age-variants-share-early-personal-habit",
@@ -2787,7 +2871,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "age-variants-share-early-personal-habit"
-   }
+   },
+   "example": "成年角色换掉校服、肩更宽，但保留眉间向下的小折和坐下后先捏右袖口的习惯。"
   },
   {
    "id": "uniform-cuff-differentiates-by-work",
@@ -2803,7 +2888,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "uniform-cuff-differentiates-by-work"
-   }
+   },
+   "example": "水样员袖口以短袢收紧，抬桶不挂边；记录员在同款袖上留宽口能露出表，两个都用同款领子。"
   },
   {
    "id": "glass-etch-versus-backed-paper-parallax",
@@ -2819,7 +2905,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "glass-etch-versus-backed-paper-parallax"
-   }
+   },
+   "example": "老温室玻璃柜正面刻了轮廓线，底板上的检修纸签从斜角看退向柜内，刻线还贴在前玻璃。"
   },
   {
    "id": "local-landmarks-for-opposite-entrances",
@@ -2835,7 +2922,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "local-landmarks-for-opposite-entrances"
-   }
+   },
+   "example": "体育馆一端入口旁只有细长球拍柜，另一端有横向蓝长凳，中间看台始终靠同一侧。"
   },
   {
    "id": "stable-underpattern-with-progressive-reveal",
@@ -2851,7 +2939,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "stable-underpattern-with-progressive-reveal"
-   }
+   },
+   "example": "儿童房旧水盆掉下一角白漆，露出蓝色弧线一端；继续剥落才看见另一端，早已露出的线不挪动。"
   },
   {
    "id": "identity-outside-permanent-face-cover",
@@ -2867,7 +2956,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "identity-outside-permanent-face-cover"
-   }
+   },
+   "example": "保温车间里两名师傅都戴灰色护面，年长者一侧眉毛有缺口，开工前惯把肩带整理平，脱下仍是同一人。"
   },
   {
    "id": "glove-half-removal-has-physical-anchor",
@@ -2883,7 +2973,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "glove-half-removal-has-physical-anchor"
-   }
+   },
+   "example": "棉纱手套退到掌骨时三个指尖已空，手套只由拇指根挂住，另一只手仍完整戴好。"
   },
   {
    "id": "indicator-lamp-independent-of-pressed-button",
@@ -2899,7 +2990,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "indicator-lamp-independent-of-pressed-button"
-   }
+   },
+   "example": "取号器绿灯从旁边的窄槽透出，使用者松手后按钮齐平，绿灯还短留在槽中。"
   },
   {
    "id": "drainage-shapes-past-waterline",
@@ -2915,7 +3007,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "drainage-shapes-past-waterline"
-   }
+   },
+   "example": "旧校门内的台阶被门槛挡住，低侧拐角留下扇形水痕；高处门柱未淹但底部可有零星飞溅。"
   },
   {
    "id": "projected-mark-versus-emissive-identity",
@@ -2931,7 +3024,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "projected-mark-versus-emissive-identity"
-   }
+   },
+   "example": "洗印社墙面有投影蓝线，工具表面有蓝色工作条；工具移开时墙线仍落回原墙面，工作条跟随工具。"
   },
   {
    "id": "portrait-and-present-age-surface-history",
@@ -2947,7 +3041,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "portrait-and-present-age-surface-history"
-   }
+   },
+   "example": "旧照和本人都保留鼻梁微弯与左耳偏低；现在才有的眉尾疤不出现在旧照上。"
   },
   {
    "id": "temporary-strap-pressure-vs-permanent-wear",
@@ -2963,7 +3058,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "temporary-strap-pressure-vs-permanent-wear"
-   }
+   },
+   "example": "搬运背包时肩缝向内收两道褶，摘下后外套恢复，只剩可忽略的软褶，不画两条新装饰。"
   },
   {
    "id": "matched-cups-distinguished-by-edge-notch",
@@ -2979,7 +3075,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "matched-cups-distinguished-by-edge-notch"
-   }
+   },
+   "example": "一只搪瓷杯把手贴根有浅豁口，另一只只有侧面旧污渍；斜光再强，缺口轮廓仍能核对。"
   },
   {
    "id": "one-hall-two-curtain-positions",
@@ -2995,7 +3092,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "one-hall-two-curtain-positions"
-   }
+   },
+   "example": "排练厅帘打开可见木面板，合上只剩门边的一几点接光；门位、窗高和地板不变。"
   },
   {
    "id": "wet-ground-reflection-independent-of-effect",
@@ -3011,7 +3109,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "wet-ground-reflection-independent-of-effect"
-   }
+   },
+   "example": "大厅门口实际水痕停在地砖缝，虚构光网从窗边投射并跨过湿区；关掉光网，湿地仍反光。"
   },
   {
    "id": "recognizable-profile-in-backlit-carriage",
@@ -4147,7 +4246,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "coat-silhouette-shows-role-before-front-turn"
-   }
+   },
+   "example": "需要频繁俯身的人是后下摆较短的层叠形；常立在边缘守候者沿用直落长下摆。二者背影仍属于同一班同一色域。"
   },
   {
    "id": "laden-coat-pocket-deforms-only-on-carry-side",
@@ -4163,7 +4263,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "laden-coat-pocket-deforms-only-on-carry-side"
-   }
+   },
+   "example": "右袋带一只普通折叠样板，袋底下垂并牵出一条向侧缝的斜褶；后续抽取后右袋恢复，左袋始终不变。"
   },
   {
    "id": "outer-layer-removal-keeps-inner-work-role-readable",
@@ -4179,7 +4280,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "outer-layer-removal-keeps-inner-work-role-readable"
-   }
+   },
+   "example": "入棚后的原设是脱防尘罩衣：前半从领口露出既定织边，罩衣脱下才显工作内衫原有闭合带；挂起的罩衣不再在身上出现。"
   },
   {
    "id": "task-knee-compression-preserves-hem-order",
@@ -4195,7 +4297,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "task-knee-compression-preserves-hem-order"
-   }
+   },
+   "example": "检查低搁板时外裤在膝前收出短褶，内层只从原侧口露一点；端起来深蹲原外层边仍在内层外。"
   },
   {
    "id": "shared-bench-access-preserves-rest-edge",
@@ -4211,7 +4314,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "shared-bench-access-preserves-rest-edge"
-   }
+   },
+   "example": "修整台近边原有凹口让操作者可以贴近；等候侧仍有连续前板，只看得见原台角和转过来的件，不让手从中穿过。"
   },
   {
    "id": "mask-role-identity-in-cuff-and-hand-gear",
@@ -4467,7 +4571,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "hands-with-covered-sleeve-readable-age"
-   }
+   },
+   "example": "既定青年角色着宽袖递纸，照光落在腕部也不添加戒指。"
   },
   {
    "id": "single-cap-snap-keeps-fabric-layers",
@@ -4483,7 +4588,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "single-cap-snap-keeps-fabric-layers"
-   }
+   },
+   "example": "风衣领口的单扣解开后，帽沿回落，肩线和拉链不挪位。"
   },
   {
    "id": "opaque-label-does-not-change-bottle-fill",
@@ -4499,7 +4605,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "opaque-label-does-not-change-bottle-fill"
-   }
+   },
+   "example": "旧量杯正面贴纸遮住中间，两侧薄绿液面仍同高。"
   },
   {
    "id": "reflection-window-aligns-with-closed-passage",
@@ -4515,7 +4622,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "reflection-window-aligns-with-closed-passage"
-   }
+   },
+   "example": "拐角一面玻璃映到背后的灰门，玻璃下方仍是封闭底板。"
   },
   {
    "id": "condensed-droplets-cross-light-not-bounds",
@@ -4531,7 +4639,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "condensed-droplets-cross-light-not-bounds"
-   }
+   },
+   "example": "台灯转亮，窗玻璃细雾显出来，擦开的窄缺口大小不变。"
   },
   {
    "id": "hood-shadow-not-change-jawline",
@@ -4547,7 +4656,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "hood-shadow-not-change-jawline"
-   }
+   },
+   "example": "抬头时帽影上移，耳下与下巴外边仍与不戴帽的图相合。"
   },
   {
    "id": "pocket-flap-matches-actual-insertion-side",
@@ -4563,7 +4673,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "pocket-flap-matches-actual-insertion-side"
-   }
+   },
+   "example": "短工装前袋盖抬起后，真实袋口仍朝上，盖的固定缝不移动。"
   },
   {
    "id": "threaded-lid-change-seam-only",
@@ -4579,7 +4690,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "threaded-lid-change-seam-only"
-   }
+   },
+   "example": "旧墨瓶开盖后，铜质装饰环仍贴住瓶肩。"
   },
   {
    "id": "steps-join-same-level-at-oblique-angle",
@@ -4595,7 +4707,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "steps-join-same-level-at-oblique-angle"
-   }
+   },
+   "example": "主廊台阶斜拍时延长了视觉纵深，但顶沿仍与侧窗下槛齐高。"
   },
   {
    "id": "surface-highlight-passes-occluder-not-object",
@@ -4611,7 +4724,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "surface-highlight-passes-occluder-not-object"
-   }
+   },
+   "example": "转灯扫过斜壁，竖梁挡住一段暖亮带，梁两侧仍是同一堵墙。"
   },
   {
    "id": "same-voice-separate-room-effects",
@@ -4627,7 +4741,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "same-voice-separate-room-effects"
-   }
+   },
+   "example": "同一夜班员隔门应答时听不清尾字，开门后仍是同一咬字习惯。"
   },
   {
    "id": "embroidered-seam-shares-sleeve-stretch",
@@ -4643,7 +4758,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "embroidered-seam-shares-sleeve-stretch"
-   }
+   },
+   "example": "举臂时蓝绣边在肘侧稍微张开，仍从原袖口接回外缝。"
   },
   {
    "id": "sliding-tray-keeps-backstop-in-shell",
@@ -4659,7 +4775,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "sliding-tray-keeps-backstop-in-shell"
-   }
+   },
+   "example": "陈列盒抽出签条托盘后，壳内后挡仍横在靠墙侧。"
   },
   {
    "id": "pass-through-counter-two-heights",
@@ -4675,7 +4792,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "pass-through-counter-two-heights"
-   }
+   },
+   "example": "票据从高的内台推出，经窗洞落到下方外台。"
   },
   {
    "id": "bloom-removes-color-only-not-edge",
@@ -4691,7 +4809,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "bloom-removes-color-only-not-edge"
-   }
+   },
+   "example": "发光屏白起时木框内侧纹理短暂读不清，暗下后同一纹路复现。"
   },
   {
    "id": "voice-rehearsal-distinguishes-whisper-from-fatigue",
@@ -4707,7 +4826,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "voice-rehearsal-distinguishes-whisper-from-fatigue"
-   }
+   },
+   "example": "前台人员压声提醒时仍留原有短促收字，不换成沙哑拖腔。"
   },
   {
    "id": "coat-belt-loop-holds-height-after-release",
@@ -4723,7 +4843,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "coat-belt-loop-holds-height-after-release"
-   }
+   },
+   "example": "人物松开搭扣后带尾变长，侧腰的布袢仍留在同一拼缝线上。"
   },
   {
    "id": "prop-removable-marker-keeps-old-notch",
@@ -4739,7 +4860,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "prop-removable-marker-keeps-old-notch"
-   }
+   },
+   "example": "木牌上的纸条取下，原角缺和外边磨亮仍在；纸下只见同色木面。"
   },
   {
    "id": "empty-reflection-remains-light-source",
@@ -4755,7 +4877,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "empty-reflection-remains-light-source"
-   }
+   },
+   "example": "展厅门牌灯熄灭，侧窗漫光仍照出门洞与旁柱的相对位置。"
   },
   {
    "id": "flicker-keep-pattern-alignment",
@@ -4771,7 +4894,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "flicker-keep-pattern-alignment"
-   }
+   },
+   "example": "墙面的环形余光暗下再起，破口仍贴着同一处砖灰。"
   },
   {
    "id": "asymmetric-breath-on-phrase-not-new-accent",
@@ -4787,7 +4911,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "asymmetric-breath-on-phrase-not-new-accent"
-   }
+   },
+   "example": "人走过长廊念名册，在原稿停顿处换一口气，短答仍沿用普通母样。"
   },
   {
    "id": "clothing-reversible-collar-keeps-attachment",
@@ -4803,7 +4928,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "clothing-reversible-collar-keeps-attachment"
-   }
+   },
+   "example": "深色领片翻起时露出浅色布底，肩部原斜线和领座还在。"
   },
   {
    "id": "rig-printed-face-aligned-through-rotation",
@@ -4819,7 +4945,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "rig-printed-face-aligned-through-rotation"
-   }
+   },
+   "example": "圆票牌翻到背面，原左侧缺角随实物转向，正面的图章没有跑到背后。"
   },
   {
    "id": "moving-divider-keeps-permanent-wall-route",
@@ -4835,7 +4962,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "moving-divider-keeps-permanent-wall-route"
-   }
+   },
+   "example": "木隔屏沿原墙转开后能看见侧桌，墙上同一旧门仍关着。"
   },
   {
    "id": "effect-contact-mark-holds-while-core-stops",
@@ -4851,7 +4979,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "effect-contact-mark-holds-while-core-stops"
-   }
+   },
+   "example": "浮光离开晾架，触点小亮圈仍贴在同一根横条端部。"
   },
   {
    "id": "voice-quiet-reply-preserves-articulation",
@@ -4867,7 +4996,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "voice-quiet-reply-preserves-articulation"
-   }
+   },
+   "example": "仓管平时落字短，念箱号“三一／零六”时仍短收，只在两组之间停半拍。"
   },
   {
    "id": "damp-hem-weight-keeps-seam-layout",
@@ -4883,7 +5013,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "damp-hem-weight-keeps-seam-layout"
-   }
+   },
+   "example": "短袍右下摆沿原斜缝变深，摆幅缩小，侧襟没有被改成直裁。"
   },
   {
    "id": "prop-lid-openness-does-not-reseed-contents",
@@ -4899,7 +5030,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "prop-lid-openness-does-not-reseed-contents"
-   }
+   },
+   "example": "半开的盒只露两束线头，盖起足够后才看清其卷轴平放在两边。"
   },
   {
    "id": "paint-line-continuity-across-level-turn",
@@ -4915,7 +5047,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "paint-line-continuity-across-level-turn"
-   }
+   },
+   "example": "墙根黄线绕过短柱后沿侧墙继续，正面参考只看见前一截。"
   },
   {
    "id": "partial-effect-occlusion-no-fake-breakage",
@@ -4931,7 +5064,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "partial-effect-occlusion-no-fake-breakage"
-   }
+   },
+   "example": "挂布挡住光带中段，布两边露出的斜线仍能对回同一走势。"
   },
   {
    "id": "same-voice-across-script-language-switch",
@@ -4947,7 +5081,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "same-voice-across-script-language-switch"
-   }
+   },
+   "example": "人物先背正式称呼，再接日常问答，两段收字都短稳。"
   },
   {
    "id": "cuff-layer-remains-on-inside-after-turning",
@@ -4963,7 +5098,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "cuff-layer-remains-on-inside-after-turning"
-   }
+   },
+   "example": "卷起的浅衬翻回时，深蓝外袖盖住大部，内衬只露窄缝。"
   },
   {
    "id": "fixed-prop-dial-marks-not-live-level",
@@ -4979,7 +5115,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "fixed-prop-dial-marks-not-live-level"
-   }
+   },
+   "example": "取景偏右时指针移过第三道刻线，刻线与壳顶缺口仍同位。"
   },
   {
    "id": "shallow-foreground-step-does-not-multiply-doors",
@@ -4995,7 +5132,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "shallow-foreground-step-does-not-multiply-doors"
-   }
+   },
+   "example": "侧看低踏脚与远木门重叠，反向看两者之间仍有两格空地。"
   },
   {
    "id": "powder-settles-leaving-base-holes-open",
@@ -5011,7 +5149,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "powder-settles-leaving-base-holes-open"
-   }
+   },
+   "example": "旧筛网边缘泛白，网眼仍露出原深灰背景。"
   },
   {
    "id": "s46-sibling-profiles-differ-by-ear-to-jaw-spacing",
@@ -5027,7 +5166,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "s46-sibling-profiles-differ-by-ear-to-jaw-spacing"
-   }
+   },
+   "example": "姐妹眉形相同；长姐的下颌角高、耳垂到颌线窄，妹妹的颌角更靠后、这段留得宽。层叠头发遮住半脸时仍有差异。"
   },
   {
    "id": "s46-foldback-sleeve-index-owned-by-costume",
@@ -5043,7 +5183,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "s46-foldback-sleeve-index-owned-by-costume"
-   }
+   },
+   "example": "修钟匠工作服的墨灰袖外看不见棕格内布；反折一次，袖扣在原位置翻向内，露出一圈约两指宽的棕格。"
   },
   {
    "id": "s46-held-label-witnessed-only-after-peel-owning-surface",
@@ -5059,7 +5200,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "s46-held-label-witnessed-only-after-peel-owning-surface"
-   }
+   },
+   "example": "库管揭了铁盒的旧便签，下一镜要认出盒盖有一块积灰留下的浅方形。将浅印画进铁盒揭后状态，离手便签不建图。"
   },
   {
    "id": "s46-lit-unlit-room-state-keeps-fixed-service-window",
@@ -5075,7 +5217,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "s46-lit-unlit-room-state-keeps-fixed-service-window"
-   }
+   },
+   "example": "收发室吊窗打开，桌沿的斜光沿盖缝退一点，墙上缴费牌和柜脚位置不动；画面不为亮边临时多做一扇窗。"
   },
   {
    "id": "s46-effect-state-partial-reflection-not-duplicate-object",
@@ -5091,7 +5234,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "s46-effect-state-partial-reflection-not-duplicate-object"
-   }
+   },
+   "example": "石槽上短弧离水一掌，槽沿挡住大半倒像，水里只见断续的一截窄亮。槽底没有另一枚完整弧或独立照亮水草的光点。"
   },
   {
    "id": "s47-power-costume-base-silhouette-under-peak",
@@ -5107,7 +5251,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "s47-power-costume-base-silhouette-under-peak"
-   }
+   },
+   "example": "守林者用折叠高领，渡河者用低领配宽肩带；他们都被金红侧光扫过时，先凭颈肩外沿分辨，再补颜色。"
   },
   {
    "id": "s47-fabric-material-response-warm-highlight-patch",
@@ -5123,7 +5268,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "s47-fabric-material-response-warm-highlight-patch"
-   }
+   },
+   "example": "石青窄袖配旧铜扣。暖照掠过时铜凸边有一段窄亮，袖面只变浅，袖口缝线和内折仍是石青。"
   },
   {
    "id": "s47-pottery-break-design-thickness-and-interior",
@@ -5139,7 +5285,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "s47-pottery-break-design-thickness-and-interior"
-   }
+   },
+   "example": "浅釉香钵完整时有两道深色水线，露胎断面是微粗的淡褐色，断口不反射出玻璃质锐彩。粉末可沿同类胎土颜色，不必逐粒编号。"
   },
   {
    "id": "s47-fixed-receivers-for-magic-under-existing-light",
@@ -5155,7 +5302,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "s47-fixed-receivers-for-magic-under-existing-light"
-   }
+   },
+   "example": "旧炕房内，窗格漆面可抽出细亮轮廓，刷灰砖墙吸光，木桌抛光边比麻垫亮。用三者差异表现同一近景能量对环境的尺度。"
   },
   {
    "id": "s47-effect-artboard-light-core-silhouette-and-bounce",
@@ -5171,7 +5319,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "s47-effect-artboard-light-core-silhouette-and-bounce"
-   }
+   },
+   "example": "虚构的开阵法在黑漆廊地呈扇形焰浪：中心窄亮，外缘呈长舌豁口；同一木柱仅迎光一侧亮起，地面不是第二个发光源。"
   },
   {
    "id": "s48-duel-opposing-mass-silhouettes-at-distance",
@@ -5187,7 +5336,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "s48-duel-opposing-mass-silhouettes-at-distance"
-   }
+   },
+   "example": "一人左肩短披横向铺开，另一人长袍延伸到两腿间成窄三角；同成灰影仍可判谁在左。"
   },
   {
    "id": "s48-two-render-states-of-single-suit",
@@ -5203,7 +5353,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "s48-two-render-states-of-single-suit"
-   }
+   },
+   "example": "黑袍窄领与斜排扣继续可见，泥粉只盖右袖至小臂，不把后半集变成一件浅色新袍。"
   },
   {
    "id": "s48-broken-prop-parts-fit-their-parent",
@@ -5219,7 +5370,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "s48-broken-prop-parts-fit-their-parent"
-   }
+   },
+   "example": "瓷印原来缺一角，后来分开时断面各保留半段压槽；两片并排能对回压槽而非多出新纹章。"
   },
   {
    "id": "s48-fixed-return-anchor-after-environment-scale-change",
@@ -5235,7 +5387,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "s48-fixed-return-anchor-after-environment-scale-change"
-   }
+   },
+   "example": "圆庭陷落后只剩门楣右端，高低变了，仍位于庭心东侧；让日常回归的一段从同侧越过它。"
   },
   {
    "id": "s48-acoustic-identity-versus-state-suppression",
@@ -5251,7 +5404,8 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "s48-acoustic-identity-versus-state-suppression"
-   }
+   },
+   "example": "守门人的音色仍偏干，末字仍收短；疲惫态只是起声慢、音量弱，不改成苍老沙音。"
   }
  ]
 }

@@ -65,6 +65,20 @@ def book_index(text, letter):
     return entries
 
 
+# Publish only explicit original teaching illustrations, not source excerpts.
+EXAMPLE_LABEL = re.compile(r'^(?:原创(?:例|示例|练习|移用|实写|粗稿|对照|示范)(?:与验证)?|反例|错误示例)$')
+def teaching_examples(body):
+    values = {'example': [], 'counterexample': []}
+    for match in LABEL.finditer(body):
+        label, value = match[1].strip().rstrip('。．：:'), match[2].strip()
+        if not EXAMPLE_LABEL.fullmatch(label) or not value or len(value)>1000 or PRIVATE.search(value) or re.search(r'<[^>]+>|\[[^\]]+\]\(',value):
+            continue
+        key = 'example' if label.startswith('原创') else 'counterexample'
+        if value not in values[key]:
+            values[key].append(value)
+    return {key: '；'.join(rows) for key, rows in values.items() if rows and len('；'.join(rows)) <= 1400}
+
+
 def convert(item, slug, book):
     route, title, trigger, body = item
     require(not re.search(r'<[^>]+>|https?://|\[[^\]]+\]\(', title + trigger), f'unsafe catalog text: {slug}')
@@ -88,7 +102,7 @@ def convert(item, slug, book):
     boundary = one(('证据边界', '边界', '不适用'))
     require(len(steps) >= 15 and len(acceptance) >= 8, f'lacks substantive steps or acceptance: {slug}')
     record = dict(id=slug, route=route, title=title, when=when, steps=[steps], acceptance=acceptance,
-                  boundary=boundary, status='ready', reference=dict(file=book, anchor=slug))
+                  boundary=boundary, status='ready', reference=dict(file=book, anchor=slug), **teaching_examples(body))
     if route[0] == 'd':
         record['mode'] = MODES[route]
         if route in ('d3', 'd4', 'd5') or PLATFORM.search(title + when):
@@ -208,7 +222,7 @@ def validate_knowledge(payload, filename, sha, canon, global_ids):
     fields = set(('id','route','title','when','steps','acceptance','boundary','status','reference'))
     for row in rows:
         slug, route, title = (row[k] for k in ('id','route','title'))
-        require(fields <= row.keys() and row.keys() <= fields | {'mode','activationBoundary','acceptanceFromMethod'},
+        require(fields <= row.keys() and row.keys() <= fields | {'mode','activationBoundary','acceptanceFromMethod','example','counterexample'},
                 f'{filename}: nonportable metadata on {slug}')
         require(slug not in global_ids and slug in canon and canon[slug][:2] == (route,title)
                 and row['reference'] == dict(file=BOOKS[letter],anchor=slug),
@@ -218,6 +232,9 @@ def validate_knowledge(payload, filename, sha, canon, global_ids):
                 and all(isinstance(step,str) and step.strip() for step in row['steps']),
                 f'{filename}: incomplete executable method: {slug}')
         require(row['status'] in ('ready','reference-only'), f'{filename}: bad activation status')
+        for key in ('example','counterexample'):
+            if key in row:
+                require(row[key] == teaching_examples(canon[slug][3]).get(key), f'{filename}: {slug} example is not from the pinned public card')
         if letter == 'D':
             require(row.get('mode') == MODES[route] and (route in ('d1','d2') or row['status']=='reference-only'),
                     f'{filename}: separate workflow is active in routine D: {slug}')
@@ -287,6 +304,22 @@ def run(args):
     if args.check:
         require(not args.source_commit or args.source_commit==pin, 'release has different book commit')
         return {}, manifest
+    if args.refresh_examples:
+        payload = dict(baseline)
+        output, ids = {}, set()
+        effects = json.loads((path/'D.json').read_bytes()).get('sceneEffectCards',[])
+        for k in BOOKS:
+            fn = k+'.json'
+            enriched = [{**row, **teaching_examples(canon[k][row['id']][3])} for row in rows[k]]
+            blob = knowledge_artifact(k,pin,enriched,effects)
+            validate_knowledge(blob,fn,pin,canon[k],ids)
+            payload[fn] = blob
+            if blob != (path/fn).read_bytes():
+                output[path/fn] = blob
+        if not output:
+            return {},manifest
+        mark = manifest_for(manifest['batch'],pin,payload)
+        return {**output,manifest_path:encode(mark,2)},mark
     if args.refresh_baseline:
         present={k+'.json':(path/(k+'.json')).read_bytes() for k in BOOKS}
         output={}
@@ -337,6 +370,7 @@ def main():
     mode=cli.add_mutually_exclusive_group()
     mode.add_argument('--bootstrap',action='store_true')
     mode.add_argument('--refresh-baseline',action='store_true')
+    mode.add_argument('--refresh-examples',action='store_true',help='add only pinned original illustrations to existing cases')
     mode.add_argument('--check',action='store_true')
     args=cli.parse_args()
     try:
