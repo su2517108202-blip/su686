@@ -1,5 +1,5 @@
 {
- "sourceCommit": "196f7262f1f033d1fdd6e1bc4177c0996cb4e0eb",
+ "sourceCommit": "465929272a832bae5362ad62d15525e8397c3bef",
  "records": [
   {
    "id": "h3-ref2va-audio-roles",
@@ -5426,6 +5426,93 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "d-local-repair-tool-display-reflects-second-symbol"
+   },
+   "mode": "返修",
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+  },
+  {
+   "id": "d-pause-cut-after-breath-not-new-visible-exhale",
+   "route": "d1",
+   "title": "只留下已定等待时间，别为让静场显得有内容加呼气白雾",
+   "when": "普通纯文本执行；原分镜明确静止且只需等待证据显露，模型常加白雾、喘息或来回运镜。",
+   "steps": [
+    "按同一取景只补等待时已经可见的一个局部与稳定参照。原稿确认细节变化才写它，未定的身体和声音全保持。"
+   ],
+   "acceptance": "等候在原时窗成立，画面有稳定参照而没有新事件。",
+   "boundary": "不把沉默改成憋气，不加风、粒子或动作。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-pause-cut-after-breath-not-new-visible-exhale"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "d-confirmed-overhead-glint-defines-current-eyeline-only",
+   "route": "d1",
+   "title": "高处一点反光只对齐原眼线，不把眼神写成已经看清",
+   "when": "普通纯文本执行；原计划某人向上看，但尚未认出高处是什么，已知只有一处边缘反光。",
+   "steps": [
+    "保原向上眼线与限定可见的亮边，不在镜内补出反光来源全轮廓或瞳孔里的新图案；继续原焦点和光源。"
+   ],
+   "acceptance": "观众知其注意转向，只能看见批准的一线，身份、来源和判断仍未揭。",
+   "boundary": "不新增惊恐或第二道光；如果原稿已经认出物件，使用已确认信息。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-confirmed-overhead-glint-defines-current-eyeline-only"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "d-use-approved-rough-wall-reference-not-its-crack",
+   "route": "d2",
+   "title": "借生漆的轻反光，不沿参考照片把旧裂口画进新墙",
+   "when": "实际给了表面材质参考，但参考有明显裂纹，当前锁定的墙面连续且之后才可能发生裂变。",
+   "steps": [
+    "只描述已有漆面在原主光下的细密起伏与反射，沿本镜实有墙线取景。照片裂口、图案及摄影位置都不得进入。"
+   ],
+   "acceptance": "保留获准质感又无新裂，墙前后还是原一面。",
+   "boundary": "无已供图参仅用文字描述材质；不否定当前镜已确认的原裂痕。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-use-approved-rough-wall-reference-not-its-crack"
+   },
+   "mode": "素材参考"
+  },
+  {
+   "id": "d-continue-settled-loose-paper-one-corner-still-in-air",
+   "route": "d3",
+   "title": "接尾帧已经落下的纸，只续还没停的原纸角",
+   "when": "具备且授权原片续接；上段尾帧纸面大部已触桌，只有原一角尚未稳定。",
+   "steps": [
+    "锁尾帧固定两接点、桌面亮暗和纸面大形；下段只接未停一角的原小势，余角按现有末态不再抬。新片入口只按状态撰写。"
+   ],
+   "acceptance": "并排尾首看同一物已大部分落定，只有明确未完部分续上。",
+   "boundary": "不添加真实风源、重复落纸或拟音；无原片入口不声称已续片。",
+   "status": "reference-only",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-continue-settled-loose-paper-one-corner-still-in-air"
+   },
+   "mode": "续写",
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+  },
+  {
+   "id": "d-local-repair-pupil-not-turn-entire-head",
+   "route": "d4",
+   "title": "回片眼线先去错处，只修眼睛方向不改已经通过的身体动作",
+   "when": "已验头位、原场节奏与声音，仅眼线短时误看；已授权且当前入口能隔离修正。",
+   "steps": [
+    "锁原头部外轮廓和同一时间窗，按原分镜只恢复原眼线，不追加表情、转头或新的被看物。无隔离能力则只解释差异。"
+   ],
+   "acceptance": "近帧比对眼线回准，其余五官、头位、机位及音轨不漂。",
+   "boundary": "原稿未确定眼线不擅修，不把脸部重生成后声称只修眼。",
+   "status": "reference-only",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-local-repair-pupil-not-turn-entire-head"
    },
    "mode": "返修",
    "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"

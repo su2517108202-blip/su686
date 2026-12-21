@@ -1,5 +1,5 @@
 {
- "sourceCommit": "196f7262f1f033d1fdd6e1bc4177c0996cb4e0eb",
+ "sourceCommit": "465929272a832bae5362ad62d15525e8397c3bef",
  "records": [
   {
    "id": "genre-action-design",
@@ -5374,6 +5374,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-visible-source-stops-after-heard-delay-existing-room"
+   }
+  },
+  {
+   "id": "c-tension-after-vfx-falls-compare-unchanged-response",
+   "route": "c1",
+   "title": "余光已灭，仍受影响的原物先不要恢复",
+   "when": "一场异象已结束，原作确认声光消失但改变的物态仍持续，立即剪走会把变化当幻觉。",
+   "steps": [
+    "先在原画面内等光退干净，再把同一载体与原常态参照留一拍。先读残留，后到原人物的下一步，不拍第二次起效。"
+   ],
+   "acceptance": "观众可分别指出效果结束与物态尚存，没有借余光假造变化。",
+   "boundary": "若分镜未确认作用持续，只留下允许的比较，不添加破损或新原因。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-tension-after-vfx-falls-compare-unchanged-response"
+   }
+  },
+  {
+   "id": "c-silent-transfer-starts-before-object-arrives",
+   "route": "c2",
+   "title": "手先伸进空处等待，让迟来的原物自己完成接触",
+   "when": "原作已定接收者先就位，物稍后沿已有路径到来，剪辑易压成物先贴在他手里。",
+   "steps": [
+    "同一斜侧视野留伸手、旧轨和二者之间的空隙；原动作使手先停住，物到达后才读已定接触和原结果。"
+   ],
+   "acceptance": "静音能读等待、抵达、交接三步，掌缘不提前与物穿合。",
+   "boundary": "不新增撞击、失控或无依据的到达时间；若原作二者同期则不硬拆。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-silent-transfer-starts-before-object-arrives"
+   }
+  },
+  {
+   "id": "c-suspense-material-evidence-no-view-into-closed-compartment",
+   "route": "c3",
+   "title": "镜头停在门外，只证明门底那道水汪变了",
+   "when": "角色还没取得门内视线，但门外已有一处可变物证，设计常用假主观露出门内真相。",
+   "steps": [
+    "沿原目光只拍门外、原低位标和现已可见的改变；下一帧再给角色已定判断或停顿。不让焦点穿门，也不把观察结果写成具体原因。"
+   ],
+   "acceptance": "可以指出她所见和她还不知道的两件事，泄密不靠额外反打。",
+   "boundary": "不新造漏口或来源，除非确认后续取得新视线。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-suspense-material-evidence-no-view-into-closed-compartment"
+   }
+  },
+  {
+   "id": "c-compressed-view-boxes-do-not-confuse-discrete-door-gaps",
+   "route": "c4",
+   "title": "远镜压平两道门的间距，先用一次合法横移恢复层次",
+   "when": "两道原门在长纵深里视觉上贴近，人物靠近第一层却不能被误作进了第二层。",
+   "steps": [
+    "开幅让原标供两道门对齐，按已定横向少许动作让靠近门与远门的边沿分开；脚落在哪一层仍从原地纹确定。"
+   ],
+   "acceptance": "能复原两门深度和人物站位，不误判穿过第二道门。",
+   "boundary": "原机位锁定无法分层就使用已存在地标，不私自换径和出入口。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-compressed-view-boxes-do-not-confuse-discrete-door-gaps"
+   }
+  },
+  {
+   "id": "c-two-quiet-aftermath-actors-recover-at-different-times",
+   "route": "c6",
+   "title": "同场两人恢复动作有先后，不靠新叹息告诉观众谁先缓过来",
+   "when": "原稿冲突后无人立刻开口，两人都有已确认的小动作且不同步；全员同步喘气会变成新声事件。",
+   "steps": [
+    "先定谁先恢复原定手势或姿态，给另一人保持原状态的一拍，后者按原稿再动。全静音则全轨保零，不从身体动作推声音。"
+   ],
+   "acceptance": "无声也能读出先后，两人的原知情与关系没有改变。",
+   "boundary": "不把恢复动作升级为安慰、同意或和解。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-two-quiet-aftermath-actors-recover-at-different-times"
    }
   }
  ]

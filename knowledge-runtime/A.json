@@ -1,5 +1,5 @@
 {
- "sourceCommit": "196f7262f1f033d1fdd6e1bc4177c0996cb4e0eb",
+ "sourceCommit": "465929272a832bae5362ad62d15525e8397c3bef",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -6968,6 +6968,86 @@
    "reference": {
     "file": "screen-adaptation-reference.md",
     "anchor": "conclude-local-reversal-not-new-obstacle"
+   }
+  },
+  {
+   "id": "ordinary-signal-answered-by-unexpected-object",
+   "route": "a1",
+   "title": "先建立信号由谁接，再拍接收者变了",
+   "when": "原作先有固定回应方式，此次信号由别的既有物件响应。",
+   "steps": [
+    "压短常态为发出和原接收物同框的两拍；异常时保持同一发出动作，只让实际新接收者回应，再给人物反应。"
+   ],
+   "acceptance": "能指出信号相同、响应对象变了。",
+   "boundary": "不补机制解释，也不把仅仅亮度改变写成转移。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "ordinary-signal-answered-by-unexpected-object"
+   }
+  },
+  {
+   "id": "compress-crosschecks-retain-independent-origin",
+   "route": "a2",
+   "title": "合并重查，别把独立证据变成同一份抄件",
+   "when": "原稿多次核查时间，其中两份记录的独立来源才支撑结论。",
+   "steps": [
+    "省掉同源重复，保留两份资料分别从其原位置取出，随后再并置给出一致或不一致。"
+   ],
+   "acceptance": "能分辨两份记录各自从哪来。",
+   "boundary": "若原稿两份同源，不把它包装成独立交叉验证。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "compress-crosschecks-retain-independent-origin"
+   }
+  },
+  {
+   "id": "correction-spoken-to-one-kept-from-another",
+   "route": "a3",
+   "title": "纠正信息只到一个人，另一个人的误动作仍成立",
+   "when": "原作更正仅被部分角色听见，未听者接下来仍按旧信息行动。",
+   "steps": [
+    "让更正和已听者的响应在同一空间成立，再跟未听者执行原来的安排；不剪成大家都听见。"
+   ],
+   "acceptance": "两条行动各有自己的已知依据。",
+   "boundary": "不擅加隔音条件；原稿没有明确听觉边界时先保留不确定。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "correction-spoken-to-one-kept-from-another"
+   }
+  },
+  {
+   "id": "gesture-not-answer-when-direction-ambiguous",
+   "route": "a3",
+   "title": "指过去只是示意方向，不替手势补出目标",
+   "when": "原稿手势给方向却不确定指的是哪一对象，这个不确定影响选择。",
+   "steps": [
+    "给手势终向及方向线上已有的候选物；只拍受示意者按原作已做的判断，不用特写替观众指定目标。"
+   ],
+   "acceptance": "观众知道应该往哪走但仍不能断定哪一柜。",
+   "boundary": "原稿明确指向时不模糊，不加候选物。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "gesture-not-answer-when-direction-ambiguous"
+   }
+  },
+  {
+   "id": "close-on-duration-not-final-outcome",
+   "route": "a4",
+   "title": "终场只兑现保持了多久，不提前宣布状态永久解除",
+   "when": "原稿确认变化维持一段时间，但未证实不会复发。",
+   "steps": [
+    "保留原稿所给的时间经过证据，再落到还维持的可见状态；略去原稿未出现的永久性判断。"
+   ],
+   "acceptance": "能看出观察时段内成立，而非永久。",
+   "boundary": "不能自增观察时长或把明确永久变化改作暂时。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "close-on-duration-not-final-outcome"
    }
   }
  ]

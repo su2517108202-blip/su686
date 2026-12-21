@@ -1,5 +1,5 @@
 {
- "sourceCommit": "196f7262f1f033d1fdd6e1bc4177c0996cb4e0eb",
+ "sourceCommit": "465929272a832bae5362ad62d15525e8397c3bef",
  "records": [
   {
    "id": "asset-use-design",
@@ -4771,6 +4771,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "flicker-keep-pattern-alignment"
+   }
+  },
+  {
+   "id": "asymmetric-breath-on-phrase-not-new-accent",
+   "route": "b1",
+   "title": "单句换气留给表演，不把它录成新口音",
+   "when": "具名角色一长句需在特定处换气，基础音色和说话地域没有变。",
+   "steps": [
+    "音色母样保住发音和尾音，另给同一句的补气对照；只记与本场长度和动作有关的位置。"
+   ],
+   "acceptance": "比较短答能确认两种表演属于同一声线。",
+   "boundary": "不凭换气推断地域、病症或年龄。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "asymmetric-breath-on-phrase-not-new-accent"
+   }
+  },
+  {
+   "id": "clothing-reversible-collar-keeps-attachment",
+   "route": "b2",
+   "title": "翻领换面不换整件版型，先锁住连衣的那条缝",
+   "when": "同一件有双面翻领，上下态可能让模型把翻领画成新内衣。",
+   "steps": [
+    "画一处原连接线和折转方向，再给两面现有材质小样；翻领态只替换可见面与局部折边。"
+   ],
+   "acceptance": "去掉颜色差仍能追到同一条连接缝。",
+   "boundary": "无可翻结构时不为表现颜色而添层。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "clothing-reversible-collar-keeps-attachment"
+   }
+  },
+  {
+   "id": "rig-printed-face-aligned-through-rotation",
+   "route": "b3",
+   "title": "旋转展示仍是同一正反：固定小缺口与印面相位",
+   "when": "同件已定双面道具随人物转动，要避免印面跟画面转回正向。",
+   "steps": [
+    "用道具自身缺口对齐正背样，在侧角注明哪个印面被遮；转动后不以画幅正向重排图案。"
+   ],
+   "acceptance": "按缺口对照可推回正反面所在。",
+   "boundary": "原稿没有可辨缺口时用已有形体定位，不新刻标识。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "rig-printed-face-aligned-through-rotation"
+   }
+  },
+  {
+   "id": "moving-divider-keeps-permanent-wall-route",
+   "route": "b4",
+   "title": "活动隔屏换位置，永久墙和通道不跟着变",
+   "when": "同一空间多状态由可移动隔屏切换，空景容易被画成两间新房。",
+   "steps": [
+    "母图锁永久墙、进出口和地面连续纹理；把隔屏单列两种位置，标它实际挡住的是视线还是通行。"
+   ],
+   "acceptance": "重叠两态只有隔屏及其遮挡带变化。",
+   "boundary": "无原设移动隔屏不加，也不凭透视把关门改成开放通道。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "moving-divider-keeps-permanent-wall-route"
+   }
+  },
+  {
+   "id": "effect-contact-mark-holds-while-core-stops",
+   "route": "b5",
+   "title": "亮核停了，接触印不应跟着滑完",
+   "when": "已有悬空效果触到固定表面后留下定点印，主体位移与印迹生命周期不同。",
+   "steps": [
+    "母图先定表面定位点，效果拆成可动亮核与附着印；结束态保留原稿规定的印迹强弱，不随亮核拖移。"
+   ],
+   "acceptance": "按横条边缘叠图可确认印的位置未变。",
+   "boundary": "无接触或未设余留时不生造印迹。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "effect-contact-mark-holds-while-core-stops"
    }
   }
  ]
