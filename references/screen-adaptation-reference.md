@@ -96,6 +96,7 @@
 - **适用场景**：原稿先写某处一次只能一人通过，后果依赖不能同时进入 → [开场用原本只能一人通过的顺序说明限制](#first-use-order-shows-limited-access)
 - **适用场景**：原稿以普通操作失败开场，观众该先知道结果异常而非知道谁造成 → [开场先拍一个做不成的日常动作，不把原因先说破](#s46-opening-ordinary-action-refused-by-object)
 - **适用场景**：出场异能的价值只在它改变同一件事的截止条件 → [大招出场先留一项原本来不及的正事](#s47-ordinary-timer-before-enlarged-power)
+- **适用场景**：局势已变但主角缺席，群体用一声惊呼代替了实际结果 → [群众的声音留给能独立看到结果的见证人](#s48-chorus-only-after-independent-witness)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -183,6 +184,7 @@
 - **适用场景**：原稿多个重复动作耗时，时间差本身影响到达后的选项 → [跳过漫长准备，但用一件仍在等待的东西交代时间差](#preserve-source-of-time-gap-while-compressing)
 - **适用场景**：原稿描写了多种配件和陈设，后文却只用其中一处特征认回一件实物 → [删零碎道具前做一次替换检查，只保留不能换掉的证据](#s46-prop-substitution-audit-retains-indispensable-evidence)
 - **适用场景**：几次展示同一能力但其中一次失败建立了后文才能利用的边界 → [压缩多次试招时，保留一次明确的例外](#s47-misleading-power-forecast-keep-counterexample)
+- **适用场景**：原作的大动作有代价，而改编把代价第一次解释塞在高潮里 → [把高潮的代价放回上游同一条已见规则](#s48-predeclared-cost-not-new-rule-at-climax)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -359,6 +361,8 @@
 - **适用场景**：原稿在闲谈中悄悄换了承担任务的人，下一场直接跟着接手者行动 → [多人对话删来回解释，保留谁从此接手这件事](#s46-one-instruction-changes-owner-in-group-conversation)
 - **适用场景**：群像对超常能力取得的同一结果有分歧，原文分歧落在实际后果而非性格标签 → [同一场胜利里，一人庆祝、一人清点损失](#s47-reaction-splits-on-visible-cost-not-explanation)
 - **适用场景**：交接的是能力的使用权而非能力本身改变，后文关系要靠两任持有者的用法对照 → [能力交到第二人手上，用同一道题辨别谁在做主](#s47-borrowed-authority-use-same-rule-after-transfer)
+- **适用场景**：消失者事后重现，现场还残留与其相似的投影 → [残影与生还证据分成两个叙事动作](#s48-remnant-is-not-proof-survivor)
+- **适用场景**：两方僵持已明，可原作反转在于压力转移，不是更亮或更大 → [对手换施力目标时用具体对象重置风险](#s48-opponent-changes-target-before-scale)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -462,6 +466,7 @@
 - **适用场景**：原作段尾已经把物件送到另一空间，但未证实接收者知情 → [结尾只拍物件过界，收件人认不认留后续](#end-after-crossing-before-recognition)
 - **适用场景**：上一集末人物对线索已有推断，下一集要等新的现场证据才能证实或推翻 → [跨集只继承已经看见的事，不把人物的猜测升格成事实](#s46-episode-boundary-isolate-inference-from-confirmation)
 - **适用场景**：上一集主特效已给过高潮，下集的一个具体出入选择依赖它留下的结果 → [下一集别复演大招，先让余下的结果改变一条路](#s47-victory-evidence-leads-to-new-access-not-repeated-peak)
+- **适用场景**：胜负已经交代，还缺一句或一个动作说明多年规则的终止 → [终场用原先的普通量尺把胜负落回生活](#s48-end-state-return-to-ordinary-measure)
 
 ## 影视改编案例正文
 
@@ -7353,6 +7358,81 @@
 
 <!-- end:s47-victory-evidence-leads-to-new-access-not-repeated-peak -->
 
+<a id="s48-chorus-only-after-independent-witness"></a>
+### 群众的声音留给能独立看到结果的见证人
+
+**何时选用。** 局势已变但主角缺席，群体用一声惊呼代替了实际结果。
+
+**写法。** 让见证人先得到一条自己能观察到的证据，再决定把所见告诉谁；群体反馈放后，不用集体台词证明结果。
+
+**原创例。** 外城还在等钟声，值守人先看到积水不再逆阶而上，解下岗旗；远处居民才从门内探身。找不到值守人所见就删掉这轮群体欢呼。
+
+**验收。** 挡住证据时无人先给全体结论；快进到回应处仍找得到可见因果。
+
+[出处与证据边界](#source-s48-chorus-only-after-independent-witness)（核查用）
+
+<!-- end:s48-chorus-only-after-independent-witness -->
+
+<a id="s48-predeclared-cost-not-new-rule-at-climax"></a>
+### 把高潮的代价放回上游同一条已见规则
+
+**何时选用。** 原作的大动作有代价，而改编把代价第一次解释塞在高潮里。
+
+**写法。** 在早一处低压时保留同一项损耗或取舍，不偷换成新规定；高潮留决定、兑现及后果三环。
+
+**原创例。** 初次封住小裂缝后，执持者从腕结上失去一缕线。结尾锁住大裂口时，他看着仅剩的一缕，仍将手覆上，原有代价由线归零确认。
+
+**验收。** 能从前段辨认损耗对象和同一规则；收尾不需再解释限制。
+
+[出处与证据边界](#source-s48-predeclared-cost-not-new-rule-at-climax)（核查用）
+
+<!-- end:s48-predeclared-cost-not-new-rule-at-climax -->
+
+<a id="s48-remnant-is-not-proof-survivor"></a>
+### 残影与生还证据分成两个叙事动作
+
+**何时选用。** 消失者事后重现，现场还残留与其相似的投影。
+
+**写法。** 先给只能证明他曾在场的痕迹；重现时另给旧痕无法产生的自主反应。人物不能凭相似外形过早认定。
+
+**原创例。** 灯环仍把身影投在门上，伸手摸只触到空墙；有人随后从另一侧接住跌落的签筒，主动反扣上盖。
+
+**验收。** 去掉一句宣告仍能分辨死留痕与主动归来；人物判断随证据推进。
+
+[出处与证据边界](#source-s48-remnant-is-not-proof-survivor)（核查用）
+
+<!-- end:s48-remnant-is-not-proof-survivor -->
+
+<a id="s48-opponent-changes-target-before-scale"></a>
+### 对手换施力目标时用具体对象重置风险
+
+**何时选用。** 两方僵持已明，可原作反转在于压力转移，不是更亮或更大。
+
+**写法。** 保留决定性的旧目标、新目标和被连带波及者；让转移本身解释局势，不添中间的能力说明。
+
+**原创例。** 夹在两人之间的浮阶仍未动，一方忽然不再推它，而让已有的反向牵力绕向阶下系索；守阶者不得不用空手稳住下方悬人。
+
+**验收。** 静音可辨力从哪离开、转往何处、人物为何改手。
+
+[出处与证据边界](#source-s48-opponent-changes-target-before-scale)（核查用）
+
+<!-- end:s48-opponent-changes-target-before-scale -->
+
+<a id="s48-end-state-return-to-ordinary-measure"></a>
+### 终场用原先的普通量尺把胜负落回生活
+
+**何时选用。** 胜负已经交代，还缺一句或一个动作说明多年规则的终止。
+
+**写法。** 从开场找一个确实受阻的寻常动作，末尾让它恢复一次；不重复大战，不拿新能力连做第二个高潮。
+
+**原创例。** 开场商贩必须把门外石镇压在布帘上。祭场归静后他收起石镇，帘子只受早风轻动，第一次让孩子自己掀门。
+
+**验收。** 删掉最后战斗镜头仍明白生活规则已改；日常动作不是第二场高潮。
+
+[出处与证据边界](#source-s48-end-state-return-to-ordinary-measure)（核查用）
+
+<!-- end:s48-end-state-return-to-ordinary-measure -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -9537,6 +9617,31 @@
 
 <a id="source-s47-victory-evidence-leads-to-new-access-not-repeated-peak"></a>
 ### 下一集别复演大招，先让余下的结果改变一条路
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s48-chorus-only-after-independent-witness"></a>
+### 群众的声音留给能独立看到结果的见证人
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s48-predeclared-cost-not-new-rule-at-climax"></a>
+### 把高潮的代价放回上游同一条已见规则
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s48-remnant-is-not-proof-survivor"></a>
+### 残影与生还证据分成两个叙事动作
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s48-opponent-changes-target-before-scale"></a>
+### 对手换施力目标时用具体对象重置风险
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s48-end-state-return-to-ordinary-measure"></a>
+### 终场用原先的普通量尺把胜负落回生活
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
