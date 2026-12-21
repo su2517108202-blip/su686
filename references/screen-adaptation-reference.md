@@ -89,6 +89,7 @@
 - **适用场景**：原作开场的异常随后会失灵，读者原已见过它有一项可用能力；直接剪到失灵会把第二次尝试看成无端试运气 → [先兑现一项小用途，异常才有理由被试第二次](#first-small-use-justifies-retry)
 - **适用场景**：原稿有一个先占用、后报时的机会窗口，压缩易误让迟到者以为报时才开始 → [先让观众看到名额实际用掉，再让迟到者听见铃](#accepted-before-bell-proof)
 - **适用场景**：原稿以同一路径在封闭前后两次出现来交代回忆与现在 → [回看不靠年代字幕：由同一路径尚未封住辨认前后](#physical-route-dates-flashback)
+- **适用场景**：同一往返在异变前后各发生一次，障碍只影响返回方向 → [先拍原路能返回，才能看懂哪一段回不去了](#ordinary-return-fails-after-shift)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -169,6 +170,7 @@
 - **适用场景**：人物始终在原地等，但原稿中途从等人变成等已设条件，压缩易误认为他毫无进展 → [删重复等候，留下等待对象已经换了的那一刻](#waiting-remains-object-changes)
 - **适用场景**：同一动作反复发生，只有最后一次接收对象改变并影响后续 → [删重复派发，留住最后一份换了接收人](#compress-loop-retain-changing-recipient)
 - **适用场景**：原作几次读数内容重复，只有中途换样才解释最后数值 → [合并检查轮次，留一次决定性的换样](#collapse-checks-keep-sample-swap)
+- **适用场景**：两处场景之间路程可略，但原稿携带物的朝向变化影响后续 → [省掉路程，保住携带物为何换了方向](#skip-journey-keep-carried-orientation)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -331,6 +333,8 @@
 - **适用场景**：两人回答相同，但原稿只有一人付出既定时间或材料 → [同样都说行，用实际投入区分同意和承诺](#two-identical-answers-different-commitment)
 - **适用场景**：原稿人物走错方向后从原来线索发现错误，误判本身影响选择 → [先按误判走一小段，再让人物凭原线索折返](#mistaken-location-correction-through-return)
 - **适用场景**：原稿人物客气回应，却继续执行尚未撤销的离开安排 → [不让礼貌答复替代同意，拍清仍留着的退出动作](#courtesy-reply-vs-open-exit)
+- **适用场景**：原稿给出一段残缺标记，读到的人据此推论未证事实 → [只让观众看到那行字，人物推断仍留成推断](#distinguish-observed-text-from-inference)
+- **适用场景**：原稿有人中断回答，但已说出的部分足以让主角先办另一件事 → [保留答到一半的有效信息，用下一动作兑现顺序变了](#unfinished-answer-changes-task-order)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -427,6 +431,7 @@
 - **适用场景**：上集完成一次尝试及明确的局部拒绝，下集还留着原作另一条可行路径 → [结尾截在被拒绝的一处入口，不替后集取消所有可能](#local-rejection-not-all-options)
 - **适用场景**：原作章末未收到答复，但主角已踏上明确写过的替代方向 → [答案未交付，结尾只兑现备选方案开始执行](#unresolved-answer-replace-with-fixed-option)
 - **适用场景**：本集目标达成但原作留下一件缺失的成对物，缺口有后续作用 → [收尾不替人物补齐：用缺一边的成对物让代价继续](#end-with-carried-missing-pair)
+- **适用场景**：末段把必要物件备齐，但原稿把使用决定留在后续 → [结尾只让东西已备齐，不抢写主人公真的使用](#final-object-ready-owner-not-committed)
 
 ## 影视改编案例正文
 
@@ -6723,6 +6728,91 @@
 
 <!-- end:end-with-carried-missing-pair -->
 
+<a id="ordinary-return-fails-after-shift"></a>
+### 先拍原路能返回，才能看懂哪一段回不去了
+
+**何时选用。** 同一往返在异变前后各发生一次，障碍只影响返回方向。
+
+**写法。** 第一次只留进出同一地标的短动作；第二次保持出口所在位置，把返回失败聚焦在原稿已写明的节点。
+
+**原创例。** 维修员去取手册时正常穿过帘下；回去时同一帘后的地面只露半格旧砖，他在原接缝前停住。
+
+**验收。** 观众能分清来路仍存在与回路失效。
+
+**边界。** 不揭示节点为何失效，不把仍能前往的方向一并取消。
+
+[出处与证据边界](#source-ordinary-return-fails-after-shift)（核查用）
+
+<!-- end:ordinary-return-fails-after-shift -->
+
+<a id="skip-journey-keep-carried-orientation"></a>
+### 省掉路程，保住携带物为何换了方向
+
+**何时选用。** 两处场景之间路程可略，但原稿携带物的朝向变化影响后续。
+
+**写法。** 离开前给物件最后的原朝向；把原稿的转向动作放在离开一拍，再切到目的地只显示结果。
+
+**原创例。** 空托盘横端不过门，人物先转成窄端朝前，下一场按这方向上桌。
+
+**验收。** 不拍途中也能说明朝向何时变了。
+
+**边界。** 不凭方便新增转向，不把转向做成拿了另一件物品。
+
+[出处与证据边界](#source-skip-journey-keep-carried-orientation)（核查用）
+
+<!-- end:skip-journey-keep-carried-orientation -->
+
+<a id="distinguish-observed-text-from-inference"></a>
+### 只让观众看到那行字，人物推断仍留成推断
+
+**何时选用。** 原稿给出一段残缺标记，读到的人据此推论未证事实。
+
+**写法。** 先交代看清了哪一部分，接到人物因此选的动作；尚无证据的内容只落实为他的选择，不给证实画面。
+
+**原创例。** 人物看见收据只剩末尾的“楼”字，先前往楼梯口而非直接见到收件人。
+
+**验收。** 观众能复述可见证据且不会把推断当结论。
+
+**边界。** 不擅补缺字或展示原作尚未证实的对象。
+
+[出处与证据边界](#source-distinguish-observed-text-from-inference)（核查用）
+
+<!-- end:distinguish-observed-text-from-inference -->
+
+<a id="unfinished-answer-changes-task-order"></a>
+### 保留答到一半的有效信息，用下一动作兑现顺序变了
+
+**何时选用。** 原稿有人中断回答，但已说出的部分足以让主角先办另一件事。
+
+**写法。** 把未完成句留在可听范围，让主角从原准备动作切到原稿已定的另一项准备；不要替回应者把答案说完。
+
+**原创例。** 听见“西边的架子……”后主角收住开门动作，先移开挡在西侧通道的空箱。
+
+**验收。** 能看出只改了处理顺序，没有得到完整答案。
+
+**边界。** 没明写顺序改变时不添加，不能让残句授予新权限。
+
+[出处与证据边界](#source-unfinished-answer-changes-task-order)（核查用）
+
+<!-- end:unfinished-answer-changes-task-order -->
+
+<a id="final-object-ready-owner-not-committed"></a>
+### 结尾只让东西已备齐，不抢写主人公真的使用
+
+**何时选用。** 末段把必要物件备齐，但原稿把使用决定留在后续。
+
+**写法。** 用最后一件归位给本段完成感；将使用前的停留保住，不切入实际使用或表现效果。
+
+**原创例。** 房间最后一块地图拼回板上，人物扶住板边，尚未指出目的地。
+
+**验收。** 观众知道准备达成但不知道下一步选什么。
+
+**边界。** 原作若已经确定选择就保留，不人为造悬念。
+
+[出处与证据边界](#source-final-object-ready-owner-not-committed)（核查用）
+
+<!-- end:final-object-ready-owner-not-committed -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -8732,6 +8822,31 @@
 
 <a id="source-end-with-carried-missing-pair"></a>
 ### 收尾不替人物补齐：用缺一边的成对物让代价继续
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-ordinary-return-fails-after-shift"></a>
+### 先拍原路能返回，才能看懂哪一段回不去了
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-skip-journey-keep-carried-orientation"></a>
+### 省掉路程，保住携带物为何换了方向
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-distinguish-observed-text-from-inference"></a>
+### 只让观众看到那行字，人物推断仍留成推断
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-unfinished-answer-changes-task-order"></a>
+### 保留答到一半的有效信息，用下一动作兑现顺序变了
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-final-object-ready-owner-not-committed"></a>
+### 结尾只让东西已备齐，不抢写主人公真的使用
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
