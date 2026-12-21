@@ -1,5 +1,5 @@
 {
- "sourceCommit": "f03dc387828e3d5ef46efd6c5a41d7e241ee6d4e",
+ "sourceCommit": "486c32667747fe3e1a9cc98c99b0e326bf062de0",
  "records": [
   {
    "id": "h3-ref2va-audio-roles",
@@ -6381,6 +6381,96 @@
     "anchor": "s52-alternating-angle-two-motions-only-one-voice"
    },
    "example": "修琴人面对墙镜说弦松了；近侧仅见下颌，镜里是同一次动唇的对称影，声音仍从站在镜前的人发出。",
+   "mode": "镜头写作"
+  },
+  {
+   "id": "d-call-cutoff-does-not-become-repeat",
+   "route": "d1",
+   "title": "同一个喊声只在原时点结束，后面镜头接表演",
+   "when": "通用纯文本视频入口；C 已定喊声后静默，不需要新对白。",
+   "steps": [
+    "只改声画衔接一句，把喊声停点和后续可见动作分开。"
+   ],
+   "acceptance": "续拍不再喊、不重复口型；收声后表现清晰。",
+   "boundary": "不改已定台词、喊声来源或环境声。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-call-cutoff-does-not-become-repeat"
+   },
+   "example": "改前「他喊完仍呼喊般张着嘴」；改后「最后一字结束，他自然合唇；片刻只见他压住一口气，等门那边出现原定动静」。",
+   "mode": "镜头写作"
+  },
+  {
+   "id": "d-contact-near-push-stays-one-axis",
+   "route": "d1",
+   "title": "同一侧推近，靠接触边证明没换机位",
+   "when": "通用纯文本视频入口；C 已定同侧连续推近，重要动作是接触而非表情。",
+   "steps": [
+    "仅改运镜句，给一个场内固定边和最后必须同时入画的两部位。"
+   ],
+   "acceptance": "全程能找到台沿，收幅能确认车角仍抵着原位置。",
+   "boundary": "不自行越轴、插反打或增加新的接触。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-contact-near-push-stays-one-axis"
+   },
+   "example": "改前「推近撞击特写」；改后「沿低台边原方向推近，台沿留在画面下沿；到收幅仍同见车角与软挡条的凹痕」。",
+   "mode": "镜头写作"
+  },
+  {
+   "id": "d-shared-pinch-no-second-deformation",
+   "route": "d2",
+   "title": "反侧只见已形成的压痕，不让物件重新凹一次",
+   "when": "通用纯文本视频入口；相邻镜头是对同一次夹压的两面观察。",
+   "steps": [
+    "只改接镜起态：按既有方向提及压痕已经形成，再写新发生的恢复或保留。"
+   ],
+   "acceptance": "相邻镜衔接只有一次形成、一次原定释放。",
+   "boundary": "原稿有二次按压才保留二次变化；不搬动支撑点。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-shared-pinch-no-second-deformation"
+   },
+   "example": "改前「换面后海绵被按凹」；改后「换面时海绵同一角已压扁，右侧支撑不移；前压解除后凹部才缓慢回弹」。",
+   "mode": "素材参考"
+  },
+  {
+   "id": "d-wide-frame-preserves-fighter-placement",
+   "route": "d1",
+   "title": "放大景别不是把人物摆去重新对战",
+   "when": "通用纯文本视频入口；已定范围放大，角色延续同一动作及相对方位。",
+   "steps": [
+    "只改广景开头一句，同时固定地标、两人相对位置与远端影响所到。"
+   ],
+   "acceptance": "广景仍辨得出人物前后，影响边界在场景中可指出。",
+   "boundary": "未定距离不写数字，不强加烟尘规模、招式或重新对峙。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-wide-frame-preserves-fighter-placement"
+   },
+   "example": "改前「大全景两人继续打，尘土漫天」；改后「拉广时两人仍分在断栏内侧前后两步，沿原进势续动；贴桥面的原尘带到第二根桥柱处减薄」。",
+   "mode": "镜头写作"
+  },
+  {
+   "id": "d-residue-falloff-fabric-and-floor",
+   "route": "d1",
+   "title": "衣面带走一点粉，地上那部分不跟着走",
+   "when": "通用纯文本视频入口；已定一次落灰，人物离开后随身附着与地面余迹分属两处。",
+   "steps": [
+    "只改镜尾一句，用各自承接面和运动关系区分两部分，不给灰尘资产编号。"
+   ],
+   "acceptance": "离场后地面残留仍在原位，随身仅保已附着的部分。",
+   "boundary": "不从旧残留派生第二轮喷洒；若原稿有人踩到灰，再写那次新扰动。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-residue-falloff-fabric-and-floor"
+   },
+   "example": "改前「灰尘随着他走远」；改后「袖缘的一层薄粉随袖摆晃，门槛脚边的那片浅灰仍铺在原地，不再冒起」。",
    "mode": "镜头写作"
   }
  ],

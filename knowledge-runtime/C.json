@@ -1,5 +1,5 @@
 {
- "sourceCommit": "f03dc387828e3d5ef46efd6c5a41d7e241ee6d4e",
+ "sourceCommit": "486c32667747fe3e1a9cc98c99b0e326bf062de0",
  "records": [
   {
    "id": "genre-action-design",
@@ -6377,6 +6377,91 @@
     "anchor": "s52-permeable-domain-boundary"
    },
    "example": "铜轨跨过域界，手毫无阻拦地推过去，轨上的银线却在界前回弯；镜头最终仍以不动的轨沿作判断。"
+  },
+  {
+   "id": "c-three-quiet-beats-after-answered-call",
+   "route": "c1",
+   "title": "喊声停了，等不到回应也要有进展",
+   "when": "原稿喊声已收但应答迟到，等待承担戏剧信息。",
+   "steps": [
+    "先让观众与角色一起确认无人应答；若原稿真有离势和迟来的回应，再按其顺序呈现；保持现场底声，不靠补喊填满。"
+   ],
+   "acceptance": "去掉所有新音效，仍读得出谁在等、什么时候作出反应。",
+   "boundary": "原稿立即有回音或答话就保留，不能凭空制造等待。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-three-quiet-beats-after-answered-call"
+   },
+   "example": "站台一声招呼结束；来人保持望向空门，肩膀先松开，随后看见门缝里的已定影子才停下离势。"
+  },
+  {
+   "id": "c-same-axis-contact-has-visual-witness",
+   "route": "c2",
+   "title": "冲击近景别只剩脸，留一条能对上的接触边",
+   "when": "近拍受力后需回接同轴稍广位置，接触点是观众理解动作的依据。",
+   "steps": [
+    "同侧沿原轴缩小取景，让手、接触边和变形表面同框，广景在同一接触进度接回。"
+   ],
+   "acceptance": "截取近广两帧能用同一碰点和软条形状对上，不必看脸猜发生了什么。",
+   "boundary": "不必每次都切近，广景看得清就不停；不泄露画外动作。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-same-axis-contact-has-visual-witness"
+   },
+   "example": "推车碰上软挡条，近处取车角、软条凹面和握把的手，回到稍广时软条仍在最低处。"
+  },
+  {
+   "id": "c-shared-contact-response-at-one-surface",
+   "route": "c3",
+   "title": "两边用力只在同一个接点留下反应",
+   "when": "同一面布或弹性物承受互为因果的两边动作，两侧镜容易拍成两次接触。",
+   "steps": [
+    "先定同一接点、谁先使力和材料沿哪里变形；另一侧只展示同一次受力的传到与承接，不从初态重放。"
+   ],
+   "acceptance": "遮挡任何一侧另看，材料变化仍能定位到同一折角和同一因果次序。",
+   "boundary": "不得用皮肤或刚性材料表现布料式形变；真有第二次受力才另拍。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-shared-contact-response-at-one-surface"
+   },
+   "example": "两人扶布箱相反两侧，左手压低上沿，绷紧线先经过共用折角才传到右手，右手保持原位托住。"
+  },
+  {
+   "id": "c-scale-anchor-that-protects-fighters",
+   "route": "c4",
+   "title": "镜头拉广时让同一地标连接人物和远处影响",
+   "when": "动作要交代影响范围，但扩大画幅不能让观众找不到关键人物。",
+   "steps": [
+    "近景先露共同锚点及两人的方位；拉广沿同一侧，让锚点、近处人物与远处变化依次入画。"
+   ],
+   "acceptance": "广景第一眼能找到原人物并辨认近、远变化之间的距离。",
+   "boundary": "无远端反馈就只保相对空间，不人为加倒塌、闪光或群体反应。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-scale-anchor-that-protects-fighters"
+   },
+   "example": "桥面交锋拉广，人物仍在断栏内侧；同一断栏向远端延伸，才见原定尘带到达第二根桥柱。"
+  },
+  {
+   "id": "c-residue-follows-surface-boundary",
+   "route": "c6",
+   "title": "收束后沿接触面留下余迹，不让特效原地重播",
+   "when": "主变化已结束，但原稿还有需接镜的粉尘、湿痕或碎屑。",
+   "steps": [
+    "定结束时刻，按承接表面和已有运动方向留可见余量；接下镜从减弱后的状态继续。"
+   ],
+   "acceptance": "延续帧能区分主事件已停、残留尚在和残留的固定位置。",
+   "boundary": "不因近景需要细节而扩大残留；源文未定的证据不能补成破案线索。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-residue-follows-surface-boundary"
+   },
+   "example": "门扇已闭，石灰落到门槛外侧留下薄白线，换视角仍是该线，空中浮尘更少而不再扬起。"
   }
  ]
 }

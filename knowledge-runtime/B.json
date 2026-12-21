@@ -1,5 +1,5 @@
 {
- "sourceCommit": "f03dc387828e3d5ef46efd6c5a41d7e241ee6d4e",
+ "sourceCommit": "486c32667747fe3e1a9cc98c99b0e326bf062de0",
  "records": [
   {
    "id": "asset-use-design",
@@ -5746,6 +5746,91 @@
     "anchor": "s52-screened-voice-same-id-different-delivery"
    },
    "example": "工坊老板隔架回答，声音略闷；绕过货架侧面对人再说一遍，尾音的沙哑和咬字习惯照旧。"
+  },
+  {
+   "id": "s53-whole-outfit-then-insets",
+   "route": "b2",
+   "title": "一套服装从头到脚定完，再挑局部窗口",
+   "when": "要给同一角色制全身定妆和细节窗，草稿却先画了数个互不相容的局部。",
+   "steps": [
+    "先定身份用途、主轮廓、全身层次和比例。标明领口到鞋口的结构关系，再从同一套定妆上挑只有放大才看得懂的部位，其他窗口留给更重要信息。"
+   ],
+   "acceptance": "逐窗回指全身定妆的真实位置，数量、左右和层次全一致。",
+   "boundary": "不是每件饰物都开窗；已有原版布局就沿用，只调整窗口内容。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s53-whole-outfit-then-insets"
+   },
+   "example": "海事档案员定稿是短防水外套、窄内层、直筒长裤和包边短靴；细窗放大领内挡片和靴口接裤的遮搭，不再各画一双新靴。"
+  },
+  {
+   "id": "s53-fabric-cut-finish-hierarchy",
+   "route": "b2",
+   "title": "高级感分给面料、剪裁和收边，不靠饰物堆满",
+   "when": "角色要显得衣着讲究，但整张图只靠亮丝和密纹强调昂贵。",
+   "steps": [
+    "分别选主面料的光泽范围、决定轮廓的裁线和最值得近看的收边。先看全身是否得体，再检查少数细节有没有做工根据。"
+   ],
+   "acceptance": "灰度小图能看见廓形，有光的细窗中能读出织纹、裁线与收口。",
+   "boundary": "剧本已有强装饰风格不能机械极简；光色不当面料染色，也别凭讲究添加品牌。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s53-fabric-cut-finish-hierarchy"
+   },
+   "example": "晚宴司仪穿低光羊毛长礼服，肩线有清晰落点，开衩随腿留摆幅；只在翻驳边给窄道同色手针，面料不靠遍布金线抢眼。"
+  },
+  {
+   "id": "s53-boot-silhouette-from-job",
+   "route": "b2",
+   "title": "现代靴先按工作场合设计，换角色得换构造而非只换色",
+   "when": "现代角色都穿深色靴，镜头常裁到脚步，换配色仍然认不出职业差异。",
+   "steps": [
+    "先按职务定靴筒高度、脚背开合和鞋底边缘，再确认和裤口的接法；不同身份只选一两项在全身和脚步里都读得出的区别。"
+   ],
+   "acceptance": "用同色剪影并排看脚踝、鞋底和裤口，仍能区分两人。",
+   "boundary": "不能靠制服颜色当唯一辨识；有节目服装规定时保留既定靴型，仅改允许部分。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s53-boot-silhouette-from-job"
+   },
+   "example": "展馆夜班门卫用从鞋筒到鞋底厚薄分明的绑带短靴，讲解员用贴踝包口、薄跟无外露绑带的靴；自然站立时裤脚遮到的位置也不同。"
+  },
+  {
+   "id": "s53-fantasy-boot-leg-layer",
+   "route": "b2",
+   "title": "玄幻靴和腿甲先分谁包谁，再设计纹样",
+   "when": "奇幻服装的膝下有软靴、绑束与护片，同一角色换角度时容易混成整根硬筒。",
+   "steps": [
+    "在全身图先写明里层腿衣、靴筒和外层护片的位置与相互遮搭，再把识别纹样放到有明确载体的一个层上。拼接处特写只展示应露的两层。"
+   ],
+   "acceptance": "从正、侧、背数软硬层和收口位置，护片不上翻成靴舌，纹样在原载体。",
+   "boundary": "设定确是整片硬壳则按原设定；不把另一角色的层次作为自己侧视细节。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s53-fantasy-boot-leg-layer"
+   },
+   "example": "山道信使的灰靴筒略低于半胫，半圆护片装在外侧绳上；门庭侍者没有护片，靴口是窄布滚边，只留一道门派淡纹。"
+  },
+  {
+   "id": "s53-contrast-indoor-outdoor-clothing-shoes",
+   "route": "b2",
+   "title": "同一角色内外两套鞋服保留身份线索，不混搭两个版本",
+   "when": "同一角色需要进屋换衣或换靴，资产既要让换装可读又不能变成另一个人。",
+   "steps": [
+    "同时看那两套完整造型，把身份连续点放在不会换掉的姿态、衣物比例习惯或已定小特征上。只有新套装真的不同的部位才给新窗口。"
+   ],
+   "acceptance": "两张全身能认出同一人；脚部裁切可判哪套；图上每套有唯一清楚的裤鞋遮搭。",
+   "boundary": "未写换装就不新开版本；鞋泥湿痕只是发生过的状态，不另补第三套鞋。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s53-contrast-indoor-outdoor-clothing-shoes"
+   },
+   "example": "巡堤人雨靴有宽胶边、裤脚塞进筒内；室内换平底软靴和直落长裤。两套都保留前襟习惯略偏左的衣式，但不把宽胶边带进室内软靴。"
   }
  ]
 }

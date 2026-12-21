@@ -1,5 +1,5 @@
 {
- "sourceCommit": "f03dc387828e3d5ef46efd6c5a41d7e241ee6d4e",
+ "sourceCommit": "486c32667747fe3e1a9cc98c99b0e326bf062de0",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -8231,6 +8231,91 @@
     "anchor": "s52-apparent-cooperation-different-goals"
    },
    "example": "两人一起抬走漏雨棚下的墨箱，一人先扶箱底防碎，另一人却把被墨浸到的名单抽走。"
+  },
+  {
+   "id": "s53-interrupt-during-visible-aftermath",
+   "route": "a1",
+   "title": "开场从交手后的局面起步，不倒放整场交锋",
+   "when": "原作从一次交手结果切入，观众只需要知道为什么眼前局面失衡。",
+   "steps": [
+    "选一个只可能属于这次交锋的已定结果开场，给一处和交手对象相连的证据；之后直接演决定，不用闪回补齐经过。"
+   ],
+   "acceptance": "静音能看见局面已经改变，但不把改变细节误认成已展示事实。",
+   "boundary": "若接触方式是之后推理所需，不能用结果代替；等到需要核实的位置再交待。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s53-interrupt-during-visible-aftermath"
+   },
+   "example": "货架前的人抱着空木框，挡在门内的同伴抬眼看见画纸已在对方脚边，立刻改问谁还见过它。"
+  },
+  {
+   "id": "s53-compress-repeat-keep-last-change",
+   "route": "a2",
+   "title": "多轮打斗只留改变局面的接触与结果",
+   "when": "原稿连续描写数轮交手，但前几轮都没有改变人物的处境或目标。",
+   "steps": [
+    "按结果给每轮归类：仍僵持、取得优势、付出代价、引出新目标。连续僵持只留一段建立难度，改变局面的那一轮保留接触和结果。"
+   ],
+   "acceptance": "拿掉省略轮，可复述双方想要什么、哪次接触改变了什么、为何下一拍转向。",
+   "boundary": "原稿逐轮揭示不同能力时不得按动作相似一并删；不另造代价加戏。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s53-compress-repeat-keep-last-change"
+   },
+   "example": "两人几次争夺布卷，删两次相同的拉扯；保留这次布卷碰翻桌上调色碟、墨迹染上待交成品，剧情从争物转为抢救。"
+  },
+  {
+   "id": "s53-witness-denies-seen-cause-not-loss",
+   "route": "a3",
+   "title": "事后对话只争发生了什么，不重说双方都看见的结果",
+   "when": "交锋结束后，两人对已见后果一致，对事件原因或责任仍有真正分歧。",
+   "steps": [
+    "对话从第一处意见不合写起。上一段已交代的损失留成在场物证，把发言用来提出证据还不能回答的问题。"
+   ],
+   "acceptance": "删去对白开头一轮，观众仍能读懂损失和争点，而不会把猜测当事实。",
+   "boundary": "不能让角色说出他不可能看见的原因；物证尚无定论时保留争议。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s53-witness-denies-seen-cause-not-loss"
+   },
+   "example": "茶罐已在地上裂开。伙计不再念一遍罐子如何坠下，只指出自己松手前罐底先撞响；老板停住追问，转看架边。"
+  },
+  {
+   "id": "s53-pause-after-contact-before-choice",
+   "route": "a4",
+   "title": "接触后先留一拍辨认，再付出选择的代价",
+   "when": "交锋的结果让主角发现对方不是原先以为的人，停手会改变剧情选择。",
+   "steps": [
+    "写出原稿有的接触、可辨认变化、人物如何停住以及停住立即失去什么。只保留辨认所需的停顿，不加解释性对白。"
+   ],
+   "acceptance": "四个节点各能指出一项可见事实，删掉辨认拍会明确破坏动机。",
+   "boundary": "记号如果不在原稿或破坏后续揭晓，不提前加；代价只写原有结果。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s53-pause-after-contact-before-choice"
+   },
+   "example": "两人争同一面旧旗，织边翻出失踪队伍的原记号；她看见后松手，对方带旗退出门外。"
+  },
+  {
+   "id": "s53-exit-fight-by-new-problem",
+   "route": "a4",
+   "title": "交手结束剪在新问题开始，不等所有人各说一句",
+   "when": "胜负已经明确，但原稿后半还要处理交锋造成的紧迫后果。",
+   "steps": [
+    "把交锋收束写成一个会推进情节的结果，让下一行动回应它；无新信息的表态、复盘和重新站位省去。"
+   ],
+   "acceptance": "从末次交手直接接到新任务，能答为何现在要做这件事，也能判断原冲突是否已完。",
+   "boundary": "结局本就依赖某人公开表态时不能省掉；不要为了加速另造倒计时。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s53-exit-fight-by-new-problem"
+   },
+   "example": "木偶终于夺回在台上争抢的发条，却听见台下原有的报幕声，下一拍先把发条接回演出用的计时架。"
   }
  ]
 }
