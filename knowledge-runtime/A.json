@@ -1,5 +1,5 @@
 {
- "sourceCommit": "7cf1e0377a8e5447f1d6c2c3986f0475d2bec01a",
+ "sourceCommit": "892d4d4dc40dd6f7cd7c6b80aa21cedf27d8e87d",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -7368,6 +7368,86 @@
    "reference": {
     "file": "screen-adaptation-reference.md",
     "anchor": "s47-victory-evidence-leads-to-new-access-not-repeated-peak"
+   }
+  },
+  {
+   "id": "s48-chorus-only-after-independent-witness",
+   "route": "a1",
+   "title": "群众的声音留给能独立看到结果的见证人",
+   "when": "局势已变但主角缺席，群体用一声惊呼代替了实际结果。",
+   "steps": [
+    "让见证人先得到一条自己能观察到的证据，再决定把所见告诉谁；群体反馈放后，不用集体台词证明结果。"
+   ],
+   "acceptance": "挡住证据时无人先给全体结论；快进到回应处仍找得到可见因果。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s48-chorus-only-after-independent-witness"
+   }
+  },
+  {
+   "id": "s48-predeclared-cost-not-new-rule-at-climax",
+   "route": "a2",
+   "title": "把高潮的代价放回上游同一条已见规则",
+   "when": "原作的大动作有代价，而改编把代价第一次解释塞在高潮里。",
+   "steps": [
+    "在早一处低压时保留同一项损耗或取舍，不偷换成新规定；高潮留决定、兑现及后果三环。"
+   ],
+   "acceptance": "能从前段辨认损耗对象和同一规则；收尾不需再解释限制。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s48-predeclared-cost-not-new-rule-at-climax"
+   }
+  },
+  {
+   "id": "s48-remnant-is-not-proof-survivor",
+   "route": "a3",
+   "title": "残影与生还证据分成两个叙事动作",
+   "when": "消失者事后重现，现场还残留与其相似的投影。",
+   "steps": [
+    "先给只能证明他曾在场的痕迹；重现时另给旧痕无法产生的自主反应。人物不能凭相似外形过早认定。"
+   ],
+   "acceptance": "去掉一句宣告仍能分辨死留痕与主动归来；人物判断随证据推进。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s48-remnant-is-not-proof-survivor"
+   }
+  },
+  {
+   "id": "s48-opponent-changes-target-before-scale",
+   "route": "a3",
+   "title": "对手换施力目标时用具体对象重置风险",
+   "when": "两方僵持已明，可原作反转在于压力转移，不是更亮或更大。",
+   "steps": [
+    "保留决定性的旧目标、新目标和被连带波及者；让转移本身解释局势，不添中间的能力说明。"
+   ],
+   "acceptance": "静音可辨力从哪离开、转往何处、人物为何改手。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s48-opponent-changes-target-before-scale"
+   }
+  },
+  {
+   "id": "s48-end-state-return-to-ordinary-measure",
+   "route": "a4",
+   "title": "终场用原先的普通量尺把胜负落回生活",
+   "when": "胜负已经交代，还缺一句或一个动作说明多年规则的终止。",
+   "steps": [
+    "从开场找一个确实受阻的寻常动作，末尾让它恢复一次；不重复大战，不拿新能力连做第二个高潮。"
+   ],
+   "acceptance": "删掉最后战斗镜头仍明白生活规则已改；日常动作不是第二场高潮。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s48-end-state-return-to-ordinary-measure"
    }
   }
  ]

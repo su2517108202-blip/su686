@@ -1,5 +1,5 @@
 {
- "sourceCommit": "7cf1e0377a8e5447f1d6c2c3986f0475d2bec01a",
+ "sourceCommit": "892d4d4dc40dd6f7cd7c6b80aa21cedf27d8e87d",
  "records": [
   {
    "id": "asset-use-design",
@@ -5171,6 +5171,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "s47-effect-artboard-light-core-silhouette-and-bounce"
+   }
+  },
+  {
+   "id": "s48-duel-opposing-mass-silhouettes-at-distance",
+   "route": "b1",
+   "title": "双强者先用重心与衣缘区分，不靠相反配色",
+   "when": "远镜里两个主体都披长衣，能量或逆光会掩掉脸与颜色。",
+   "steps": [
+    "分开肩线、下摆重心、袖口空隙和惯用持物侧；用小灰块和单侧背光验收。角色固定身材不随换装修改。"
+   ],
+   "acceptance": "用同一灰度与同一视距判身份；不能用发光轮廓替代衣形。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s48-duel-opposing-mass-silhouettes-at-distance"
+   }
+  },
+  {
+   "id": "s48-two-render-states-of-single-suit",
+   "route": "b2",
+   "title": "同一服装记录前后状态而不是生成两套衣",
+   "when": "衣面在剧情内发生湿、覆灰、压皱等变化，但人未换装。",
+   "steps": [
+    "固定识别点和版型为同一资产，另写变化局部、可清除范围、持续到哪一段；只在清晰必要时选用状态参考。"
+   ],
+   "acceptance": "前后比较领、扣和袖线一一对应，遮挡变化只在声明区域。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s48-two-render-states-of-single-suit"
+   }
+  },
+  {
+   "id": "s48-broken-prop-parts-fit-their-parent",
+   "route": "b3",
+   "title": "破损关键道具先画原物与断面配对",
+   "when": "破损后还要通过缺口、断片或残边让人认出同一物件。",
+   "steps": [
+    "资产写原轮廓、断面里面与外层的差、哪些边可以拼合；只做会被再次辨认的部件，粉屑不单立资产。"
+   ],
+   "acceptance": "目视缺口与半槽可回配，散屑不要求出参考图。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s48-broken-prop-parts-fit-their-parent"
+   }
+  },
+  {
+   "id": "s48-fixed-return-anchor-after-environment-scale-change",
+   "route": "b4",
+   "title": "巨变场景只固定一个回到原地的方位把手",
+   "when": "原地点灾前灾后规模相差很大，模型容易把后景当成另一个场所。",
+   "steps": [
+    "保留一处仍在的固定结构，说明相对主入口或中心方向和受损范围；只在剧情另有地点时开新环境。"
+   ],
+   "acceptance": "两个状态中定位锚方向一致；毁坏不可复原。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s48-fixed-return-anchor-after-environment-scale-change"
+   }
+  },
+  {
+   "id": "s48-acoustic-identity-versus-state-suppression",
+   "route": "b5",
+   "title": "压力下声音变薄，身份辨识不换成另一副嗓",
+   "when": "既有说话人受抑制、远移或疲乏，剪到别段仍需靠声音认人。",
+   "steps": [
+    "固定可辨共鸣和收句习惯，把力道、起声迟缓或气息另记成状态；先对照同一短句的常态和受限态。"
+   ],
+   "acceptance": "常态与受限态听起来仍是同一人；声态不是新的角色资产。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s48-acoustic-identity-versus-state-suppression"
    }
   }
  ]

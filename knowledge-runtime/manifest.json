@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "batch": 47,
-  "sourceCommit": "7cf1e0377a8e5447f1d6c2c3986f0475d2bec01a",
+  "batch": 48,
+  "sourceCommit": "892d4d4dc40dd6f7cd7c6b80aa21cedf27d8e87d",
   "files": {
     "A.json": {
-      "sha256": "72678f557fc48539c653e96b6184cad9ec607b3252c98988a66a073e857a094b",
-      "bytes": 387389
+      "sha256": "11162371ec9fce55d8c882a0a5a873b3323852290c1ee96b5a88d1a7969f88d3",
+      "bytes": 390702
     },
     "B.json": {
-      "sha256": "76575fc8563fc43da0e5e88f64c4120e97194d4ce38aea485c2286345471c7d1",
-      "bytes": 323182
+      "sha256": "a7b89321ec17def3f68f9d36dfef4a29af4c5068079038fb69df6abb9edae0e3",
+      "bytes": 326532
     },
     "C.json": {
-      "sha256": "8abf744fe850b5024324ed9b23184fe8a443e6336665ae025033e37b98c88cad",
-      "bytes": 418620
+      "sha256": "53a9ad477c542624a41e5d6a3576ece1aed5068b9f855550d5f9c36715a3c344",
+      "bytes": 421967
     },
     "D.json": {
-      "sha256": "312c95fe1c902e7db895300d8c430b29c95c6decc6a29ca270f9d046d2c16c56",
-      "bytes": 1106786
+      "sha256": "79974b9a5e23311f099191dd61ddb73f1ebe8e104ea818e9166d967bf82fb9b3",
+      "bytes": 1118552
     },
     "source.md": {
       "sha256": "53cc559bf7ca88a2fcbff041fa910078435a71036ee97619a9ab18577d2485f2",

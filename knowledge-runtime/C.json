@@ -1,5 +1,5 @@
 {
- "sourceCommit": "7cf1e0377a8e5447f1d6c2c3986f0475d2bec01a",
+ "sourceCommit": "892d4d4dc40dd6f7cd7c6b80aa21cedf27d8e87d",
  "records": [
   {
    "id": "genre-action-design",
@@ -5774,6 +5774,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-crest-opens-by-scale-then-return-to-proof"
+   }
+  },
+  {
+   "id": "s48-hold-collision-target-through-visible-material-change",
+   "route": "c1",
+   "title": "同一镜留出目标变形可见的证据拍",
+   "when": "交锋既有实际作用面，又要从接触转到更大范围奇观。",
+   "steps": [
+    "先选能同时看见双边和受力面的稳定镜位；确定接触、受阻、变形后才把观众注意力交给外层扩张。目标轮廓不能先被烟吞。"
+   ],
+   "acceptance": "逐帧先见接触、再见局部变化，扩张开始时两方尚可认。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s48-hold-collision-target-through-visible-material-change"
+   }
+  },
+  {
+   "id": "s48-focus-switch-after-local-force-resolves",
+   "route": "c4",
+   "title": "先让局部力走完，才换焦给远处结果",
+   "when": "远景因同一交点触发了次级变化，过早换焦会丢失原因。",
+   "steps": [
+    "为局部力留一项能被看见的完成信号；局部完成才转焦，保持远处在同一方向，持续劲道不倒播。"
+   ],
+   "acceptance": "不看对白也能把远处变化回指到已完成的近处作用。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s48-focus-switch-after-local-force-resolves"
+   }
+  },
+  {
+   "id": "s48-near-reflection-maps-far-contact",
+   "route": "c4",
+   "title": "正面不可取景时用近处倒影交代接缝",
+   "when": "既定机位被前景遮住而现场已有稳定反射面。",
+   "steps": [
+    "在倒影里先辨认双方和投射方向；只借倒影补所需触点，不以反射变形捏造实际对象变化。实物结果另留显露点。"
+   ],
+   "acceptance": "倒影方位能回到既定实景；水面扰动不造成额外实物损毁。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s48-near-reflection-maps-far-contact"
+   }
+  },
+  {
+   "id": "s48-effect-front-trailing-space-different-persistence",
+   "route": "c1",
+   "title": "效果前沿退场不等于作用结果消失",
+   "when": "发力只持续一拍，现场残留需要在下镜继续承担因果。",
+   "steps": [
+    "分别写完结的前沿和仍在的变化，下一镜只接仍在的那个；不从头重发能形。"
+   ],
+   "acceptance": "剪到下一镜不会第二次看到峰值，受累物没有复原跳变。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s48-effect-front-trailing-space-different-persistence"
+   }
+  },
+  {
+   "id": "s48-close-epic-beat-with-comparable-human-witness",
+   "route": "c5",
+   "title": "大场面落幕后用同一参照确认人还能做什么",
+   "when": "大远景提供尺度，但收尾只剩空景，人物后果无法辨认。",
+   "steps": [
+    "最后一拍回到之前出现过的人或可触距离，表现反应与场地状态并存；不新增群体全景替代人物行动。"
+   ],
+   "acceptance": "返回尺度参照仍是已见人或物，并有与灾后状态可读的交互。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s48-close-epic-beat-with-comparable-human-witness"
    }
   }
  ]
