@@ -94,6 +94,7 @@
 - **适用场景**：原作先有固定回应方式，此次信号由别的既有物件响应 → [先建立信号由谁接，再拍接收者变了](#ordinary-signal-answered-by-unexpected-object)
 - **适用场景**：原作两个人争的是同一对象，却因分开引入容易被观众当作两件事 → [开头先让两人碰到同一件东西，再分出他们各自想做什么](#show-shared-object-before-split-purposes)
 - **适用场景**：原稿先写某处一次只能一人通过，后果依赖不能同时进入 → [开场用原本只能一人通过的顺序说明限制](#first-use-order-shows-limited-access)
+- **适用场景**：原稿以普通操作失败开场，观众该先知道结果异常而非知道谁造成 → [开场先拍一个做不成的日常动作，不把原因先说破](#s46-opening-ordinary-action-refused-by-object)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -179,6 +180,7 @@
 - **适用场景**：原稿多次核查时间，其中两份记录的独立来源才支撑结论 → [合并重查，别把独立证据变成同一份抄件](#compress-crosschecks-retain-independent-origin)
 - **适用场景**：原作逐一找过多个位置，只有一处明确查过且空着决定下一场去哪 → [搜索可以合并，后续要排除的那一区不能跳过](#merge-search-but-retain-negative-area)
 - **适用场景**：原稿多个重复动作耗时，时间差本身影响到达后的选项 → [跳过漫长准备，但用一件仍在等待的东西交代时间差](#preserve-source-of-time-gap-while-compressing)
+- **适用场景**：原稿描写了多种配件和陈设，后文却只用其中一处特征认回一件实物 → [删零碎道具前做一次替换检查，只保留不能换掉的证据](#s46-prop-substitution-audit-retains-indispensable-evidence)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -351,6 +353,8 @@
 - **适用场景**：原稿台下约定和台上执行分开，后续冲突依赖旁人只看见行为 → [按私下约定行动，但不把约定内容公开给在场所有人](#public-action-keeps-private-instruction-hidden)
 - **适用场景**：多人参与同一动作，但只有一侧看到实际结果，后续行动依赖不对称知情 → [共同动作的另一侧看不到结果，不替没看见的人作证](#witness-limits-which-side-sees-result)
 - **适用场景**：原稿人物已有决定，只是表面上没说出口；用停顿易误读为尚未决定 → [人物没交出东西不等于犹疑，保留原稿的选择证据](#show-keeping-choice-by-not-handing-over)
+- **适用场景**：原稿要让观众区分一段转述中的正确部分和错因，同时保留两人对同一事的分歧 → [转述有一处不实，就让当事人只纠正那一处](#s46-repair-only-incorrect-part-of-public-retelling)
+- **适用场景**：原稿在闲谈中悄悄换了承担任务的人，下一场直接跟着接手者行动 → [多人对话删来回解释，保留谁从此接手这件事](#s46-one-instruction-changes-owner-in-group-conversation)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -452,6 +456,7 @@
 - **适用场景**：原稿确认变化维持一段时间，但未证实不会复发 → [终场只兑现保持了多久，不提前宣布状态永久解除](#close-on-duration-not-final-outcome)
 - **适用场景**：本集解决的是取得入口条件，原稿还未让人物实际进入 → [结尾只给通行条件恢复，不提前演人物已经通过](#end-on-returned-access-not-entry)
 - **适用场景**：原作段尾已经把物件送到另一空间，但未证实接收者知情 → [结尾只拍物件过界，收件人认不认留后续](#end-after-crossing-before-recognition)
+- **适用场景**：上一集末人物对线索已有推断，下一集要等新的现场证据才能证实或推翻 → [跨集只继承已经看见的事，不把人物的猜测升格成事实](#s46-episode-boundary-isolate-inference-from-confirmation)
 
 ## 影视改编案例正文
 
@@ -7173,6 +7178,91 @@
 
 <!-- end:end-after-crossing-before-recognition -->
 
+<a id="s46-opening-ordinary-action-refused-by-object"></a>
+### 开场先拍一个做不成的日常动作，不把原因先说破
+
+**何时选用。** 原稿以普通操作失败开场，观众该先知道结果异常而非知道谁造成。
+
+**写法。** 选一个无需解释就看得懂的操作，让人物按平时方式完成尝试；保留既定失败留下的可见差额，再让人物转向下一步，不在开头挪来后文的原因。
+
+**原创例。** 值夜人照例换掉到期告示，把新纸压进夹板。松手后新纸落下，旧纸仍纹丝不动；她先关门，把没贴上的新纸放回桌边。
+
+**边界。** 原稿若先交代人物已知的限制，不能把她改成不知情；不凭失败新增超常机制。
+
+**验收。** 静音看开头，能说出什么本该换成新的、实际什么还在；不能凭画面提前断定原因。
+
+[出处与证据边界](#source-s46-opening-ordinary-action-refused-by-object)（核查用）
+
+<!-- end:s46-opening-ordinary-action-refused-by-object -->
+
+<a id="s46-prop-substitution-audit-retains-indispensable-evidence"></a>
+### 删零碎道具前做一次替换检查，只保留不能换掉的证据
+
+**何时选用。** 原稿描写了多种配件和陈设，后文却只用其中一处特征认回一件实物。
+
+**写法。** 从回收情节点往前找不可替换的辨认依据，把它留在最早需要观众看清处；把其他细节试换为同功能普通物，若人物选择和结果皆不变，只留需要的氛围。
+
+**原创例。** 制钟铺收到一只旧布袋。后文靠袋口半根蓝线辨认失主，先让观众看清线头；旁边盛配件的盘子和一闪而过的袖扣不单列，换款也不改剧情。
+
+**边界。** 若袖扣稍后需要认主人或当场改变判断，就不算普通配饰；不能把证据提到观众还不该看见的位置。
+
+**验收。** 逐个把被删物代换成同功能普通物，回看后文仍能讲清谁凭什么认回布袋。
+
+[出处与证据边界](#source-s46-prop-substitution-audit-retains-indispensable-evidence)（核查用）
+
+<!-- end:s46-prop-substitution-audit-retains-indispensable-evidence -->
+
+<a id="s46-repair-only-incorrect-part-of-public-retelling"></a>
+### 转述有一处不实，就让当事人只纠正那一处
+
+**何时选用。** 原稿要让观众区分一段转述中的正确部分和错因，同时保留两人对同一事的分歧。
+
+**写法。** 拆开转述的结果和归因。结果若已被观众看过就不再演；给当事人一个可以核实的小动作或一句短纠正，精准落在唯一错误上。
+
+**原创例。** 主管说值班员因怕淋雨没出去。值班员接过干透的雨衣没辩解，只把关着的门从里面拧了一次；门栓照旧拉不动。
+
+**边界。** 证据顶多能否定当前归因，不能替观众补出谁关了门；原稿无当事人纠正时不强行增戏。
+
+**验收。** 分开复述两部分：他确实没出去，但没出去的理由不能照搬主管的话。
+
+[出处与证据边界](#source-s46-repair-only-incorrect-part-of-public-retelling)（核查用）
+
+<!-- end:s46-repair-only-incorrect-part-of-public-retelling -->
+
+<a id="s46-one-instruction-changes-owner-in-group-conversation"></a>
+### 多人对话删来回解释，保留谁从此接手这件事
+
+**何时选用。** 原稿在闲谈中悄悄换了承担任务的人，下一场直接跟着接手者行动。
+
+**写法。** 把换手以前的抱怨压成一轮；用原稿已有的一句承诺配一个承接物或座位变化确认责任已移交，让下一场的行动指向这个人，不补口头总结。
+
+**原创例。** 值班交接时众人争谁去取退回的包裹，老师傅把取件单推过半张桌；实习生没再问，折好塞进工作证套。下一场跟他进快递站。
+
+**边界。** 若签收责任尚在争执，不能把碰到纸或一次推让当作已经接手；既有明确拒绝不能删。
+
+**验收。** 单看交接和下一场，能说出是谁接手与凭哪两拍判断，中间不必听一轮解释。
+
+[出处与证据边界](#source-s46-one-instruction-changes-owner-in-group-conversation)（核查用）
+
+<!-- end:s46-one-instruction-changes-owner-in-group-conversation -->
+
+<a id="s46-episode-boundary-isolate-inference-from-confirmation"></a>
+### 跨集只继承已经看见的事，不把人物的猜测升格成事实
+
+**何时选用。** 上一集末人物对线索已有推断，下一集要等新的现场证据才能证实或推翻。
+
+**写法。** 分别写清眼见现象、角色具名推断和下一集首个新证据。下集从检验动作起步，别在集首旁白或客观画面替推断盖章。
+
+**原创例。** 结尾只看到暖房里一盆苗歪了，管理员怀疑隔壁夜里来过。下一集先验门底旧纸条是否移动，不能先演隔壁开门。
+
+**边界。** 原稿已用独立场面明确事实的，不强造悬念；不能用另造的痕迹改变原定归因。
+
+**验收。** 暂停在两集交界，逐项标出看见、猜到、还没证实；第一项可以续接，第二项仍要归给说出它的人。
+
+[出处与证据边界](#source-s46-episode-boundary-isolate-inference-from-confirmation)（核查用）
+
+<!-- end:s46-episode-boundary-isolate-inference-from-confirmation -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -9307,6 +9397,31 @@
 
 <a id="source-end-after-crossing-before-recognition"></a>
 ### 结尾只拍物件过界，收件人认不认留后续
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s46-opening-ordinary-action-refused-by-object"></a>
+### 开场先拍一个做不成的日常动作，不把原因先说破
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s46-prop-substitution-audit-retains-indispensable-evidence"></a>
+### 删零碎道具前做一次替换检查，只保留不能换掉的证据
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s46-repair-only-incorrect-part-of-public-retelling"></a>
+### 转述有一处不实，就让当事人只纠正那一处
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s46-one-instruction-changes-owner-in-group-conversation"></a>
+### 多人对话删来回解释，保留谁从此接手这件事
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s46-episode-boundary-isolate-inference-from-confirmation"></a>
+### 跨集只继承已经看见的事，不把人物的猜测升格成事实
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
