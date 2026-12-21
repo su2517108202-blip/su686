@@ -93,6 +93,7 @@
 - **适用场景**：原稿关键发现只有站在高处或转角后才能看见，开场压缩易让人误认此前就已知道 → [第一眼看到变化前，先给观众实际能看见它的位置](#first-proof-needs-usable-eyeline)
 - **适用场景**：原作先有固定回应方式，此次信号由别的既有物件响应 → [先建立信号由谁接，再拍接收者变了](#ordinary-signal-answered-by-unexpected-object)
 - **适用场景**：原作两个人争的是同一对象，却因分开引入容易被观众当作两件事 → [开头先让两人碰到同一件东西，再分出他们各自想做什么](#show-shared-object-before-split-purposes)
+- **适用场景**：原稿先写某处一次只能一人通过，后果依赖不能同时进入 → [开场用原本只能一人通过的顺序说明限制](#first-use-order-shows-limited-access)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -177,6 +178,7 @@
 - **适用场景**：原稿数次准备重复，其中一个样品被弃用且后续准入靠此区分 → [准备段可以压短，被明确弃用的旧样不能自动恢复](#compress-setup-leave-sample-rejected)
 - **适用场景**：原稿多次核查时间，其中两份记录的独立来源才支撑结论 → [合并重查，别把独立证据变成同一份抄件](#compress-crosschecks-retain-independent-origin)
 - **适用场景**：原作逐一找过多个位置，只有一处明确查过且空着决定下一场去哪 → [搜索可以合并，后续要排除的那一区不能跳过](#merge-search-but-retain-negative-area)
+- **适用场景**：原稿多个重复动作耗时，时间差本身影响到达后的选项 → [跳过漫长准备，但用一件仍在等待的东西交代时间差](#preserve-source-of-time-gap-while-compressing)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -347,6 +349,8 @@
 - **适用场景**：原稿手势给方向却不确定指的是哪一对象，这个不确定影响选择 → [指过去只是示意方向，不替手势补出目标](#gesture-not-answer-when-direction-ambiguous)
 - **适用场景**：原作同一人报告两条信息，只有第一条是他亲历所知 → [复述里混了亲眼所见和转述，不给两者同等画面证明](#separate-direct-experience-from-reported-detail)
 - **适用场景**：原稿台下约定和台上执行分开，后续冲突依赖旁人只看见行为 → [按私下约定行动，但不把约定内容公开给在场所有人](#public-action-keeps-private-instruction-hidden)
+- **适用场景**：多人参与同一动作，但只有一侧看到实际结果，后续行动依赖不对称知情 → [共同动作的另一侧看不到结果，不替没看见的人作证](#witness-limits-which-side-sees-result)
+- **适用场景**：原稿人物已有决定，只是表面上没说出口；用停顿易误读为尚未决定 → [人物没交出东西不等于犹疑，保留原稿的选择证据](#show-keeping-choice-by-not-handing-over)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -447,6 +451,7 @@
 - **适用场景**：本集末段角色顺序互换已兑现转折，原稿没有新障碍 → [结尾切在两人的相对位置翻过来，不另造拦路噱头](#conclude-local-reversal-not-new-obstacle)
 - **适用场景**：原稿确认变化维持一段时间，但未证实不会复发 → [终场只兑现保持了多久，不提前宣布状态永久解除](#close-on-duration-not-final-outcome)
 - **适用场景**：本集解决的是取得入口条件，原稿还未让人物实际进入 → [结尾只给通行条件恢复，不提前演人物已经通过](#end-on-returned-access-not-entry)
+- **适用场景**：原作段尾已经把物件送到另一空间，但未证实接收者知情 → [结尾只拍物件过界，收件人认不认留后续](#end-after-crossing-before-recognition)
 
 ## 影视改编案例正文
 
@@ -7083,6 +7088,91 @@
 
 <!-- end:end-on-returned-access-not-entry -->
 
+<a id="first-use-order-shows-limited-access"></a>
+### 开场用原本只能一人通过的顺序说明限制
+
+**何时选用。** 原稿先写某处一次只能一人通过，后果依赖不能同时进入。
+
+**写法。** 先留第一次通过时另一人必须等的动作，再拍下一次逆序决定；不另加规则说明。
+
+**原创例。** 升降台留一块脚位，先到者站上去，第二人等台面回到原层才挪步。
+
+**验收。** 观众能凭动作看懂等待为何发生。
+
+**边界。** 原稿允许同时进入的空间不能删成单人通行。
+
+[出处与证据边界](#source-first-use-order-shows-limited-access)（核查用）
+
+<!-- end:first-use-order-shows-limited-access -->
+
+<a id="preserve-source-of-time-gap-while-compressing"></a>
+### 跳过漫长准备，但用一件仍在等待的东西交代时间差
+
+**何时选用。** 原稿多个重复动作耗时，时间差本身影响到达后的选项。
+
+**写法。** 省掉重复，把前后都存在的原计时证物放在动作边界；到达只兑现原作确已失去或保住的选项。
+
+**原创例。** 维修员开始整理时晾架仍滴水；下一场同一挂布已干，只够拿到原定迟班单。
+
+**验收。** 观众明白省掉的是过程，不误以为两场相接的一瞬。
+
+**边界。** 没有可靠时间证物时可用原有时段提示，不凭布料计算精确时长。
+
+[出处与证据边界](#source-preserve-source-of-time-gap-while-compressing)（核查用）
+
+<!-- end:preserve-source-of-time-gap-while-compressing -->
+
+<a id="witness-limits-which-side-sees-result"></a>
+### 共同动作的另一侧看不到结果，不替没看见的人作证
+
+**何时选用。** 多人参与同一动作，但只有一侧看到实际结果，后续行动依赖不对称知情。
+
+**写法。** 拍清原遮挡侧及其行动；把结果与能看见的一侧连在同一帧或相邻两拍，再切回只按旧计划行动的一侧。
+
+**原创例。** 两人从隔板两面抬架，只有里侧看见托盘已滑走，外侧仍朝旧位置扶稳。
+
+**验收。** 观众知道结果，却能解释为何另一人没改动作。
+
+**边界。** 若原稿有口头传达应保留，不故意拖延共享消息。
+
+[出处与证据边界](#source-witness-limits-which-side-sees-result)（核查用）
+
+<!-- end:witness-limits-which-side-sees-result -->
+
+<a id="show-keeping-choice-by-not-handing-over"></a>
+### 人物没交出东西不等于犹疑，保留原稿的选择证据
+
+**何时选用。** 原稿人物已有决定，只是表面上没说出口；用停顿易误读为尚未决定。
+
+**写法。** 把已知决定落到具体护存或拒交动作，沿原动作顺序接对方回应；不要用下一句旁白解释心理。
+
+**原创例。** 签到册被推来时，他压住旧单并把签字笔放回套里。
+
+**验收。** 静音能区分已做决定与单纯没反应。
+
+**边界。** 只在源码明确其选择时用；不可给沉默投射新意图。
+
+[出处与证据边界](#source-show-keeping-choice-by-not-handing-over)（核查用）
+
+<!-- end:show-keeping-choice-by-not-handing-over -->
+
+<a id="end-after-crossing-before-recognition"></a>
+### 结尾只拍物件过界，收件人认不认留后续
+
+**何时选用。** 原作段尾已经把物件送到另一空间，但未证实接收者知情。
+
+**写法。** 让观众看清物件跨过既有边界且保持原身份，停在落位，不补接收者抬眼。
+
+**原创例。** 一页纸从窗口落在收件格，门内脚步仍远，镜头停在纸边。
+
+**验收。** 观众知道东西到了，却无法断言已被读取。
+
+**边界。** 原设签收已经发生时必须保留，不能人为缩成投递。
+
+[出处与证据边界](#source-end-after-crossing-before-recognition)（核查用）
+
+<!-- end:end-after-crossing-before-recognition -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -9192,6 +9282,31 @@
 
 <a id="source-end-on-returned-access-not-entry"></a>
 ### 结尾只给通行条件恢复，不提前演人物已经通过
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-first-use-order-shows-limited-access"></a>
+### 开场用原本只能一人通过的顺序说明限制
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-preserve-source-of-time-gap-while-compressing"></a>
+### 跳过漫长准备，但用一件仍在等待的东西交代时间差
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-witness-limits-which-side-sees-result"></a>
+### 共同动作的另一侧看不到结果，不替没看见的人作证
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-show-keeping-choice-by-not-handing-over"></a>
+### 人物没交出东西不等于犹疑，保留原稿的选择证据
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-end-after-crossing-before-recognition"></a>
+### 结尾只拍物件过界，收件人认不认留后续
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
