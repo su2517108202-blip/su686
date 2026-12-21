@@ -90,6 +90,7 @@
 - **适用场景**：原稿有一个先占用、后报时的机会窗口，压缩易误让迟到者以为报时才开始 → [先让观众看到名额实际用掉，再让迟到者听见铃](#accepted-before-bell-proof)
 - **适用场景**：原稿以同一路径在封闭前后两次出现来交代回忆与现在 → [回看不靠年代字幕：由同一路径尚未封住辨认前后](#physical-route-dates-flashback)
 - **适用场景**：同一往返在异变前后各发生一次，障碍只影响返回方向 → [先拍原路能返回，才能看懂哪一段回不去了](#ordinary-return-fails-after-shift)
+- **适用场景**：原稿关键发现只有站在高处或转角后才能看见，开场压缩易让人误认此前就已知道 → [第一眼看到变化前，先给观众实际能看见它的位置](#first-proof-needs-usable-eyeline)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -171,6 +172,7 @@
 - **适用场景**：同一动作反复发生，只有最后一次接收对象改变并影响后续 → [删重复派发，留住最后一份换了接收人](#compress-loop-retain-changing-recipient)
 - **适用场景**：原作几次读数内容重复，只有中途换样才解释最后数值 → [合并检查轮次，留一次决定性的换样](#collapse-checks-keep-sample-swap)
 - **适用场景**：两处场景之间路程可略，但原稿携带物的朝向变化影响后续 → [省掉路程，保住携带物为何换了方向](#skip-journey-keep-carried-orientation)
+- **适用场景**：原稿数次准备重复，其中一个样品被弃用且后续准入靠此区分 → [准备段可以压短，被明确弃用的旧样不能自动恢复](#compress-setup-leave-sample-rejected)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -335,6 +337,8 @@
 - **适用场景**：原稿人物客气回应，却继续执行尚未撤销的离开安排 → [不让礼貌答复替代同意，拍清仍留着的退出动作](#courtesy-reply-vs-open-exit)
 - **适用场景**：原稿给出一段残缺标记，读到的人据此推论未证事实 → [只让观众看到那行字，人物推断仍留成推断](#distinguish-observed-text-from-inference)
 - **适用场景**：原稿有人中断回答，但已说出的部分足以让主角先办另一件事 → [保留答到一半的有效信息，用下一动作兑现顺序变了](#unfinished-answer-changes-task-order)
+- **适用场景**：原稿物流递送与接受职责分开，只有物件已实际交付 → [物件送到了，原作尚未移交的责任不能随它走](#partial-delivery-leaves-original-duty)
+- **适用场景**：原稿先给空位，人物随即调查，具体原因另场才确认 → [发现空位只写缺席，不让反应证明失踪原因](#reaction-to-missing-person-not-a-clue)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -432,6 +436,7 @@
 - **适用场景**：原作章末未收到答复，但主角已踏上明确写过的替代方向 → [答案未交付，结尾只兑现备选方案开始执行](#unresolved-answer-replace-with-fixed-option)
 - **适用场景**：本集目标达成但原作留下一件缺失的成对物，缺口有后续作用 → [收尾不替人物补齐：用缺一边的成对物让代价继续](#end-with-carried-missing-pair)
 - **适用场景**：末段把必要物件备齐，但原稿把使用决定留在后续 → [结尾只让东西已备齐，不抢写主人公真的使用](#final-object-ready-owner-not-committed)
+- **适用场景**：本集末段角色顺序互换已兑现转折，原稿没有新障碍 → [结尾切在两人的相对位置翻过来，不另造拦路噱头](#conclude-local-reversal-not-new-obstacle)
 
 ## 影视改编案例正文
 
@@ -6813,6 +6818,91 @@
 
 <!-- end:final-object-ready-owner-not-committed -->
 
+<a id="first-proof-needs-usable-eyeline"></a>
+### 第一眼看到变化前，先给观众实际能看见它的位置
+
+**何时选用。** 原稿关键发现只有站在高处或转角后才能看见，开场压缩易让人误认此前就已知道。
+
+**写法。** 先拍挡住证据的既有边缘，再保留原稿改变视点的动作；证据在视线打开后出现。
+
+**原创例。** 来客站在低处只看见公告板背面，迈上原有木阶才看见空着的一格。
+
+**验收。** 静音能判断为何第一眼看不到。
+
+**边界。** 不添加新高度或障碍，也不让远处的人共享这次发现。
+
+[出处与证据边界](#source-first-proof-needs-usable-eyeline)（核查用）
+
+<!-- end:first-proof-needs-usable-eyeline -->
+
+<a id="compress-setup-leave-sample-rejected"></a>
+### 准备段可以压短，被明确弃用的旧样不能自动恢复
+
+**何时选用。** 原稿数次准备重复，其中一个样品被弃用且后续准入靠此区分。
+
+**写法。** 压缩同类准备，只留弃样离开原工作区和新样进入工作区的两次状态；后续用同一摆位帮助辨别。
+
+**原创例。** 两种尺寸卡连续试放，旧卡被送进退件格；下场只使用留在板上的卡。
+
+**验收。** 观众能指出哪张已不能用于后续。
+
+**边界。** 不为省事交换被弃对象，不虚构判废理由。
+
+[出处与证据边界](#source-compress-setup-leave-sample-rejected)（核查用）
+
+<!-- end:compress-setup-leave-sample-rejected -->
+
+<a id="partial-delivery-leaves-original-duty"></a>
+### 物件送到了，原作尚未移交的责任不能随它走
+
+**何时选用。** 原稿物流递送与接受职责分开，只有物件已实际交付。
+
+**写法。** 拍实接手物件，再留原持责者继续执行尚未移交的原动作；删除重复交代时保留两人的区别。
+
+**原创例。** 桌面登记钟交给搬运员，原值守员仍守在名单边继续点名。
+
+**验收。** 能区分谁拿着东西与谁执行职责。
+
+**边界。** 原稿已明确改由另一人负责时，应显示那次交接而非套用。
+
+[出处与证据边界](#source-partial-delivery-leaves-original-duty)（核查用）
+
+<!-- end:partial-delivery-leaves-original-duty -->
+
+<a id="reaction-to-missing-person-not-a-clue"></a>
+### 发现空位只写缺席，不让反应证明失踪原因
+
+**何时选用。** 原稿先给空位，人物随即调查，具体原因另场才确认。
+
+**写法。** 用一个应当有人使用的原已设位置呈现缺席；保留人物启动的原动作，不插倒叙解释原因。
+
+**原创例。** 登记台灯还开着，座位无人；来客从等候改为敲里门。
+
+**验收。** 能看出人物为何开始找，但推不出人员去向。
+
+**边界。** 若原稿已让角色知道去向，不故意压下该信息。
+
+[出处与证据边界](#source-reaction-to-missing-person-not-a-clue)（核查用）
+
+<!-- end:reaction-to-missing-person-not-a-clue -->
+
+<a id="conclude-local-reversal-not-new-obstacle"></a>
+### 结尾切在两人的相对位置翻过来，不另造拦路噱头
+
+**何时选用。** 本集末段角色顺序互换已兑现转折，原稿没有新障碍。
+
+**写法。** 沿用起初能证明前后位置的地标，末段由反向站位收束；只保留已发生的局势变化。
+
+**原创例。** 开场领路者先过门框，末场原跟随者先回到门边并等他跟上。
+
+**验收。** 观众能对比位置，并明白已发生的关系变化。
+
+**边界。** 若原文只是换位置，没有权责变化，就不暗示权责改变。
+
+[出处与证据边界](#source-conclude-local-reversal-not-new-obstacle)（核查用）
+
+<!-- end:conclude-local-reversal-not-new-obstacle -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -8847,6 +8937,31 @@
 
 <a id="source-final-object-ready-owner-not-committed"></a>
 ### 结尾只让东西已备齐，不抢写主人公真的使用
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-first-proof-needs-usable-eyeline"></a>
+### 第一眼看到变化前，先给观众实际能看见它的位置
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-compress-setup-leave-sample-rejected"></a>
+### 准备段可以压短，被明确弃用的旧样不能自动恢复
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-partial-delivery-leaves-original-duty"></a>
+### 物件送到了，原作尚未移交的责任不能随它走
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-reaction-to-missing-person-not-a-clue"></a>
+### 发现空位只写缺席，不让反应证明失踪原因
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-conclude-local-reversal-not-new-obstacle"></a>
+### 结尾切在两人的相对位置翻过来，不另造拦路噱头
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
