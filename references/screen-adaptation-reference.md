@@ -95,6 +95,7 @@
 - **适用场景**：原作两个人争的是同一对象，却因分开引入容易被观众当作两件事 → [开头先让两人碰到同一件东西，再分出他们各自想做什么](#show-shared-object-before-split-purposes)
 - **适用场景**：原稿先写某处一次只能一人通过，后果依赖不能同时进入 → [开场用原本只能一人通过的顺序说明限制](#first-use-order-shows-limited-access)
 - **适用场景**：原稿以普通操作失败开场，观众该先知道结果异常而非知道谁造成 → [开场先拍一个做不成的日常动作，不把原因先说破](#s46-opening-ordinary-action-refused-by-object)
+- **适用场景**：出场异能的价值只在它改变同一件事的截止条件 → [大招出场先留一项原本来不及的正事](#s47-ordinary-timer-before-enlarged-power)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -181,6 +182,7 @@
 - **适用场景**：原作逐一找过多个位置，只有一处明确查过且空着决定下一场去哪 → [搜索可以合并，后续要排除的那一区不能跳过](#merge-search-but-retain-negative-area)
 - **适用场景**：原稿多个重复动作耗时，时间差本身影响到达后的选项 → [跳过漫长准备，但用一件仍在等待的东西交代时间差](#preserve-source-of-time-gap-while-compressing)
 - **适用场景**：原稿描写了多种配件和陈设，后文却只用其中一处特征认回一件实物 → [删零碎道具前做一次替换检查，只保留不能换掉的证据](#s46-prop-substitution-audit-retains-indispensable-evidence)
+- **适用场景**：几次展示同一能力但其中一次失败建立了后文才能利用的边界 → [压缩多次试招时，保留一次明确的例外](#s47-misleading-power-forecast-keep-counterexample)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -355,6 +357,8 @@
 - **适用场景**：原稿人物已有决定，只是表面上没说出口；用停顿易误读为尚未决定 → [人物没交出东西不等于犹疑，保留原稿的选择证据](#show-keeping-choice-by-not-handing-over)
 - **适用场景**：原稿要让观众区分一段转述中的正确部分和错因，同时保留两人对同一事的分歧 → [转述有一处不实，就让当事人只纠正那一处](#s46-repair-only-incorrect-part-of-public-retelling)
 - **适用场景**：原稿在闲谈中悄悄换了承担任务的人，下一场直接跟着接手者行动 → [多人对话删来回解释，保留谁从此接手这件事](#s46-one-instruction-changes-owner-in-group-conversation)
+- **适用场景**：群像对超常能力取得的同一结果有分歧，原文分歧落在实际后果而非性格标签 → [同一场胜利里，一人庆祝、一人清点损失](#s47-reaction-splits-on-visible-cost-not-explanation)
+- **适用场景**：交接的是能力的使用权而非能力本身改变，后文关系要靠两任持有者的用法对照 → [能力交到第二人手上，用同一道题辨别谁在做主](#s47-borrowed-authority-use-same-rule-after-transfer)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -457,6 +461,7 @@
 - **适用场景**：本集解决的是取得入口条件，原稿还未让人物实际进入 → [结尾只给通行条件恢复，不提前演人物已经通过](#end-on-returned-access-not-entry)
 - **适用场景**：原作段尾已经把物件送到另一空间，但未证实接收者知情 → [结尾只拍物件过界，收件人认不认留后续](#end-after-crossing-before-recognition)
 - **适用场景**：上一集末人物对线索已有推断，下一集要等新的现场证据才能证实或推翻 → [跨集只继承已经看见的事，不把人物的猜测升格成事实](#s46-episode-boundary-isolate-inference-from-confirmation)
+- **适用场景**：上一集主特效已给过高潮，下集的一个具体出入选择依赖它留下的结果 → [下一集别复演大招，先让余下的结果改变一条路](#s47-victory-evidence-leads-to-new-access-not-repeated-peak)
 
 ## 影视改编案例正文
 
@@ -7263,6 +7268,91 @@
 
 <!-- end:s46-episode-boundary-isolate-inference-from-confirmation -->
 
+<a id="s47-ordinary-timer-before-enlarged-power"></a>
+### 大招出场先留一项原本来不及的正事
+
+**何时选用。** 出场异能的价值只在它改变同一件事的截止条件。
+
+**写法。** 先让人按常规办法抢时间，留下一个能看见的临界状态；抬高力量的展示不另开表演，而是把这一件事从做不成推到刚好做成。改编只定原有时限、角色选择与成功证据。
+
+**原创例。** 水闸将在潮前落锁，送信人赶不到对岸；先保留他反复查看同一根浸水刻桩，掌控滩涂的守岸人使断路暂时可走，信终于送进内闸。
+
+**边界。** 原稿没有截止点就不增设倒计时，也不凭空给守岸人新能力。
+
+**验收。** 即使删掉招式名，观众仍能答出他救下的是什么机会，而不只是记得场面大。
+
+[出处与证据边界](#source-s47-ordinary-timer-before-enlarged-power)（核查用）
+
+<!-- end:s47-ordinary-timer-before-enlarged-power -->
+
+<a id="s47-misleading-power-forecast-keep-counterexample"></a>
+### 压缩多次试招时，保留一次明确的例外
+
+**何时选用。** 几次展示同一能力但其中一次失败建立了后文才能利用的边界。
+
+**写法。** 把重复成功并成一次，留下一个看似同类却不成立的反例。先保住条件变化与失败证据，等人物后来主动利用那一项差别，再解释规律。
+
+**原创例。** 鸣石三次响应铸钟，原作唯独软木垫上的一次不响；只留正常响应和垫木不响。后文为经过空廊不惊醒看守，角色主动把发声件搁回垫木上。
+
+**边界。** 不得替原作发明反例、介质或因果关系；反例是后文有效行动的前提才保留。
+
+**验收。** 删去失败一拍再通读后文，若主动利用边界显得凭空，就把失败和必要条件保回。
+
+[出处与证据边界](#source-s47-misleading-power-forecast-keep-counterexample)（核查用）
+
+<!-- end:s47-misleading-power-forecast-keep-counterexample -->
+
+<a id="s47-reaction-splits-on-visible-cost-not-explanation"></a>
+### 同一场胜利里，一人庆祝、一人清点损失
+
+**何时选用。** 群像对超常能力取得的同一结果有分歧，原文分歧落在实际后果而非性格标签。
+
+**写法。** 保留同一结果，给两个人各安排原文有依据的后续行动。一人确认任务达成，另一人先处理代价；不用轮流说「值不值」，让他们下一步的行动已经不同。
+
+**原创例。** 异潮被拉离港墙，一人升起归航旗，另一人去抄失去的浮标编号并暂封浅港。回到码头时，两人对下一艘船是否该出发已有不同立场。
+
+**边界。** 不可把原稿不存在的损失硬加给能力，也不把有必要的专业提醒全部删掉。
+
+**验收。** 不听争论，能凭动作分辨两人在保护什么，并知道分歧来自同一个结果。
+
+[出处与证据边界](#source-s47-reaction-splits-on-visible-cost-not-explanation)（核查用）
+
+<!-- end:s47-reaction-splits-on-visible-cost-not-explanation -->
+
+<a id="s47-borrowed-authority-use-same-rule-after-transfer"></a>
+### 能力交到第二人手上，用同一道题辨别谁在做主
+
+**何时选用。** 交接的是能力的使用权而非能力本身改变，后文关系要靠两任持有者的用法对照。
+
+**写法。** 保留第一次谁在授权、谁在实施；第二次给同一能力一个可比较的处境，保留新持有者独立做的决断。若两任能力一样，不用写成强弱升级来区分人物。
+
+**原创例。** 寄潮符可让被淹的廊道露出几步干地。前一任用它先护藏书箱，新任接符后先让守夜者走过；同一张符能做的事完全没变。
+
+**边界。** 只有原稿明确许可交接，才让另一人能发动；不要用配饰一闪当成权力已换。
+
+**验收。** 观众能回答何时交了使用权、第二任先保了谁，同时说不出一项凭空多出来的能力。
+
+[出处与证据边界](#source-s47-borrowed-authority-use-same-rule-after-transfer)（核查用）
+
+<!-- end:s47-borrowed-authority-use-same-rule-after-transfer -->
+
+<a id="s47-victory-evidence-leads-to-new-access-not-repeated-peak"></a>
+### 下一集别复演大招，先让余下的结果改变一条路
+
+**何时选用。** 上一集主特效已给过高潮，下集的一个具体出入选择依赖它留下的结果。
+
+**写法。** 结尾停在效果已经造成的可辨状态。下一集首场从该状态直接安排别人改道或改计划，保留能够核对的同一处证据，而不是用回顾再演一遍起手。
+
+**原创例。** 上集洞口外的旧石阶毁去三格；新一集送药人到那里，原路走不成，才选择绕往风廊找向导。毁损既是高潮结果，也是这次相遇的前因。
+
+**边界。** 没有延续的地貌变化时不要报假损毁；必要的上集提醒用眼下所见，不补一次施术。
+
+**验收。** 把两集末场和首场连起来看，能同时指出同一处变化和它逼出的新选择。
+
+[出处与证据边界](#source-s47-victory-evidence-leads-to-new-access-not-repeated-peak)（核查用）
+
+<!-- end:s47-victory-evidence-leads-to-new-access-not-repeated-peak -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -9422,6 +9512,31 @@
 
 <a id="source-s46-episode-boundary-isolate-inference-from-confirmation"></a>
 ### 跨集只继承已经看见的事，不把人物的猜测升格成事实
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s47-ordinary-timer-before-enlarged-power"></a>
+### 大招出场先留一项原本来不及的正事
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s47-misleading-power-forecast-keep-counterexample"></a>
+### 压缩多次试招时，保留一次明确的例外
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s47-reaction-splits-on-visible-cost-not-explanation"></a>
+### 同一场胜利里，一人庆祝、一人清点损失
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s47-borrowed-authority-use-same-rule-after-transfer"></a>
+### 能力交到第二人手上，用同一道题辨别谁在做主
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s47-victory-evidence-leads-to-new-access-not-repeated-peak"></a>
+### 下一集别复演大招，先让余下的结果改变一条路
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
