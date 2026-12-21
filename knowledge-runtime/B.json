@@ -1,5 +1,5 @@
 {
- "sourceCommit": "465929272a832bae5362ad62d15525e8397c3bef",
+ "sourceCommit": "27bed96d8ce735d5ef75160d5d73f195abb83969",
  "records": [
   {
    "id": "asset-use-design",
@@ -4851,6 +4851,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "effect-contact-mark-holds-while-core-stops"
+   }
+  },
+  {
+   "id": "voice-quiet-reply-preserves-articulation",
+   "route": "b1",
+   "title": "读数字和日常说话用同一角色音色，另定分组停顿",
+   "when": "具名角色在同场从随口说话切到逐组读数字，两种语气要能辨认是同一个人。",
+   "steps": [
+    "身份只定常态共鸣与起收字；另给一条读数字试听，标每组之间的停顿、组内轻重，别让机械读法变成新音色。"
+   ],
+   "acceptance": "听者能一次抄对分组，和日常试听对照也能认作同一角色。",
+   "boundary": "原作未安排读报不添数字，本条不规定某句台词的镜头或时间点。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "voice-quiet-reply-preserves-articulation"
+   }
+  },
+  {
+   "id": "damp-hem-weight-keeps-seam-layout",
+   "route": "b2",
+   "title": "湿了只让下摆垂重，既有拼缝不换位置",
+   "when": "同件服装底部沾湿后须在多镜维持湿区与剪裁。",
+   "steps": [
+    "锁干态下摆高度和两处缝端，再把湿态压暗范围与受重变形画在同片布；身体朝向变时不另画湿布位置。"
+   ],
+   "acceptance": "干湿图能对到同一缝端和沾水侧。",
+   "boundary": "原作无湿区不添加，不将局部湿扩成全身湿。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "damp-hem-weight-keeps-seam-layout"
+   }
+  },
+  {
+   "id": "prop-lid-openness-does-not-reseed-contents",
+   "route": "b3",
+   "title": "开盖角度可以变，里面物件的朝向不能抽签",
+   "when": "同一盒道具在半开和全开两种角度出现，内容没有被触动。",
+   "steps": [
+    "固定底部内格和每件的摆向，按盖子的遮挡分别标可见部分；盖子打开才露出的内容仍从旧位置出现。"
+   ],
+   "acceptance": "对齐盒底后，线卷没有平移或旋转。",
+   "boundary": "原稿若实际移动盒内物件，应独立登记该变化。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "prop-lid-openness-does-not-reseed-contents"
+   }
+  },
+  {
+   "id": "paint-line-continuity-across-level-turn",
+   "route": "b4",
+   "title": "转角黄线跨两面仍属于同一条，不误画成两个路标",
+   "when": "同一场景的连续引导线越过墙角或地面折处，分视图易断裂或重复。",
+   "steps": [
+    "母图用一个转折点锁两段走向，侧角说明哪一段被遮；只让线在原有表面连续，不跨空气。"
+   ],
+   "acceptance": "两张视图按转角定位可接回同一路径。",
+   "boundary": "未设引导线不要为解释动线加标记。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "paint-line-continuity-across-level-turn"
+   }
+  },
+  {
+   "id": "partial-effect-occlusion-no-fake-breakage",
+   "route": "b5",
+   "title": "效果被遮一截，不替可见段补出断裂新造型",
+   "when": "既有连续虚构光带经过物件后方，画面只露两端。",
+   "steps": [
+    "注册同一条轨迹与既定遮挡边，参考图只在可见段画光，背后不加新终点、破面或碎屑。"
+   ],
+   "acceptance": "移开遮挡的参考可接回原连续形，未见处不被当作破坏。",
+   "boundary": "若原剧明确光带被截断或留下损伤，按真实状态单列。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "partial-effect-occlusion-no-fake-breakage"
    }
   }
  ]

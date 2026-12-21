@@ -1,5 +1,5 @@
 {
- "sourceCommit": "465929272a832bae5362ad62d15525e8397c3bef",
+ "sourceCommit": "27bed96d8ce735d5ef75160d5d73f195abb83969",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -7048,6 +7048,86 @@
    "reference": {
     "file": "screen-adaptation-reference.md",
     "anchor": "close-on-duration-not-final-outcome"
+   }
+  },
+  {
+   "id": "show-shared-object-before-split-purposes",
+   "route": "a1",
+   "title": "开头先让两人碰到同一件东西，再分出他们各自想做什么",
+   "when": "原作两个人争的是同一对象，却因分开引入容易被观众当作两件事。",
+   "steps": [
+    "先留一拍让两人的动作都落到已有对象，再分别交代一人阻止、一人准备行动；不先旁白概括关系。"
+   ],
+   "acceptance": "静音能看出两人围绕同一物件、行为目的不同。",
+   "boundary": "动作必须来自已设冲突，不临时增加抢夺。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "show-shared-object-before-split-purposes"
+   }
+  },
+  {
+   "id": "merge-search-but-retain-negative-area",
+   "route": "a2",
+   "title": "搜索可以合并，后续要排除的那一区不能跳过",
+   "when": "原作逐一找过多个位置，只有一处明确查过且空着决定下一场去哪。",
+   "steps": [
+    "缩成一个空间扫视和一个实际查看；从能判断完整性的角度给空位，再接原作下一处。"
+   ],
+   "acceptance": "能确认查的是指定区域，而非镜头没拍全。",
+   "boundary": "不能把没查过的角落算作已排除。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "merge-search-but-retain-negative-area"
+   }
+  },
+  {
+   "id": "separate-direct-experience-from-reported-detail",
+   "route": "a3",
+   "title": "复述里混了亲眼所见和转述，不给两者同等画面证明",
+   "when": "原作同一人报告两条信息，只有第一条是他亲历所知。",
+   "steps": [
+    "给亲历信息可核的当场记忆或物证；第二条保留发生在对话当下，不直接切成已证实的过去画面。"
+   ],
+   "acceptance": "观众能分清哪条有实物，哪条仍只是报告。",
+   "boundary": "不用贬低报告者或新增有人撒谎的暗示。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "separate-direct-experience-from-reported-detail"
+   }
+  },
+  {
+   "id": "public-action-keeps-private-instruction-hidden",
+   "route": "a3",
+   "title": "按私下约定行动，但不把约定内容公开给在场所有人",
+   "when": "原稿台下约定和台上执行分开，后续冲突依赖旁人只看见行为。",
+   "steps": [
+    "先把原约定限制在原知情者范围，公开场只展示可观察动作；给旁人反应时不让其复述未听见的约定。"
+   ],
+   "acceptance": "公开场各方只对可见变化反应。",
+   "boundary": "原稿明确有旁听者时不能删去这份知情。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "public-action-keeps-private-instruction-hidden"
+   }
+  },
+  {
+   "id": "end-on-returned-access-not-entry",
+   "route": "a4",
+   "title": "结尾只给通行条件恢复，不提前演人物已经通过",
+   "when": "本集解决的是取得入口条件，原稿还未让人物实际进入。",
+   "steps": [
+    "将归还凭件或移除既有阻挡作为末个证据；人物停在原边界，不切入里面的空间。"
+   ],
+   "acceptance": "能看出现在可以进，却没有进。",
+   "boundary": "原稿若特意留下拒绝或实际通过，必须保留。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "end-on-returned-access-not-entry"
    }
   }
  ]

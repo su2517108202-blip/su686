@@ -1,5 +1,5 @@
 {
- "sourceCommit": "465929272a832bae5362ad62d15525e8397c3bef",
+ "sourceCommit": "27bed96d8ce735d5ef75160d5d73f195abb83969",
  "records": [
   {
    "id": "genre-action-design",
@@ -5454,6 +5454,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-two-quiet-aftermath-actors-recover-at-different-times"
+   }
+  },
+  {
+   "id": "c-match-frame-turn-off-two-effect-domains",
+   "route": "c1",
+   "title": "同一次效果横跨两种材面，收束按各自附着处读",
+   "when": "已定一个效果同时贴在硬面和悬布上，两处会以不同方式复原，容易被生成整片一起滑走。",
+   "steps": [
+    "先用同镜把硬面持平和布面褶纹区分开，确认已知消散次序；硬面亮纹在原处退淡，布上另按既定褶皱收束。"
+   ],
+   "acceptance": "每层效果能指出原载体及结束先后，真实表面不被替换。",
+   "boundary": "不把不同贴面解释成两个来源或新增一次动作。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-match-frame-turn-off-two-effect-domains"
+   }
+  },
+  {
+   "id": "c-door-motion-pauses-then-returns-before-contact",
+   "route": "c2",
+   "title": "未碰到门框的回摆，别先拍成关严再弹开",
+   "when": "原稿已有半开门被运动惯性带回一段却始终未合，剪辑常先补不该出现的撞框。",
+   "steps": [
+    "在同一斜侧留门框与门边的真实间距，拍既定接近速度逐渐减缓；到已定回摆点还留暗缝，再顺原角度回去。"
+   ],
+   "acceptance": "最近一帧仍能看出没闭合，没有撞后回弹或多余门响。",
+   "boundary": "若确有碰撞则按原稿，不能用本方法删掉它；不添施力者或声音。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-door-motion-pauses-then-returns-before-contact"
+   }
+  },
+  {
+   "id": "c-two-checkers-see-the-line-but-not-the-same-segment",
+   "route": "c3",
+   "title": "两人从两扇窗看同一条光带，各自只看得到一段",
+   "when": "原稿两个观察位置共见一个效果，但各自证据范围不同，容易被剪成全知。",
+   "steps": [
+    "建一次两窗与相连载体的共享地标；分别拍确实能看见的那段，窗间遮挡不隐去。让后续行动只基于各自已知，不拼成一人看完全部。"
+   ],
+   "acceptance": "能画出各自视域与盲区，不因剪辑知道两段之间如何变化。",
+   "boundary": "不凭亮纹同色判断同一来源，除非原作确认。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-two-checkers-see-the-line-but-not-the-same-segment"
+   }
+  },
+  {
+   "id": "c-camera-pause-while-cast-keeps-crossing",
+   "route": "c4",
+   "title": "机位先到停位，原人物还要走完最后一截",
+   "when": "原分镜已经定住摄影机停点与演员末位不同时到，设计常令两者一齐刹停。",
+   "steps": [
+    "在镜头停点用旧地标定住画框；让人在画面里按原路继续经过最后一段，审视是否要留他出框或停在框内。"
+   ],
+   "acceptance": "拍完能分辨画框哪拍停、人物哪拍停，原切点不抢前。",
+   "boundary": "未确认的后续不补脚步、表情或再跟一次镜头。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-camera-pause-while-cast-keeps-crossing"
+   }
+  },
+  {
+   "id": "c-overlapping-room-tone-does-not-cover-first-informed-look",
+   "route": "c6",
+   "title": "原底声延续，让第一个已知者的无声反应有一拍自己成立",
+   "when": "同场公共底声不能因某个角色收到信息而突然消失，戏眼是他没说话先改变手上事。",
+   "steps": [
+    "让底声保持原安排；用同框旧物与动作变化给反应拍，周围人仍原活动。只有原稿明确其他人随后收到信息，才切他们。"
+   ],
+   "acceptance": "不靠突静、解说或全员反应也能看懂谁先知道。",
+   "boundary": "无底声或零音安排就不加；不要让未听见的人同步觉察。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-overlapping-room-tone-does-not-cover-first-informed-look"
    }
   }
  ]

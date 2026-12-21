@@ -1,5 +1,5 @@
 {
- "sourceCommit": "465929272a832bae5362ad62d15525e8397c3bef",
+ "sourceCommit": "27bed96d8ce735d5ef75160d5d73f195abb83969",
  "records": [
   {
    "id": "h3-ref2va-audio-roles",
@@ -5513,6 +5513,93 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "d-local-repair-pupil-not-turn-entire-head"
+   },
+   "mode": "返修",
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+  },
+  {
+   "id": "d-dust-slips-off-only-approved-side-after-stop",
+   "route": "d1",
+   "title": "物体已停，薄尘按原坡低边余落，不让盒子再倾一次",
+   "when": "普通纯文本执行；第三步只让已存在粉尘在物体停下后滑掉，容易把余势写成整物再运动。",
+   "steps": [
+    "锁原物终态，补表面已有低边和颗粒外露的一小段；原主光下保不变旧缘，不重起倾斜。"
+   ],
+   "acceptance": "末段能同时看见稳定物件与细小余势，主体没有第二次起落。",
+   "boundary": "不增抖动、扬尘量、光粒、落声或者新受力人。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-dust-slips-off-only-approved-side-after-stop"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "d-two-existing-surfaces-keep-aligning-after-refocus",
+   "route": "d1",
+   "title": "切焦让一层模糊，不把两层的真实高低一起改",
+   "when": "普通纯文本执行；已有由前缘焦去后缘的确认焦点交换，两实体实际距离不变。",
+   "steps": [
+    "按原焦点转换把轮廓清晰和距离事实分开写；失焦前后仍保同一切线或暗隙，不追加推进。"
+   ],
+   "acceptance": "切换能辨且两层仍在原处，虚化没成为被拉近、放大或删除。",
+   "boundary": "不添加变焦、透视位移、清晰度数值或新的焦点对象。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-two-existing-surfaces-keep-aligning-after-refocus"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "d-reference-edge-glare-not-inherit-mirror-subject",
+   "route": "d2",
+   "title": "参考只借砂玻边缘的糙亮，不把里面的人形也套进来",
+   "when": "实际有图参；原镜砂玻只需要受光轮廓，参考图玻内有不应出场的人形。",
+   "steps": [
+    "绑定材质到原玻边和主光，把模糊形与材质排除开；原画内真正可见的人物和场景不因参考改变。"
+   ],
+   "acceptance": "细小糙亮可读，没多角色、反射源或背景布局。",
+   "boundary": "无图只写本镜质感；原稿已有明确人形时保持，不拿这里做空掉原表演的借口。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-reference-edge-glare-not-inherit-mirror-subject"
+   },
+   "mode": "素材参考"
+  },
+  {
+   "id": "d-continuation-cast-already-out-leave-empty-margin",
+   "route": "d3",
+   "title": "续片接人已离开的空边，不让衣角再出一次画",
+   "when": "具备且授权原片续接；尾帧人物真已出画，后段既定要留空侧而非重演走完。",
+   "steps": [
+    "锁原人物已经不在取景的结论、原空边与其它留场资产；从余处原有光或原动作续，不补最后一步衣摆。新片入口只写连续状态。"
+   ],
+   "acceptance": "尾首同样为空边，旧出画只发生一次，下一事件仍从原时点开始。",
+   "boundary": "原稿实际有可见残余或人物回入须保留；不凭离场推断距离。",
+   "status": "reference-only",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-continuation-cast-already-out-leave-empty-margin"
+   },
+   "mode": "续写",
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+  },
+  {
+   "id": "d-local-repair-scope-screen-text-wrong-blank-area",
+   "route": "d4",
+   "title": "回片空牌误长出字，维护已定留白而不重做牌框",
+   "when": "原现场、表演、牌位及声音已验，错误仅确认空白面被生成内容污染，且已授权局部处理。",
+   "steps": [
+    "用原确认帧或明确留白规则确定边缘，修复字迹覆盖处但保牌面正常划纹、反射和遮挡。不能隔离修就回差异定位。"
+   ],
+   "acceptance": "逐帧锁原留白和进出位置，牌本身、动作和声音不重做。",
+   "boundary": "原片有确认文字不误清，无证据不宣称其它像素未动。",
+   "status": "reference-only",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-local-repair-scope-screen-text-wrong-blank-area"
    },
    "mode": "返修",
    "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
