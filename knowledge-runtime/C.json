@@ -1,5 +1,5 @@
 {
- "sourceCommit": "ad98db84be755d733c6217e90f66c7a552931339",
+ "sourceCommit": "43b89a0227ce29c621d6baf09821dcb7458b0b55",
  "records": [
   {
    "id": "genre-action-design",
@@ -5614,6 +5614,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-fixed-interval-room-tone-no-new-door-cue"
+   }
+  },
+  {
+   "id": "c-competing-cues-use-confirmed-information",
+   "route": "c1",
+   "title": "两处同时变化时，无需让先响的那处抢走观众的证据",
+   "when": "原稿同拍已有可闻变化与独立的视觉证据，人物只对其中一个作出判断",
+   "steps": [
+    "先定是哪件事实让人物改变行动；起拍让两处并存，机位只把视觉证据落在能读的尺度，不把先响误写成因果"
+   ],
+   "acceptance": "逐拍能指出人物在确认什么；关声仍能读到视觉证据，开声也不误以为铃声让他停笔",
+   "boundary": "铃声若本来就是原因则不削弱；不加惊吓、转头或第三处提示",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-competing-cues-use-confirmed-information"
+   }
+  },
+  {
+   "id": "c-pace-parallel-seam-at-visible-progress",
+   "route": "c2",
+   "title": "动作太长要续段时，交接已经做到哪一步，不重做起手",
+   "when": "确认动作的自然用时超出单次可交付画幅的时间，前半尚无完整动作结果",
+   "steps": [
+    "不先压缩成固定秒数；选一处看得见的中间进度作接点，记录身体支点和物件所在，后一段从同一状态把剩余过程做完"
+   ],
+   "acceptance": "相接时没有丢失推动中段、回到闭合或突然跳到全开，剧情总时长不因区段上限而收缩",
+   "boundary": "切点是交付边界，不是人物停顿；若现场原本一气呵成，不增重启、倒带或另一次推门",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-pace-parallel-seam-at-visible-progress"
+   }
+  },
+  {
+   "id": "c-do-not-catalog-fleeting-incidental-objects",
+   "route": "c3",
+   "title": "配饰只掠过镜头，不为它单独排一个资产镜头",
+   "when": "已有全剧道具设定，但当前镜头只顺带扫到该物件，不依赖它的身份、状态或可见细节",
+   "steps": [
+    "把镜头中心给本拍要交代的动作；小物无关就略过，需要一点材质或光线才写进表演，不因提及而挂专门参考图或新增资产"
+   ],
+   "acceptance": "去掉专门素材槽后，该镜因果、取景、表演都能按原稿制作，下一镜也不靠识别此物",
+   "boundary": "不能借省略删除剧情证物、关键手交接或前后要接续的物件状态，已登记资产也不用从项目里删除",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-do-not-catalog-fleeting-incidental-objects"
+   }
+  },
+  {
+   "id": "c-foreground-crossing-inside-the-blocking-not-an-edit",
+   "route": "c4",
+   "title": "过路人挡一下，镜头在遮挡期间继续拍着原表演",
+   "when": "原稿有自然的前景掠过，背景动作连续且人物状态应继续发展",
+   "steps": [
+    "在相机计划标清遮挡前后能见的身体部位和动作进度，保持机位运动方向；若正挡住关键变化，把该变化安排在可见拍而非让观众猜"
+   ],
+   "acceptance": "连续查看遮挡前、遮挡中、露回三拍，位置与动作进度单调承接，关键事实没有被完全盖住",
+   "boundary": "遮挡不必硬做转场；原稿真切到别处则遵照原切点，不让偶入前景多领一个镜头",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-foreground-crossing-inside-the-blocking-not-an-edit"
+   }
+  },
+  {
+   "id": "c-intended-withheld-word-is-acted-not-extra-dialogue",
+   "route": "c6",
+   "title": "话没出口，给观众看见开口被收回来",
+   "when": "已定人物主动吞下话头，而不是这段真的有漏写或听不清的台词",
+   "steps": [
+    "拍一次要开口的吸气或姿态转正，再拍选择收回时嘴和视线如何变；把这段沉默保留给表演，不另造被吞掉的句子"
+   ],
+   "acceptance": "静音能辨认从准备出声到克制；成稿无新增台词、画外声或画内文字",
+   "boundary": "如果前一场已有真对白或原稿把失声作为剧情证据，照已定声音做；不把静默处理成嘴型对口白",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-intended-withheld-word-is-acted-not-extra-dialogue"
    }
   }
  ]

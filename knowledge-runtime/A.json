@@ -1,5 +1,5 @@
 {
- "sourceCommit": "ad98db84be755d733c6217e90f66c7a552931339",
+ "sourceCommit": "43b89a0227ce29c621d6baf09821dcb7458b0b55",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -7208,6 +7208,86 @@
    "reference": {
     "file": "screen-adaptation-reference.md",
     "anchor": "end-after-crossing-before-recognition"
+   }
+  },
+  {
+   "id": "s46-opening-ordinary-action-refused-by-object",
+   "route": "a1",
+   "title": "开场先拍一个做不成的日常动作，不把原因先说破",
+   "when": "原稿以普通操作失败开场，观众该先知道结果异常而非知道谁造成。",
+   "steps": [
+    "选一个无需解释就看得懂的操作，让人物按平时方式完成尝试；保留既定失败留下的可见差额，再让人物转向下一步，不在开头挪来后文的原因。"
+   ],
+   "acceptance": "静音看开头，能说出什么本该换成新的、实际什么还在；不能凭画面提前断定原因。",
+   "boundary": "原稿若先交代人物已知的限制，不能把她改成不知情；不凭失败新增超常机制。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s46-opening-ordinary-action-refused-by-object"
+   }
+  },
+  {
+   "id": "s46-prop-substitution-audit-retains-indispensable-evidence",
+   "route": "a2",
+   "title": "删零碎道具前做一次替换检查，只保留不能换掉的证据",
+   "when": "原稿描写了多种配件和陈设，后文却只用其中一处特征认回一件实物。",
+   "steps": [
+    "从回收情节点往前找不可替换的辨认依据，把它留在最早需要观众看清处；把其他细节试换为同功能普通物，若人物选择和结果皆不变，只留需要的氛围。"
+   ],
+   "acceptance": "逐个把被删物代换成同功能普通物，回看后文仍能讲清谁凭什么认回布袋。",
+   "boundary": "若袖扣稍后需要认主人或当场改变判断，就不算普通配饰；不能把证据提到观众还不该看见的位置。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s46-prop-substitution-audit-retains-indispensable-evidence"
+   }
+  },
+  {
+   "id": "s46-repair-only-incorrect-part-of-public-retelling",
+   "route": "a3",
+   "title": "转述有一处不实，就让当事人只纠正那一处",
+   "when": "原稿要让观众区分一段转述中的正确部分和错因，同时保留两人对同一事的分歧。",
+   "steps": [
+    "拆开转述的结果和归因。结果若已被观众看过就不再演；给当事人一个可以核实的小动作或一句短纠正，精准落在唯一错误上。"
+   ],
+   "acceptance": "分开复述两部分：他确实没出去，但没出去的理由不能照搬主管的话。",
+   "boundary": "证据顶多能否定当前归因，不能替观众补出谁关了门；原稿无当事人纠正时不强行增戏。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s46-repair-only-incorrect-part-of-public-retelling"
+   }
+  },
+  {
+   "id": "s46-one-instruction-changes-owner-in-group-conversation",
+   "route": "a3",
+   "title": "多人对话删来回解释，保留谁从此接手这件事",
+   "when": "原稿在闲谈中悄悄换了承担任务的人，下一场直接跟着接手者行动。",
+   "steps": [
+    "把换手以前的抱怨压成一轮；用原稿已有的一句承诺配一个承接物或座位变化确认责任已移交，让下一场的行动指向这个人，不补口头总结。"
+   ],
+   "acceptance": "单看交接和下一场，能说出是谁接手与凭哪两拍判断，中间不必听一轮解释。",
+   "boundary": "若签收责任尚在争执，不能把碰到纸或一次推让当作已经接手；既有明确拒绝不能删。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s46-one-instruction-changes-owner-in-group-conversation"
+   }
+  },
+  {
+   "id": "s46-episode-boundary-isolate-inference-from-confirmation",
+   "route": "a4",
+   "title": "跨集只继承已经看见的事，不把人物的猜测升格成事实",
+   "when": "上一集末人物对线索已有推断，下一集要等新的现场证据才能证实或推翻。",
+   "steps": [
+    "分别写清眼见现象、角色具名推断和下一集首个新证据。下集从检验动作起步，别在集首旁白或客观画面替推断盖章。"
+   ],
+   "acceptance": "暂停在两集交界，逐项标出看见、猜到、还没证实；第一项可以续接，第二项仍要归给说出它的人。",
+   "boundary": "原稿已用独立场面明确事实的，不强造悬念；不能用另造的痕迹改变原定归因。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s46-episode-boundary-isolate-inference-from-confirmation"
    }
   }
  ]

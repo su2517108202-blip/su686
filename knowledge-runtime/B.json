@@ -1,5 +1,5 @@
 {
- "sourceCommit": "ad98db84be755d733c6217e90f66c7a552931339",
+ "sourceCommit": "43b89a0227ce29c621d6baf09821dcb7458b0b55",
  "records": [
   {
    "id": "asset-use-design",
@@ -5011,6 +5011,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "powder-settles-leaving-base-holes-open"
+   }
+  },
+  {
+   "id": "s46-sibling-profiles-differ-by-ear-to-jaw-spacing",
+   "route": "b1",
+   "title": "同一家族的相似脸做成有共同点但不共用侧脸",
+   "when": "亲属正脸本来就相像，成片却要在侧脸或半遮挡里识别谁是谁。",
+   "steps": [
+    "人物图固定一组家族共性，例如眉峰与鼻梁走向；给每人独立标一个侧向结构组合，如耳垂至下颌角距离和后颈发际起点。以同焦段同姿态对照，不用灯色代分。"
+   ],
+   "acceptance": "遮住眼睛或转到三分之二侧向，能从结构辨认；换服装和灯光后区分仍成立。",
+   "boundary": "没有辨认需求不额外开侧脸板；不改已定族属，也不把年龄区别只画成皱纹。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s46-sibling-profiles-differ-by-ear-to-jaw-spacing"
+   }
+  },
+  {
+   "id": "s46-foldback-sleeve-index-owned-by-costume",
+   "route": "b2",
+   "title": "袖口翻开才露的内衬随服装保存，不单做配饰",
+   "when": "卷袖在近景有明确正反面，但内衬与衣袖从未分离、也不单独流转。",
+   "steps": [
+    "在同一服装图并排放正常与翻折局部，标红可核对的接口是同一圈袖口接缝而不是两圈。命名沿角色同套衣，内衬只在折回状态读出，动作归分镜。"
+   ],
+   "acceptance": "还原成未翻态，两图的领口、肩缝与袖长对得上；只从翻起的部分能见棕格。",
+   "boundary": "布条若后来被拆下来当证物，需要另记拆出物的形制；没剧情要求时不为了好看设计可拆结构。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s46-foldback-sleeve-index-owned-by-costume"
+   }
+  },
+  {
+   "id": "s46-held-label-witnessed-only-after-peel-owning-surface",
+   "route": "b3",
+   "title": "胶签掉到镜外就留底面，有回收任务才给胶签做图",
+   "when": "同一物品上有临时贴签，被揭走后唯一需要续接的是物品表面而非贴签本身。",
+   "steps": [
+    "同一件资产给贴住和已揭的局部对照，接缝与旧污作为定位；贴签若只在手中一闪或掉出画面，不为它生成独立母图。"
+   ],
+   "acceptance": "两次出图能对齐同一条盒盖接缝和浅印边；无需看到纸签图也能确认下一镜是这个盒。",
+   "boundary": "如果后续捡回纸签、辨字或比对撕口，贴签确有独立身份，要保留用于比对的特征。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s46-held-label-witnessed-only-after-peel-owning-surface"
+   }
+  },
+  {
+   "id": "s46-lit-unlit-room-state-keeps-fixed-service-window",
+   "route": "b4",
+   "title": "同一房间只换开窗状态，不为光斑另建一套空间",
+   "when": "相同机位重复访问空间，开关服务窗造成空间明暗变化但不改变布置。",
+   "steps": [
+    "先定窗轴、窗板在全关与常开时的硬结构边界，并标一个不被窗遮的固定地标。给有需要的镜头一张同构局部对照；移动亮边属于光，不是可另搬的物件。"
+   ],
+   "acceptance": "把两态半透叠放，门框、桌腿、墙牌对齐；只有窗板和受光变化。",
+   "boundary": "原稿改建或换房间时不能只重布照明；如特定阴影藏证据，效果和读点由分镜另外定。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s46-lit-unlit-room-state-keeps-fixed-service-window"
+   }
+  },
+  {
+   "id": "s46-effect-state-partial-reflection-not-duplicate-object",
+   "route": "b5",
+   "title": "水面只反出一截已定异象，不在状态图上画第二个源头",
+   "when": "关键异象的实体部分和水面局部倒影会共处一画，模型容易将倒影识别成新增发光体。",
+   "steps": [
+    "主状态图只认原有光源。在带水的同构局部测试图里只画被岸沿保留下来的可见倒影，锁住源头与水面相对高度；对照直接发光和被反射的边缘表现。"
+   ],
+   "acceptance": "遮掉水面仍能认出原光源；遮掉源头，水里只读到随几何被裁的反影，不读作第二件实物。",
+   "boundary": "倒影不是施术单位，不能扩张亮度、延长作用或添独立光源；后文确有镜像生物时不选此法。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s46-effect-state-partial-reflection-not-duplicate-object"
    }
   }
  ]
