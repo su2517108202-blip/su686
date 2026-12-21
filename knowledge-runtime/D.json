@@ -1,5 +1,5 @@
 {
- "sourceCommit": "b6332a00160a73345447168e255ead6d0064b36a",
+ "sourceCommit": "f03dc387828e3d5ef46efd6c5a41d7e241ee6d4e",
  "records": [
   {
    "id": "h3-ref2va-audio-roles",
@@ -6291,6 +6291,96 @@
     "anchor": "s51-eyes-reflect-not-switch-intent"
    },
    "example": "听者眼先落在合扣，看到扣舌反向才移去对方手腕；侧灯降亮只缩去一道水光。",
+   "mode": "镜头写作"
+  },
+  {
+   "id": "s52-opposing-forces-different-observable-consequences",
+   "route": "d1",
+   "title": "两种力量用不同后果分开读",
+   "when": "两个领域都照到同一物件但作用并不相同。",
+   "steps": [
+    "分别写媒介、运动方向与可见反馈，把一方的发生先于另一方的反制，后果留在真实作用基准上；不要只换色区分。"
+   ],
+   "acceptance": "遮去颜色仍可分清谁先弯纸、谁制止继续变化。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s52-opposing-forces-different-observable-consequences"
+   },
+   "example": "灰界让悬纸向内卷，卷到一半时镜边铜扣把纸定住；银光随后沿扣边排开，纸尾不再继续内卷。",
+   "mode": "镜头写作"
+  },
+  {
+   "id": "s52-attach-spoken-voice-to-visible-subject",
+   "route": "d1",
+   "title": "同一句把正出镜的人和最终声音绑清",
+   "when": "同段两个候选人入画且成稿将附角色或音色参考。",
+   "steps": [
+    "写明此刻的出镜人、实际开口人、最终使用的声音，参考标记只指已经绑定的素材而不担保模型认人；嘴型和他人是否听到是独立事实。"
+   ],
+   "acceptance": "逐拍可确认唯一嘴、最终声源、听者和实际素材的对应，而非只凭素材名字。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s52-attach-spoken-voice-to-visible-subject"
+   },
+   "example": "第一拍 @柜台记账员（角色图1、音色1）在柜台侧面开口：「雨还没停。」门边顾客听见后只扣门环。两个编号仅为示例，只有真正上传并绑定时才引用；标记不是硬锁。",
+   "mode": "镜头写作"
+  },
+  {
+   "id": "s52-reverse-profile-with-continuous-breath",
+   "route": "d1",
+   "title": "反打仍是同一口气里的尾音",
+   "when": "分镜换视角但未结束原说话人的同一次发声。",
+   "steps": [
+    "按原句延续当前气口，不为镜位改动重新起句，也不重复说话前已经做完的动作；新角度由现有姿态进入。"
+   ],
+   "acceptance": "只听到一次句首，不重复吹气，画面已换侧而声音仍属同一人。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s52-reverse-profile-with-continuous-breath"
+   },
+   "example": "斜正面见管账人吹落票面灰，说只能换一张；切到他的另一侧背肩时吹气已结束，原声音从换一张继续。",
+   "mode": "镜头写作"
+  },
+  {
+   "id": "s52-terrain-as-loss-of-domain-authority",
+   "route": "d2",
+   "title": "力量失效让可见边界掉一层",
+   "when": "原作里同种场效进入另一材质范围后不能维持。",
+   "steps": [
+    "用原有位置画出可维持和不可维持的交界，保留入边形状，再说明是哪一层在目标材料上掉失；不要把整体写成骤然爆开。"
+   ],
+   "acceptance": "能读到材质边界及削弱的具体层，不添破坏或另一次进攻。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s52-terrain-as-loss-of-domain-authority"
+   },
+   "example": "银圈沿湿砖仍完整，过一列干木只余细边，木板侧光同时收掉，圈的外沿仍在同一路径软散。",
+   "mode": "素材参考"
+  },
+  {
+   "id": "s52-alternating-angle-two-motions-only-one-voice",
+   "route": "d1",
+   "title": "同现一轮廓一倒影时只指一位发声人",
+   "when": "转向镜面后同一角色的正影和反影可同框。",
+   "steps": [
+    "只写一次声音与真实人物的口颌动作；反射依已有镜面关系被动跟随，遮住真脸时也不把声音变成来自镜内。"
+   ],
+   "acceptance": "反影与本体没有两套说词或节奏，参照角度不用新增替身。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s52-alternating-angle-two-motions-only-one-voice"
+   },
+   "example": "修琴人面对墙镜说弦松了；近侧仅见下颌，镜里是同一次动唇的对称影，声音仍从站在镜前的人发出。",
    "mode": "镜头写作"
   }
  ],

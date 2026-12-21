@@ -1,5 +1,5 @@
 {
- "sourceCommit": "b6332a00160a73345447168e255ead6d0064b36a",
+ "sourceCommit": "f03dc387828e3d5ef46efd6c5a41d7e241ee6d4e",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -8146,6 +8146,91 @@
     "anchor": "s51-emotional-inference-from-withheld-help"
    },
    "example": "木匠两次听见下层喊借梯，先把梯抵在墙内，第二次听响后才推出去。"
+  },
+  {
+   "id": "s52-witness-incompatible-viewing-access",
+   "route": "a1",
+   "title": "两个目击者各自看到真事",
+   "when": "同一事件被两个目击者描述成不兼容的行为。",
+   "steps": [
+    "先明确各自的视野缺口，再给一个能同时解释两种说法的可见空间关系；不靠新证词裁决。"
+   ],
+   "acceptance": "切掉两句描述，两个观察位置仍能实际造成误读。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s52-witness-incompatible-viewing-access"
+   },
+   "example": "楼下人见伞掉出窗，楼上人见有人收伞；窗框外有一道窄檐，旧伞先被新伞推落，新伞则被收进屋。"
+  },
+  {
+   "id": "s52-public-role-private-competence",
+   "route": "a2",
+   "title": "公开身份不等于操作能力",
+   "when": "原作人物的外显身份与他暗中具备的本领冲突。",
+   "steps": [
+    "不先宣布另一身份；让两种身份都改变行动，由一次不合公认身份的正确判断逼观众重新认识他。"
+   ],
+   "acceptance": "本领由可见行为证明，不由身份台词或服装替代。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s52-public-role-private-competence"
+   },
+   "example": "看门人照例登记来客，却在报修时仅凭管夹异常震动认出来自楼上的水轮。"
+  },
+  {
+   "id": "s52-recognition-by-response-to-name",
+   "route": "a3",
+   "title": "假称呼用应答轨迹揭出",
+   "when": "原作有人用错称呼试探另一人的真实身份。",
+   "steps": [
+    "同场保留错误称呼和接收者做出的选择；用其正在做的事情继续或中断表现是否认领，不提前给特写泄底。"
+   ],
+   "acceptance": "叫声不代替事实，观众能看到这句话实际改变了什么。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s52-recognition-by-response-to-name"
+   },
+   "example": "有人向柜台喊旧绰号，抄表人不回头，笔尖却从正确一栏移到封存那页。"
+  },
+  {
+   "id": "s52-reframe-target-not-motive",
+   "route": "a4",
+   "title": "结尾换对象而不补动机",
+   "when": "原作最后揭出此前承诺真正指向另一对象。",
+   "steps": [
+    "保留承诺原话及两个对象的合理位置；用最后一次可见交接改变指向，不回插一段暗地谋划。"
+   ],
+   "acceptance": "同句在结尾获得新指向，前情仍不自相矛盾。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s52-reframe-target-not-motive"
+   },
+   "example": "众人以为值守员在替他哥哥留一盏灯，交班时他把开关钥匙交给怕黑的孩子。"
+  },
+  {
+   "id": "s52-apparent-cooperation-different-goals",
+   "route": "a3",
+   "title": "同做一事却不是同一阵线",
+   "when": "两人同时帮忙但原作目的互不相同。",
+   "steps": [
+    "先给同一个可见目标，再分别拍到他们保护的不同物；通过结果把各自的边界露出来。"
+   ],
+   "acceptance": "不加内心声也能看懂两人合作到哪里、分歧在哪里。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s52-apparent-cooperation-different-goals"
+   },
+   "example": "两人一起抬走漏雨棚下的墨箱，一人先扶箱底防碎，另一人却把被墨浸到的名单抽走。"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "sourceCommit": "b6332a00160a73345447168e255ead6d0064b36a",
+ "sourceCommit": "f03dc387828e3d5ef46efd6c5a41d7e241ee6d4e",
  "records": [
   {
    "id": "asset-use-design",
@@ -5661,6 +5661,91 @@
     "anchor": "s51-thought-channel-keeps-same-timbre"
    },
    "example": "关门前说别等我，关门后同音色以近听的干声说未寄出的心声。"
+  },
+  {
+   "id": "s52-turn-sheet-mouth-mass-is-canonical",
+   "route": "b1",
+   "title": "嘴形随角度投影不随角度换人",
+   "when": "同一角色的正面与侧面都可能在说话中入镜。",
+   "steps": [
+    "服装三视不新增脸，只有既定面部特写作身份锚点；在独立表演验证镜头按视角核对嘴角、唇弧与下巴厚度，不把正面嘴贴到侧脸。"
+   ],
+   "acceptance": "转面后五官结构仍同一人，开合可读而非新增第二张脸。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s52-turn-sheet-mouth-mass-is-canonical"
+   },
+   "example": "唯一面部特写里人物自身左嘴角微低；实际说话镜头转到右侧时左嘴角不露，只见同一人的短下颌弧和右侧唇沿。"
+  },
+  {
+   "id": "s52-soft-collar-keeps-jaw-clear",
+   "route": "b2",
+   "title": "领型让出有台词的轮廓",
+   "when": "角色常穿高领且常从四分之三侧面入镜说话。",
+   "steps": [
+    "沿人物颈侧画出领口最高点和可压低的软边；把会挡唇的位置归到有意的表演状态。"
+   ],
+   "acceptance": "常态侧面能同时认出领形并看见实际的发声口。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s52-soft-collar-keeps-jaw-clear"
+   },
+   "example": "高领向后立起，在下颌前方留一处低缺口；翻起防风时才盖住嘴。"
+  },
+  {
+   "id": "s52-one-hand-prop-two-hand-silence",
+   "route": "b3",
+   "title": "把道具挡口作为拿法而非永久状态",
+   "when": "同一随身物有贴脸使用和离脸应答两种动作。",
+   "steps": [
+    "固定握点、正反面和离脸路径，对照哪个状态嘴会被遮住；不要从口型困难倒推改配道具。"
+   ],
+   "acceptance": "两个状态可由同一物连贯切换，口型只需在嘴露出时完成。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s52-one-hand-prop-two-hand-silence"
+   },
+   "example": "哨笛略扁，吹奏时盖住上唇，说话前用原来的右手往下放到胸前。"
+  },
+  {
+   "id": "s52-canonical-profile-reflection-plane",
+   "route": "b4",
+   "title": "先定反射面才设计真假双脸",
+   "when": "同一表演中角色和镜中侧脸可能同框。",
+   "steps": [
+    "场景标清镜面朝向、反射范围与实际站位；服装和面部类型仍用同一角色，不为镜像建替身。"
+   ],
+   "acceptance": "镜内脸只来自明确位置，反射不独立说话或出现第二人。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s52-canonical-profile-reflection-plane"
+   },
+   "example": "演员离镜左边框半步，镜内只见鼻颌一线；退到柱后，反射里也不再保留他的脸。"
+  },
+  {
+   "id": "s52-screened-voice-same-id-different-delivery",
+   "route": "b5",
+   "title": "侧声近声都归同一角色音色",
+   "when": "声线要一路跟随同一角色而表演距离与朝向在镜头中变化。",
+   "steps": [
+    "绑定角色唯一音色，另写朝墙、转头、靠近等局部变化；重录只改语气与节奏，不按机位换身份。"
+   ],
+   "acceptance": "剪接能听到空间与表演变了，听不出调用了另一声线。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s52-screened-voice-same-id-different-delivery"
+   },
+   "example": "工坊老板隔架回答，声音略闷；绕过货架侧面对人再说一遍，尾音的沙哑和咬字习惯照旧。"
   }
  ]
 }

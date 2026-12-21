@@ -1,5 +1,5 @@
 {
- "sourceCommit": "b6332a00160a73345447168e255ead6d0064b36a",
+ "sourceCommit": "f03dc387828e3d5ef46efd6c5a41d7e241ee6d4e",
  "records": [
   {
    "id": "genre-action-design",
@@ -6292,6 +6292,91 @@
     "anchor": "s51-unspoken-beat-cannot-cue-other"
    },
    "example": "内声说还是不交，伙计直到她手从柜口收回才合起抽屉。"
+  },
+  {
+   "id": "s52-opposed-domains-same-reference",
+   "route": "c1",
+   "title": "让两重领域争同一块地面",
+   "when": "相反力量同时出现而观众需要判断哪一侧在推进。",
+   "steps": [
+    "立一处两边都能看见的固定参照，给两侧各一条边界轨迹；先看作用线如何移动，再给人物反应，不把敌我涂色当空间变化。"
+   ],
+   "acceptance": "看静帧能辨两侧，连看能指出谁推进到哪一级。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s52-opposed-domains-same-reference"
+   },
+   "example": "庭中石阶不动，左侧暖界爬上第一级，右侧冷界抵到石纹处；第二级的积水仍无波。"
+  },
+  {
+   "id": "s52-angle-only-changes-visible-articulation",
+   "route": "c2",
+   "title": "换侧面时只承接看得见的口型",
+   "when": "同一发言从可见唇形切到斜背而口部仍间歇可见。",
+   "steps": [
+    "把会露嘴和会遮嘴的画面按原台词区间标出来；斜背只在真实可见部位表现口颌动作，切后可辨声源仍是原角色。"
+   ],
+   "acceptance": "逐镜能分清哪些口型实际可见，反打不生出第二张嘴代说。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s52-angle-only-changes-visible-articulation"
+   },
+   "example": "整句先从炉左陶匠的侧脸起；同一句过半切到过肩时嘴先被袖缘盖住，袖子落下只露正在动的下颌，收件人一直托盘。"
+  },
+  {
+   "id": "s52-small-witness-after-large-boundary",
+   "route": "c4",
+   "title": "奇观尺度靠同一实物前后变化",
+   "when": "领域覆盖大空间却缺两侧可比的尺度。",
+   "steps": [
+    "以同类物件在界内外作反事实对照，再复看其中一个越界前后的状态；远景保留能找到这些物件的地标。"
+   ],
+   "acceptance": "无需口述大小即可定位改变的范围，界外的同类实物不发生同效。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s52-small-witness-after-large-boundary"
+   },
+   "example": "先见中庭与外廊的井绳都垂直，拉远后银纹越中庭井沿，中庭绳下半部横悬，外廊绳在同样的风里仍垂着。"
+  },
+  {
+   "id": "s52-two-visible-faces-distinct-tasks",
+   "route": "c4",
+   "title": "同框双人靠不同表演分工",
+   "when": "双方必须同框且说话与听者都要看到面部。",
+   "steps": [
+    "给说话者现有口型和明确落句，给听者一个不类似口型的视线或手上任务；不强行删去两人同框。"
+   ],
+   "acceptance": "同框两人都有表演但每句明确归属，听者未提前应答。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s52-two-visible-faces-distinct-tasks"
+   },
+   "example": "摊主侧脸报价，客人捏着封好的票根并看摊位后方；报价落句后客人才抬眼问能否留票。"
+  },
+  {
+   "id": "s52-permeable-domain-boundary",
+   "route": "c5",
+   "title": "同一条界线不是一堵万能墙",
+   "when": "原作设定领域只阻某种媒介且另种东西可穿过。",
+   "steps": [
+    "把可穿与不可穿的两个过程放在同一地标上；先对传播范围给出视觉判据，不补能挡所有东西的通用护罩。"
+   ],
+   "acceptance": "观者区分通行的是实体、不通行的是银线，不改谁能越界。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s52-permeable-domain-boundary"
+   },
+   "example": "铜轨跨过域界，手毫无阻拦地推过去，轨上的银线却在界前回弯；镜头最终仍以不动的轨沿作判断。"
   }
  ]
 }
