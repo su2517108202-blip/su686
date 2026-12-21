@@ -1,5 +1,5 @@
 {
- "sourceCommit": "43b89a0227ce29c621d6baf09821dcb7458b0b55",
+ "sourceCommit": "7cf1e0377a8e5447f1d6c2c3986f0475d2bec01a",
  "records": [
   {
    "id": "genre-action-design",
@@ -5694,6 +5694,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-intended-withheld-word-is-acted-not-extra-dialogue"
+   }
+  },
+  {
+   "id": "c-white-hot-core-inside-colored-flame-contour",
+   "route": "c1",
+   "title": "大招不是白屏：在低照背景中立住白热亮核和有色焰锋",
+   "when": "原稿的超常发力允许设计炫光外观，希望亮核在加速前从掌前长成可辨认的火焰形斗气",
+   "steps": [
+    "用斜侧中近景保留起势手和招式去向；让一截短白热亮核先沿原轴线成形，金红或冷色外焰分两层贴着核心外翻，薄的外沿再拖出低亮光尾。爆发时让亮核向目标跳进一步，不把整片外焰一齐铺白；最后核心先灭，有色边沿沿原轨迹卷净"
+   ],
+   "acceptance": "暂停在起幅、张开和最亮三拍，均能指出手、白热核心、有色外焰与轴线；末幅只留已定后果",
+   "boundary": "只设计经确认力量的发光外形；无燃烧设定时，别让纸鹤和柱子冒烟，也不把引路变成造成破坏",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-white-hot-core-inside-colored-flame-contour"
+   }
+  },
+  {
+   "id": "c-fantasy-splash-light-follows-elevation-and-surface-angle",
+   "route": "c4",
+   "title": "让掠起的玄光照出场地高低，而不是给全场统一染色",
+   "when": "同一股显形力量从低处抬到人物视平线，场地已有可收光的近、中、远三层实物",
+   "steps": [
+    "先在机位中找到低处材质、人物衣缘、高处地标三处接光面，分别给它们不同入射角与距离。光团移动时依到达顺序让低处硬边先亮、衣料褶皱随后柔亮、远端只闪极窄一边；移动离开时反过来，让先离开照域的表面恢复原环境光"
+   ],
+   "acceptance": "剪成低、中、远三个同步小窗也能由回照先后还原光团路径，停止特效时每个材质仍是原物",
+   "boundary": "场景原有光仍在；只处理从现有源头真能受光的表面，不让背光面、彼端石墙或天空同时提亮",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-fantasy-splash-light-follows-elevation-and-surface-angle"
+   }
+  },
+  {
+   "id": "c-cross-camera-flare-separate-from-world-volume",
+   "route": "c4",
+   "title": "光柱在世界里继续走，镜头炫光只在掠过视轴时出现",
+   "when": "主效已有贯入雾幕的可见方向，镜头还需要在经过源头附近时给一次短暂的光学炫目",
+   "steps": [
+    "先立空间层：实体光柱从源头穿过背景薄雾，前景人物轮廓作遮挡；相机侧移经过源头投影时，再加一条与画幅相关的窄耀纹。镜头过轴后耀纹缩短并退出，空间里的光柱和被照雾幕继续按自己的时序走"
+   ],
+   "acceptance": "在耀纹出现前后都能追到同一条空间霞线；只按镜头角度消失的是耀纹，不是人物背后的主效",
+   "boundary": "不把摄影机耀纹画成第二道仙术，也不让雾因为镜头滤光变化而成为凭空移动的屏幕贴层",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-cross-camera-flare-separate-from-world-volume"
+   }
+  },
+  {
+   "id": "c-physical-target-not-hidden-inside-magic-front",
+   "route": "c1",
+   "title": "有色力量撞上实体，要让观众看见接触边界怎样变形",
+   "when": "一件有明确速度或重量的物件撞入反向能量轮廓，而不是两个可互换的发光体对撞",
+   "steps": [
+    "从斜侧把飞行体、迎面能量前沿和能证明速度的固定线留在同一幅；第一眼保留两边之间的距离。撞上时只在最近接点让能量轮廓折扁后擦向两侧，物件先承受已定形变再继续受力或停止。安排一处远侧低明度轮廓证明这不是被光团吞没消失"
+   ],
+   "acceptance": "静音低亮度观看也能说清碰前谁在动、哪里先碰、双方怎么变化，以及目标有没有改变材质",
+   "boundary": "如果已定结果仅为停止，就不能补爆炸、熔化或碎裂；若设定没有两种力量同时存在，只显示已发生动作的惯性",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-physical-target-not-hidden-inside-magic-front"
+   }
+  },
+  {
+   "id": "c-crest-opens-by-scale-then-return-to-proof",
+   "route": "c5",
+   "title": "从局部起势拉开最强一拍，再回到人物与场地的真实变化",
+   "when": "原稿明确有足够尺度的术式扩展和后果，需要从脸手的小尺度走到环境级高潮",
+   "steps": [
+    "开头把最窄的发光边落在熟悉标尺旁，运动一旦越出标尺再按同方向接可见全景，留出主效的轮廓和覆盖范围；最亮不是下一次起手，而是同一股力到已定扩展极限。高潮过后顺着逐层消散的外环回到人物，不续建第二次震荡"
+   ],
+   "acceptance": "普通速度播放能区分小处开始、同一效果达最大范围、动作结束留下证据；峰值只出现一次",
+   "boundary": "不得把一次设定只及庭院的术式扩张到山谷，不另造人倒下、地裂或改变仪式的既定作用",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-crest-opens-by-scale-then-return-to-proof"
    }
   }
  ]

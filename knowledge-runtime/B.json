@@ -1,5 +1,5 @@
 {
- "sourceCommit": "43b89a0227ce29c621d6baf09821dcb7458b0b55",
+ "sourceCommit": "7cf1e0377a8e5447f1d6c2c3986f0475d2bec01a",
  "records": [
   {
    "id": "asset-use-design",
@@ -5091,6 +5091,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "s46-effect-state-partial-reflection-not-duplicate-object"
+   }
+  },
+  {
+   "id": "s47-power-costume-base-silhouette-under-peak",
+   "route": "b1",
+   "title": "人物被招式照亮，仍须靠衣领剪影认得出是谁",
+   "when": "两名角色衣服综合色接近，而镜头峰值的同一色照明会抹弱配色差别。",
+   "steps": [
+    "先做两张中性光角色设定，把领口、束带落点或外肩裁片选作不会随光改形的识别点；再交一张只验两侧轮廓的并排受光小图，不为亮暗各造新人。"
+   ],
+   "acceptance": "把受光小图去色并缩到远景尺寸，仍认得出两人，并能与原中性光人设一对一对应。",
+   "boundary": "同一设计换照明不新编角色编号，也不靠字符标识写进场景。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s47-power-costume-base-silhouette-under-peak"
+   }
+  },
+  {
+   "id": "s47-fabric-material-response-warm-highlight-patch",
+   "route": "b2",
+   "title": "同一束暖光照过衣袖，别把整套石青衣染成金色",
+   "when": "造型基准是石青或靛染，但局部硬件和哑光衣料需要对同一暖光作不同反馈。",
+   "steps": [
+    "衣装资产先定无特效的底色，再用袖口局部给材质对照：金属高点可短时偏暖，粗纤维只抬明度，褶底保原色。把两种材质归到既有衣片，不把光纹画成饰绣。"
+   ],
+   "acceptance": "对照中性光和局部照明，两张里袖缝及铜扣一致，去掉暖照能回到同款服装。",
+   "boundary": "B 只交资产和受光属性；什么时候亮、亮几拍由 C 定。既有固定绣纹也不能删。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s47-fabric-material-response-warm-highlight-patch"
+   }
+  },
+  {
+   "id": "s47-pottery-break-design-thickness-and-interior",
+   "route": "b3",
+   "title": "陶器会粉碎，资产先分清釉面、胎土和碎口",
+   "when": "器物破坏是原稿高潮，观众需要看见碎口材质证明它是同一件陶制物。",
+   "steps": [
+    "保留一张完整母图，外加同尺度的瓶沿或边口材质小样，明确釉的薄层、胎土素面和真实厚度。若后续不辨认单块碎片，不生成整套有编号的碎片资产。"
+   ],
+   "acceptance": "静看碎口、胎土和母图就能确认材质一致；关键裂处仍能读，其他碎屑未被强制当独立素材。",
+   "boundary": "不在母图预刻并未发生的裂或烧痕，不替 C 决定先裂还是先飞。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s47-pottery-break-design-thickness-and-interior"
+   }
+  },
+  {
+   "id": "s47-fixed-receivers-for-magic-under-existing-light",
+   "route": "b4",
+   "title": "房间母图标出能吃到高光的表面，不把特效画死在墙上",
+   "when": "同一室内要同时保留既有窗光和一瞬强反照，需预先明确谁能接收亮度。",
+   "steps": [
+    "中性场景图固定窗向、地面粗糙度及两个受光锚点；另交局部材质试样验证不同表面回照，不在母图画光束、余焰、人物或招式轮廓。"
+   ],
+   "acceptance": "无特效照样能用作空景；需要峰值反照时能指出至少两个现有实体要怎样以不同方式响应。",
+   "boundary": "没有直视路径的背面不标成直接回照，B 不指定光从角色什么时候发出。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s47-fixed-receivers-for-magic-under-existing-light"
+   }
+  },
+  {
+   "id": "s47-effect-artboard-light-core-silhouette-and-bounce",
+   "route": "b5",
+   "title": "主特效造型板先分热芯、外焰和回照，不用一团光占满",
+   "when": "同一异能要重复出场且高光版本不能仅靠色相区分，模型需要可复用的形态样张。",
+   "steps": [
+    "造型板给一张低亮读轮廓和一张峰值受光对照，分别标内部亮芯、外层焰形和场景表面反照。用同一主体轮廓和固定地标核比例；候选只保留几个可复用形态，不给每一股火舌起名字。"
+   ],
+   "acceptance": "转灰度后能辨认亮芯、轮廓和被照面，去掉外层辉光仍看得出这是扇形而非圆球。",
+   "boundary": "B 不把代表形态的焰画成剧情里的燃烧，不规定推进速度、镜头或伤害；若只有一次掠过不值得另建资产。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s47-effect-artboard-light-core-silhouette-and-bounce"
    }
   }
  ]
