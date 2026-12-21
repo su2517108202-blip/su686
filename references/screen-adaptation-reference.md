@@ -91,6 +91,7 @@
 - **适用场景**：原稿以同一路径在封闭前后两次出现来交代回忆与现在 → [回看不靠年代字幕：由同一路径尚未封住辨认前后](#physical-route-dates-flashback)
 - **适用场景**：同一往返在异变前后各发生一次，障碍只影响返回方向 → [先拍原路能返回，才能看懂哪一段回不去了](#ordinary-return-fails-after-shift)
 - **适用场景**：原稿关键发现只有站在高处或转角后才能看见，开场压缩易让人误认此前就已知道 → [第一眼看到变化前，先给观众实际能看见它的位置](#first-proof-needs-usable-eyeline)
+- **适用场景**：原作先有固定回应方式，此次信号由别的既有物件响应 → [先建立信号由谁接，再拍接收者变了](#ordinary-signal-answered-by-unexpected-object)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -173,6 +174,7 @@
 - **适用场景**：原作几次读数内容重复，只有中途换样才解释最后数值 → [合并检查轮次，留一次决定性的换样](#collapse-checks-keep-sample-swap)
 - **适用场景**：两处场景之间路程可略，但原稿携带物的朝向变化影响后续 → [省掉路程，保住携带物为何换了方向](#skip-journey-keep-carried-orientation)
 - **适用场景**：原稿数次准备重复，其中一个样品被弃用且后续准入靠此区分 → [准备段可以压短，被明确弃用的旧样不能自动恢复](#compress-setup-leave-sample-rejected)
+- **适用场景**：原稿多次核查时间，其中两份记录的独立来源才支撑结论 → [合并重查，别把独立证据变成同一份抄件](#compress-crosschecks-retain-independent-origin)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -339,6 +341,8 @@
 - **适用场景**：原稿有人中断回答，但已说出的部分足以让主角先办另一件事 → [保留答到一半的有效信息，用下一动作兑现顺序变了](#unfinished-answer-changes-task-order)
 - **适用场景**：原稿物流递送与接受职责分开，只有物件已实际交付 → [物件送到了，原作尚未移交的责任不能随它走](#partial-delivery-leaves-original-duty)
 - **适用场景**：原稿先给空位，人物随即调查，具体原因另场才确认 → [发现空位只写缺席，不让反应证明失踪原因](#reaction-to-missing-person-not-a-clue)
+- **适用场景**：原作更正仅被部分角色听见，未听者接下来仍按旧信息行动 → [纠正信息只到一个人，另一个人的误动作仍成立](#correction-spoken-to-one-kept-from-another)
+- **适用场景**：原稿手势给方向却不确定指的是哪一对象，这个不确定影响选择 → [指过去只是示意方向，不替手势补出目标](#gesture-not-answer-when-direction-ambiguous)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -437,6 +441,7 @@
 - **适用场景**：本集目标达成但原作留下一件缺失的成对物，缺口有后续作用 → [收尾不替人物补齐：用缺一边的成对物让代价继续](#end-with-carried-missing-pair)
 - **适用场景**：末段把必要物件备齐，但原稿把使用决定留在后续 → [结尾只让东西已备齐，不抢写主人公真的使用](#final-object-ready-owner-not-committed)
 - **适用场景**：本集末段角色顺序互换已兑现转折，原稿没有新障碍 → [结尾切在两人的相对位置翻过来，不另造拦路噱头](#conclude-local-reversal-not-new-obstacle)
+- **适用场景**：原稿确认变化维持一段时间，但未证实不会复发 → [终场只兑现保持了多久，不提前宣布状态永久解除](#close-on-duration-not-final-outcome)
 
 ## 影视改编案例正文
 
@@ -6903,6 +6908,91 @@
 
 <!-- end:conclude-local-reversal-not-new-obstacle -->
 
+<a id="ordinary-signal-answered-by-unexpected-object"></a>
+### 先建立信号由谁接，再拍接收者变了
+
+**何时选用。** 原作先有固定回应方式，此次信号由别的既有物件响应。
+
+**写法。** 压短常态为发出和原接收物同框的两拍；异常时保持同一发出动作，只让实际新接收者回应，再给人物反应。
+
+**原创例。** 惯常推一下铜片，柜边小灯便亮；这回铜片推到底，架顶一盏旧灯亮起。
+
+**验收。** 能指出信号相同、响应对象变了。
+
+**边界。** 不补机制解释，也不把仅仅亮度改变写成转移。
+
+[出处与证据边界](#source-ordinary-signal-answered-by-unexpected-object)（核查用）
+
+<!-- end:ordinary-signal-answered-by-unexpected-object -->
+
+<a id="compress-crosschecks-retain-independent-origin"></a>
+### 合并重查，别把独立证据变成同一份抄件
+
+**何时选用。** 原稿多次核查时间，其中两份记录的独立来源才支撑结论。
+
+**写法。** 省掉同源重复，保留两份资料分别从其原位置取出，随后再并置给出一致或不一致。
+
+**原创例。** 窗口存根和对方随身凭条分别出场，最后才并在桌面；第三次翻本地账册省掉。
+
+**验收。** 能分辨两份记录各自从哪来。
+
+**边界。** 若原稿两份同源，不把它包装成独立交叉验证。
+
+[出处与证据边界](#source-compress-crosschecks-retain-independent-origin)（核查用）
+
+<!-- end:compress-crosschecks-retain-independent-origin -->
+
+<a id="correction-spoken-to-one-kept-from-another"></a>
+### 纠正信息只到一个人，另一个人的误动作仍成立
+
+**何时选用。** 原作更正仅被部分角色听见，未听者接下来仍按旧信息行动。
+
+**写法。** 让更正和已听者的响应在同一空间成立，再跟未听者执行原来的安排；不剪成大家都听见。
+
+**原创例。** 同事在关门前听到“移到二柜”，走廊送件的人仍把箱子送向一柜。
+
+**验收。** 两条行动各有自己的已知依据。
+
+**边界。** 不擅加隔音条件；原稿没有明确听觉边界时先保留不确定。
+
+[出处与证据边界](#source-correction-spoken-to-one-kept-from-another)（核查用）
+
+<!-- end:correction-spoken-to-one-kept-from-another -->
+
+<a id="gesture-not-answer-when-direction-ambiguous"></a>
+### 指过去只是示意方向，不替手势补出目标
+
+**何时选用。** 原稿手势给方向却不确定指的是哪一对象，这个不确定影响选择。
+
+**写法。** 给手势终向及方向线上已有的候选物；只拍受示意者按原作已做的判断，不用特写替观众指定目标。
+
+**原创例。** 对方指向并排两只木柜，来客先走到二柜之间停住。
+
+**验收。** 观众知道应该往哪走但仍不能断定哪一柜。
+
+**边界。** 原稿明确指向时不模糊，不加候选物。
+
+[出处与证据边界](#source-gesture-not-answer-when-direction-ambiguous)（核查用）
+
+<!-- end:gesture-not-answer-when-direction-ambiguous -->
+
+<a id="close-on-duration-not-final-outcome"></a>
+### 终场只兑现保持了多久，不提前宣布状态永久解除
+
+**何时选用。** 原稿确认变化维持一段时间，但未证实不会复发。
+
+**写法。** 保留原稿所给的时间经过证据，再落到还维持的可见状态；略去原稿未出现的永久性判断。
+
+**原创例。** 巡守翻过两次既有计时牌，门留在打开位置，人不再追加“永远打不开”之类的结论。
+
+**验收。** 能看出观察时段内成立，而非永久。
+
+**边界。** 不能自增观察时长或把明确永久变化改作暂时。
+
+[出处与证据边界](#source-close-on-duration-not-final-outcome)（核查用）
+
+<!-- end:close-on-duration-not-final-outcome -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -8962,6 +9052,31 @@
 
 <a id="source-conclude-local-reversal-not-new-obstacle"></a>
 ### 结尾切在两人的相对位置翻过来，不另造拦路噱头
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-ordinary-signal-answered-by-unexpected-object"></a>
+### 先建立信号由谁接，再拍接收者变了
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-compress-crosschecks-retain-independent-origin"></a>
+### 合并重查，别把独立证据变成同一份抄件
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-correction-spoken-to-one-kept-from-another"></a>
+### 纠正信息只到一个人，另一个人的误动作仍成立
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-gesture-not-answer-when-direction-ambiguous"></a>
+### 指过去只是示意方向，不替手势补出目标
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-close-on-duration-not-final-outcome"></a>
+### 终场只兑现保持了多久，不提前宣布状态永久解除
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
