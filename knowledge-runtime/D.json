@@ -1,5 +1,5 @@
 {
- "sourceCommit": "e36e01c8fe292b85c1f66fac98f0d28b74b32c24",
+ "sourceCommit": "2b02fa3222122e2271d44c142c37e0370f75951e",
  "records": [
   {
    "id": "h3-ref2va-audio-roles",
@@ -5252,6 +5252,93 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "d-repair-ambient-reflection-wrong-frame-one-region"
+   },
+   "mode": "返修",
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+  },
+  {
+   "id": "d-edge-shadow-phasing-avoids-new-world-source",
+   "route": "d1",
+   "title": "一处短暗从纹上越过，别补一个进场的新主体",
+   "when": "普通纯文本执行；原分镜已给表面下暗边的移势，没有使暗边来源入画。",
+   "steps": [
+    "只补同一原纹在暗压时何处仍可读、暗离时恢复何处；用固定纹面证方向，不擅把画外来源实体化。"
+   ],
+   "acceptance": "逐拍能认出同一纹，同一暗过一回，纯表面变化不是进入角色。",
+   "boundary": "不改原主光和事件，源未知时不命名源。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-edge-shadow-phasing-avoids-new-world-source"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "d-short-flare-preserve-readable-prop-angle",
+   "route": "d1",
+   "title": "短闪在接点最清的那一拍写窄，别盖住观众正要看的角",
+   "when": "普通纯文本执行；原稿短亮与关键识别信息同拍，放大光效容易吞掉物证边缘。",
+   "steps": [
+    "补已经确定的受光边和高亮限域；峰值留靠近物证的未亮线作差，不把亮度扩展到前后层。"
+   ],
+   "acceptance": "最亮一帧仍能辨出缺角和接触双方，亮退后材质保持原样。",
+   "boundary": "不延长亮期、不修改接点、不要添加负面遮罩或新光源。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-short-flare-preserve-readable-prop-angle"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "d-reference-knit-direction-not-reassign-garment-side",
+   "route": "d2",
+   "title": "只借参考里的织向，不借它把口袋放在另一边",
+   "when": "实际提供布料图参；当前同一件衣已锁原袋位，参考中的织纹、口袋与取景不能一起迁移。",
+   "steps": [
+    "用原服缝定位织纹方向，既定运动只改变受力纹路。明确图参输入只作材质，原袋、画面遮挡和角色都沿 C。"
+   ],
+   "acceptance": "同一袋位与旧镜可对，织向可读且配件、光源与背景不借入。",
+   "boundary": "没提供图片时描述实际纹理而非声称有图；不新设裁片。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-reference-knit-direction-not-reassign-garment-side"
+   },
+   "mode": "素材参考"
+  },
+  {
+   "id": "d-continuation-fluid-rest-respects-wet-dry-line",
+   "route": "d3",
+   "title": "续片接已经稳定的水线，不重新涨到同一格",
+   "when": "具备且授权原片续接；末帧既定水位已经稳，延长容易默认再升一遍。",
+   "steps": [
+    "锁尾帧已有湿干界、原地标和同一主光；首拍够看原界，下一阶段只有原已定变化才开始。不重演旧增长。"
+   ],
+   "acceptance": "尾首并排同高度，未再来一次起涨或改变水源。",
+   "boundary": "仅有文本新片入口只交连续性说明，不宣称用了尾帧。",
+   "status": "reference-only",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-continuation-fluid-rest-respects-wet-dry-line"
+   },
+   "mode": "续写",
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+  },
+  {
+   "id": "d-repair-brief-duplicate-cast-edge-only",
+   "route": "d4",
+   "title": "一小段衣边复制出第二个人，只修多出来的影边",
+   "when": "回片其余原动作与原声音已验，短时生成了未定的重复角色边缘；已获准局部修画。",
+   "steps": [
+    "先锁同一角色真边、原遮挡与错误出现帧段；只从已有参照恢复那条被误加的边，不改变正确人身、表演与运镜。不可独立处理则停在差异。"
+   ],
+   "acceptance": "同帧对照只少误增的边，原人及动作、声音和切点一致。",
+   "boundary": "原稿有确定影像或第二人才保留，不因人物相似就抹去。",
+   "status": "reference-only",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-repair-brief-duplicate-cast-edge-only"
    },
    "mode": "返修",
    "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"

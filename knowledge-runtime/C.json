@@ -1,5 +1,5 @@
 {
- "sourceCommit": "e36e01c8fe292b85c1f66fac98f0d28b74b32c24",
+ "sourceCommit": "2b02fa3222122e2271d44c142c37e0370f75951e",
  "records": [
   {
    "id": "genre-action-design",
@@ -5214,6 +5214,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-bell-same-place-louder-by-opening-window"
+   }
+  },
+  {
+   "id": "c-residual-lines-not-starting-signal",
+   "route": "c1",
+   "title": "余纹不能当第二次启动：在人已停后看它逐节回落",
+   "when": "既定效果有短余纹，后续角色可能误被写成对第二次启动反应。",
+   "steps": [
+    "先用已定动作到止，再让纹沿原载体回落。起效和收束使用同一参照，收束期间不补新的接点或发声。"
+   ],
+   "acceptance": "能辨一齐亮、一次结束，所有后来亮的局部只属于既有余态。",
+   "boundary": "若原稿确有二次启动，分别交代两次，不套用。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-residual-lines-not-starting-signal"
+   }
+  },
+  {
+   "id": "c-push-along-slope-static-brake-stays",
+   "route": "c2",
+   "title": "推送到斜面上时，让固定止件和在移动的物体一直分得开",
+   "when": "同一搬运镜头有在途对象、保持固定的原止件和坡上末态，容易把全部画成一块随动。",
+   "steps": [
+    "原机位留坡线与止件，用对象同一旧角表现滑移；只在抵达既定末点时表现接触，止件与坡面不跟着挪。"
+   ],
+   "acceptance": "末态接点成立，之前两物明显分开，止件未陪跑。",
+   "boundary": "不新造动力、抛物或碰撞后果。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-push-along-slope-static-brake-stays"
+   }
+  },
+  {
+   "id": "c-read-hole-from-fixed-empty-cutout",
+   "route": "c3",
+   "title": "第一次看到空槽，只能证明这张空架没有那件东西",
+   "when": "原稿检查位置原本应该有物，观众仍不知道它去哪；模型常加人影或残痕解释缺失。",
+   "steps": [
+    "画面同时保固定槽边和邻近常态槽，下一拍留足能读空处的时间，再给原已定反应。层间阴影不画成被遮物。"
+   ],
+   "acceptance": "静音能认是谁查看了哪里，且原稿未知去向保持未知。",
+   "boundary": "只说明当前视域确实是空，不替故事证明遗失、转交或偷拿。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-read-hole-from-fixed-empty-cutout"
+   }
+  },
+  {
+   "id": "c-two-usable-exits-one-by-eye-one-by-body",
+   "route": "c4",
+   "title": "眼睛先看侧门，身体原路线仍通正门",
+   "when": "原分镜需要一个短眼神写出注意改变，但队伍沿原路线前进；模型见目光转向就让全员改道。",
+   "steps": [
+    "留两处已定出口及共同地标，让主体侧看仍延续原脚下方向。下一人只按其确知范围行动，没另定的群体路线不改。"
+   ],
+   "acceptance": "能分别指出观看方向与行进方向，两件事不是一个动作。",
+   "boundary": "真正改道必须有原稿依据；不得补第二组人员或新门。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-two-usable-exits-one-by-eye-one-by-body"
+   }
+  },
+  {
+   "id": "c-one-sound-covers-pause-but-offscreen-action-uncertain",
+   "route": "c6",
+   "title": "让画外短音穿过停顿，别替听者把未知画外动作说出来",
+   "when": "原定有短声音和本镜可见的等待，观众不应确认画外具体发生何事。",
+   "steps": [
+    "声只按原安排跨到可见等待，拍该人保留的动作或姿态，不切一个解释声响的画外源；声止后才接原定选择。"
+   ],
+   "acceptance": "开声能读期待却仍不知道来由，静音也看得出有意停顿。",
+   "boundary": "不添加脚步、倒计时或画外行动细节；不更改原声音归属。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-one-sound-covers-pause-but-offscreen-action-uncertain"
    }
   }
  ]

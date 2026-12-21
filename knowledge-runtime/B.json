@@ -1,5 +1,5 @@
 {
- "sourceCommit": "e36e01c8fe292b85c1f66fac98f0d28b74b32c24",
+ "sourceCommit": "2b02fa3222122e2271d44c142c37e0370f75951e",
  "records": [
   {
    "id": "asset-use-design",
@@ -4611,6 +4611,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "surface-highlight-passes-occluder-not-object"
+   }
+  },
+  {
+   "id": "same-voice-separate-room-effects",
+   "route": "b1",
+   "title": "同一角色隔门出声，音色母样不跟着换",
+   "when": "同一具名角色要在门内外可辨，闷响容易被写成新嗓音。",
+   "steps": [
+    "固定一个无遮挡的基础音色与语速样；隔门另记为环境听感，只改变远近与清晰度，声线标签仍指母样。"
+   ],
+   "acceptance": "去掉环境描述，两处仍引用同一音色。",
+   "boundary": "不以此诊断口音或身体状况；未分配独立声线的随场角色无需新增。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "same-voice-separate-room-effects"
+   }
+  },
+  {
+   "id": "embroidered-seam-shares-sleeve-stretch",
+   "route": "b2",
+   "title": "袖子撑开时绣线随原缝弯，不悬在布面外",
+   "when": "同件外衣袖上缝边有识别作用，抬臂或拉伸后容易位置漂移。",
+   "steps": [
+    "锚定缝起点、转角和结束点；抬臂态只拉伸两点之间的布面，绣线随布弯，不跨到另一片裁片。"
+   ],
+   "acceptance": "平放和动作图都能沿同一针路。",
+   "boundary": "无既定绣线的服装不额外增加装饰。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "embroidered-seam-shares-sleeve-stretch"
+   }
+  },
+  {
+   "id": "sliding-tray-keeps-backstop-in-shell",
+   "route": "b3",
+   "title": "抽盘拉出时后挡留在外壳，别把整件掏空",
+   "when": "道具开态必须显示原稿既有的固定后挡，近似颜色易将它合入托盘。",
+   "steps": [
+    "将固定后挡与活动盘分别登记，空壳图明确后挡与壳底关系，开态只移动盘和本就随盘的内容。"
+   ],
+   "acceptance": "开合叠图仅抽盘移动，后挡坐标不变。",
+   "boundary": "只处理虚构外观与可见状态，不写实际结构装配。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "sliding-tray-keeps-backstop-in-shell"
+   }
+  },
+  {
+   "id": "pass-through-counter-two-heights",
+   "route": "b4",
+   "title": "同一交接窗从两边看，别把内外台面画成齐平",
+   "when": "原场景内外台面有高差，正反拍容易被统一成一条窗台。",
+   "steps": [
+    "在剖面锁内外高度、真实开口和墙厚；两侧空景保留相同窗框节点，并明确高低各属于哪面。"
+   ],
+   "acceptance": "反打后交接仍由高到低，窗口没有变形。",
+   "boundary": "不添加落差导致的事件；原稿无高差则不用。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "pass-through-counter-two-heights"
+   }
+  },
+  {
+   "id": "bloom-removes-color-only-not-edge",
+   "route": "b5",
+   "title": "强光过曝只短暂吞掉颜色，不改固定物的真实轮廓",
+   "when": "原定强光盖住一块固定物表面，暗回来时需要看到它仍在原位。",
+   "steps": [
+    "把基底轮廓与被过曝遮住的表面登记为两层；暗态只把原纹理还回来，过曝边不当成新物边。"
+   ],
+   "acceptance": "两态以固定框对齐后，轮廓不跳，纹理没有换图。",
+   "boundary": "只借已设曝光变化；不能凭白掉断言物件消失。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "bloom-removes-color-only-not-edge"
    }
   }
  ]
