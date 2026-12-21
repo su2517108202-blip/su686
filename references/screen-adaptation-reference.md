@@ -99,6 +99,7 @@
 - **适用场景**：局势已变但主角缺席，群体用一声惊呼代替了实际结果 → [群众的声音留给能独立看到结果的见证人](#s48-chorus-only-after-independent-witness)
 - **适用场景**：证据第一次出现支持错误结论但后来由同一现象推翻 → [用失败的回证把误判拍出来](#s49-evidence-disproved-by-return)
 - **适用场景**：原作靠明暗顺序证明第二个信号不是第一个的回声 → [留住能辨识真假的发光前后](#s50-light-contrast-is-plot-evidence)
+- **适用场景**：原作压住悲伤不让人物说破 → [让失落改变手头的事](#s51-emotion-displaced-task)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -189,6 +190,7 @@
 - **适用场景**：原作的大动作有代价，而改编把代价第一次解释塞在高潮里 → [把高潮的代价放回上游同一条已见规则](#s48-predeclared-cost-not-new-rule-at-climax)
 - **适用场景**：原作让角色对同类阻碍前后各试一次 → [用相同尝试显出力量越级](#s49-spectacle-answers-earlier-failure)
 - **适用场景**：原作写角色化为只有边界的光影形态并影响辨认 → [人形仍在，不等于五官仍在](#s50-unmade-face-is-not-face)
+- **适用场景**：原作的内心念头与对人说的话相反 → [心声不是当面承认](#s51-imagination-not-confession)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -371,6 +373,8 @@
 - **适用场景**：同一后果前原作允许不同的可见行动过程 → [以选择先于大场面保留设计自由](#s49-exit-before-impact-free-design)
 - **适用场景**：同一击若接在不同位置会改变原作的实际胜败或代价 → [把奇观的后果写在接触处](#s50-contact-place-cost)
 - **适用场景**：原作人物先答应承受代价而强光随后遮住结果 → [让决定在强光之前发生](#s50-commitment-before-brightness)
+- **适用场景**：一句告知同时让一人轻松一人要掩饰 → [同一句消息在两个人身上后果不同](#s51-two-listeners-different-stakes)
+- **适用场景**：原作没有明说犹豫但帮助确实迟到 → [迟来的帮助也能写迟疑](#s51-emotional-inference-from-withheld-help)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -477,6 +481,7 @@
 - **适用场景**：胜负已经交代，还缺一句或一个动作说明多年规则的终止 → [终场用原先的普通量尺把胜负落回生活](#s48-end-state-return-to-ordinary-measure)
 - **适用场景**：异象退去后原作留有会影响下一次动作的余痕 → [把余效写成事实而不是气氛](#s49-surviving-embossed-status)
 - **适用场景**：原作看似写整个空间被抹去而近边留有一处例外 → [用原有缺口证明并非全灭](#s50-one-natural-break-in-erasure)
+- **适用场景**：角色表面和解而原作关系仍疏远 → [道歉之后不立刻恢复习惯](#s51-resentment-survives-reconciliation)
 
 ## 影视改编案例正文
 
@@ -7593,6 +7598,81 @@
 
 <!-- end:s50-commitment-before-brightness -->
 
+<a id="s51-emotion-displaced-task"></a>
+### 让失落改变手头的事
+
+**何时选用。** 原作压住悲伤不让人物说破。
+
+**写法。** 让日常任务先顺手进行，再让情绪改变一个动作的力度或完成度；动作代说但不补新原因。
+
+**验收。** 无声播放仍可分辨常态与中断。
+
+**原创例。** 纸匠照例把两只杯摆平，收到退信后，把第二只杯转半圈又收回柜里。
+
+[出处与证据边界](#source-s51-emotion-displaced-task)（核查用）
+
+<!-- end:s51-emotion-displaced-task -->
+
+<a id="s51-imagination-not-confession"></a>
+### 心声不是当面承认
+
+**何时选用。** 原作的内心念头与对人说的话相反。
+
+**写法。** 保留只有观众知道的内容；关键处用暗地选择或未完成的动作替代逐句旁白，不让对手凭空知情。
+
+**验收。** 后续人物仅依据他真正听见或看见的事。
+
+**原创例。** 她准备好写给弟弟的退票单，面对售票员却只问月底的车次。
+
+[出处与证据边界](#source-s51-imagination-not-confession)（核查用）
+
+<!-- end:s51-imagination-not-confession -->
+
+<a id="s51-two-listeners-different-stakes"></a>
+### 同一句消息在两个人身上后果不同
+
+**何时选用。** 一句告知同时让一人轻松一人要掩饰。
+
+**写法。** 分别设计各自策略产生的外部后果，台词只播一次。
+
+**验收。** 同一句话没有被复述，两个反应仍各自可信。
+
+**原创例。** 宣读休店时老板松开钥匙扣，店员趁响声把寄存号牌压进账本。
+
+[出处与证据边界](#source-s51-two-listeners-different-stakes)（核查用）
+
+<!-- end:s51-two-listeners-different-stakes -->
+
+<a id="s51-resentment-survives-reconciliation"></a>
+### 道歉之后不立刻恢复习惯
+
+**何时选用。** 角色表面和解而原作关系仍疏远。
+
+**写法。** 找之前的亲密小惯例作对照，最后留一个没有恢复的行为，不代写人物彻底原谅。
+
+**验收。** 情节能见到和解，动作又留有未愈之处。
+
+**原创例。** 两人和好后并排下楼，她仍把钥匙递给对方让他自己开门，不再抢先替他开。
+
+[出处与证据边界](#source-s51-resentment-survives-reconciliation)（核查用）
+
+<!-- end:s51-resentment-survives-reconciliation -->
+
+<a id="s51-emotional-inference-from-withheld-help"></a>
+### 迟来的帮助也能写迟疑
+
+**何时选用。** 原作没有明说犹豫但帮助确实迟到。
+
+**写法。** 保留能从原作判断的机会和迟到结果；删掉不能证实的心理标签，不替人物定唯一动机。
+
+**验收。** 观察者可以解释行为，改编不装作读心。
+
+**原创例。** 木匠两次听见下层喊借梯，先把梯抵在墙内，第二次听响后才推出去。
+
+[出处与证据边界](#source-s51-emotional-inference-from-withheld-help)（核查用）
+
+<!-- end:s51-emotional-inference-from-withheld-help -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -9852,6 +9932,31 @@
 
 <a id="source-s50-commitment-before-brightness"></a>
 ### 让决定在强光之前发生
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s51-emotion-displaced-task"></a>
+### 让失落改变手头的事
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s51-imagination-not-confession"></a>
+### 心声不是当面承认
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s51-two-listeners-different-stakes"></a>
+### 同一句消息在两个人身上后果不同
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s51-resentment-survives-reconciliation"></a>
+### 道歉之后不立刻恢复习惯
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s51-emotional-inference-from-withheld-help"></a>
+### 迟来的帮助也能写迟疑
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
