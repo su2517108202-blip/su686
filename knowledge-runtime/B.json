@@ -1,5 +1,5 @@
 {
- "sourceCommit": "02e97e8f8ee331a9846395c28a0e6365f41ca169",
+ "sourceCommit": "7eed59fcc9155e7f669a82128153be7593d4ffb3",
  "records": [
   {
    "id": "asset-use-design",
@@ -5491,6 +5491,91 @@
     "anchor": "s49-voice-evidence-over-occlusion"
    },
    "example": "传令人的短促齿音不变，关门时先被门板削去高频，开门恢复。"
+  },
+  {
+   "id": "s50-feature-off-for-shape-only-state",
+   "route": "b1",
+   "title": "同一个人，切到无可读五官形态",
+   "when": "角色被原作明确画成没有脸部结构的人形光影。",
+   "steps": [
+    "只为形态分配轮廓、比例、保留的步态或道具定位，不在无五官状态描述眉眼；若会复原，两态保留同一锚点。"
+   ],
+   "acceptance": "设计图无脸的异态不会被下一环读成遮脸后仍可画眼。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s50-feature-off-for-shape-only-state"
+   },
+   "example": "细腰长臂的守灯人变成薄银轮廓，耳鼻眼都不显示；灯柄仍挂在他同一侧腰带上。"
+  },
+  {
+   "id": "s50-material-read-before-light-states",
+   "route": "b2",
+   "title": "设计先读材质，光亮后仍认得",
+   "when": "服装的普通形态将经过洗亮或高反差轮廓。",
+   "steps": [
+    "先描述至少一处看得懂结构厚薄或接缝的实际造型。光照参考分为轮廓和反射，不把大片临时光斑当面料。"
+   ],
+   "acceptance": "先关特效仍能认出布料差别，开特效后厚薄次序不翻转。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s50-material-read-before-light-states"
+   },
+   "example": "腰封在平光下是厚粗麻折层，前襟是薄绢边；强白回照来时仍可从腰带剪影读厚，从细亮绢边读薄。"
+  },
+  {
+   "id": "s50-prop-cutout-readable-through-peak",
+   "route": "b3",
+   "title": "用负形保住兵器辨识",
+   "when": "道具将进入极亮区域但仍须看到本体而非只剩光条。",
+   "steps": [
+    "从道具原设计中选一个开口或外缘方向做锚点；材质为本体，发光为单独形态。"
+   ],
+   "acceptance": "轮廓缩小后仍能辨开口方向，亮处不自动补成另一件器物。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s50-prop-cutout-readable-through-peak"
+   },
+   "example": "护印杆上原有偏心半圆孔，亮边绕孔沿但不填孔，短侧仍对握点。"
+  },
+  {
+   "id": "s50-fixed-occlusion-face-light-boundary",
+   "route": "b4",
+   "title": "在场景资产上区分遮挡面与发光面",
+   "when": "场景中既有固定硬边遮挡又有大范围光效。",
+   "steps": [
+    "只登记能锚定透与挡的材质、轮廓和相对方位；不用多套场景去模拟瞬时光。"
+   ],
+   "acceptance": "光关掉场景定位仍清楚，遮挡不会误当成燃烧表面。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s50-fixed-occlusion-face-light-boundary"
+   },
+   "example": "圆井盖遮住后方银光，围井砂地受回照，但盖底与盖后黑隙始终分开。"
+  },
+  {
+   "id": "s50-human-voice-not-from-light-fx",
+   "route": "b5",
+   "title": "声源身份别被强光重做",
+   "when": "原作发亮时仍有角色说话但另有大面积声音峰值。",
+   "steps": [
+    "角色层只固定原音色和表达，环境或能量声从属各自来源；无五官形态下不额外设计可见唇形。"
+   ],
+   "acceptance": "可以分别试听角色音和环境声，不用场效拟音当音色。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s50-human-voice-not-from-light-fx"
+   },
+   "example": "灯徒变为光影后仍是短促轻哑的声音，器物的高鸣属空场；角色声不因发光变成同频金属。"
   }
  ]
 }

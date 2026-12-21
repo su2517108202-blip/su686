@@ -1,5 +1,5 @@
 {
- "sourceCommit": "02e97e8f8ee331a9846395c28a0e6365f41ca169",
+ "sourceCommit": "7eed59fcc9155e7f669a82128153be7593d4ffb3",
  "records": [
   {
    "id": "genre-action-design",
@@ -6122,6 +6122,91 @@
     "anchor": "s49-residue-only-transport"
    },
    "example": "前段光潮越过横栏照满远墙；后段只剩栏底细亮和两线热影，角色抓已变暗的栏杆。"
+  },
+  {
+   "id": "s50-leave-gap-between-ports-at-contact",
+   "route": "c1",
+   "title": "强光袭来先给作用点一个空位",
+   "when": "两股效果的亮外层会在撞点重合挡住本来已定的接触。",
+   "steps": [
+    "只排三拍：接前找得到两端硬边，实接时看到一处短停或受阻，接后让同一个边界显出力的去向。先给硬边与背后的暗面留缝，再把装饰尾光往远面走；不把每一拍分解成许多碎秒指令。"
+   ],
+   "acceptance": "逐拍停看见初始位置、接触位置和后果，并能指出谁碰哪面。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s50-leave-gap-between-ports-at-contact"
+   },
+   "example": "暖弧向斜下压进关节板，紫尾选在接点后侧翻上，实接拍仍看得到门形护板开口，随后尾光才合。"
+  },
+  {
+   "id": "s50-framelines-persist-across-form-shift",
+   "route": "c4",
+   "title": "从有脸到无脸用姿态定位",
+   "when": "同一人物从可见面部变成无脸光形且镜头要跟动作。",
+   "steps": [
+    "先锁变化帧的手位、着地点或投影等已有连续锚点；转换后禁止用眉眼分镜追踪识别，可以用肩轴和脚下接点。"
+   ],
+   "acceptance": "撤掉转化帧五官仍能辨同一人物、同一侧，并知道他在做什么。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s50-framelines-persist-across-form-shift"
+   },
+   "example": "有脸时正侧身摸框架断边，白形起来也从同一手位撤开，仍从框架外侧转去台阶，不反切出一张新脸。"
+  },
+  {
+   "id": "s50-blocked-peak-visible-physical-result",
+   "route": "c5",
+   "title": "必须遮峰值时给结果一个清晰落点",
+   "when": "原作要求峰值不可直视但接触的结果必须被看懂。",
+   "steps": [
+    "在失明前明确待接面；强光中不新增动作，首个可见画面拿同一面内发生的结果接回；保留原定时序。"
+   ],
+   "acceptance": "观众不能看见峰值也能确认同一实体上发生了什么。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s50-blocked-peak-visible-physical-result"
+   },
+   "example": "井栏榫口切前尚平，强光一收第一画面井栏正侧，榫口翻到立面，水线仍从原刻痕旁止住。"
+  },
+  {
+   "id": "s50-dialogue-emphasizes-gap-in-emitter",
+   "route": "c2",
+   "title": "对白让给亮面外的有效表演",
+   "when": "说话横跨强光段而识别点不在嘴部。",
+   "steps": [
+    "厘清可靠声源，再把说完一刻落在背光面的实物回应或人物决定；不在认不清身体边缘时让另一人误成说话者。"
+   ],
+   "acceptance": "声音归属不变，画面真的提供一处新信息而非补一个无效正脸。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s50-dialogue-emphasizes-gap-in-emitter"
+   },
+   "example": "钥匙匠的声音一直从窗后来，镜头转到暗窗台，只有扶住晃动扣栓的人收拢手指作为回应。"
+  },
+  {
+   "id": "s50-space-boundary-after-halo-spread",
+   "route": "c1",
+   "title": "把抽象扩散落到已定空间边界",
+   "when": "余波会越出画幅但分镜事实只允许影响一个区间。",
+   "steps": [
+    "用一个不动的场景边界给状态比较；亮带可在构图外散开，但受力、可见后果停在原定界线，给下一段可接的暗空间。"
+   ],
+   "acceptance": "发光照到和被作用改变是两件事，观者能分别指出范围。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s50-space-boundary-after-halo-spread"
+   },
+   "example": "栈台近侧横栏先亮，向外照的光映到开井沿，碎片都落在栏内；下段从外廊远望仍认得栏内的痕。"
   }
  ]
 }

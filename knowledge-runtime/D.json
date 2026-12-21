@@ -1,5 +1,5 @@
 {
- "sourceCommit": "02e97e8f8ee331a9846395c28a0e6365f41ca169",
+ "sourceCommit": "7eed59fcc9155e7f669a82128153be7593d4ffb3",
  "records": [
   {
    "id": "h3-ref2va-audio-roles",
@@ -6111,6 +6111,96 @@
     "anchor": "s49-single-delivery-inherited-effect"
    },
    "example": "不写“旧灯是场景资产”，而写“旧灯只剩下沿暖辉；手越过灯影时松开绳端，绳扣留在第三阶”。",
+   "mode": "素材参考"
+  },
+  {
+   "id": "s50-bright-peaks-flank-the-contact",
+   "route": "d1",
+   "title": "峰值绕开触点，碰撞仍然有冲击",
+   "when": "已定双方接触要求强光但触面和方向必须保留。",
+   "steps": [
+    "同一段只写必要几拍：暗面衬出两端硬边交叠并短停，让观众看清接在哪；第一亮峰沿两侧或投向后景，实接缝仍留硬边；落在已经确定的受阻或拐向和同帧声音。不要用许多细分时间与重复禁令抢掉主动作。"
+   ],
+   "acceptance": "画面依序读得出实接、峰值离开触缝、一道轨迹受阻。文字到位不自动证明视频已兑现，需核实际成片。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s50-bright-peaks-flank-the-contact"
+   },
+   "example": "两瓣瓷锁先在背阴处错半齿咬合并短停，左瓣硬边顶住右瓣的竖槽；蓝白亮峰扇向背后的灰屏，暖红短纹向外两侧分别收退。窄槽仍可见一条墨白交界，右瓣的转动止住，只有左瓣抵到槽底时发出一声清脆扣响。",
+   "mode": "镜头写作"
+  },
+  {
+   "id": "s50-response-surface-not-second-source",
+   "route": "d2",
+   "title": "反射不画成第二个能量源",
+   "when": "强主光映到旁边抛光金属而反射容易误画成柳叶光刃。",
+   "steps": [
+    "说明来自哪处的光，经哪种表面响应，反亮随入射角和源一起退，明确反射位置不自生飞散体。"
+   ],
+   "acceptance": "看得懂光从何来，只有原定源有传播，其余是表面响应。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s50-response-surface-not-second-source"
+   },
+   "example": "大弧闪过磨亮窗扣，窗扣只弯出一段白映，窗框背面仍冷，主亮一过映纹贴扣而暗，不另发一道光。",
+   "mode": "素材参考"
+  },
+  {
+   "id": "s50-body-outline-stays-featureless",
+   "route": "d1",
+   "title": "没有五官就只写有效的人形信息",
+   "when": "已定人物暂为无面不可辨认，并仍有关键动作。",
+   "steps": [
+    "用肩、手、躯干的剪影厚度和位移表达可见动作；状态过渡依原分镜发生，光团内不补鼻眼、脸部表情或嘴型。"
+   ],
+   "acceptance": "无面形态每一可见身体线索都服务认姿态，不偷渡清晰脸。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s50-body-outline-stays-featureless"
+   },
+   "example": "素白人影肩峰向井外倾，左腕压住井盖边沿，五官区域是干净薄亮的一片。声音可听但表面不出现唇形。",
+   "mode": "镜头写作"
+  },
+  {
+   "id": "s50-short-aperture-through-peak-mask",
+   "route": "d1",
+   "title": "光层要晚半拍合拢",
+   "when": "接触已发生但发光遮片原定会短暂经过前景。",
+   "steps": [
+    "在生成稿写何时能透过哪处看到作用点，再写遮片何时遮哪个范围；以真实材质音盖过全面噪声，使动作拍仍能被读。"
+   ],
+   "acceptance": "先有一帧可核接触，再有遮挡；不凭亮度替代动作。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s50-short-aperture-through-peak-mask"
+   },
+   "example": "极亮帘边从近处滑过以前，扣件短暂露在两层之间，扣舌已咬住凹槽。咬合响后帘只掩上半侧，栏边仍可辨。",
+   "mode": "镜头写作"
+  },
+  {
+   "id": "s50-hot-light-not-hot-material",
+   "route": "d2",
+   "title": "亮而未烧焦，照亮和改变单写",
+   "when": "热色主效投在表面但原镜尚未写永久变化。",
+   "steps": [
+    "写回照怎样运动和退去；只有原镜允许时才写变色、燃烧、变形或仍发光，镜末对照原材质。"
+   ],
+   "acceptance": "退光后材质处于原定状态，区分光的颜色和对象色变。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s50-hot-light-not-hot-material"
+   },
+   "example": "白桦木面被短促红光擦一次，宽纹变暖，指边仍能摸出光滑清漆；源离开后木面归浅黄，不加焦片。",
    "mode": "素材参考"
   }
  ],
@@ -23857,6 +23947,63 @@
    ],
    "resultClues": [
     "主体袖缘复暗但地面凹处还留断续细线"
+   ]
+  },
+  {
+   "id": "fx-916",
+   "aliases": [],
+   "family": "招式｜断势与改向",
+   "name": "双棱截络",
+   "use": "表现架构高大的两股虚构力量交会，先读到拦住的位置，再感到亮峰强度。",
+   "staging": "侧低位保持两道棱的交叠可见，棂心落在暗屏前。先给一次短停，亮峰不盖接缝。",
+   "writing": "横棱深青的硬边贴住竖棱的缺口短停，像扣进一枚黑色榫头。最亮的薄银光扇瞬间洒向后屏，两翼外缘回照墙角；缝隙仍见深青横边，横棱停住，竖缝向墙脚滑转，落下一声短哨。",
+   "boundary": "只有原镜已有架构相抵并改向时使用，不新增破阵效果或结局。",
+   "mediumClues": [
+    "一横一竖的双棱悬棂投影"
+   ],
+   "processClues": [
+    "暗棱先扣合亮峰扇到后方窄屏"
+   ],
+   "resultClues": [
+    "横向悬棂当即止住竖向亮缝移向墙脚"
+   ]
+  },
+  {
+   "id": "fx-917",
+   "aliases": [],
+   "family": "场景特效｜空间分层中线",
+   "name": "泊辉壁槽",
+   "use": "表现原有奇景亮起而关键通路仍是稳定可读的中心负形。",
+   "staging": "中央保留窄竖槽和石闩，远处光向左右墙坯映。无人物空景也要保留同一评价点。",
+   "writing": "暖银沿两面斜墙墙坯刷亮，散辉遇高雾后隆成窗框形；石闩整条暗边贯通中央，边镶两点暖反光但不填暗口。侧墙薄芒沿锯齿纹一路退落地面，石闩轮廓未变。",
+   "boundary": "只用于原场景已有中线通路和斜墙回照，不制造建筑变形或新光源。",
+   "mediumClues": [
+    "石室三面相接的锯齿白墙"
+   ],
+   "processClues": [
+    "高处气雾把亮带折到两侧墙坯"
+   ],
+   "resultClues": [
+    "中央石闩边界始终保持暗口"
+   ]
+  },
+  {
+   "id": "fx-918",
+   "aliases": [],
+   "family": "纯特效｜漫射避让边界",
+   "name": "珀散留脊",
+   "use": "区分触面暗轮廓、强亮介质和两侧扩散，可以高亮仍不遮闭合点。",
+   "staging": "先让黑陶折线清楚再释放一层峰值，任一亮带与硬脊重合便改变散射方向而非加文字说明。",
+   "writing": "黑陶硬脊压住玻璃角，短折线先完整露一拍。琥珀亮纹在背层分成左右扇边，玻璃砂粒反出一层暖白星点，陶脊内侧只留窄灰描边；亮扇扫出框后，反照随玻璃退，无平空光斑。",
+   "boundary": "都由已定接触和介质决定；没有夹砂玻璃就用原承光材料可支持的回照。",
+   "mediumClues": [
+    "夹在夹砂玻璃旁的黑陶硬脊"
+   ],
+   "processClues": [
+    "轮廓明示后暖色散射沿玻璃背面滑向外两侧"
+   ],
+   "resultClues": [
+    "哑黑硬脊未被填平露出短折线"
    ]
   }
  ]

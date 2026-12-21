@@ -1,5 +1,5 @@
 {
- "sourceCommit": "02e97e8f8ee331a9846395c28a0e6365f41ca169",
+ "sourceCommit": "7eed59fcc9155e7f669a82128153be7593d4ffb3",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -7976,6 +7976,91 @@
     "anchor": "s49-exit-before-impact-free-design"
    },
    "example": "学徒先放开保命铃去扶湿墙，下一段可从铃落地或他扶墙失力起，但不能先倒墙再补选择。"
+  },
+  {
+   "id": "s50-light-contrast-is-plot-evidence",
+   "route": "a1",
+   "title": "留住能辨识真假的发光前后",
+   "when": "原作靠明暗顺序证明第二个信号不是第一个的回声。",
+   "steps": [
+    "动作先由看似相同的亮信号引出；提取原作差异和其后果，用反应前后的真实画面做判断，不写灯光参数。"
+   ],
+   "acceptance": "用窗的两种行为就能看出选择为何改了，不靠台词替证据。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s50-light-contrast-is-plot-evidence"
+   },
+   "example": "两扇纸窗先后发白，守夜人没跟第一扇离开。第二扇变亮后只见纸上的裂痕往里折，他才把门闩推回。"
+  },
+  {
+   "id": "s50-unmade-face-is-not-face",
+   "route": "a2",
+   "title": "人形仍在，不等于五官仍在",
+   "when": "原作写角色化为只有边界的光影形态并影响辨认。",
+   "steps": [
+    "保留形态何时失去何种身份线索、旁人仍能据何确认；不要在改编阶段代写发光脸或硬加标记。"
+   ],
+   "acceptance": "形态变化真的改变场中辨认方式；无原文证据不顺手做出发光眼睛。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s50-unmade-face-is-not-face"
+   },
+   "example": "泥灯守卫化成无五官的光影，只剩拐杖缺口与左肩倾斜可辨；认得他的人先按杖柄卸力，而不是与他对视。"
+  },
+  {
+   "id": "s50-contact-place-cost",
+   "route": "a3",
+   "title": "把奇观的后果写在接触处",
+   "when": "同一击若接在不同位置会改变原作的实际胜败或代价。",
+   "steps": [
+    "先写被碰的边界、它为何要紧，再写越界与否及人物后果。可删无关气势铺陈，不删决定结局的落点。"
+   ],
+   "acceptance": "调换落点便会讲成另一种结果，现行改编保留这项区别。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s50-contact-place-cost"
+   },
+   "example": "两条流光接近木门时，守客把头偏向门柱而不是门扇；门柱结扣熄灭，门扇未破，却无法再次锁闭。"
+  },
+  {
+   "id": "s50-one-natural-break-in-erasure",
+   "route": "a4",
+   "title": "用原有缺口证明并非全灭",
+   "when": "原作看似写整个空间被抹去而近边留有一处例外。",
+   "steps": [
+    "从原作找能否反证全灭的局部，保留谁靠它决定下一步；不把抹去的范围从光感推断成新增设定。"
+   ],
+   "acceptance": "观众能判断确实保存的部分，没看见的地方不替作者下结论。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s50-one-natural-break-in-erasure"
+   },
+   "example": "封殿落灰后近边木梁的叉尖仍露着，搬运人照旧把空篮挂在那处，不把背后未见之地写成彻底消失。"
+  },
+  {
+   "id": "s50-commitment-before-brightness",
+   "route": "a3",
+   "title": "让决定在强光之前发生",
+   "when": "原作人物先答应承受代价而强光随后遮住结果。",
+   "steps": [
+    "保留一个先于发光的有代价动作和退光后的改变；台词不能代替先前选择，也不强行编补光幕里的动作。"
+   ],
+   "acceptance": "即使光中什么都看不清，也能认出是谁选择了什么。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s50-commitment-before-brightness"
+   },
+   "example": "抄录人先抽出护住同伴的牌，天窗随后亮白；退光后空着的挂点和他仍提着的旧牌昭示选择没有撤回。"
   }
  ]
 }
