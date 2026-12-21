@@ -1,5 +1,5 @@
 {
- "sourceCommit": "27bed96d8ce735d5ef75160d5d73f195abb83969",
+ "sourceCommit": "ad98db84be755d733c6217e90f66c7a552931339",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -7128,6 +7128,86 @@
    "reference": {
     "file": "screen-adaptation-reference.md",
     "anchor": "end-on-returned-access-not-entry"
+   }
+  },
+  {
+   "id": "first-use-order-shows-limited-access",
+   "route": "a1",
+   "title": "开场用原本只能一人通过的顺序说明限制",
+   "when": "原稿先写某处一次只能一人通过，后果依赖不能同时进入。",
+   "steps": [
+    "先留第一次通过时另一人必须等的动作，再拍下一次逆序决定；不另加规则说明。"
+   ],
+   "acceptance": "观众能凭动作看懂等待为何发生。",
+   "boundary": "原稿允许同时进入的空间不能删成单人通行。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "first-use-order-shows-limited-access"
+   }
+  },
+  {
+   "id": "preserve-source-of-time-gap-while-compressing",
+   "route": "a2",
+   "title": "跳过漫长准备，但用一件仍在等待的东西交代时间差",
+   "when": "原稿多个重复动作耗时，时间差本身影响到达后的选项。",
+   "steps": [
+    "省掉重复，把前后都存在的原计时证物放在动作边界；到达只兑现原作确已失去或保住的选项。"
+   ],
+   "acceptance": "观众明白省掉的是过程，不误以为两场相接的一瞬。",
+   "boundary": "没有可靠时间证物时可用原有时段提示，不凭布料计算精确时长。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "preserve-source-of-time-gap-while-compressing"
+   }
+  },
+  {
+   "id": "witness-limits-which-side-sees-result",
+   "route": "a3",
+   "title": "共同动作的另一侧看不到结果，不替没看见的人作证",
+   "when": "多人参与同一动作，但只有一侧看到实际结果，后续行动依赖不对称知情。",
+   "steps": [
+    "拍清原遮挡侧及其行动；把结果与能看见的一侧连在同一帧或相邻两拍，再切回只按旧计划行动的一侧。"
+   ],
+   "acceptance": "观众知道结果，却能解释为何另一人没改动作。",
+   "boundary": "若原稿有口头传达应保留，不故意拖延共享消息。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "witness-limits-which-side-sees-result"
+   }
+  },
+  {
+   "id": "show-keeping-choice-by-not-handing-over",
+   "route": "a3",
+   "title": "人物没交出东西不等于犹疑，保留原稿的选择证据",
+   "when": "原稿人物已有决定，只是表面上没说出口；用停顿易误读为尚未决定。",
+   "steps": [
+    "把已知决定落到具体护存或拒交动作，沿原动作顺序接对方回应；不要用下一句旁白解释心理。"
+   ],
+   "acceptance": "静音能区分已做决定与单纯没反应。",
+   "boundary": "只在源码明确其选择时用；不可给沉默投射新意图。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "show-keeping-choice-by-not-handing-over"
+   }
+  },
+  {
+   "id": "end-after-crossing-before-recognition",
+   "route": "a4",
+   "title": "结尾只拍物件过界，收件人认不认留后续",
+   "when": "原作段尾已经把物件送到另一空间，但未证实接收者知情。",
+   "steps": [
+    "让观众看清物件跨过既有边界且保持原身份，停在落位，不补接收者抬眼。"
+   ],
+   "acceptance": "观众知道东西到了，却无法断言已被读取。",
+   "boundary": "原设签收已经发生时必须保留，不能人为缩成投递。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "end-after-crossing-before-recognition"
    }
   }
  ]

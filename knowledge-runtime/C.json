@@ -1,5 +1,5 @@
 {
- "sourceCommit": "27bed96d8ce735d5ef75160d5d73f195abb83969",
+ "sourceCommit": "ad98db84be755d733c6217e90f66c7a552931339",
  "records": [
   {
    "id": "genre-action-design",
@@ -5534,6 +5534,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-overlapping-room-tone-does-not-cover-first-informed-look"
+   }
+  },
+  {
+   "id": "c-physical-smear-shows-direction-between-flashes",
+   "route": "c1",
+   "title": "两次短光之间有一截实痕，别用拖光替代它",
+   "when": "原稿两次已定局部受光，中段实体自己留下痕迹，生成会让痕随光一起灭。",
+   "steps": [
+    "用同一固定纹和两个已定亮点定时，间隔让实体痕在原主光下单独出现；第二次亮不能顺手擦去它。"
+   ],
+   "acceptance": "关掉特效层仍可读中段原实体痕，两次短光保持原时序。",
+   "boundary": "未定残痕不添证据，不制造超时余光或第二次撞击。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-physical-smear-shows-direction-between-flashes"
+   }
+  },
+  {
+   "id": "c-cart-turn-keeps-separate-front-and-back-path",
+   "route": "c2",
+   "title": "推车转弯，车尾绕行的距离和前轮不同",
+   "when": "已定同一辆车和同一路线通过曲处，剪接容易让前后轮一起平移进弯。",
+   "steps": [
+    "斜景给原弯道参照，先保持前端绕过，随后车尾沿已定空间拖过去；接镜从相同角度状态续，不换轴心。"
+   ],
+   "acceptance": "可以同时指出两端相位不同，仍是原一辆与原路线。",
+   "boundary": "不发明精准弧度、车辆结构或新的停点。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-cart-turn-keeps-separate-front-and-back-path"
+   }
+  },
+  {
+   "id": "c-need-light-difference-between-tested-and-untested-side",
+   "route": "c3",
+   "title": "验过这一面，不让另一面在同一句也被证明",
+   "when": "原稿只从一侧验证连续材面，另一侧仍未知，但成片容易用切全貌过度揭示。",
+   "steps": [
+    "保一处同侧固定纹和可见边，把确认结果限在已验区域；收幅保看不清处的实际遮挡，不用全知旁白补。"
+   ],
+   "acceptance": "能指出实际验过的部分与仍未验的部分，后续不凭空继承信息。",
+   "boundary": "若原稿已明确双面则可都交代，别为悬念删信息。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-need-light-difference-between-tested-and-untested-side"
+   }
+  },
+  {
+   "id": "c-visible-side-step-crosses-fixed-screen-column",
+   "route": "c4",
+   "title": "切去人物侧面前，给横移到底跨没跨过柱的证据",
+   "when": "角色按原路线经过柱旁再反打，镜头一转容易把还没跨过写成已到另一端。",
+   "steps": [
+    "切前记录脚下旧格与柱脚相对先后，切后用同一柱脚和原前进势接实际进度；若还未跨，不把人物摆到柱后。"
+   ],
+   "acceptance": "切点能并排对同一跨越进度，不凭机位预支到达。",
+   "boundary": "不随屏幕方向改变世界路线，也不补斜跨或临时驻足。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-visible-side-step-crosses-fixed-screen-column"
+   }
+  },
+  {
+   "id": "c-fixed-interval-room-tone-no-new-door-cue",
+   "route": "c6",
+   "title": "让环境底声照旧，开门时间差先交给可见门缝",
+   "when": "原稿开门没有与之同步的音响，真正变化是光从门缝扩大，常被补成能提前听到门响。",
+   "steps": [
+    "开门前后保持原底声，选能看清门缝和旁边同一暗面的既定角度；看得见第一线光后才让原定反应发生。"
+   ],
+   "acceptance": "静音能看明白先发生的是缝变，无多出一个声触发。",
+   "boundary": "已有开门声照原稿，但不能添响声或让反应更早。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-fixed-interval-room-tone-no-new-door-cue"
    }
   }
  ]

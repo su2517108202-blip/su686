@@ -1,5 +1,5 @@
 {
- "sourceCommit": "27bed96d8ce735d5ef75160d5d73f195abb83969",
+ "sourceCommit": "ad98db84be755d733c6217e90f66c7a552931339",
  "records": [
   {
    "id": "asset-use-design",
@@ -4931,6 +4931,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "partial-effect-occlusion-no-fake-breakage"
+   }
+  },
+  {
+   "id": "same-voice-across-script-language-switch",
+   "route": "b1",
+   "title": "角色换读另一种说法，声音识别点不换",
+   "when": "角色已知基础声音在两段语料中不同表达，不能按文本字面换音色。",
+   "steps": [
+    "给同一角色两段已有语言或语域样本，沿用同一基础共鸣与句尾习惯；具体词义读法按剧本。"
+   ],
+   "acceptance": "把内容遮掉仍可比较声音来源一致。",
+   "boundary": "不模仿真人或推断口音；原稿明确伪装声音时另列状态。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "same-voice-across-script-language-switch"
+   }
+  },
+  {
+   "id": "cuff-layer-remains-on-inside-after-turning",
+   "route": "b2",
+   "title": "翻袖后内衬消失在包边里，别把它画到外侧",
+   "when": "原衣袖口分层并会发生一次回翻，易丢失固定包边关系。",
+   "steps": [
+    "给袖口展开态的外层、内衬、包边顺序；翻后只改变从镜头方向露出的宽度，三层连接画在原位。"
+   ],
+   "acceptance": "不看颜色也可从缝法追到原层次。",
+   "boundary": "无内衬服装不用此法造新层。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "cuff-layer-remains-on-inside-after-turning"
+   }
+  },
+  {
+   "id": "fixed-prop-dial-marks-not-live-level",
+   "route": "b3",
+   "title": "旋向变了也别把道具刻度当成正在变化的读数",
+   "when": "道具同时有固定字样与可变指示，出图易让文字跟指示一起动。",
+   "steps": [
+    "分静态刻度环、活动指示和观察角度；正斜图锁定刻度相对外壳的位置，只移动原设活动件。"
+   ],
+   "acceptance": "叠图能读出哪层会动且固定字样不改。",
+   "boundary": "原稿无可读具体数字时只做刻度关系，不补精确读数。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "fixed-prop-dial-marks-not-live-level"
+   }
+  },
+  {
+   "id": "shallow-foreground-step-does-not-multiply-doors",
+   "route": "b4",
+   "title": "前景台阶挡下沿不等于新门槛",
+   "when": "固定空间有浅台阶压住远门底，模型容易把透视遮挡画成新高差。",
+   "steps": [
+    "用平立对照把近台和远门分开，保留同一条地缝穿向远门；正反图标真实门槛是否存在。"
+   ],
+   "acceptance": "回到正向同一地缝不应变成第二个门坎。",
+   "boundary": "仅锁已写高差，不为连贯新增可通行路线。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "shallow-foreground-step-does-not-multiply-doors"
+   }
+  },
+  {
+   "id": "powder-settles-leaving-base-holes-open",
+   "route": "b5",
+   "title": "薄粉落在边缘，不把已有孔洞补实",
+   "when": "既有细粉沉在带孔实物上，母图易把粒状薄层变成封闭外壳。",
+   "steps": [
+    "分基底孔轮廓和可见积粉层；朝上承灰面微暗，孔中仍读得出原有深度；停帧与干净基底对齐。"
+   ],
+   "acceptance": "关掉粉层后孔形与数量一致。",
+   "boundary": "原稿若确实堵塞则另登记堵塞状态，不用此卡否定。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "powder-settles-leaving-base-holes-open"
    }
   }
  ]
