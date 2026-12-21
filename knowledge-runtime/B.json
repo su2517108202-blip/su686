@@ -1,5 +1,5 @@
 {
- "sourceCommit": "2b02fa3222122e2271d44c142c37e0370f75951e",
+ "sourceCommit": "196f7262f1f033d1fdd6e1bc4177c0996cb4e0eb",
  "records": [
   {
    "id": "asset-use-design",
@@ -4691,6 +4691,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "bloom-removes-color-only-not-edge"
+   }
+  },
+  {
+   "id": "voice-rehearsal-distinguishes-whisper-from-fatigue",
+   "route": "b1",
+   "title": "低声与疲倦分开设定，别因一场低声换角色声线",
+   "when": "具名角色已定基础音色，本场有压低声音的任务但无身体变化。",
+   "steps": [
+    "用一句中性母样锁咬字、语速和基本共鸣；再用同一句层级对照，低声版仅改音量及气息分配。"
+   ],
+   "acceptance": "脱离场景听得出同一人，低声不带额外人物状态。",
+   "boundary": "不新增音色绑定或推断身体状况。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "voice-rehearsal-distinguishes-whisper-from-fatigue"
+   }
+  },
+  {
+   "id": "coat-belt-loop-holds-height-after-release",
+   "route": "b2",
+   "title": "腰带放松后仍穿原袢，别让袢随带滑走",
+   "when": "已有外衣腰带在解松与系紧间切换，定位件常跟着漂。",
+   "steps": [
+    "锚定每个袢的衣片和高度；两个状态只改带尾和贴合度。正背小样共用原衣长与腰线。"
+   ],
+   "acceptance": "叠图只见活动带段变化，不平移衣服结构。",
+   "boundary": "未设腰袢的系带不加硬扣，也不另制衣。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "coat-belt-loop-holds-height-after-release"
+   }
+  },
+  {
+   "id": "prop-removable-marker-keeps-old-notch",
+   "route": "b3",
+   "title": "撕下临时标签后，仍认得同一件道具",
+   "when": "同件道具有原磨痕和后贴标记，去标记态容易换成无旧痕的新物。",
+   "steps": [
+    "分出固定识别点与可移除标签层；标无标签时被盖住的基础表面是否已设定，未知不补特征。"
+   ],
+   "acceptance": "无需标签也能在同角度对上原件。",
+   "boundary": "不擅自补胶痕或序号，除非原稿已有。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "prop-removable-marker-keeps-old-notch"
+   }
+  },
+  {
+   "id": "empty-reflection-remains-light-source",
+   "route": "b4",
+   "title": "断电只熄那组灯，不把空景轮廓一并抹掉",
+   "when": "既有空间局部灯具断电，另一方向自然光还在，易全场变纯黑。",
+   "steps": [
+    "锁墙窗轮廓和两组光来源；关灯态只撤变动灯具贡献，保留原窗光下的结构可读性。"
+   ],
+   "acceptance": "关灯图依旧对得上入口与通行位置。",
+   "boundary": "不凭方法加应急灯或把剧情指定全黑改成可见。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "empty-reflection-remains-light-source"
+   }
+  },
+  {
+   "id": "flicker-keep-pattern-alignment",
+   "route": "b5",
+   "title": "闪烁只改强弱，重复图案仍归原那一片表面",
+   "when": "同一虚构效果的纹样闪明闪灭，重亮时易被当做新的图案。",
+   "steps": [
+    "锁纹样与载体的两处注册点，另标最亮和最低可见水平；动画只改透明度与亮度，不重抽纹样。"
+   ],
+   "acceptance": "按砖缝叠图，图案的位置和破口不跳。",
+   "boundary": "本法不覆盖原稿明确移动或改形的效果。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "flicker-keep-pattern-alignment"
    }
   }
  ]

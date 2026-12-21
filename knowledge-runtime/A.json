@@ -1,5 +1,5 @@
 {
- "sourceCommit": "2b02fa3222122e2271d44c142c37e0370f75951e",
+ "sourceCommit": "196f7262f1f033d1fdd6e1bc4177c0996cb4e0eb",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -6888,6 +6888,86 @@
    "reference": {
     "file": "screen-adaptation-reference.md",
     "anchor": "final-object-ready-owner-not-committed"
+   }
+  },
+  {
+   "id": "first-proof-needs-usable-eyeline",
+   "route": "a1",
+   "title": "第一眼看到变化前，先给观众实际能看见它的位置",
+   "when": "原稿关键发现只有站在高处或转角后才能看见，开场压缩易让人误认此前就已知道。",
+   "steps": [
+    "先拍挡住证据的既有边缘，再保留原稿改变视点的动作；证据在视线打开后出现。"
+   ],
+   "acceptance": "静音能判断为何第一眼看不到。",
+   "boundary": "不添加新高度或障碍，也不让远处的人共享这次发现。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "first-proof-needs-usable-eyeline"
+   }
+  },
+  {
+   "id": "compress-setup-leave-sample-rejected",
+   "route": "a2",
+   "title": "准备段可以压短，被明确弃用的旧样不能自动恢复",
+   "when": "原稿数次准备重复，其中一个样品被弃用且后续准入靠此区分。",
+   "steps": [
+    "压缩同类准备，只留弃样离开原工作区和新样进入工作区的两次状态；后续用同一摆位帮助辨别。"
+   ],
+   "acceptance": "观众能指出哪张已不能用于后续。",
+   "boundary": "不为省事交换被弃对象，不虚构判废理由。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "compress-setup-leave-sample-rejected"
+   }
+  },
+  {
+   "id": "partial-delivery-leaves-original-duty",
+   "route": "a3",
+   "title": "物件送到了，原作尚未移交的责任不能随它走",
+   "when": "原稿物流递送与接受职责分开，只有物件已实际交付。",
+   "steps": [
+    "拍实接手物件，再留原持责者继续执行尚未移交的原动作；删除重复交代时保留两人的区别。"
+   ],
+   "acceptance": "能区分谁拿着东西与谁执行职责。",
+   "boundary": "原稿已明确改由另一人负责时，应显示那次交接而非套用。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "partial-delivery-leaves-original-duty"
+   }
+  },
+  {
+   "id": "reaction-to-missing-person-not-a-clue",
+   "route": "a3",
+   "title": "发现空位只写缺席，不让反应证明失踪原因",
+   "when": "原稿先给空位，人物随即调查，具体原因另场才确认。",
+   "steps": [
+    "用一个应当有人使用的原已设位置呈现缺席；保留人物启动的原动作，不插倒叙解释原因。"
+   ],
+   "acceptance": "能看出人物为何开始找，但推不出人员去向。",
+   "boundary": "若原稿已让角色知道去向，不故意压下该信息。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "reaction-to-missing-person-not-a-clue"
+   }
+  },
+  {
+   "id": "conclude-local-reversal-not-new-obstacle",
+   "route": "a4",
+   "title": "结尾切在两人的相对位置翻过来，不另造拦路噱头",
+   "when": "本集末段角色顺序互换已兑现转折，原稿没有新障碍。",
+   "steps": [
+    "沿用起初能证明前后位置的地标，末段由反向站位收束；只保留已发生的局势变化。"
+   ],
+   "acceptance": "观众能对比位置，并明白已发生的关系变化。",
+   "boundary": "若原文只是换位置，没有权责变化，就不暗示权责改变。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "conclude-local-reversal-not-new-obstacle"
    }
   }
  ]

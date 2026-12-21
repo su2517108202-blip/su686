@@ -1,5 +1,5 @@
 {
- "sourceCommit": "2b02fa3222122e2271d44c142c37e0370f75951e",
+ "sourceCommit": "196f7262f1f033d1fdd6e1bc4177c0996cb4e0eb",
  "records": [
   {
    "id": "genre-action-design",
@@ -5294,6 +5294,86 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "c-one-sound-covers-pause-but-offscreen-action-uncertain"
+   }
+  },
+  {
+   "id": "c-sci-fi-panel-lead-effect-late",
+   "route": "c1",
+   "title": "显示反馈先到，等实物到位才拍成真正完成",
+   "when": "科幻或工业场景已有显示反馈和稍晚才发生的机械结果，两者合为一拍会误导观众。",
+   "steps": [
+    "让既有反馈面和原结果位置有共同空间参照，先保实物尚未到位的一拍，再看实物到位；反应等到与原稿认知相符时才发生。"
+   ],
+   "acceptance": "能分辨收到反馈和操作完成两个时刻，原因果未倒。",
+   "boundary": "不添加屏幕原字、声响或推断控制系统的技术细节。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-sci-fi-panel-lead-effect-late"
+   }
+  },
+  {
+   "id": "c-shared-table-folds-fabric-with-unfolded-corner",
+   "route": "c2",
+   "title": "先完成这一角，没碰的另一角别跟着自己卷",
+   "when": "家庭场景原定人物把桌上布料一角折回，隔桌的人还需要原另一角保持不变。",
+   "steps": [
+    "保本角、共同折线和另一角同一平面，拍布从手指处开始变形而非全片自动平移；对面动作在自己的角另续。"
+   ],
+   "acceptance": "静音也能确认谁动了哪一角，余下布面状态仍可对接。",
+   "boundary": "不补另一只手、第二次折叠、真实风源或擅改杯的位置。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-shared-table-folds-fabric-with-unfolded-corner"
+   }
+  },
+  {
+   "id": "c-repeat-line-on-floor-proves-which-drawer",
+   "route": "c3",
+   "title": "两格同制式，先让桌脚投影定位到底检查的是哪格",
+   "when": "两处外观一样的收纳位需找到原稿指定的一个，光凭近景内物会误认成另格。",
+   "steps": [
+    "前镜保抽屉组的共有地标及选中格相对位置；近景沿同一开向留一条已定外边或实际投影，随后才读内容。"
+   ],
+   "acceptance": "读者能指出哪一格真实被检查，没见的另一格不被宣判为空。",
+   "boundary": "投影必须符合本镜既有主光，缺少可见参照就另选原有实体标，不新标编号。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-repeat-line-on-floor-proves-which-drawer"
+   }
+  },
+  {
+   "id": "c-seated-standing-person-exchange-item-at-height",
+   "route": "c4",
+   "title": "坐者和站者不必同眼高，从共享动作找对位",
+   "when": "日常谈话中双方高度已定，且原稿有小件递交；同框容易以对话为主把人物拉成同一水平。",
+   "steps": [
+    "先保证不同眼线高度与固定家具边，选能读递交接点的一侧；接触时人物只按原稿移手或倾身，不为整齐同时起立。"
+   ],
+   "acceptance": "静音仍分得清高低和手物关系，接者不因切角忽站忽坐。",
+   "boundary": "不要求补全站姿或说话人的脸，原分镜没站起来就不补。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-seated-standing-person-exchange-item-at-height"
+   }
+  },
+  {
+   "id": "c-visible-source-stops-after-heard-delay-existing-room",
+   "route": "c6",
+   "title": "先见物停，等室内原余音退掉才动作",
+   "when": "原场明确可见物停止与环境中的余音先后不同，下一反应需发生在声音结束。",
+   "steps": [
+    "在同镜给实物的最后一下与停住，保原定声尾而不让物再抖；听者按既定时点等待或处理，不把声尾当第二次操作。"
+   ],
+   "acceptance": "可指一处实体停止和声音真正结束，原动作只发生一次。",
+   "boundary": "无已定余音不用制造混响，不猜房间大小或距离。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "c-visible-source-stops-after-heard-delay-existing-room"
    }
   }
  ]

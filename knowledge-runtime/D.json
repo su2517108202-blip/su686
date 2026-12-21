@@ -1,5 +1,5 @@
 {
- "sourceCommit": "2b02fa3222122e2271d44c142c37e0370f75951e",
+ "sourceCommit": "196f7262f1f033d1fdd6e1bc4177c0996cb4e0eb",
  "records": [
   {
    "id": "h3-ref2va-audio-roles",
@@ -5339,6 +5339,93 @@
    "reference": {
     "file": "design-reference-library.md",
     "anchor": "d-repair-brief-duplicate-cast-edge-only"
+   },
+   "mode": "返修",
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+  },
+  {
+   "id": "d-screen-status-color-does-not-light-subject-key",
+   "route": "d1",
+   "title": "小屏换状态只在屏面读，不把肤色一起改掉",
+   "when": "普通纯文本执行；屏面既定改色，第三步没有安排它照亮人物或改变主光。",
+   "steps": [
+    "在原屏幕范围写状态相位和边界，脸和手继续原主光；屏反射若已确认只留规定那小处，不加补光或新屏字。"
+   ],
+   "acceptance": "色变只发生在获准范围，皮肤、手和环境没有同时换光。",
+   "boundary": "不将屏色替代已确认环境主光，不解释功能或增设备回执。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-screen-status-color-does-not-light-subject-key"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "d-water-bead-breaks-not-new-liquid-source",
+   "route": "d1",
+   "title": "原水珠分在同一承面，不把分珠写成新一轮出水",
+   "when": "普通纯文本执行；第三步只安排已出现的一滴沿旧缝分成两小部分，易生成新滴或连续渗水。",
+   "steps": [
+    "写同一滴先横跨原界、再沿原表面不同边散成两点，指定中间分离后原落点再无新滴。按 C 保持相对位置及反光，音效不补。"
+   ],
+   "acceptance": "可逐拍追到同一滴的变化，无额外来源、滴落或无故扩大湿面。",
+   "boundary": "仅用原稿明确分珠结果；不新增水源、湿区或准确水量。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-water-bead-breaks-not-new-liquid-source"
+   },
+   "mode": "镜头写作"
+  },
+  {
+   "id": "d-reference-gloss-highlight-use-not-logo",
+   "route": "d2",
+   "title": "图参只借白瓷的高光软边，不继承印记和口厚",
+   "when": "已有实际材质图参，目标是当前器物的细致反光，参考瓷器带额外红印及不同口型。",
+   "steps": [
+    "把材质绑定在已识别的原瓷面和既定灯向，写轮廓光边的柔硬反差；原器口、原色和印记沿第三步，不复写参考构图。"
+   ],
+   "acceptance": "旧轮廓与原标识不改变，实际借到的是窄软反射。",
+   "boundary": "无已给图参则仅描述材质；不新增品牌、花纹或换器形。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-reference-gloss-highlight-use-not-logo"
+   },
+   "mode": "素材参考"
+  },
+  {
+   "id": "d-continue-timer-display-already-at-confirmed-boundary",
+   "route": "d3",
+   "title": "计时显示已停在原末态，续段不再次倒到零",
+   "when": "具备且授权原片续接；尾帧显示状态已在原文确认的终点，但下一动作才开始。",
+   "steps": [
+    "锁尾帧现有可见状态、字面和原亮度；下一段默认从终止态接，多变化的内容按新段 C，仅有新片入口只给连续性文字。"
+   ],
+   "acceptance": "两段只有一次时序达到终点，首拍不跳回或再响。",
+   "boundary": "无确认字面不自行补数字；不增提示音、不声称已实际续片。",
+   "status": "reference-only",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-continue-timer-display-already-at-confirmed-boundary"
+   },
+   "mode": "续写",
+   "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
+  },
+  {
+   "id": "d-local-repair-tool-display-reflects-second-symbol",
+   "route": "d4",
+   "title": "回片把正确指示复制到相邻设备，只修误亮那一处",
+   "when": "原剪辑、演员和声音已验，只有相邻未启动设备的误亮被批准局部修正。",
+   "steps": [
+    "先和已确认帧对上正确亮位、错误窗口边与出错时窗，仅在可隔离编辑时移除误复制。锁实物边、相邻原高光、所有行动和对白；否则停诊断。"
+   ],
+   "acceptance": "对帧只改误亮对象，同一场的真实指示和配音完全保留。",
+   "boundary": "原稿若确认同步亮则保留；不添第三反馈，不欺称其他帧没变。",
+   "status": "reference-only",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "d-local-repair-tool-display-reflects-second-symbol"
    },
    "mode": "返修",
    "activationBoundary": "仅在明确请求且实际入口能力已确认时用，不进入普通创作请求。"
