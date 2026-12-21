@@ -100,6 +100,7 @@
 - **适用场景**：证据第一次出现支持错误结论但后来由同一现象推翻 → [用失败的回证把误判拍出来](#s49-evidence-disproved-by-return)
 - **适用场景**：原作靠明暗顺序证明第二个信号不是第一个的回声 → [留住能辨识真假的发光前后](#s50-light-contrast-is-plot-evidence)
 - **适用场景**：原作压住悲伤不让人物说破 → [让失落改变手头的事](#s51-emotion-displaced-task)
+- **适用场景**：同一事件被两个目击者描述成不兼容的行为 → [两个目击者各自看到真事](#s52-witness-incompatible-viewing-access)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -191,6 +192,7 @@
 - **适用场景**：原作让角色对同类阻碍前后各试一次 → [用相同尝试显出力量越级](#s49-spectacle-answers-earlier-failure)
 - **适用场景**：原作写角色化为只有边界的光影形态并影响辨认 → [人形仍在，不等于五官仍在](#s50-unmade-face-is-not-face)
 - **适用场景**：原作的内心念头与对人说的话相反 → [心声不是当面承认](#s51-imagination-not-confession)
+- **适用场景**：原作人物的外显身份与他暗中具备的本领冲突 → [公开身份不等于操作能力](#s52-public-role-private-competence)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -375,6 +377,8 @@
 - **适用场景**：原作人物先答应承受代价而强光随后遮住结果 → [让决定在强光之前发生](#s50-commitment-before-brightness)
 - **适用场景**：一句告知同时让一人轻松一人要掩饰 → [同一句消息在两个人身上后果不同](#s51-two-listeners-different-stakes)
 - **适用场景**：原作没有明说犹豫但帮助确实迟到 → [迟来的帮助也能写迟疑](#s51-emotional-inference-from-withheld-help)
+- **适用场景**：原作有人用错称呼试探另一人的真实身份 → [假称呼用应答轨迹揭出](#s52-recognition-by-response-to-name)
+- **适用场景**：两人同时帮忙但原作目的互不相同 → [同做一事却不是同一阵线](#s52-apparent-cooperation-different-goals)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -482,6 +486,7 @@
 - **适用场景**：异象退去后原作留有会影响下一次动作的余痕 → [把余效写成事实而不是气氛](#s49-surviving-embossed-status)
 - **适用场景**：原作看似写整个空间被抹去而近边留有一处例外 → [用原有缺口证明并非全灭](#s50-one-natural-break-in-erasure)
 - **适用场景**：角色表面和解而原作关系仍疏远 → [道歉之后不立刻恢复习惯](#s51-resentment-survives-reconciliation)
+- **适用场景**：原作最后揭出此前承诺真正指向另一对象 → [结尾换对象而不补动机](#s52-reframe-target-not-motive)
 
 ## 影视改编案例正文
 
@@ -7673,6 +7678,81 @@
 
 <!-- end:s51-emotional-inference-from-withheld-help -->
 
+<a id="s52-witness-incompatible-viewing-access"></a>
+### 两个目击者各自看到真事
+
+**何时选用。** 同一事件被两个目击者描述成不兼容的行为。
+
+**写法。** 先明确各自的视野缺口，再给一个能同时解释两种说法的可见空间关系；不靠新证词裁决。
+
+**验收。** 切掉两句描述，两个观察位置仍能实际造成误读。
+
+**原创例。** 楼下人见伞掉出窗，楼上人见有人收伞；窗框外有一道窄檐，旧伞先被新伞推落，新伞则被收进屋。
+
+[出处与证据边界](#source-s52-witness-incompatible-viewing-access)（核查用）
+
+<!-- end:s52-witness-incompatible-viewing-access -->
+
+<a id="s52-public-role-private-competence"></a>
+### 公开身份不等于操作能力
+
+**何时选用。** 原作人物的外显身份与他暗中具备的本领冲突。
+
+**写法。** 不先宣布另一身份；让两种身份都改变行动，由一次不合公认身份的正确判断逼观众重新认识他。
+
+**验收。** 本领由可见行为证明，不由身份台词或服装替代。
+
+**原创例。** 看门人照例登记来客，却在报修时仅凭管夹异常震动认出来自楼上的水轮。
+
+[出处与证据边界](#source-s52-public-role-private-competence)（核查用）
+
+<!-- end:s52-public-role-private-competence -->
+
+<a id="s52-recognition-by-response-to-name"></a>
+### 假称呼用应答轨迹揭出
+
+**何时选用。** 原作有人用错称呼试探另一人的真实身份。
+
+**写法。** 同场保留错误称呼和接收者做出的选择；用其正在做的事情继续或中断表现是否认领，不提前给特写泄底。
+
+**验收。** 叫声不代替事实，观众能看到这句话实际改变了什么。
+
+**原创例。** 有人向柜台喊旧绰号，抄表人不回头，笔尖却从正确一栏移到封存那页。
+
+[出处与证据边界](#source-s52-recognition-by-response-to-name)（核查用）
+
+<!-- end:s52-recognition-by-response-to-name -->
+
+<a id="s52-reframe-target-not-motive"></a>
+### 结尾换对象而不补动机
+
+**何时选用。** 原作最后揭出此前承诺真正指向另一对象。
+
+**写法。** 保留承诺原话及两个对象的合理位置；用最后一次可见交接改变指向，不回插一段暗地谋划。
+
+**验收。** 同句在结尾获得新指向，前情仍不自相矛盾。
+
+**原创例。** 众人以为值守员在替他哥哥留一盏灯，交班时他把开关钥匙交给怕黑的孩子。
+
+[出处与证据边界](#source-s52-reframe-target-not-motive)（核查用）
+
+<!-- end:s52-reframe-target-not-motive -->
+
+<a id="s52-apparent-cooperation-different-goals"></a>
+### 同做一事却不是同一阵线
+
+**何时选用。** 两人同时帮忙但原作目的互不相同。
+
+**写法。** 先给同一个可见目标，再分别拍到他们保护的不同物；通过结果把各自的边界露出来。
+
+**验收。** 不加内心声也能看懂两人合作到哪里、分歧在哪里。
+
+**原创例。** 两人一起抬走漏雨棚下的墨箱，一人先扶箱底防碎，另一人却把被墨浸到的名单抽走。
+
+[出处与证据边界](#source-s52-apparent-cooperation-different-goals)（核查用）
+
+<!-- end:s52-apparent-cooperation-different-goals -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -9957,6 +10037,31 @@
 
 <a id="source-s51-emotional-inference-from-withheld-help"></a>
 ### 迟来的帮助也能写迟疑
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s52-witness-incompatible-viewing-access"></a>
+### 两个目击者各自看到真事
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s52-public-role-private-competence"></a>
+### 公开身份不等于操作能力
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s52-recognition-by-response-to-name"></a>
+### 假称呼用应答轨迹揭出
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s52-reframe-target-not-motive"></a>
+### 结尾换对象而不补动机
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s52-apparent-cooperation-different-goals"></a>
+### 同做一事却不是同一阵线
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
