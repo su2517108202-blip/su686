@@ -1,5 +1,5 @@
 {
- "sourceCommit": "7eed59fcc9155e7f669a82128153be7593d4ffb3",
+ "sourceCommit": "b6332a00160a73345447168e255ead6d0064b36a",
  "records": [
   {
    "id": "asset-use-design",
@@ -5576,6 +5576,91 @@
     "anchor": "s50-human-voice-not-from-light-fx"
    },
    "example": "灯徒变为光影后仍是短促轻哑的声音，器物的高鸣属空场；角色声不因发光变成同频金属。"
+  },
+  {
+   "id": "s51-asymmetry-recoverable-across-views",
+   "route": "b1",
+   "title": "让人物远处也能靠外形辨认",
+   "when": "同群主角服装同色且近景脸离开画面。",
+   "steps": [
+    "在原角色身份允许范围选一处外剪影差异，三视图按人物自身左右标示，别靠前景特写或换颜色。"
+   ],
+   "acceptance": "去颜色、去脸仍有稳定外形区分。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s51-asymmetry-recoverable-across-views"
+   },
+   "example": "一人窄肩短坎肩、下缘斜收，另一人宽肩长褂、后摆平直。长褂的袋始终在人物自身左肋；图面换边，衣片不换边，背面未露就不补袋。"
+  },
+  {
+   "id": "s51-seam-origin-at-armhole",
+   "route": "b2",
+   "title": "同一条袖缝画过肩侧和背",
+   "when": "三视图有一条斜袖缝会越过轮廓。",
+   "steps": [
+    "先定袖窿上的真正起止点，前侧背分别画可见段；被遮掉不等于中止，不复制一条假缝。"
+   ],
+   "acceptance": "把纸人转一圈，缝不会跳肩或多一条。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s51-seam-origin-at-armhole"
+   },
+   "example": "斜缝从肩背外端绕到上臂内侧，前视只露袖口上方的尾段。"
+  },
+  {
+   "id": "s51-carry-method-changes-cutout",
+   "route": "b3",
+   "title": "道具携带姿态改变识别口",
+   "when": "同一件随身物藏入衣侧后只露一角。",
+   "steps": [
+    "从原有实体保留露出部位和挂点，给单独资产和穿戴关系，别把道具画进永久布纹。"
+   ],
+   "acceptance": "取下不留轮廓贴痕，佩戴仍认同一物。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s51-carry-method-changes-cutout"
+   },
+   "example": "佩夹挂在窄环后，松开时可完整看见三角尾，挂回只留三角尖。"
+  },
+  {
+   "id": "s51-speaker-seat-with-audible-barrier",
+   "route": "b4",
+   "title": "给不出镜的座位留声源方位",
+   "when": "两人隔一层隔断讲话且只看得到听者。",
+   "steps": [
+    "场景用同一稳定遮挡面标出双方实际站位和声音出路；不靠新增人物卡或旁边的名字标牌。"
+   ],
+   "acceptance": "复用场资产能说明声来自内外哪边。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s51-speaker-seat-with-audible-barrier"
+   },
+   "example": "隔窗背面置发声人的桌，听者站窗内脚灯旁，窗顶留一段开缝。"
+  },
+  {
+   "id": "s51-thought-channel-keeps-same-timbre",
+   "route": "b5",
+   "title": "心声和外话不变成两套人声",
+   "when": "同角在项目中兼有内心声与外放台词。",
+   "steps": [
+    "以一套实际音色为基准，仅区分嘴部是否表演、距离和同场角色是否可听；不靠极端音效辨认。"
+   ],
+   "acceptance": "关掉音效仍是同一角色，别人不对心声答话。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s51-thought-channel-keeps-same-timbre"
+   },
+   "example": "关门前说别等我，关门后同音色以近听的干声说未寄出的心声。"
   }
  ]
 }

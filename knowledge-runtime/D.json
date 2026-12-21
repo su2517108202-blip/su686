@@ -1,5 +1,5 @@
 {
- "sourceCommit": "7eed59fcc9155e7f669a82128153be7593d4ffb3",
+ "sourceCommit": "b6332a00160a73345447168e255ead6d0064b36a",
  "records": [
   {
    "id": "h3-ref2va-audio-roles",
@@ -6202,6 +6202,96 @@
    },
    "example": "白桦木面被短促红光擦一次，宽纹变暖，指边仍能摸出光滑清漆；源离开后木面归浅黄，不加焦片。",
    "mode": "素材参考"
+  },
+  {
+   "id": "s51-dry-internal-voice-not-in-scene",
+   "route": "d1",
+   "title": "在声画成稿标清谁听得到",
+   "when": "同一段有内心声及正常现场话。",
+   "steps": [
+    "把内心声写成仅观众可听的主观近声，无嘴型，无同场响应；现场发声则从实际位置出声并可被听者接收。"
+   ],
+   "acceptance": "成片既不配口型，也不让他人对心声抢答。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s51-dry-internal-voice-not-in-scene"
+   },
+   "example": "镜头看她把票压在桌下，嘴唇不动，观众近听她想别回头；门边人照样摆椅，无反应。",
+   "mode": "镜头写作"
+  },
+  {
+   "id": "s51-decision-through-friction",
+   "route": "d1",
+   "title": "用阻力变化拍出情绪克制",
+   "when": "分镜的内敛情绪已有明确接触动作。",
+   "steps": [
+    "译写接触动作的速度变化和材质反馈，声画不同时喊情绪标签；只照具体分镜结果。"
+   ],
+   "acceptance": "不用夸张表情仍能看出迟缓和控制。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s51-decision-through-friction"
+   },
+   "example": "指腹顺柜沿滑，遇磨损处慢下来，木面轻响一下；直到人离开手才抬起。",
+   "mode": "镜头写作"
+  },
+  {
+   "id": "s51-fabric-anchor-consistency-not-texture-flood",
+   "route": "d2",
+   "title": "高亮时让衣服的真结构当识别点",
+   "when": "一正一背跨段光差大且衣料不同。",
+   "steps": [
+    "绝对袖缝、开口和衣长不改，临时回照只写落面；别把染亮带说成换衣。"
+   ],
+   "acceptance": "去特效仍是同一三视穿着关系。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s51-fabric-anchor-consistency-not-texture-flood"
+   },
+   "example": "右肩短片压在袖缝之外，转背后一线冷映沿短片上沿滑走，另一侧长袖一直垂到手背。",
+   "mode": "素材参考"
+  },
+  {
+   "id": "s51-mouth-turn-visible-speech-handoff",
+   "route": "d1",
+   "title": "换说话人前留下可听的停顿",
+   "when": "前后两个人在一个转镜里轮流谈话。",
+   "steps": [
+    "明确上一句在哪里结束及下一句从另一处起，转镜中保留听者不说话的动作，避免两句口型串人。"
+   ],
+   "acceptance": "逐句能标唯一说话人，转身不触发代说。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s51-mouth-turn-visible-speech-handoff"
+   },
+   "example": "门内一声行说完，走廊只剩移动包带的摩擦，镜头随包带转向持包人口边，他答明早。",
+   "mode": "镜头写作"
+  },
+  {
+   "id": "s51-eyes-reflect-not-switch-intent",
+   "route": "d1",
+   "title": "微表情要能看出先后而非光变",
+   "when": "已有从怀疑到松动的眼神变化且画面同时有光变。",
+   "steps": [
+    "把视线的实际落点和停留先说清，再说明眼部表面回照；不以虹膜换色模拟情绪。"
+   ],
+   "acceptance": "停格能看出视线转移，并能分辨回照不是改瞳。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s51-eyes-reflect-not-switch-intent"
+   },
+   "example": "听者眼先落在合扣，看到扣舌反向才移去对方手腕；侧灯降亮只缩去一道水光。",
+   "mode": "镜头写作"
   }
  ],
  "sceneEffectCards": [

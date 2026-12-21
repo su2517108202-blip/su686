@@ -1,5 +1,5 @@
 {
- "sourceCommit": "7eed59fcc9155e7f669a82128153be7593d4ffb3",
+ "sourceCommit": "b6332a00160a73345447168e255ead6d0064b36a",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -8061,6 +8061,91 @@
     "anchor": "s50-commitment-before-brightness"
    },
    "example": "抄录人先抽出护住同伴的牌，天窗随后亮白；退光后空着的挂点和他仍提着的旧牌昭示选择没有撤回。"
+  },
+  {
+   "id": "s51-emotion-displaced-task",
+   "route": "a1",
+   "title": "让失落改变手头的事",
+   "when": "原作压住悲伤不让人物说破。",
+   "steps": [
+    "让日常任务先顺手进行，再让情绪改变一个动作的力度或完成度；动作代说但不补新原因。"
+   ],
+   "acceptance": "无声播放仍可分辨常态与中断。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s51-emotion-displaced-task"
+   },
+   "example": "纸匠照例把两只杯摆平，收到退信后，把第二只杯转半圈又收回柜里。"
+  },
+  {
+   "id": "s51-imagination-not-confession",
+   "route": "a2",
+   "title": "心声不是当面承认",
+   "when": "原作的内心念头与对人说的话相反。",
+   "steps": [
+    "保留只有观众知道的内容；关键处用暗地选择或未完成的动作替代逐句旁白，不让对手凭空知情。"
+   ],
+   "acceptance": "后续人物仅依据他真正听见或看见的事。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s51-imagination-not-confession"
+   },
+   "example": "她准备好写给弟弟的退票单，面对售票员却只问月底的车次。"
+  },
+  {
+   "id": "s51-two-listeners-different-stakes",
+   "route": "a3",
+   "title": "同一句消息在两个人身上后果不同",
+   "when": "一句告知同时让一人轻松一人要掩饰。",
+   "steps": [
+    "分别设计各自策略产生的外部后果，台词只播一次。"
+   ],
+   "acceptance": "同一句话没有被复述，两个反应仍各自可信。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s51-two-listeners-different-stakes"
+   },
+   "example": "宣读休店时老板松开钥匙扣，店员趁响声把寄存号牌压进账本。"
+  },
+  {
+   "id": "s51-resentment-survives-reconciliation",
+   "route": "a4",
+   "title": "道歉之后不立刻恢复习惯",
+   "when": "角色表面和解而原作关系仍疏远。",
+   "steps": [
+    "找之前的亲密小惯例作对照，最后留一个没有恢复的行为，不代写人物彻底原谅。"
+   ],
+   "acceptance": "情节能见到和解，动作又留有未愈之处。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s51-resentment-survives-reconciliation"
+   },
+   "example": "两人和好后并排下楼，她仍把钥匙递给对方让他自己开门，不再抢先替他开。"
+  },
+  {
+   "id": "s51-emotional-inference-from-withheld-help",
+   "route": "a3",
+   "title": "迟来的帮助也能写迟疑",
+   "when": "原作没有明说犹豫但帮助确实迟到。",
+   "steps": [
+    "保留能从原作判断的机会和迟到结果；删掉不能证实的心理标签，不替人物定唯一动机。"
+   ],
+   "acceptance": "观察者可以解释行为，改编不装作读心。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s51-emotional-inference-from-withheld-help"
+   },
+   "example": "木匠两次听见下层喊借梯，先把梯抵在墙内，第二次听响后才推出去。"
   }
  ]
 }

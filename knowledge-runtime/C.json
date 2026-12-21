@@ -1,5 +1,5 @@
 {
- "sourceCommit": "7eed59fcc9155e7f669a82128153be7593d4ffb3",
+ "sourceCommit": "b6332a00160a73345447168e255ead6d0064b36a",
  "records": [
   {
    "id": "genre-action-design",
@@ -6207,6 +6207,91 @@
     "anchor": "s50-space-boundary-after-halo-spread"
    },
    "example": "栈台近侧横栏先亮，向外照的光映到开井沿，碎片都落在栏内；下段从外廊远望仍认得栏内的痕。"
+  },
+  {
+   "id": "s51-anticipatory-listener-reaction",
+   "route": "c1",
+   "title": "先分清反应是期待还是听见",
+   "when": "听者动作可能在对白之前开始。",
+   "steps": [
+    "标明动作是否因已听到的内容才变化，先发生的动作不要剪成对还没说出口的回答。"
+   ],
+   "acceptance": "动作起点与声音转折能按序标出。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s51-anticipatory-listener-reaction"
+   },
+   "example": "听者已伸手拿帽，听到取消才松开带扣。"
+  },
+  {
+   "id": "s51-listener-gives-action-not-mouth",
+   "route": "c2",
+   "title": "听者用手势答话不代说",
+   "when": "画面切到听者而说话连续。",
+   "steps": [
+    "在同段给说话源连续声与听者独立回应动作，不要求听者完全不动，但不要形成回答的嘴部表演。"
+   ],
+   "acceptance": "镜头换人后声音所有权没换，听者动作有信息。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s51-listener-gives-action-not-mouth"
+   },
+   "example": "编辑的原声不停，画面见取件人拢回刚推出的稿纸，指尖一停再收。"
+  },
+  {
+   "id": "s51-visible-tension-via-contact",
+   "route": "c4",
+   "title": "紧张给到具体接触面",
+   "when": "情绪只能由面外小动作传递。",
+   "steps": [
+    "选择已存在的接触面，排压力或控制力变化及其可见后果；不添不相干手抖或夸张表情。"
+   ],
+   "acceptance": "观众能指出力施在哪里以及被克制的动作。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s51-visible-tension-via-contact"
+   },
+   "example": "桌下原握皮夹的手松一指，皮夹倾斜，里面的收据只滑出一寸便被按停。"
+  },
+  {
+   "id": "s51-costume-anchor-supports-cut",
+   "route": "c5",
+   "title": "不同景别沿同一服装结构接切",
+   "when": "角色在背侧全景进入无脸局部镜头。",
+   "steps": [
+    "前后帧选同一个接缝或结构当证据，保留运动出入方向；别以接缝代替动作故事。"
+   ],
+   "acceptance": "不利用五官也能确认是同人做完递交。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s51-costume-anchor-supports-cut"
+   },
+   "example": "从背景走来时右肩翘起异形袖，过肩切近让同一袖缝越过栏杆再露出递卡动作。"
+  },
+  {
+   "id": "s51-unspoken-beat-cannot-cue-other",
+   "route": "c1",
+   "title": "内心犹豫不是对手的动作口令",
+   "when": "内心声将与对手反应在同一段相邻。",
+   "steps": [
+    "用对手确实看到的物理变化作为进场点，内心声仅属于观众视角。"
+   ],
+   "acceptance": "拿掉内声轨，其他人的动作因果不变。",
+   "boundary": "",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s51-unspoken-beat-cannot-cue-other"
+   },
+   "example": "内声说还是不交，伙计直到她手从柜口收回才合起抽屉。"
   }
  ]
 }
