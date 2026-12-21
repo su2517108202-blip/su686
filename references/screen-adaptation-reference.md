@@ -92,6 +92,7 @@
 - **适用场景**：同一往返在异变前后各发生一次，障碍只影响返回方向 → [先拍原路能返回，才能看懂哪一段回不去了](#ordinary-return-fails-after-shift)
 - **适用场景**：原稿关键发现只有站在高处或转角后才能看见，开场压缩易让人误认此前就已知道 → [第一眼看到变化前，先给观众实际能看见它的位置](#first-proof-needs-usable-eyeline)
 - **适用场景**：原作先有固定回应方式，此次信号由别的既有物件响应 → [先建立信号由谁接，再拍接收者变了](#ordinary-signal-answered-by-unexpected-object)
+- **适用场景**：原作两个人争的是同一对象，却因分开引入容易被观众当作两件事 → [开头先让两人碰到同一件东西，再分出他们各自想做什么](#show-shared-object-before-split-purposes)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -175,6 +176,7 @@
 - **适用场景**：两处场景之间路程可略，但原稿携带物的朝向变化影响后续 → [省掉路程，保住携带物为何换了方向](#skip-journey-keep-carried-orientation)
 - **适用场景**：原稿数次准备重复，其中一个样品被弃用且后续准入靠此区分 → [准备段可以压短，被明确弃用的旧样不能自动恢复](#compress-setup-leave-sample-rejected)
 - **适用场景**：原稿多次核查时间，其中两份记录的独立来源才支撑结论 → [合并重查，别把独立证据变成同一份抄件](#compress-crosschecks-retain-independent-origin)
+- **适用场景**：原作逐一找过多个位置，只有一处明确查过且空着决定下一场去哪 → [搜索可以合并，后续要排除的那一区不能跳过](#merge-search-but-retain-negative-area)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -343,6 +345,8 @@
 - **适用场景**：原稿先给空位，人物随即调查，具体原因另场才确认 → [发现空位只写缺席，不让反应证明失踪原因](#reaction-to-missing-person-not-a-clue)
 - **适用场景**：原作更正仅被部分角色听见，未听者接下来仍按旧信息行动 → [纠正信息只到一个人，另一个人的误动作仍成立](#correction-spoken-to-one-kept-from-another)
 - **适用场景**：原稿手势给方向却不确定指的是哪一对象，这个不确定影响选择 → [指过去只是示意方向，不替手势补出目标](#gesture-not-answer-when-direction-ambiguous)
+- **适用场景**：原作同一人报告两条信息，只有第一条是他亲历所知 → [复述里混了亲眼所见和转述，不给两者同等画面证明](#separate-direct-experience-from-reported-detail)
+- **适用场景**：原稿台下约定和台上执行分开，后续冲突依赖旁人只看见行为 → [按私下约定行动，但不把约定内容公开给在场所有人](#public-action-keeps-private-instruction-hidden)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -442,6 +446,7 @@
 - **适用场景**：末段把必要物件备齐，但原稿把使用决定留在后续 → [结尾只让东西已备齐，不抢写主人公真的使用](#final-object-ready-owner-not-committed)
 - **适用场景**：本集末段角色顺序互换已兑现转折，原稿没有新障碍 → [结尾切在两人的相对位置翻过来，不另造拦路噱头](#conclude-local-reversal-not-new-obstacle)
 - **适用场景**：原稿确认变化维持一段时间，但未证实不会复发 → [终场只兑现保持了多久，不提前宣布状态永久解除](#close-on-duration-not-final-outcome)
+- **适用场景**：本集解决的是取得入口条件，原稿还未让人物实际进入 → [结尾只给通行条件恢复，不提前演人物已经通过](#end-on-returned-access-not-entry)
 
 ## 影视改编案例正文
 
@@ -6993,6 +6998,91 @@
 
 <!-- end:close-on-duration-not-final-outcome -->
 
+<a id="show-shared-object-before-split-purposes"></a>
+### 开头先让两人碰到同一件东西，再分出他们各自想做什么
+
+**何时选用。** 原作两个人争的是同一对象，却因分开引入容易被观众当作两件事。
+
+**写法。** 先留一拍让两人的动作都落到已有对象，再分别交代一人阻止、一人准备行动；不先旁白概括关系。
+
+**原创例。** 交接桌上只有一份名单，一人按住名单，另一人已经把登记笔移到签名格。
+
+**验收。** 静音能看出两人围绕同一物件、行为目的不同。
+
+**边界。** 动作必须来自已设冲突，不临时增加抢夺。
+
+[出处与证据边界](#source-show-shared-object-before-split-purposes)（核查用）
+
+<!-- end:show-shared-object-before-split-purposes -->
+
+<a id="merge-search-but-retain-negative-area"></a>
+### 搜索可以合并，后续要排除的那一区不能跳过
+
+**何时选用。** 原作逐一找过多个位置，只有一处明确查过且空着决定下一场去哪。
+
+**写法。** 缩成一个空间扫视和一个实际查看；从能判断完整性的角度给空位，再接原作下一处。
+
+**原创例。** 其余抽屉快速略过，桌下那格拉到尽头且确实为空，角色才转向柜顶。
+
+**验收。** 能确认查的是指定区域，而非镜头没拍全。
+
+**边界。** 不能把没查过的角落算作已排除。
+
+[出处与证据边界](#source-merge-search-but-retain-negative-area)（核查用）
+
+<!-- end:merge-search-but-retain-negative-area -->
+
+<a id="separate-direct-experience-from-reported-detail"></a>
+### 复述里混了亲眼所见和转述，不给两者同等画面证明
+
+**何时选用。** 原作同一人报告两条信息，只有第一条是他亲历所知。
+
+**写法。** 给亲历信息可核的当场记忆或物证；第二条保留发生在对话当下，不直接切成已证实的过去画面。
+
+**原创例。** 库管摊出自己手上的湿登记纸；他提到邻室也漏水时仍停在当前屋里。
+
+**验收。** 观众能分清哪条有实物，哪条仍只是报告。
+
+**边界。** 不用贬低报告者或新增有人撒谎的暗示。
+
+[出处与证据边界](#source-separate-direct-experience-from-reported-detail)（核查用）
+
+<!-- end:separate-direct-experience-from-reported-detail -->
+
+<a id="public-action-keeps-private-instruction-hidden"></a>
+### 按私下约定行动，但不把约定内容公开给在场所有人
+
+**何时选用。** 原稿台下约定和台上执行分开，后续冲突依赖旁人只看见行为。
+
+**写法。** 先把原约定限制在原知情者范围，公开场只展示可观察动作；给旁人反应时不让其复述未听见的约定。
+
+**原创例。** 两人在后台约好换次序；上台后观众只见原本后出场的人先拿起节目牌。
+
+**验收。** 公开场各方只对可见变化反应。
+
+**边界。** 原稿明确有旁听者时不能删去这份知情。
+
+[出处与证据边界](#source-public-action-keeps-private-instruction-hidden)（核查用）
+
+<!-- end:public-action-keeps-private-instruction-hidden -->
+
+<a id="end-on-returned-access-not-entry"></a>
+### 结尾只给通行条件恢复，不提前演人物已经通过
+
+**何时选用。** 本集解决的是取得入口条件，原稿还未让人物实际进入。
+
+**写法。** 将归还凭件或移除既有阻挡作为末个证据；人物停在原边界，不切入里面的空间。
+
+**原创例。** 管理员把借阅卡推回，记录灯恢复常态，来客停在门线外。
+
+**验收。** 能看出现在可以进，却没有进。
+
+**边界。** 原稿若特意留下拒绝或实际通过，必须保留。
+
+[出处与证据边界](#source-end-on-returned-access-not-entry)（核查用）
+
+<!-- end:end-on-returned-access-not-entry -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -9077,6 +9167,31 @@
 
 <a id="source-close-on-duration-not-final-outcome"></a>
 ### 终场只兑现保持了多久，不提前宣布状态永久解除
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-show-shared-object-before-split-purposes"></a>
+### 开头先让两人碰到同一件东西，再分出他们各自想做什么
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-merge-search-but-retain-negative-area"></a>
+### 搜索可以合并，后续要排除的那一区不能跳过
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-separate-direct-experience-from-reported-detail"></a>
+### 复述里混了亲眼所见和转述，不给两者同等画面证明
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-public-action-keeps-private-instruction-hidden"></a>
+### 按私下约定行动，但不把约定内容公开给在场所有人
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-end-on-returned-access-not-entry"></a>
+### 结尾只给通行条件恢复，不提前演人物已经通过
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
