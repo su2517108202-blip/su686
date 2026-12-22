@@ -1,5 +1,5 @@
 {
- "sourceCommit": "867539fcf9fb17adcfc075994cdd81622003a87f",
+ "sourceCommit": "c189762e2a7c8ae05c566fb01d0cda8746838ee3",
  "records": [
   {
    "id": "genre-action-design",
@@ -7227,6 +7227,91 @@
     "anchor": "s62-hold-default-exit-to-prove-deliberate-reroute"
    },
    "example": "停电剧场里，值班员已把手搭在明亮出口的横杆上；她听见后台发出一声短促应答，松手转向另一侧，用微亮的脚灯走回幕边。原出口留在背景，转向是选择而非迷路。"
+  },
+  {
+   "id": "s63-transfer-frame-center-through-group-reorientation",
+   "route": "c1",
+   "title": "构图里的中心换人时，把让位拍出来",
+   "when": "同一场戏的指挥权或主动权有明确交接，仅剪成新人物特写会像导演忽然换主角。",
+   "steps": [
+    "先用群体朝向建立旧中心；交接的一拍留在合景，看旧中心撤出、其他人先后转向，再给新中心单独镜头。"
+   ],
+   "acceptance": "静音能说清是主动交班还是被挤出中心。",
+   "boundary": "不把临时发言拍成接任；群像只留说明关系所需人数。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s63-transfer-frame-center-through-group-reorientation"
+   },
+   "example": "合唱彩排中，合唱队都看正前方的老师。老师把谱架推给台侧学生并退回队伍，第一排先改朝向，后排跟着让出视线，才切学生抬手。"
+  },
+  {
+   "id": "s63-high-low-clash-shifts-common-landing-point",
+   "route": "c2",
+   "title": "让高处的优势在一个共同落点上失效",
+   "when": "虚构交锋双方分在高低两处，而一方的反制改变共同落点，不是单纯把另一方推远。",
+   "steps": [
+    "先在侧面大景连起上方、下方和落点；让原本可预判的落点在双方回应后移动，从同一侧看清先变的是落点、后变的是站位，最后才留近景确认结果。"
+   ],
+   "acceptance": "去掉光色仍能分清是谁改变哪一处空间关系，并理解退回不是凭空发生。",
+   "boundary": "只用原设定已有的落点与偏转；不增加能力，不在 C 写粒子或材质参数。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s63-high-low-clash-shifts-common-landing-point"
+   },
+   "example": "悬岛间上方角色落下月影，底下角色转动浮盘，月影原该罩住台心，却跟着盘沿偏到空桥。高处角色失去落点，收势退回悬岛边。"
+  },
+  {
+   "id": "s63-same-objective-meets-next-obstacle-across-location-cut",
+   "route": "c3",
+   "title": "换空间不换任务，用两处不同的阻力说明同一目标",
+   "when": "角色在连续两处做同一件事，但照搬路线会拖慢，跳过去又可能看不懂目标为何没完成。",
+   "steps": [
+    "前一场留在阻力迫使角色带着任务离开的一拍；下一场先拍角色用同一目的面对另一种阻力，不重演起步，稍后才补新空间。"
+   ],
+   "acceptance": "观众知道还在搬同一幅画、为什么改走、下一处又难在哪儿。",
+   "boundary": "若新场景已经换了目标，不能用表面动作相似强接。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s63-same-objective-meets-next-obstacle-across-location-cut"
+   },
+   "example": "社区办展，搬画者推大型画框到窄门发现通不过；切到侧厅，先见他抬高画框避开低扶手，随后才出现已走到的货梯口。"
+  },
+  {
+   "id": "s63-eyeline-identifies-goal-side-view-reveals-distance",
+   "route": "c4",
+   "title": "用主观镜头确认距离后，客观镜头再兑现行动",
+   "when": "一步能否够到、赶上或跨过，是本场悬念；主观镜头的表面压缩可能误导实际距离。",
+   "steps": [
+    "先用角色目线指定要到的点；再回斜侧或合景，同时看见出发位置和目标，留出实际距离。只让第二个视点兑现行动效果，不在同段重复尝试。"
+   ],
+   "acceptance": "第一眼知道目标，第二眼知道为何不能直接到达，交接关系不靠解释。",
+   "boundary": "空间没有距离疑问时直接拍结果，不把正常行动拆成两镜。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s63-eyeline-identifies-goal-side-view-reveals-distance"
+   },
+   "example": "台上主持人望见落在第一排的提示卡；低视点看卡仿佛很近，回侧面才见台阶被落下的幕布挡住。她停在台缘，从站在阶下的同伴手里接回卡。"
+  },
+  {
+   "id": "s63-offscreen-cause-sends-visible-order-through-foreground",
+   "route": "c6",
+   "title": "画外的变化要先碰到画内世界，再给真正的来处",
+   "when": "叙事暂时不宜见到原因，但需要可信地感觉到画外事件正在逼近。",
+   "steps": [
+    "把原场景已建立且会受影响的物件留在前景；先看受影响的方向与先后，再切到来源和反应。同段只留能指向来源的一两个受影响对象。"
+   ],
+   "acceptance": "静音也能看出先从哪一侧发生，揭晓时方向和时间对得上。",
+   "boundary": "没有物理或设定依据时不用；不要把无关小物拍成虚假伏笔。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s63-offscreen-cause-sends-visible-order-through-foreground"
+   },
+   "example": "温室经理仍在对单，前景一排挂签从远门一端依次翻面，最靠近本人的最后才动；切去远门，正好见搬运车把半开推门顶住，走廊气流方向与前镜相符。"
   }
  ]
 }

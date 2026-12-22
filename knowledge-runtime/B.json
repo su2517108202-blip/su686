@@ -1,5 +1,5 @@
 {
- "sourceCommit": "867539fcf9fb17adcfc075994cdd81622003a87f",
+ "sourceCommit": "c189762e2a7c8ae05c566fb01d0cda8746838ee3",
  "records": [
   {
    "id": "asset-use-design",
@@ -6596,6 +6596,91 @@
     "anchor": "s62-looped-water-curtain-keeps-slot"
    },
    "example": "雾港展厅的横槽沿哑黑石架落下一片细水，偏青天光在左边缘形成窄亮，地面回照止于已有排水缝；水停时只剩同一排深口与湿带。"
+  },
+  {
+   "id": "s63-close-whisper-keeps-known-cadence",
+   "route": "b1",
+   "title": "争吵后压低声音，保留角色原本的句尾归宿",
+   "when": "同一人先公开争辩，稍后只对近旁一人低声说话；本场低声容易被做成另一音色。",
+   "steps": [
+    "用同一句短语记录常态和压声两版，保留共鸣落点及末音落势；压声只降低响度、减少抛向远处的力度，关键词仍咬清，不追加气声或磁性等另一声纹。"
+   ],
+   "acceptance": "调平响度后仍听得出同一人，复听可以区分公开和近距说话。",
+   "boundary": "原稿明确伪声或失声时不强行还原常态，不改对白归属。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s63-close-whisper-keeps-known-cadence"
+   },
+   "example": "旧剧院馆长先对台口说「名单先留下」，离开台口后对身旁助理低声重复，仍把「下」字的尾音落稳，只把句中重音收近。"
+  },
+  {
+   "id": "s63-velvet-nap-unifies-dress-and-shoes",
+   "route": "b2",
+   "title": "有厚度的绒面先定顺毛方向，用鞋和饰物稳住全身明暗",
+   "when": "贵重礼装用灯下会变深浅的绒面，转背时容易像换一套颜色。",
+   "steps": [
+    "定面料底色、毛向与分片：主体沿肩到下摆顺毛，允许转面显明暗但不换色；装具用同冷暖的细哑金属，鞋取同明度的哑面皮，以鞋头比例接礼装下摆，不把绒料、金边全部复制到鞋与扣。"
+   ],
+   "acceptance": "正侧背对上衣片和同一固定扣，撤光后仍是一种底色；全身远看不被饰物拆成色块。",
+   "boundary": "已锁面料不改为绒面，不把毛向差写成变色能力。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s63-velvet-nap-unifies-dress-and-shoes"
+   },
+   "example": "旧都会音乐厅领奏员穿墨绿绒长衣，后背转向灯外时变深，不发蓝；腰侧留一枚窄哑铜扣，鞋用低跟深墨皮，方圆头刚露在直下摆前。"
+  },
+  {
+   "id": "s63-hard-insert-flexes-soft-bag",
+   "route": "b3",
+   "title": "布袋里的硬物先定投影轮廓，不把内物永久印到袋面",
+   "when": "剧情用包内实体的鼓形提示里面有什么，稍后要取出实物。",
+   "steps": [
+    "先做独立内物的长宽、硬角与拿取方向，再让布袋在承压处变形，空袋状态松回原剪裁；开口和扣结在两态保持同一位置。"
+   ],
+   "acceptance": "袋形与匣能互相解释；取出后无盒影贴图，袋的固定缝没移动。",
+   "boundary": "原作没有取出时不自加开包，不补匣内物或识别文字。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s63-hard-insert-flexes-soft-bag"
+   },
+   "example": "山间抄录员的扁木匣藏在斜纹果袋里；挂着时硬角托住袋底左端，抽出匣后原突角消失，只剩同一袋底的软折缝。"
+  },
+  {
+   "id": "s63-wet-paving-invariant-joints",
+   "route": "b4",
+   "title": "同一铺石地从干到湿，认场靠石缝而不是反射长度",
+   "when": "室外庭院在雨前雨后反复出现，水面倒影会掩盖原路面。",
+   "steps": [
+    "锁石片排列、排水坡和一处固定磨圆边，湿亮只沿已有低位扩散，高点保留粗糙短光。反打先对石缝，再按视角换反射长度，不改积水相对排水口的位置。"
+   ],
+   "acceptance": "忽略倒影，从两端都能对回同一折缝和坡向，人仍沿原路径通过。",
+   "boundary": "不增设新排水槽、雨量细节或因积水自动封路。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s63-wet-paving-invariant-joints"
+   },
+   "example": "城南老校院雨前见紫灰石板中一道折缝；雨后浅水贴北侧沟边，折缝靠高的一截仍发哑，远侧窗影只落在平水内。"
+  },
+  {
+   "id": "s63-cycle-grille-shadow-fixed-mask",
+   "route": "b5",
+   "title": "循环投下的栅影，固定的是遮光件而非地上光纹",
+   "when": "同一光效随重复经过固定格片而出现，地上条纹随姿态变化但不是另一个实体。",
+   "steps": [
+    "锁格片缺齿和入光侧，写清条影只在实际受光区域里读得出；亮态保留一处局部回照，停光只剩同一遮光件和正常底色。不给条影独立资产编号。"
+   ],
+   "acceptance": "看亮态能从缺齿位置解释宽亮；看暗态仍能定位格片和原来受光的踏面。",
+   "boundary": "不增设阵法或将地上的短光误称损伤。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s63-cycle-grille-shadow-fixed-mask"
+   },
+   "example": "古观测亭的铜月格在冷光经过时，将踏面切为几条银窄段，缺齿对应一段宽亮；光退后仍认得同一缺齿，踏面没有白色实体刻线。"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "sourceCommit": "867539fcf9fb17adcfc075994cdd81622003a87f",
+ "sourceCommit": "c189762e2a7c8ae05c566fb01d0cda8746838ee3",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -9081,6 +9081,91 @@
     "anchor": "s62-delay-acts-by-maintaining-support"
    },
    "example": "两人各扶一端歪斜的旧牌，谁都没先抽手。后来的馆员把支架托到牌下时，手腕发抖的那位才松开，另一人紧接着把牌扶正。"
+  },
+  {
+   "id": "s63-expired-authority-same-request-no-response",
+   "route": "a3",
+   "title": "借来的一时身份到期，用同一个称呼失效来演",
+   "when": "原作人物曾临时以某种身份办事，期限过后身份不再被承认，但他本人没有改变。",
+   "steps": [
+    "保留同一人先后提出同类请求的两个结果。把原文使权限失效的事实放在两次之间；然后让对方按新状态行动，不用独白重新讲完整身份史。"
+   ],
+   "acceptance": "不用重念旧职务，观众也能分清期限结束、原来就是假身份和被人背叛三回事。",
+   "boundary": "若是人情转变而非身份到期，不把它编进制度规则。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s63-expired-authority-same-request-no-response"
+   },
+   "example": "客席领唱提前来时，合唱队按他的手势起声；临时替任结束后，他在下一次排练抬手，众人仍翻谱，直到原领唱示意才开口。"
+  },
+  {
+   "id": "s63-answer-and-later-verification-different-beats",
+   "route": "a2",
+   "title": "省略第二次询问，保留答案为何只能在此刻被验证",
+   "when": "原稿早给了一个答案，人物又问过一次，但真正的验证要等到某项可见条件出现。",
+   "steps": [
+    "留首次答案及原稿的限制；第二次问答若无新信息，可用实际条件出现与人物拿它核对替换。不要把等证据写成角色不记得答案。"
+   ],
+   "acceptance": "能指出什么时候答过、什么时候验过，两者不重合仍不打断剧情。",
+   "boundary": "真实验证条件不明，就保留角色的原始不确定，不自造结论。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s63-answer-and-later-verification-different-beats"
+   },
+   "example": "修表匠先告知钟会在工作结束时自己轻敲一下。学徒后来不再问是否修好，而是等摆轮重新连走，看到小锤落下才把钟递给客人。"
+  },
+  {
+   "id": "s63-parallel-tasks-compete-for-one-passage",
+   "route": "a3",
+   "title": "两个动作正好撞在同一处，留住谁必须为谁改节奏",
+   "when": "原作有两人各自继续不同任务，其中一个动作意外占住另一个下一步要用的位置或时机。",
+   "steps": [
+    "各留一个动作正在推进的证据，再写占用同一处发生在哪一拍。让被挡的人真正改迟、改快或改手，以原稿那个具体代价承接。"
+   ],
+   "acceptance": "观众能追到两件事如何自然相遇、谁调整了节奏，而非感觉事件刻意逐个排队。",
+   "boundary": "不为了制造碰撞擅自合并原本不相干的地点或时间。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s63-parallel-tasks-compete-for-one-passage"
+   },
+   "example": "两名布展人忙不同展台。一人正把伸出的支架收回，另一人已推着玻璃画框到窄口，只好停住车，等腾出口后从原路继续。"
+  },
+  {
+   "id": "s63-next-episode-keeps-fact-not-interpretation",
+   "route": "a4",
+   "title": "续集开场接受上一集的后果，但不接受旁人的定性",
+   "when": "上集已发生一件不容否认的事，同时某人给它下过判断；下集行动仍沿用事实，却不沿用那句判断。",
+   "steps": [
+    "新场先写仍不可逆的实际结果，然后让人物按同一事实采取不同于上集定性的动作。既不重演事实，也不凭新态度抹掉后果。"
+   ],
+   "acceptance": "分得清什么是已定事实、什么只是上一集人物的说法。",
+   "boundary": "不补反驳台词或抢答新动机；只依原稿当前行动表达差别。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s63-next-episode-keeps-fact-not-interpretation"
+   },
+   "example": "上集撤下巡演名单后，有人认定小鼓手不再来。下集名单仍撤着，小鼓手却准时把借用的鼓归位，未要求复演。"
+  },
+  {
+   "id": "s63-visible-contact-bridges-obscured-action",
+   "route": "a3",
+   "title": "异象遮住主角动作时，保留仍可证明他在做事的接点",
+   "when": "原文的重要动作在异象遮挡中持续，观众看不见整个身体，只有一处连着它的实物可辨认。",
+   "steps": [
+    "异象前先留人和物的真实接触。遮挡期间用原文保留的物件位置或受力说明动作仍在继续，散去后从已有进度接，不让角色凭空出现于终点。"
+   ],
+   "acceptance": "身体局部不可见时，动作和控制权仍能追踪，云散不等于动作重启。",
+   "boundary": "不拍原稿明示不可知的动作，也不把静止道具当成有效动作证据。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s63-visible-contact-bridges-obscured-action"
+   },
+   "example": "纸云卷到搬运者胸口以上前，她双手提着卷轴；云里只见轴杆一点点沿原路径抬高。云散之后，卷轴一端已经抵到了架上，另一端还在她手里。"
   }
  ]
 }
