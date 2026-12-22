@@ -1,5 +1,5 @@
 {
- "sourceCommit": "bf96cc54c48359770cab3a0114685a7aaedb3b9f",
+ "sourceCommit": "7bae667fb875d939e43cd45f7b637848e1939b2a",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -8571,6 +8571,91 @@
     "anchor": "s56-end-with-restored-visibility-not-cured-cause"
    },
    "example": "幕上遮字的浅影消失，守馆人能重新数清旧名单；窗边未明来历的暗点仍在。"
+  },
+  {
+   "id": "s57-convergence-keeps-distinct-before-single-after",
+   "route": "a2",
+   "title": "几股异象归为一体，合流前后都要认得出来",
+   "when": "原文不是单纯把同一股力量放大，而是不同来源在关键处合成一个新形态。",
+   "steps": [
+    "留一个最省篇幅的对照，让观众先认清各自来源；合流后不要用概括句带过，保留原稿已有的统一形态和仍能辨认的成分。下一拍从这个单一形态造成的变化继续，不把分开的东西又写回来。"
+   ],
+   "acceptance": "观众能答出哪几样合在一起、最后剩几样，以及合流具体帮了或妨碍了谁。",
+   "boundary": "不给原稿新增合流原理、能力或攻击；原稿只写并排或覆盖时，不改作融合。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s57-convergence-keeps-distinct-before-single-after"
+   },
+   "example": "天井里，铜盆反出一片暖光，湿墙映回一片冷光。两道光重叠，墙上只剩一轮冷边暖心的圆影；守馆人这才看清被圆影圈出的门缝。"
+  },
+  {
+   "id": "s57-visible-change-redirects-next-action",
+   "route": "a3",
+   "title": "大变化后让人改做下一件事，不只留一片惊叹",
+   "when": "原稿异象过后，人物目标未变，但原先的做法、路径或可用物已经变了。",
+   "steps": [
+    "将异象接进原有行动：先写人物原本正在做什么；再呈现同一个对象变得能用或不能用；紧跟人物本来就有的改选。可并掉不改变行动的集体感叹，不删掉说明改选原因的可见变化。"
+   ],
+   "acceptance": "去掉惊叹和解释后，仍能说出哪项现场条件迫使人物改做什么。",
+   "boundary": "原稿只写目击不写后续行动时，不过度推断决定；不把偶然变化改成角色预谋。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s57-visible-change-redirects-next-action"
+   },
+   "example": "两人搬着旧画架走向敞开的廊门；窗纸透亮后，门上的漆痕显出“封存”的旧记；领头人抬手止住画架，转去启用原有的侧廊。"
+  },
+  {
+   "id": "s57-offscreen-cause-visible-proxy",
+   "route": "a3",
+   "title": "看不见变化本体，就保留原作给出的可见响应",
+   "when": "关键变化隔着遮挡、发生在人物知觉之外，或明确规定其本体不可见，但原稿给了外部响应。",
+   "steps": [
+    "从原稿保留一个能前后对照的响应物，写清它原先如何、变化时如何、事后怎样；用这条证据补画面，不替作者展示被遮住的机制。若兼有声响，分别保留可听范围和可见结果。"
+   ],
+   "acceptance": "观众有东西可看、可听，又不会比原稿更早知道变化本体或身份。",
+   "boundary": "不把写实异常夸成发光异象；原稿已明确显影时，不改成全靠间接证据。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s57-offscreen-cause-visible-proxy"
+   },
+   "example": "密室里发生什么没人看见。门外原本轻摇的帘穗忽然横住，屋内铜铃又响一下后停了；守门人只确认屋里有变化，没因此认出是谁。"
+  },
+  {
+   "id": "s57-sound-drops-visible-motion-continues",
+   "route": "a3",
+   "title": "骤静不是画面定格，保留还在继续的那一件事",
+   "when": "原作把声响骤止和仍在继续的可见活动放在同一段，反差本身即是紧张或旁观者察觉的依据。",
+   "steps": [
+    "先确认停的是哪路声音，只切掉那些原本响着的声音；紧接一笔仍在继续的原有运动，让安静和运动并存。下一次声响若由后续事件产生，等到该事件再写，不补旁白填空。"
+   ],
+   "acceptance": "读者能说出哪种声响停了、哪个物体仍在动，且不会误判为时间停止或画面停格。",
+   "boundary": "不抹去原作确认保留的声源，亦不把纯无声的起点改成突然失声。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s57-sound-drops-visible-motion-continues"
+   },
+   "example": "正在放映的旧大厅，投影机的嗡声一下断了。银幕上的手影却仍沿台阶攀上来，第一排的人慢慢松开手里的节目单。"
+  },
+  {
+   "id": "s57-resume-from-unfinished-state",
+   "route": "a4",
+   "title": "隔场续写，用未完成的状态交棒",
+   "when": "两场之间插入另一条线，回来时原事件还在继续，容易被改成重复开场或跳到结果。",
+   "steps": [
+    "离场前留下一个尚未完成、稍后能够辨认的原有状态。回来时给同一对象的下一阶段而非从头重来；如中间已有人动过，只写原稿有证据的变化，不能用口述补出一段不存在的经过。"
+   ],
+   "acceptance": "两场连看不漏关键状态、不重演已经完成的动作，插入场前后的所有权和未完成事项一致。",
+   "boundary": "没有共享对象时不硬造道具，可用原文已有的位置或进度作为交接。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s57-resume-from-unfinished-state"
+   },
+   "example": "登记册翻到折角页时转写门房接信；回馆后仍是这页，右边印泥已揭盖，但最后一栏还没盖章，馆员继续把印章压下。"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "sourceCommit": "bf96cc54c48359770cab3a0114685a7aaedb3b9f",
+ "sourceCommit": "7bae667fb875d939e43cd45f7b637848e1939b2a",
  "records": [
   {
    "id": "asset-use-design",
@@ -6086,6 +6086,91 @@
     "anchor": "s56-voice-formal-ritual-still-ordinary-speaker"
    },
    "example": "典礼时一句称呼分成两节，散场短答仍保持平缓起声和短尾音。"
+  },
+  {
+   "id": "s57-shared-cloak-keeps-cut-and-closure",
+   "route": "b1",
+   "title": "共享一件御寒披衣，穿者改变而衣片不变",
+   "when": "同一件外披确实在体型不同的人物之间传递，后续需要认回这件衣服。",
+   "steps": [
+    "固定门襟、衣长的实体尺寸、可调扣档和一处里外相接的工艺标识。只按穿者肩宽与抬臂余量改变衣片垂落；扣到不同档时，原来的空扣眼仍在。两版均沿用各自人物原有脸和身形。"
+   ],
+   "acceptance": "遮掉人物头部仍能从扣距和压线对回原物，两种身量的下摆单位尺寸一致。",
+   "boundary": "不因披衣换人而转移人物徽识、等级或天气；原剧没发生交接时不增写。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s57-shared-cloak-keeps-cut-and-closure"
+   },
+   "example": "冰原驿站的墨灰短斗篷交给身量更小的访客：原来在腰上的宽铜扣落到胯上，顺势扣紧一档；右前襟内缘的蓝灰压线与肩缝位置对应关系没变。"
+  },
+  {
+   "id": "s57-tonal-satin-narrow-light-edge",
+   "route": "b2",
+   "title": "缎面与哑面同色，划开的是光感不是色盘",
+   "when": "深色同系的正装、礼衣或制服要显精致，又不能依靠金线、对比色和大面积装饰。",
+   "steps": [
+    "用同一底色，规定有方向的低亮缎面只在窄翻领或礼带迎光时成一条连续亮边；相接的精纺主体只出宽而淡的漫光。翻领转背，亮边随朝向减少，接缝和本色不改。"
+   ],
+   "acceptance": "中景能看出面料层次；撤去方向光仍认出两块原衣料，不像衣片凭空换了颜色。",
+   "boundary": "不把任意衣料改为缎面；原稿锁定反光面及布种时仅调整说明。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s57-tonal-satin-narrow-light-edge"
+   },
+   "example": "乐团领队的墨蓝正装用低光缎面翻领配同色细纹呢，侧面灯扫过时仅外翻的一侧留冷窄边，后背仍是墨蓝哑面。"
+  },
+  {
+   "id": "s57-hinged-service-cap-fixed-load-bridge",
+   "route": "b3",
+   "title": "可翻工具盖只移动盖，背面继续留下承力桥",
+   "when": "同一薄型科幻设备要从前操作、从后固定，开盖后容易把壳体画成两件。",
+   "steps": [
+    "先在合拢轮廓上划出能翻的薄盖、承力背桥与不可断的短轴；开启图只让薄盖转过既定角，固定背桥与背面的螺帽间距不变，保持手指或手套实际能触到的净空。"
+   ],
+   "acceptance": "对齐两张图的后侧固定件，唯一形状变化来自盖的旋转，手套有净空且不穿进壳体。",
+   "boundary": "不为好看补额外开关、显示屏或发光能力。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s57-hinged-service-cap-fixed-load-bridge"
+   },
+   "example": "维修标签机的哑银小盖向外掀开，露出贴纸卷的取出口，背面仍能靠双圆帽和中间承力桥认回同一台设备。"
+  },
+  {
+   "id": "s57-unmarked-doors-reveal-depth-anchor",
+   "route": "b4",
+   "title": "无招牌的同层两道门，用门洞深浅分清去处",
+   "when": "同一走廊里两道无字、同色的门都要出现在往返画面，不能用字幕或新道具辨别。",
+   "steps": [
+    "为每一道门定一个常在建筑里的厚度关系：门洞凹在柱线之后或与墙面齐平；给两道门共用的砖缝、踢脚或顶梁做不变基准。反打时按建筑顺序换脸，不跟屏幕左右重排门位。"
+   ],
+   "acceptance": "去掉门牌、人物和临时光线，从两端都认得凹门、齐门及中间柱。",
+   "boundary": "不靠新增门禁、指引文字或虚构通路解释回程。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s57-unmarked-doors-reveal-depth-anchor"
+   },
+   "example": "旧美术馆的展室门和库门都刷雾绿；展室门陷在灰石厚墙里，库门齐平于灰墙，两者始终由同一根短柱隔开。"
+  },
+  {
+   "id": "s57-number-register-shares-voice-anchor",
+   "route": "b5",
+   "title": "同一人读编号与随口说话，留一个共同的声纹锚",
+   "when": "同一普通角色在工作中要分段读数字或专名，闲谈则自然快说，模型容易切成另一位播报员。",
+   "steps": [
+    "先锁一项两种读法都听得到的自然起声或句尾特征；正式读数只改重音落点与数字组间距，闲谈还原原有语流。用一条含专名或短编号的句子和一条中性短句盲听对照。"
+   ],
+   "acceptance": "只听语音能分出工作读法与闲谈，又能判断是同一个人；数字清楚而不变成播报腔。",
+   "boundary": "不改变剧情原有编号、姓名读音或说话归属，不自动添广播音质。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s57-number-register-shares-voice-anchor"
+   },
+   "example": "博物馆值班员读「借展箱，二一，零五」时逐组停一下，平时说「这个箱先别挪」连成一气，两种读法都保留轻起声和偏低的收尾。"
   }
  ]
 }
