@@ -1,5 +1,5 @@
 {
- "sourceCommit": "92a1ced8282e16975488452cf86addc1bc1d7f58",
+ "sourceCommit": "34706a823820022c07fadb813b03179f32722df6",
  "records": [
   {
    "id": "genre-action-design",
@@ -7822,6 +7822,91 @@
     "anchor": "s69-axis-holds-departure-until-stayer-makes-choice"
    },
    "example": "舞伴说下次不来并转向门厅。镜头在侧后方保留门厅和原站位，留下的人小走一步又止住，下一镜先沿他的视线看见空出的半侧舞池。"
+  },
+  {
+   "id": "s70-crossing-light-projections-before-depth-contact",
+   "route": "c1",
+   "title": "两道玄光投影交叠却尚未碰撞，先给纵深再交真正接点",
+   "when": "剧情已有不同高度或前后层的两股虚构力量先擦过、后交会；正面画幅容易提前把投影交叠看成撞击。",
+   "steps": [
+    "起幅用斜侧合景保留双方和已有空间标尺，两股来势各走自己的层次；中途掠过时要看清两者之间还有空隙，真正交会时再改取能同时读到两股来势及接点的角度。收幅交代原来各自的去向怎样改变。"
+   ],
+   "acceptance": "不看闪光强弱也能区分擦身未触与后续实际交会，观众知道双方各自从何处施力，两个结果都不离开原地标。",
+   "boundary": "原文只擦过就不增添一次碰撞；不用镜头运动假装能力转向，也不要求人为增加交会时长。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s70-crossing-light-projections-before-depth-contact"
+   },
+   "example": "高处星纹展开的光带从低处青光形成的拱弧上方掠过，斜侧可见两层之间仍隔一截塔檐；青光随后按既定轨迹升起与光带相抵，回到合景看两股光各自余势向何处退开。"
+  },
+  {
+   "id": "s70-second-attempt-inherits-prior-incomplete-progress",
+   "route": "c2",
+   "title": "一次没办成再试，不重拍同样的准备，保留上一试留下的变化",
+   "when": "人物对同一件事尝试两次，第二次方法或取力点不同，原稿已有上一试留下的进度或痕迹，而不是全部恢复初始状态。",
+   "steps": [
+    "首次留一个能看到受阻位置的镜头；第二次直接从受阻后的现有状态进入，再看角色改变了什么才得到新结果。观众不需要再读一遍无变化的准备动作。"
+   ],
+   "acceptance": "即使去掉解释，也知道第一次到哪里失败、第二次改了哪一处、为什么没有把同一次动作剪成两次。",
+   "boundary": "原稿要求重新取出、复位或两次操作外观一致时完整保留差别，不发明物件损坏或新的解决手段。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s70-second-attempt-inherits-prior-incomplete-progress"
+   },
+   "example": "装裱师先推一卷画入匣，卷边抵住窄口停下；她第二次不是从桌面重新取画，而是在卷端仍露在匣外时扶住凸出的纸缘，换一个手位才把画送进去。"
+  },
+  {
+   "id": "s70-missing-response-in-an-established-visible-cycle",
+   "route": "c3",
+   "title": "一排重复回应里有一处缺席，先让观众学会节拍",
+   "when": "原稿已经确定同类事物依次回应，而其中一处未响应本身就是重要发现；不是全场突然静止，也不是随机新增故障。",
+   "steps": [
+    "先用同构图展示至少一组可识别的正常相邻回应，再让镜头明确抵达该回应发生的位置；保持前后参照和该处静止，留足观众自己察觉的时间，再交给人物判断。"
+   ],
+   "acceptance": "静音看仍能说出少了哪一处回应；不是因为换机位把暗灯藏掉，也没有凭空给它补上原因。",
+   "boundary": "若缺席位置本来不可见，或原稿不允许观众提前发现，先按角色能看到的范围留悬念。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s70-missing-response-in-an-established-visible-cycle"
+   },
+   "example": "旧城灯廊按原文顺序逐盏亮起。弧廊两盏先亮，接下来中央空着一盏，邻侧后续灯仍按原节奏亮；守夜人沿廊抬眼，停在那盏暗灯前。"
+  },
+  {
+   "id": "s70-link-near-action-and-distant-result-through-anchored-view",
+   "route": "c4",
+   "title": "操作者和远处结果不在同一尺度，用一条关系线连接而非来回切脸",
+   "when": "操作发生在近处，真正剧情结果出现在可见远处；普通近景看不出反馈来自哪里，全景又看不清哪次操作改变了结果。",
+   "steps": [
+    "用既有控制物、通道或视线方向保证近远关系可追；先同方向中宽景定位，必要时只给关键操作一次小近景，再回原关系构图，看远端变化与近端人员的选择建立联系。"
+   ],
+   "acceptance": "不依赖特写人物惊讶，也能对应到同一次操作与同一远处结果；回宽景未改变地标朝向或事发先后。",
+   "boundary": "仅有时间巧合、因果尚未揭晓的原稿不能用此法暗示已确认的控制关系；结果本就不可见时不凭空造远端场景。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s70-link-near-action-and-distant-result-through-anchored-view"
+   },
+   "example": "水闸看守人推动岸边木牌，原定远处河槽引出一道分流；先在斜岸宽景把木牌所在位置与分水石同框，再短切确认木牌推到刻线，回宽景看分流先沿哪条水槽显出，人物仍留在原岸。"
+  },
+  {
+   "id": "s70-single-event-different-observers-without-replay",
+   "route": "c5",
+   "title": "多人从不同位置见证同一次变化，反应切镜不重演变化",
+   "when": "原稿已定一个只发生一次的可见事件，需要分别观察两个位置的人如何接收，而不是给事件安排第二次发生或回放。",
+   "steps": [
+    "先在原空间明确事件的发生点和当时的完成状态；切给各观察者时，只让他从已发生的状态接自己的视线、表演或动作。最后若需要回到事件点，应承接仍在的余迹，而非再次启动。"
+   ],
+   "acceptance": "能分辨只有一次落水、两处不同的观察反应；回镜保留同一伞位与水面的合理余势，不以重放增加戏剧性。",
+   "boundary": "原稿有角色回忆、慢放或明确不同时间视角时另定叙事关系，不把主观回放禁止掉。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s70-single-event-different-observers-without-replay"
+   },
+   "example": "庭院唯一的纸伞应声落进池中，先交落水和水面状态；切廊下少女已追着原落点看，再切远处匠人正把手中的旧伞柄放下，回池面时伞已漂在那里，只有涟漪在延续。"
   }
  ]
 }

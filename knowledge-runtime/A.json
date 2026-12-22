@@ -1,5 +1,5 @@
 {
- "sourceCommit": "92a1ced8282e16975488452cf86addc1bc1d7f58",
+ "sourceCommit": "34706a823820022c07fadb813b03179f32722df6",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -9676,6 +9676,91 @@
     "anchor": "s69-reduced-control-shows-chosen-coverage"
    },
    "example": "浮光原本托住两端的垂幕。持光人收掉左边亮线，左幕落回地上；右边仍定在半空，留给同伴搬完原先那一摞图册。"
+  },
+  {
+   "id": "s70-captured-incoming-force-keeps-original-flow",
+   "route": "a3",
+   "title": "对方接住来力再反用时，把原来的力量去向写清楚",
+   "when": "原作明确写出一方把对手已有的力量截获、挪用或反送，而不是自己发动另一股相似力量。",
+   "steps": [
+    "按原稿留来力最先由谁发出、怎样进入另一人的作用范围、随后改到什么方向及造成什么后果。中途对力量的控制权有变化就写出相应动作；压缩同义形容时不要压掉截获这项事件。"
+   ],
+   "acceptance": "看得出折回的力量源自此前来袭，只被部分截取，而不是凭空多出一招；原发力者对这一变化的反应与原稿相符。",
+   "boundary": "原文只是两种力量接触抵消，或仅写守阵人另起攻击，不自行赋予夺取、反弹、转化能力。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s70-captured-incoming-force-keeps-original-flow"
+   },
+   "example": "赤潮由岸上的术者推入河心，桥上的守阵人以铜环拦住其中一束；被铜环拉走的那束折回岸边，原术者赶紧移开脚下的阵石。未截住的赤潮仍沿河流去。"
+  },
+  {
+   "id": "s70-repeat-failure-preserves-changed-condition",
+   "route": "a2",
+   "title": "同一种办法连败数次，保留改变判断的条件，不重复展示挫败",
+   "when": "原稿有多次相似失败，但失败条件并非一样，人物由其中的差别排除了一个原先成立的解释。",
+   "steps": [
+    "合并只重复结果的尝试，留下原稿中能区分原因的两次实际动作和不同条件。先写人物据某个条件作出尝试，再让改变了该条件却仍失败的结果推动下一步。"
+   ],
+   "acceptance": "听不见解释性内心独白也能明白为什么人物不再选择原办法；失败次数不是凭空增加。",
+   "boundary": "原稿只写多次尝试但没有区分条件或原因，不给人物凭空添加实验推理，更不能提前确定故障。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s70-repeat-failure-preserves-changed-condition"
+   },
+   "example": "修钟人原以为摆针被外壳卡住，卸下壳试摆仍在同一刻停下。他不再磨外壳，转去察看原作已交代的内部齿轮。此前三次相同的推摆只留一次。"
+  },
+  {
+   "id": "s70-propagating-anomaly-preserves-local-reaction-time",
+   "route": "a4",
+   "title": "异象依次抵达不同地点时，别把沿途反应并成同时发生的奇观",
+   "when": "原作让一次异变沿明确路径经过多处地点，后一个地点的人因尚未遭遇、有机会准备或已来不及而作出选择。",
+   "steps": [
+    "写清变化从哪里出发、先经过哪里、后到哪里；压掉重复惊呼，但保留沿途各处首次受影响的状态及下游人物实际拥有的反应时间。把下游的准备动作安排在变化到来之前，不能剪成全部同刻发生后再补解释。"
+   ],
+   "acceptance": "观众认得这是同一股变化，并能解释为何谷口还来得及行动、远处却尚未受影响。",
+   "boundary": "原稿没有明确传播次序或路径时，不擅自把各处同时出现的自然现象改写成同一力量传播。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s70-propagating-anomaly-preserves-local-reaction-time"
+   },
+   "example": "寒光从山脊顺溪下行，先封住高处的水渠。谷口守人听到上游木闸骤停，按原作提起自己的闸板；寒光到谷口时越过已打开的渠槽，再抵达远处石池。"
+  },
+  {
+   "id": "s70-seen-danger-priority-choice-visible",
+   "route": "a1",
+   "title": "开场看见危险仍继续手里的事，要让观众分清忽视和取舍",
+   "when": "原著开篇人物已察觉异常，却按明确的理由优先完成原来正在做的事；后续因这一选择承担实际结果。",
+   "steps": [
+    "在原有动作中把察觉放到能明确辨认异常以后，再保留他判断手中任务更不能中止的具体依据及继续动作。不要为了简短把察觉删掉，也不要在异常出现前让他提前作出反应。"
+   ],
+   "acceptance": "不让观众误读为人物迟钝或根本没见到异常；两个目标中的优先级有原文可见依据。",
+   "boundary": "原文人物确实没看到或不理解异象，不能改成他明知危险仍镇定取舍；理由不能事后补造。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s70-seen-danger-priority-choice-visible"
+   },
+   "example": "山庙灯笼突然从檐口倒垂，守庙人抬眼发现异常，却看到手里的漆正从破坛沿渗出，先举起已备好的承盘接住漆；他再回身时灯笼已落进院里。"
+  },
+  {
+   "id": "s70-shared-work-public-responsibility-distinct",
+   "route": "a3",
+   "title": "有人把集体错误揽到自己身上，先留原作中真正的分工证据",
+   "when": "原著人物主动承认整件事的责任，但工作往来或现场经历表明实际操作的是多个人，后续关系依赖其他人知道他承担了什么。",
+   "steps": [
+    "先留足够辨清实际操作归属的一次动作，再保留承担责任时对象、听者、公开后果和当事人的态度。可缩短说明，不能让公开说法成为画面认定的事实。"
+   ],
+   "acceptance": "观众区分实际失误、主管责任或主动替人承担，知道哪个关系因这次选择发生变化。",
+   "boundary": "原稿未揭示实际操作人或责任仍有待查证，只保留公开承担及已有证据，不替作品决定幕后真相。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s70-shared-work-public-responsibility-distinct"
+   },
+   "example": "排演时道具员扶着布景，另一个人误松扣绳。剧务随后面对负责人说“我负责处理”，把自己的工作牌递给对方；松绳人手悬在原位没跟着辩解。"
   }
  ]
 }
