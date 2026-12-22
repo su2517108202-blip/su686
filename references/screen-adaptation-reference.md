@@ -211,6 +211,7 @@
 - **适用场景**：原稿多人遇到同类障碍，其中一次成功虽小，却给后面的人提供办法或信息 → [不是所有人都失手，合并群像时留下一次可用的成功](#s65-retain-small-success-that-unlocks-next-action)
 - **适用场景**：原稿可合并一组关于同一方法的说明，却不能把不同角色承受的上限写成一样 → [压掉同类解释，保留两人采用同一办法却必须停在不同位置](#s66-shared-method-meets-different-limits)
 - **适用场景**：原文给某物很长的背景，但本集关键只是人物为什么现在从众物中取它 → [压掉一段来历，不压掉让旧物今天被重新选中的理由](#s67-choose-legacy-object-by-present-need)
+- **适用场景**：原稿已存在某处损耗或痕迹，而本场新增变化类似；如果一起交代，观众会把旧事归到当前行动者 → [错看顺序会误判谁先动手，就让旧痕和新变化分两拍出现](#s68-old-mark-precedes-new-increment)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -439,6 +440,9 @@
 - **适用场景**：原作写强烈声画变化，却特意保留一处不受影响的物件或人物，并以此限制角色判断 → [异象越显眼，越要留下原作明确没被改变的那一处](#s67-unchanged-local-anchor-limits-spectacle)
 - **适用场景**：原文两次获得相似结果，但代价先后落在不同人物或对象上，并改变后续选择 → [结果看似相同，保留原稿真正写明不同的代价归宿](#s67-repeated-result-different-bearer-of-cost)
 - **适用场景**：原作人物态度变了，但未必说出口；他处理同一物件的实际去向已经能说明差别 → [情绪转向后，再写人把同一件东西放回什么地方](#s67-changed-placement-expresses-relationship)
+- **适用场景**：原作某物逐步显形，第一阶段已迫使人应对，但身份要更迟才能认出 → [显形先改了人的动作，认出身份留到有证据时](#s68-partial-appearance-demands-action-before-identification)
+- **适用场景**：原稿有人反复帮助，拒绝理由从不需要变成不能接受，或反之，并为后场铺垫 → [同一个善意被拒绝两次，保住第二次真正改变的条件](#s68-same-refusal-distinct-ability-to-accept)
+- **适用场景**：原作大动静吸走人物注意，紧接着有另一个确实更小但更重要的现场变化 → [巨响引人抬头，真正的故事结果发生在他手边](#s68-loud-distraction-before-small-consequence)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -562,6 +566,7 @@
 - **适用场景**：原稿把两条任务并存结束在一个集点，其中一项在续集开头已收束，另一项仍未完成 → [上集两件事同时开始，下集先承接已经完成的那一件](#s65-two-concurrent-task-states-across-episode)
 - **适用场景**：下一集回到观众熟悉的地点，原作此前对现场做过一项改变，本次人物恰好会用到它 → [同一地点重入时，只交代上次动作留下的可用变化](#s66-return-uses-previously-changed-setting)
 - **适用场景**：前集已交代某物如何离开；下集需要人因它不在而发现问题或改做法 → [上一集留下的空缺是实物证据，不必在下一集复述失去过程](#s67-first-need-reveals-previous-episode-absence)
+- **适用场景**：上一集有明确约定未到兑现时点，下集人物去做另一件事，约定仍约束他处理新任务的方式 → [下集换了任务，不要同时换掉还没履行的约定](#s68-open-commitment-constrains-next-episode-task)
 
 ## 影视改编案例正文
 
@@ -9093,6 +9098,91 @@
 
 <!-- end:s67-changed-placement-expresses-relationship -->
 
+<a id="s68-partial-appearance-demands-action-before-identification"></a>
+### 显形先改了人的动作，认出身份留到有证据时
+
+**何时选用。** 原作某物逐步显形，第一阶段已迫使人应对，但身份要更迟才能认出。
+
+**写法。** 给第一次出现的可见性质和足以应付它的动作。到原作身份凭据出现，才让具备条件的人改用针对性做法，不让第一反应预知谜底。
+
+**原创例。** 门里伸出的轮廓先挡住手推车，送件人停住；灯亮后看清纸边的卷标，他才认出这是先前失落的展卷，松开车把去接。
+
+**验收。** 第一反应不依赖身份；后一次改变有原稿证据。
+
+**边界。** 不为拖延身份揭示另造暗处或新人物。
+
+[出处与证据边界](#source-s68-partial-appearance-demands-action-before-identification)（核查用）
+
+<!-- end:s68-partial-appearance-demands-action-before-identification -->
+
+<a id="s68-same-refusal-distinct-ability-to-accept"></a>
+### 同一个善意被拒绝两次，保住第二次真正改变的条件
+
+**何时选用。** 原稿有人反复帮助，拒绝理由从不需要变成不能接受，或反之，并为后场铺垫。
+
+**写法。** 留下两次原作行动中的实质区别：第一次他手上仍有办法，或第二次已经失去接手条件。用不同的处置方向和实际后果说明理由，不重复问答。
+
+**原创例。** 第一次学徒把借来的纸推回，因为自己的抽屉还有纸。第二次抽屉空了，他仍把纸推回，却把待印样张交给持有工作许可的人继续。
+
+**验收。** 能分清为什么同样是拒绝，第二次需要改做别的事。
+
+**边界。** 原稿没给两次差异时，不新编过去经历或资格门槛。
+
+[出处与证据边界](#source-s68-same-refusal-distinct-ability-to-accept)（核查用）
+
+<!-- end:s68-same-refusal-distinct-ability-to-accept -->
+
+<a id="s68-old-mark-precedes-new-increment"></a>
+### 错看顺序会误判谁先动手，就让旧痕和新变化分两拍出现
+
+**何时选用。** 原稿已存在某处损耗或痕迹，而本场新增变化类似；如果一起交代，观众会把旧事归到当前行动者。
+
+**写法。** 第一次必要接触之前，给一笔原来就存在的痕迹；动作发生，再写这次实际增量和当事人的反应。不靠补一句解释给人免责。
+
+**原创例。** 搬展板前便见角上旧折痕。抬起来时新折落在中间，助手托住新折处整理，旁人不把原有破角算作这次操作。
+
+**验收。** 能指出本场新增了哪部分，不误读以前已经存在的局面。
+
+**边界。** 不确定旧痕成因时不补解释，也不宣判本场人物对所有痕迹无责。
+
+[出处与证据边界](#source-s68-old-mark-precedes-new-increment)（核查用）
+
+<!-- end:s68-old-mark-precedes-new-increment -->
+
+<a id="s68-open-commitment-constrains-next-episode-task"></a>
+### 下集换了任务，不要同时换掉还没履行的约定
+
+**何时选用。** 上一集有明确约定未到兑现时点，下集人物去做另一件事，约定仍约束他处理新任务的方式。
+
+**写法。** 在首次面临选择时留一项约定确实限制做法的动作。约定内容若已知，不复述；让原作已有的替代路径承担新任务，不新增违约。
+
+**原创例。** 讲解员答应把馆藏图留在阅读桌。下集临时要外出演示，她走到桌边却没有拿起原图，只带走原稿中已有的空白临摹纸。
+
+**验收。** 看得出新目标与旧约仍同时成立，不把暂缓当违约或忘记。
+
+**边界。** 若原作确有解除、违约或转交，则照实演，不为了连贯强写守约。
+
+[出处与证据边界](#source-s68-open-commitment-constrains-next-episode-task)（核查用）
+
+<!-- end:s68-open-commitment-constrains-next-episode-task -->
+
+<a id="s68-loud-distraction-before-small-consequence"></a>
+### 巨响引人抬头，真正的故事结果发生在他手边
+
+**何时选用。** 原作大动静吸走人物注意，紧接着有另一个确实更小但更重要的现场变化。
+
+**写法。** 保留大声响引发的第一反应，同时跟住小对象在这一拍发生什么。到人物有依据重新注意那处时再给他的下一步，不帮人物补一双额外的眼睛。
+
+**原创例。** 庭外钟架猛响，刻印师抬头；他松开的布带让手边的印匣滑向桌边。微响使他低头，他才伸手扶住，没有因庭外响动查清远处发生了什么。
+
+**验收。** 区分声响的注意力作用与真正推动下一动作的小后果。
+
+**边界。** 若两件事没有因果，保持并行，不把大响写成直接震动物件。
+
+[出处与证据边界](#source-s68-loud-distraction-before-small-consequence)（核查用）
+
+<!-- end:s68-loud-distraction-before-small-consequence -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -11777,6 +11867,31 @@
 
 <a id="source-s67-changed-placement-expresses-relationship"></a>
 ### 情绪转向后，再写人把同一件东西放回什么地方
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s68-partial-appearance-demands-action-before-identification"></a>
+### 显形先改了人的动作，认出身份留到有证据时
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s68-same-refusal-distinct-ability-to-accept"></a>
+### 同一个善意被拒绝两次，保住第二次真正改变的条件
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s68-old-mark-precedes-new-increment"></a>
+### 错看顺序会误判谁先动手，就让旧痕和新变化分两拍出现
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s68-open-commitment-constrains-next-episode-task"></a>
+### 下集换了任务，不要同时换掉还没履行的约定
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s68-loud-distraction-before-small-consequence"></a>
+### 巨响引人抬头，真正的故事结果发生在他手边
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
