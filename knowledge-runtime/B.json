@@ -1,5 +1,5 @@
 {
- "sourceCommit": "af6cc4c6eb83753d98ecd3106d170e257c6e8b3e",
+ "sourceCommit": "2c3cde3d071684f2a8cae878db39d6e01c9b149b",
  "records": [
   {
    "id": "asset-use-design",
@@ -6426,6 +6426,91 @@
     "anchor": "s60-recurring-frost-attachment-band"
    },
    "example": "架空渡口的黑瓷闸片会沿上缘结霜，中央一道短弧刻痕一直露出；霜峰时仅朝天面浅白，退完闸片厚度与原弧刻不变。"
+  },
+  {
+   "id": "s61-respirator-occlusion-keeps-identity",
+   "route": "b1",
+   "title": "戴呼吸罩也沿用本人音色，用露出的辨识点接住身份",
+   "when": "同一角色在干声近景和佩戴呼吸罩的工作段落反复出现，且原稿允许听见罩内声音。",
+   "steps": [
+    "确定面罩真正遮住的区域，把原身份的一个可见锚留在遮挡外；干声以原声纹为基准，罩内只处理被压低的气口与辅音，并保留句末的惯常收法。正侧服装视图不补人脸。"
+   ],
+   "acceptance": "摘罩能对回同一张脸和原声纹，听者仍能清楚分辨关键词，而不是听到新的人声。",
+   "boundary": "不设计未设定的扩音、通讯或面罩功能，不改原说话归属。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s61-respirator-occlusion-keeps-identity"
+   },
+   "example": "地底植物师扣上灰陶面罩，护缘以上仍可认出左眉尾的浅疤；隔罩说「别碰新叶」的齿音略闷，末尾仍保留平日那个轻而短的收音。"
+  },
+  {
+   "id": "s61-curve-rhyme-distinct-materials",
+   "route": "b2",
+   "title": "套装靠一条弧线统形，袖口、鞋头与饰片各用不同材料",
+   "when": "一身偏礼仪的装束需要整体高级、有设计感，但不适合重复同款刺绣或金属贴片。",
+   "steps": [
+    "先给主衣选一个合乎身体结构的曲率，例如袖外轮廓的长弧；用饰片外缘和鞋楦圆角轻微呼应，不复制纹样。主衣为哑织层，饰片选半抛光硬材，鞋头只在弧顶留下自然窄亮；背面仍沿原衣片连续，不把正面元素照贴过去。"
+   ],
+   "acceptance": "无饰片的远景仍能通过肩袖、腰线与鞋头走势读成一套；近景能分清织物、陶与皮三类反光。",
+   "boundary": "不把形状呼应当等级标记，不改原著已经定下的礼装、体型或鞋型。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s61-curve-rhyme-distinct-materials"
+   },
+   "example": "架空海城司礼人的青灰长衣，硬领与垂袖保持长缓弧，羊脂白陶扣只在腰侧用一个椭圆边，低跟靴鞋头也取长弧但用暗皮，不再另加白扣或纹章。"
+  },
+  {
+   "id": "s61-slung-hard-case-fixed-lid-direction",
+   "route": "b3",
+   "title": "随身硬盒斜挎时保留原盖向，不为了露正面反装",
+   "when": "同一随身硬盒既要佩在衣外，也要卸下平放并打开。",
+   "steps": [
+    "先确定盖的开口、背面两个承力点和卸挂方向；穿戴图只显示挎带怎样把盒背贴紧身体，卸下图沿同侧去掉挎带，让固定耳、盖向、主材与边缘旧痕保持一致。"
+   ],
+   "acceptance": "佩挂、卸下和开合能画成同一物件的三态；取下后衣衫不残留盒子的轮廓图案。",
+   "boundary": "不把暂时佩带写成人物参考图永久组件，不增设暗格或新扣具。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s61-slung-hard-case-fixed-lid-direction"
+   },
+   "example": "灯塔测绘员的暗绿珐琅取样盒靠两枚背耳挂在胸侧，佩挂时只看见圆角和哑铜边；放到桌上之后盖仍朝外开，原右扣没换边。"
+  },
+  {
+   "id": "s61-high-side-window-direct-vs-bounced",
+   "route": "b4",
+   "title": "一扇高侧灯窗照两间房，只能一处见到直光",
+   "when": "相邻房间共用一个外部光源，但内墙和错位门洞限制光能到达的范围。",
+   "steps": [
+    "在场景图上固定高窗、墙厚和门洞的相对位置；主室允许出现有清楚方向的直光，隔室只留能经过门口的弱反射。在外景和反打里保留同一光源侧、墙厚与遮挡，不凭补光换空间结构。"
+   ],
+   "acceptance": "直光与反亮能从一个外部来向解释，不用第二盏隐形光源照亮室内全部角落。",
+   "boundary": "不推定未给出的时间变化、临时移动灯具或额外窗洞。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s61-high-side-window-direct-vs-bounced"
+   },
+   "example": "山间陶房午后高窗只在前室石案上投长斜光；后面的釉房只在门侧浅灰砖上得一片散亮，背墙仍暗。反向拍时同样只有一扇高窗。"
+  },
+  {
+   "id": "s61-lit-glyph-one-glass-carrier",
+   "route": "b5",
+   "title": "浮光字是同一载体的出光边，停光后不剩第二块牌",
+   "when": "同一块会发出字形亮边的载体多次入镜，需要区分装置本体、来光与墙上回照。",
+   "steps": [
+    "先锁字形实际附着的透明边与不发光的插座；亮态也能见原有插槽和挂位，墙面只出现柔软低亮的局部色反。退光回到透明边，不把屏后镜像存成实体资产。"
+   ],
+   "acceptance": "亮与暗能叠对同一玻璃签，环境反光不冒充额外字符或另一块提示牌。",
+   "boundary": "不补原稿未给出的文字、指示功能或特殊能力。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s61-lit-glyph-one-glass-carrier"
+   },
+   "example": "旧渡站的紫玻璃签嵌在窄铜座里，沿原有字槽亮起一点暖紫，石柱侧只吃到短短的色边；停光后还看得到原暗刻槽和铜座。"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "sourceCommit": "af6cc4c6eb83753d98ecd3106d170e257c6e8b3e",
+ "sourceCommit": "2c3cde3d071684f2a8cae878db39d6e01c9b149b",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -8911,6 +8911,91 @@
     "anchor": "s60-same-effect-switches-controller"
    },
    "example": "白环起初随守殿人指向上移，托着浮空灯。对手接管后白环并未消失，守殿人抬手已不能带动它；对方把同一圈光压低，灯缓缓落回石台。"
+  },
+  {
+   "id": "s61-answer-within-reach-voluntarily-unseen",
+   "route": "a3",
+   "title": "人物主动不看答案，保留他本来能看的那一下",
+   "when": "原文的悬念不只在答案未知，还在角色有机会知道却自己拒绝。",
+   "steps": [
+    "先确立答案已经够得着，再写人物主动停止查看，接回原稿给他的下一件事。旁白可省，但不要把自愿放弃改成被他人打断。"
+   ],
+   "acceptance": "观众知道他并非看不到，而是有意不查；仍不知道纸上答案。",
+   "boundary": "不为选择添加原稿没有的动机、知情内容或惩罚。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s61-answer-within-reach-voluntarily-unseen"
+   },
+   "example": "馆员获准翻看未署名的寄存单，已经捏住页角；他自行把那一页抚平，拿走只写着交还日期的存根。"
+  },
+  {
+   "id": "s61-completed-output-waits-for-first-use",
+   "route": "a2",
+   "title": "章节并轨时，让做好的那一份结果等到能用的人",
+   "when": "前章成果已经完成，后章迟些才有人用上；合章容易把制作、交付和使用误写成一气呵成。",
+   "steps": [
+    "保留成果第一次完成与首次可用的两个不同事件。中间时间可跳，但要让同一成果保留可认的状态，顺序上先出现原作明确的交付条件，再有人使用。"
+   ],
+   "acceptance": "观众能区分成果已经存在与终于派上用场，不误认后到的人负责制作。",
+   "boundary": "无原文交付障碍不强行加等待，不借缩写转移功劳。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s61-completed-output-waits-for-first-use"
+   },
+   "example": "版画师天亮前刻完索引，盖着布等纸到。纸车进入作坊之后，学徒才用那块已有左下缺口的刻板印出第一张索引。"
+  },
+  {
+   "id": "s61-release-and-residue-end-at-different-times",
+   "route": "a3",
+   "title": "保住不同步的两份后果，不让世界同时恢复",
+   "when": "原文把异象结束和物质后果消退分开，人物还得应付一段余态。",
+   "steps": [
+    "把解除写在它发生的地方；原文中仍未恢复的对象保留到下一动作。用人在异象已不见时仍得做的事说明两条进度不同，不重演异象开端。"
+   ],
+   "acceptance": "能指出哪项已经结束、哪项还没结束、后者怎样限制眼前动作。",
+   "boundary": "不给余态添加新威力或消退机制；原作已一并恢复时不人为拖长。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s61-release-and-residue-end-at-different-times"
+   },
+   "example": "环形浮光破开后，走廊已经透亮；先前被浮光吊起的展牌仍斜挂在高处。工作人员先绕开正下方，接着按原定路线从另一边收展。"
+  },
+  {
+   "id": "s61-repeat-promise-changed-recipient-action",
+   "route": "a3",
+   "title": "同一句承诺前后都兑现，用受益人的行动区别意义",
+   "when": "两次近似的承诺各有必要，但角色关系已改变，第二次不应演成对第一次的重复强调。",
+   "steps": [
+    "原文确有必要重复时，保留两次承诺影响的不同对象或动作。决定第二场和第一场的区别，不靠提高音量或加解释，而靠听者实际接受、转交或不再求证。"
+   ],
+   "acceptance": "去掉这句话的音轨，两场仍能看出关系发生了什么变化。",
+   "boundary": "原稿只有一次承诺就不再造一句；若第二次没有新后果，按重复场取舍。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s61-repeat-promise-changed-recipient-action"
+   },
+   "example": "第一次听见“留一席”，来客仍把自己的包放在门边。末场再次得到同一句话，她把包放到桌下，并把空椅让给更晚到的人。"
+  },
+  {
+   "id": "s61-lookalikes-separated-by-real-action-limit",
+   "route": "a3",
+   "title": "真假都像同一人，显出只有真身会承担的限制",
+   "when": "原文的真假、倒影或替身在外形上难区分，识别凭据不是长相，而是一项真实行动的限制。",
+   "steps": [
+    "先按原作让相似处成立，再保留只有一方出现的实际后果，让有资格看到它的人改动作。只交付此刻能证出的区别，不替观众揭开整套来历。"
+   ],
+   "acceptance": "观众能凭同一动作的不同后果区分身份线索，不需要辨识莫名多出的外形标记。",
+   "boundary": "不自创能力规则；限制只能区分当前两者时，不拿它断言所有同类的真假。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s61-lookalikes-separated-by-real-action-limit"
+   },
+   "example": "橱窗内外都有相同的提灯人。雾退后，只有路边那人会因实门闭合而被挡住；门房于是去为路边的人开门，而非转向玻璃。"
   }
  ]
 }

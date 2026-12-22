@@ -1,5 +1,5 @@
 {
- "sourceCommit": "af6cc4c6eb83753d98ecd3106d170e257c6e8b3e",
+ "sourceCommit": "2c3cde3d071684f2a8cae878db39d6e01c9b149b",
  "records": [
   {
    "id": "genre-action-design",
@@ -7057,6 +7057,91 @@
     "anchor": "s60-aftermath-narrows-question-not-world"
    },
    "example": "排演台上的风纹已经过境，后台布面还在轻摆。中景收向掉在谱架边沿的页夹，演员试着扶起谱页，页夹留在裂缝里不动；观众知道她下一拍为何换手，把余风都留在背景。"
+  },
+  {
+   "id": "s61-return-to-same-vacant-position-for-reveal",
+   "route": "c1",
+   "title": "把反转前后的空位放回同一构图",
+   "when": "观众已经认识一个固定摆位，某人物是否出现本身就是后续转折。",
+   "steps": [
+    "先用有剧情任务的一镜建立空位和邻人。回收时保留邻人和固定地标的相对位置，让占位变化先被看见，再让邻人作反应。只在观众有理由记住此位置时复用机位。"
+   ],
+   "acceptance": "不加人物介绍或解释台词，前后并置即可读出谁到场、谁先察觉。",
+   "boundary": "不更改原稿的到场与知情时间；空座若不影响关系，不单独占镜。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s61-return-to-same-vacant-position-for-reveal"
+   },
+   "example": "排练开始前，鼓手一边校节拍一边望着右侧空椅；下一段从相近方向接回，椅腿没挪，缺席的替补已坐下，鼓手把刚举起的槌停住。"
+  },
+  {
+   "id": "s61-shared-boundary-retreat-shows-force-turn",
+   "route": "c2",
+   "title": "交锋的优势不在亮度，在双方改变了同一可见边界",
+   "when": "原稿已有两股虚构力量持续抗衡，关键不是亮起的一瞬，而是谁把谁的作用范围逼退。",
+   "steps": [
+    "用中远构图交代双方和一条固定参照边，第一次让接触带在参照边的一侧停住，下一拍沿参照边读出它被另一方推回。亮度峰值及材质留给D；第三步定清哪方变化先出现、接触带向哪方移动。"
+   ],
+   "acceptance": "不凭颜色记阵营，也能依双方位置、石缝和移动方向读出局势倒转。",
+   "boundary": "只用于原稿确立的可见对抗；不凭空补阵法或反杀。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s61-shared-boundary-retreat-shows-force-turn"
+   },
+   "example": "符阵较量先见双方各站棋庭一端，两股纸纹在第三道石缝相抵；守方重新撑住阵沿后，接触带退过第三道石缝，来方脚下原本发亮的格子逐一熄灭。"
+  },
+  {
+   "id": "s61-same-frame-occlusion-limits-witness-knowledge",
+   "route": "c3",
+   "title": "人虽同框，信息只给实际看得见的人",
+   "when": "多人同场，关键动作应只被一人察觉；单纯切特写可能误导观众以为所有人都看见了。",
+   "steps": [
+    "用层次明确的构图同时布置动作、目击者和被挡住者。先让观众看懂遮挡条件，再切目击者的反应；其他人保持原本活动，避免所有人同步转头。"
+   ],
+   "acceptance": "静音看完可指出谁知道、谁不知道，以及两者差在哪个视线位置。",
+   "boundary": "不把演员遗漏的反应解释成遮挡；剧本已经明确他人知情时不适用。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s61-same-frame-occlusion-limits-witness-knowledge"
+   },
+   "example": "柜台低处一枚柜门钥匙从抹布里露出半截；蹲下拾物的访客看得到，站在高台后的店员视线被柜沿截住，继续给另一位客人找零。"
+  },
+  {
+   "id": "s61-reflection-introduces-parallel-arrival-route",
+   "route": "c4",
+   "title": "镜头不追过去，让倒影先交代另一条同步路线",
+   "when": "两条行动同场同时发生，剧本需要观众先察觉侧后方来人，而前景主体仍有不能打断的动作。",
+   "steps": [
+    "先建立反射面与实际入口的方向关系；用同一画面让主体继续行动，另一条路线只从反射层进入。随后直接回到实际空间核对来向，不靠突然反打重新分配左右。"
+   ],
+   "acceptance": "第二人真实出现时，观众能把倒影的进场方向对应到先前建立的空间，且不误以为前景角色已察觉。",
+   "boundary": "不把反射当证据，除非剧情需要；倒影图形不够清晰时优先普通两层同框。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s61-reflection-introduces-parallel-arrival-route"
+   },
+   "example": "雨站售票窗前，乘客低头摊齐湿票；橱窗倒影先显出从她左后方站台入口走来的检票员。等乘客收好票，再从同侧看清检票员站在入口与柜台之间。"
+  },
+  {
+   "id": "s61-exclusive-unfinished-state-identifies-followed-group",
+   "route": "c6",
+   "title": "出场方向不变，接镜先认出谁带走了刚才的状态",
+   "when": "一组人物离开众人同场的空间，下一段只继续其中一组；换背景后容易误认视点改跟了别人。",
+   "steps": [
+    "前段结尾用一个只有后续主体才拥有的即时状态成立交接，同框让另一组明确止步。后段先让该状态在新空间起作用，再交代新空间全貌。沿用故事已有状态，不另造标记道具。"
+   ],
+   "acceptance": "不靠重报名单或同类服饰，观众也知道沿着哪一路人进入了下一场。",
+   "boundary": "状态必须延续到下一段并有作用；若地点转换本来需要故意暂不明示跟随对象，就不提前交代。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s61-exclusive-unfinished-state-identifies-followed-group"
+   },
+   "example": "乐团在后台分流，领奏人琴盒未扣严，同行者替她扶住盒盖；其余乐手停在门内。切到舞台侧廊，先跟这双手一起把琴盒放稳，再交代先前同行的两人已到侧台。"
   }
  ]
 }
