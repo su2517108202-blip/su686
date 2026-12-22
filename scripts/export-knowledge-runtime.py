@@ -215,7 +215,7 @@ def validate_knowledge(payload, filename, sha, canon, global_ids):
     allowed = expected | ({'sceneEffectCards'} if letter == 'D' else set())
     require(expected <= set(parsed) <= allowed and parsed['sourceCommit'] == sha, f'{filename}: foreign source commit')
     if 'sceneEffectCards' in parsed:
-        require(isinstance(parsed['sceneEffectCards'], list) and len(parsed['sceneEffectCards'])<=999,
+        require(isinstance(parsed['sceneEffectCards'], list) and len(parsed['sceneEffectCards'])>=1,
                 f'{filename}: invalid scene effect cards')
     rows = parsed['records']
     require(isinstance(rows,list) and len(rows)==len(canon), f'{filename}: duplicate or missing canonical entries')

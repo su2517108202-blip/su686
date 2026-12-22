@@ -48,8 +48,10 @@ def published_video(path, with_sections=False):
     if not (path / CATALOG).exists():
         require(BEGIN not in original and END not in original, "fantasy move section has no source catalog")
         return (original, 0, []) if with_sections else (original, 0)
-    rows = json.loads((path / CATALOG).read_text(encoding="utf-8"))
-    require(isinstance(rows, list) and 1 <= len(rows) <= 999, "expected fantasy moves array (1–999)")
+    blob = (path / CATALOG).read_bytes()
+    require(0 < len(blob) <= 2 * 1024 * 1024, "fantasy moves catalog exceeds byte budget")
+    rows = json.loads(blob)
+    require(isinstance(rows, list) and len(rows) >= 1, "expected nonempty fantasy moves array")
     sections, search_names = [], set()
     for number, row in enumerate(rows, 1):
         expected_id = f"fx-{number:03d}"
