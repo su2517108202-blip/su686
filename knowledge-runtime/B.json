@@ -1,5 +1,5 @@
 {
- "sourceCommit": "c189762e2a7c8ae05c566fb01d0cda8746838ee3",
+ "sourceCommit": "954161d59fd1a1ee6b825a1c02cc1196daddf3b0",
  "records": [
   {
    "id": "asset-use-design",
@@ -6681,6 +6681,91 @@
     "anchor": "s63-cycle-grille-shadow-fixed-mask"
    },
    "example": "古观测亭的铜月格在冷光经过时，将踏面切为几条银窄段，缺齿对应一段宽亮；光退后仍认得同一缺齿，踏面没有白色实体刻线。"
+  },
+  {
+   "id": "s64-smile-shapes-delivery-not-voice",
+   "route": "b1",
+   "title": "含笑说话不换声，声音只跟嘴角和气口走",
+   "when": "同一角色在客套笑容与表情回落时有连续台词，声音易被误做成两个人。",
+   "steps": [
+    "先锁日常共鸣与惯常断句。含笑时只调整开口的亮度与实有换气；表情回落后恢复原咬字，不另配声线。人物母图仅保留一个常态身份参考，不把笑当固定嘴形。"
+   ],
+   "acceptance": "平衡音量后能辨认表情变化，也能听出同一说话者。",
+   "boundary": "不添加笑声、气音或笑容含义；特写只按故事已定表演做。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s64-smile-shapes-delivery-not-voice"
+   },
+   "example": "店主迎客时笑着说「里面还有位置」，说到下一句时笑意收住，仍保留自己清楚的起字和短尾。"
+  },
+  {
+   "id": "s64-cutout-rhythm-costume-shoe-negative-space",
+   "route": "b2",
+   "title": "镂空饰片与鞋口留同一类空隙，不拼贴同款花纹",
+   "when": "近未来或当代礼服需要全身统一，但面料、饰物和鞋的功能不同。",
+   "steps": [
+    "先给主衣确定肩窗与下摆两个留白尺度。饰片只沿承力衣边开短槽，鞋口以相近留白露脚背，鞋头与衣缘朝同一方向收窄；鞋跟和闭合仍按步态需要设计。留白在翻到背面时按真实片位收止。"
+   ],
+   "acceptance": "全身缩图能看出相称的比例，近图能指出扣件、鞋口和衣片各自的结构；转背不长出额外镂空。",
+   "boundary": "服饰已有锁定镂空或闭合位置时沿用，不擅改礼制或人物身份。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s64-cutout-rhythm-costume-shoe-negative-space"
+   },
+   "example": "架空展馆礼宾穿蓝灰短上衣与直垂长裙，胸侧哑银扣有一条窄槽；藏蓝浅口低跟鞋露同宽度感的脚背线，不复制金属槽。"
+  },
+  {
+   "id": "s64-pouring-lip-and-thumb-rest",
+   "route": "b3",
+   "title": "倒液容器的流口与握点反向对应",
+   "when": "一件道具既要静置展示又要被端起倾倒，容易只画成装饰壶。",
+   "steps": [
+    "先定溢流缺口和实际握点的相对方向，让倒液时壶身的较低边对应流口。后侧留稳住拇指的窄坡，另一侧保持可辨的釉线；不靠新增第二个把手解释动作。"
+   ],
+   "acceptance": "把道具草图转到倾倒角度，液体从原开口出，手不挡流口。",
+   "boundary": "不补自动出液、隐管或台词未给出的容量标识。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s64-pouring-lip-and-thumb-rest"
+   },
+   "example": "茶档的青白厚壁量杯左前有小燕口，后侧留灰釉浅凹，店员手指托浅凹倒茶，放回后燕口和原釉线仍在同一侧。"
+  },
+  {
+   "id": "s64-queue-niche-fixed-wall-recess",
+   "route": "b4",
+   "title": "狭长候梯厅靠墙脚退位区分站位，不用换墙色",
+   "when": "两个相似的等候区需在连续镜头中区分，又不能平白增加标牌和装饰。",
+   "steps": [
+    "选一个不动的墙角主线，让一侧墙脚为座凳向内退，另一侧保持齐直；以固定灯柱或梁底作距离参照。换向后仍按退线、齐线区分，门洞与等候位置不互换。"
+   ],
+   "acceptance": "去掉乘客和灯光仍能从剖面区分两侧站位，路线能按原空间走通。",
+   "boundary": "不新增可通往别处的门，不把等候龛误画成开放通道。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s64-queue-niche-fixed-wall-recess"
+   },
+   "example": "地铁旧站的候梯厅，两侧同是土灰石；去无障碍梯的一侧有半米浅龛、木凳前缘仍齐柱面，回程一侧墙脚直连下一段坡道。"
+  },
+  {
+   "id": "s64-mist-bell-shell-vs-emission-volume",
+   "route": "b5",
+   "title": "悬挂雾铃以实体小孔定轮廓，雾帘才是出现时的外缘",
+   "when": "反复出现的铃状特效载体既有实物轮廓，又会在发作时带出雾或软辉。",
+   "steps": [
+    "固定铃腹和不规则小孔，给一处现有挂点；雾亮态只从原孔边露出，雾尾用软边和孔上的短回亮区分，不把临时体积当铃壳。退场后保留原孔和挂点。"
+   ],
+   "acceptance": "亮态和无雾态外形能叠合，临时雾帘不封死实物孔洞。",
+   "boundary": "原稿没有实体载体时不造铃，也不增加预警或防护能力。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s64-mist-bell-shell-vs-emission-volume"
+   },
+   "example": "山庙的陶雾铃斜悬梁下，青灰雾从不对称的两孔短短垂落；近梁只得到一点冷亮，雾散后铃腹仍然薄而完整。"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "sourceCommit": "c189762e2a7c8ae05c566fb01d0cda8746838ee3",
+ "sourceCommit": "954161d59fd1a1ee6b825a1c02cc1196daddf3b0",
  "records": [
   {
    "id": "genre-action-design",
@@ -7312,6 +7312,91 @@
     "anchor": "s63-offscreen-cause-sends-visible-order-through-foreground"
    },
    "example": "温室经理仍在对单，前景一排挂签从远门一端依次翻面，最靠近本人的最后才动；切去远门，正好见搬运车把半开推门顶住，走廊气流方向与前镜相符。"
+  },
+  {
+   "id": "s64-return-frame-with-work-accumulation-proves-wait",
+   "route": "c1",
+   "title": "剪过等待过程，用重复工作画面里的积累证明时间经过",
+   "when": "同处等待本身无需逐段表演，但必须让人看懂角色等了很久才作决定。",
+   "steps": [
+    "选可以前后直接比较的工作痕迹，开头和回来都纳入同一构图；后一镜从累积状态接决定，不复位人物，也不插泛化钟表。"
+   ],
+   "acceptance": "时间变化和取消等候是两件可独立指认的事。",
+   "boundary": "痕迹须来自原场景可见动作；若时间差决定精确剧情，不用它代替明确时间。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s64-return-frame-with-work-accumulation-proves-wait"
+   },
+   "example": "裁缝在柜旁等迟到的客人，第一镜只折好一条布；回到同一景别，柜面已经叠满同样布卷，她把写给客人的预约牌翻到背面。"
+  },
+  {
+   "id": "s64-ward-contest-proves-position-still-held",
+   "route": "c2",
+   "title": "结界争夺不比亮度，比谁能继续占住原位置",
+   "when": "原稿的虚构攻防围绕守住某个位置，最重要的胜负证据是守者能否留在那里。",
+   "steps": [
+    "从合景确定目标与双方原位。较量时用一处地标对照守者与目标的间隔；当防守成功或瓦解后仍回这个关系，而不是切到无参照的光层。"
+   ],
+   "acceptance": "无声、低亮度预演也能判断哪一侧守住了，以及守住的具体是什么。",
+   "boundary": "不凭空加结界或胜负，仅为原有攻防选空间证据。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s64-ward-contest-proves-position-still-held"
+   },
+   "example": "山门两侧的虚构咒浪在青阶前撞开，守者贴着阶角维持结界；光退去后他仍在阶角，背后门扇始终没被越过，对方光形已在下阶熄掉。"
+  },
+  {
+   "id": "s64-existing-task-externalizes-deliberate-evasion",
+   "route": "c3",
+   "title": "拍角色怎样绕开难堪，而不是把难堪全交给表情",
+   "when": "原稿明确有人不愿正面回应，同空间内已有可利用的日常活动。",
+   "steps": [
+    "先交代本该回应的人，再让其用原有事务把注意力移开；从原发问者与这件事务的同框关系收尾，让沉默有看得见的替代动作。"
+   ],
+   "acceptance": "静音能看出回避发生在被问后，不误读为单纯做家务。",
+   "boundary": "不替原稿决定秘密，也不把无关动作扩大成症状。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s64-existing-task-externalizes-deliberate-evasion"
+   },
+   "example": "早餐桌旁被问到昨晚为何没回家，年轻人没抬头，继续把散开的筷子摆齐，问话者的碗已摆好但一直没被推过去。"
+  },
+  {
+   "id": "s64-vertical-camera-handoff-holds-shared-structure",
+   "route": "c4",
+   "title": "竖屏上下层交换关注时，让主体先停在可读的边界",
+   "when": "剧情需要观众依次理解天井、高架或上下楼里的两个行动，不能只靠一口气甩镜猜位置。",
+   "steps": [
+    "运镜从下层行动的结果起，沿共同竖向结构上移，到上层先停在门沿或栏边再揭后续行动；前后共同保留可定位边缘，不重复展示全场。"
+   ],
+   "acceptance": "两个行为先后可辨，两层的位置能在一眼内对应，不把下层人顺移成上层人。",
+   "boundary": "动作需同时对照时优先合景；没有共同结构时不强行上下摇。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s64-vertical-camera-handoff-holds-shared-structure"
+   },
+   "example": "老剧院里，下层舞监拉住停止绳；镜头顺同一根立柱上移停在猫道栏边，见上层场务收住刚要放下的横幅。"
+  },
+  {
+   "id": "s64-same-contact-anchors-direction-reversal-across-cut",
+   "route": "c6",
+   "title": "连续动作发生反向时，保留原来的接触点再换角",
+   "when": "动作因接触后临时反向，例如物件被引回、角色回送物品；切镜容易让回程看成新动作。",
+   "steps": [
+    "去程先到一个明确接触点，回程换角时让同一接触点仍在画内，并从该点接出，不再演一遍去程。机位无法保留时，先给一拍中性位置。"
+   ],
+   "acceptance": "去回两段只有一次接触，并能指出反向由谁、在哪里造成。",
+   "boundary": "对方只是接住未回送，不能人为延长成反向动作。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s64-same-contact-anchors-direction-reversal-across-cut"
+   },
+   "example": "陶艺工作室里，托板滑到桌边，被另一位工员的手停住；换侧面后仍从这只手所在的桌角起，托板滑回原持有人面前。"
   }
  ]
 }

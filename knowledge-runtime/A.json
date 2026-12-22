@@ -1,5 +1,5 @@
 {
- "sourceCommit": "c189762e2a7c8ae05c566fb01d0cda8746838ee3",
+ "sourceCommit": "954161d59fd1a1ee6b825a1c02cc1196daddf3b0",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -9166,6 +9166,91 @@
     "anchor": "s63-visible-contact-bridges-obscured-action"
    },
    "example": "纸云卷到搬运者胸口以上前，她双手提着卷轴；云里只见轴杆一点点沿原路径抬高。云散之后，卷轴一端已经抵到了架上，另一端还在她手里。"
+  },
+  {
+   "id": "s64-waiting-keeps-knowledge-asymmetry",
+   "route": "a3",
+   "title": "观众先知道人没赶上，人物却还在为他留位置",
+   "when": "原作让观众先确认某人不会到场，留在原地的人并不知情。",
+   "steps": [
+    "保留离场一端确实断掉的行程，再写另一端照原计划做的一件事。别让等待者提前猜中原因，也不靠旁白说两边错过。"
+   ],
+   "acceptance": "同时看得懂为何赶不上，以及谁尚不知情。",
+   "boundary": "原稿行程尚有可能时，不拍成已经失约。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s64-waiting-keeps-knowledge-asymmetry"
+   },
+   "example": "末班艇已空载启程。河对岸的收件员仍把最后一个空托盘摆到收件口，按钟开窗。"
+  },
+  {
+   "id": "s64-distinguish-winning-from-preserving",
+   "route": "a3",
+   "title": "角色动作已经成功，保住真正负责收尾的另一个人",
+   "when": "原稿一人完成决定性动作，另一人负责使所得结果不再失去。",
+   "steps": [
+    "在第一人完成的那一拍写清已经得到什么，再保留第二人确实稳定结果的原有动作；省去重复庆祝，不把两种功劳揉成一个主角的动作。"
+   ],
+   "acceptance": "观众能指出谁取得结果，以及没有谁接手会失去什么。",
+   "boundary": "没有后续风险依据，不夸大第二个动作的作用。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s64-distinguish-winning-from-preserving"
+   },
+   "example": "甲将拓本从漏水架上取下，乙接过仍在滴水的拓纸，按原稿已有的顺序摊开，没有让原先卷拢的纸重叠粘住。"
+  },
+  {
+   "id": "s64-retain-proof-of-public-disclosure",
+   "route": "a2",
+   "title": "删完跨章解释，别让一件事突然从私下变成人人知道",
+   "when": "原作前章只有少数人知道结果，后章有人据此采取公开行动。",
+   "steps": [
+    "压过渡时保留最短的信息公开动作，以及第一个据此改变做法的人。若原稿只通知特定人，仍写成有限传播。"
+   ],
+   "acceptance": "每个依消息行动的人，都能指出他什么时候有机会知道。",
+   "boundary": "原稿未确定泄露者时，不能用缩写补出是谁公开的。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s64-retain-proof-of-public-disclosure"
+   },
+   "example": "只有司记知道展览取消；切到次日先保留司记把通知挂到入口，来布展的人读到后才将空车推走。"
+  },
+  {
+   "id": "s64-large-effect-resolves-into-small-proof",
+   "route": "a3",
+   "title": "场面忽然变小，保住原本很大的效果怎样落到一人身上",
+   "when": "原作从大范围异象转到一个很小的结果，并明确两者有关。",
+   "steps": [
+    "删堆叠奇观时，保留一处可感的全场变化，再留它真正抵达的小对象及人物响应。不要拿尺度转换当作另起的新效果。"
+   ],
+   "acceptance": "看得出大与小属于一条链，也知道小处变化为何值得看。",
+   "boundary": "原因未证实，只保留并置，不能新增传导路径。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s64-large-effect-resolves-into-small-proof"
+   },
+   "example": "长廊整面浮光一格格暗下去，尽头灯罩里的最后一格还亮着；守廊人等灯罩熄灭才把钥匙放回暗处的架子。"
+  },
+  {
+   "id": "s64-repeat-event-with-changed-responsibility",
+   "route": "a4",
+   "title": "相似场面做结尾，看谁换到原来没人肯站的位置",
+   "when": "原文首尾有同类集体事件，但一位人物实际承担了与开头不同的角色。",
+   "steps": [
+    "留首场原有分工和末场的新承担，选择同一物件、位置或任务作参照。重复环境可省；真正的变化落在接下来的作为，而不是拍个同款姿势。"
+   ],
+   "acceptance": "不用总结性台词也能说清谁从什么角色走到了什么角色。",
+   "boundary": "没有相应行动就不新增身份或地位变化。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s64-repeat-event-with-changed-responsibility"
+   },
+   "example": "开篇孩子把借来的谱放在读谱台边就退下。尾声别人送来缺页的谱，她留在原来的台边替大家翻页，直到曲子收完。"
   }
  ]
 }
