@@ -1,5 +1,5 @@
 {
- "sourceCommit": "a974749803050d4442243b695ab7e8f5eb5dced7",
+ "sourceCommit": "937d6a71b2f542a5de47e92bad3e5cc0220beb4f",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -8741,6 +8741,91 @@
     "anchor": "s58-later-proof-is-not-earlier-cause"
    },
    "example": "移动展台时，滑轮把已经松动的地板边角压下去。后来办展人从帘后看见这道轮印一直拖向下一块松板，才把下一件展品转去另一侧。滑轮压下是变化；轮印是办展人选择改道前拿到的证据。"
+  },
+  {
+   "id": "s59-select-subplot-by-climax-prerequisite",
+   "route": "a2",
+   "title": "两条支线都能铺高潮，留会改变成败条件的那条",
+   "when": "篇幅不够，而原作有两条并行事件都能烘托高潮，其中一条却直接改变主角最后能不能做成事。",
+   "steps": [
+    "先从高潮的实际成败往前追，找它依赖哪条线交来的东西、消息或许可。保留那条线确实改变条件的最迟一拍；另一条若仅提供气氛，可并掉，但不把被删角色的功劳挪给主角。"
+   ],
+   "acceptance": "拿掉留下的交接，高潮会缺一个条件；拿掉另一线，成败与参与者贡献不变。",
+   "boundary": "被删支线若另有本集独立兑现的承诺，不因它与高潮无关就直接舍弃。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s59-select-subplot-by-climax-prerequisite"
+   },
+   "example": "放映前两组人都在忙。招贴送达只预告开幕；目录员找回正确拷贝才让原片能放。保留目录员把拷贝交给放映员，不让放映员突然从抽屉取出正片。"
+  },
+  {
+   "id": "s59-self-correct-after-visible-mistake",
+   "route": "a3",
+   "title": "删掉推理独白时，把错用的那一步留给人物自己纠正",
+   "when": "原稿靠一段内心推理讲明先信错了什么，现场同时存在一次据错信行动和一次主动修正。",
+   "steps": [
+    "保留第一次错误动作已经留下的结果，再给使人物有理由停下纠错的原作事实。先前被误读的事实不抹掉，也不让旁人一句话替人物走完判断。"
+   ],
+   "acceptance": "静音能看出同一个人先怎么判断错、凭什么改、已经做错的部分如何处理。",
+   "boundary": "没有原作行动或反证，就保留必要的原话，不硬编一次失手当画面。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s59-self-correct-after-visible-mistake"
+   },
+   "example": "修册人按褪色页码先把目录贴进错册。翻到接缝，他认出两张页边的压纹对不上，便揭下目录，转去压纹连续的那本。"
+  },
+  {
+   "id": "s59-persist-cost-in-repeated-task",
+   "route": "a4",
+   "title": "上一集留住的是代价，下一集从一件变难的事开场",
+   "when": "上集代价没解除；下集做的不是处理代价本身，而是一个原本熟练、现在受限的日常或关键动作。",
+   "steps": [
+    "选下一集原作已有的一项任务，在它第一次碰到限制时露出代价。保留人物真实采取的调整；无需复述以前如何受损，也不让代价只在开场亮一次便消失。"
+   ],
+   "acceptance": "只看这一次做事，便知道上集后果仍实质影响新剧情，并能指出具体受到的限制。",
+   "boundary": "只沿用原文的代价和替代做法，不追加新的身份限制或夸大损失。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s59-persist-cost-in-repeated-task"
+   },
+   "example": "上集女匠交出惯用印模。下集她照常准备封套，到该压印的一刻，空着的印模位迫使她沿用馆主留下的普通印，封签从此不再带个人识别纹。"
+  },
+  {
+   "id": "s59-distinctive-sound-proves-progress",
+   "route": "a3",
+   "title": "独特声响是计量证据时，留住声音改变前后的参照",
+   "when": "原文用特殊声响的间隔、叠合或缺拍说明过程走到了哪一步；改成泛写的巨响就看不懂后续。",
+   "steps": [
+    "先给原作已有的一次正常声响作为参照，只保留一处真正变了的关系，例如由交替变齐响。把它对应到原有可见变化和确实听到的人下一步动作；不扩写声音术语。"
+   ],
+   "acceptance": "能说清比先前变了什么、声音指向哪一变化，而不是仅感到声势更大。",
+   "boundary": "原响若只是气氛，不把它升级成规则、暗号或准确计数。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s59-distinctive-sound-proves-progress"
+   },
+   "example": "两册页角起初翻动各有轻响。齐响那一回，两册才露出同号页，临摹者立刻把描纸按在这一页，不必由旁人宣布已经对齐。"
+  },
+  {
+   "id": "s59-routine-repetition-reveals-residual-difference",
+   "route": "a3",
+   "title": "异象结束后复现同一日常，保住原作留下的反常差别",
+   "when": "原稿异象本体已退，最独特之处却在同一个日常动作恢复之后，留下了一个真实可感的差别。",
+   "steps": [
+    "若需删异象的重复描写，保留一次原样做事和一次事后重做的比较。挑原作明确会变的那个结果来写，其他细节沿用；把比对接回人物手头要完成的事，不加额外揭秘。"
+   ],
+   "acceptance": "有明确的前后比较；即便删部分异象铺陈，余下的反常仍有可视或可听证据。",
+   "boundary": "不从一处差别推断整处空间已被改造，不虚构人物后续调查。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s59-routine-repetition-reveals-residual-difference"
+   },
+   "example": "入场时值夜人按例在窗框划一记粉笔。倒影退去后他到同处划记，粉笔仍落在旧痕上，墙里却不再传回原先那一声轻响。他照旧交班，不替故事断言墙后有什么。"
   }
  ]
 }

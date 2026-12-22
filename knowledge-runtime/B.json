@@ -1,5 +1,5 @@
 {
- "sourceCommit": "a974749803050d4442243b695ab7e8f5eb5dced7",
+ "sourceCommit": "937d6a71b2f542a5de47e92bad3e5cc0220beb4f",
  "records": [
   {
    "id": "asset-use-design",
@@ -6256,6 +6256,91 @@
     "anchor": "s58-overlap-register-distinct-breath-phrases"
    },
    "example": "咖啡店两位同事均以中音说「把那张单放这里」；一位首字清晰、后几个字顺势连下去，另一位轻吸起句、短句结尾干净收回。"
+  },
+  {
+   "id": "s59-earpiece-dry-voice-audibility",
+   "route": "b1",
+   "title": "耳返里的同一人，先保存干声再处理旁听所闻",
+   "when": "同一角色的声音既以本人近声出现，又从另一人佩戴的耳返漏出。",
+   "steps": [
+    "先以本人正常音量定常态声纹，固定一处可辨的咬字或音节连接，不为耳返另建声音。标清近声、设备内声和外人能听见的漏声是三个听点；设备效果只附指定声道。"
+   ],
+   "acceptance": "去掉设备滤声是同一个人的一条话；旁听者不会听清原稿只让佩戴者听到的内容。",
+   "boundary": "不补通信链路、延迟或监听权限；不改原说话者。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s59-earpiece-dry-voice-audibility"
+   },
+   "example": "场务在门里先说「放左侧」，外面保安耳返续听原句；站在保安旁的观众只听见很轻的末音，三处共用场务利落的合口音。"
+  },
+  {
+   "id": "s59-tonal-check-tailoring-seam-and-last",
+   "route": "b2",
+   "title": "现代礼服的暗格从远看合拢，近看沿接缝有来路",
+   "when": "现代正装要有克制的精细感，又需在胸腰活动区放量，避免图案像贴在成衣外面。",
+   "steps": [
+    "将细暗格织入低光主体；领口与前襟是两个衣片，格线按各自布纹方向，合身主面留一处对格锚。腰省和肘弯允许格线自然收拢；配低跟窄口鞋延续深色重量，不把格纹复制到鞋上。"
+   ],
+   "acceptance": "中景先读长直廓形；走近能看清对格点、收省和鞋的纯面，不出现印花跨空或前后乱续。",
+   "boundary": "固定制服不重裁；线条只体现既定织物，不擅加等级徽号。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s59-tonal-check-tailoring-seam-and-last"
+   },
+   "example": "夜间主持人的紫灰细格长衣，右前襟只在最低一枚暗扣上方对格，侧腰每组细格随收省渐窄；后肩对格到肩缝止。鞋面用同色哑光皮，无棋盘装饰。"
+  },
+  {
+   "id": "s59-folding-ticket-case-single-carrier",
+   "route": "b3",
+   "title": "折叠票夹的两层薄片，一层承票一层只保护",
+   "when": "道具既会合拢收纳，又需要打开露出一张指定凭证。",
+   "steps": [
+    "在道具两面都画清承票背板、盖片和铰接方向；只在背板安排一个浅挡角，盖片仅遮挡票面。开启时在原背板上仍找得到同一张票的露出角，拿取前不移动它。"
+   ],
+   "acceptance": "从合拢到打开只多出一张原凭证，不出现盖上复印件、悬浮票或新增夹层。",
+   "boundary": "未知凭证内容不替写，原作没有隐夹则不加。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s59-folding-ticket-case-single-carrier"
+   },
+   "example": "旧车站的哑铜票夹打开半圈，背板下角有圆铆头，半透明薄盖转离后只露出被浅挡角压住的旧票，翻面仍见同一圆头。"
+  },
+  {
+   "id": "s59-ceremony-stair-fixed-route",
+   "route": "b4",
+   "title": "同一排石阶从盛典到收场，不让临时布置改掉走法",
+   "when": "偌大空间要跨两场呈现使用前后，布幔与灯具会撤下，原建筑必须可认。",
+   "steps": [
+    "给阶梯踏步、休息平台和扶手拐点建一组固定锚；布置只挂在已有扣点，按占位明确是否挡路。收场后露出此前被遮住的同一建筑面，不重新分级或移动到另一侧。"
+   ],
+   "acceptance": "只看台阶、平台和扶手便能把两场对齐；人物不因陈设更换而多拐一次。",
+   "boundary": "只处理确有布撤的变化，不自加仪式、施工或人群。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s59-ceremony-stair-fixed-route"
+   },
+   "example": "山城纪念阶梯典礼时以织布垂在平台外侧，始终不占扶手内线；撤布后可在同一石拐角看见接缝，人仍沿原内线下楼。"
+  },
+  {
+   "id": "s59-hollow-halo-persistent-core",
+   "route": "b5",
+   "title": "反复出现的浮环先锁空心，再定亮态如何贴住本体",
+   "when": "同一个可识别的悬浮环形特效多次出现，淡入或收束时容易变成另一个实心盘。",
+   "steps": [
+    "定环的空心比例、可见厚度和唯一可辨的缺口；常态、强亮态都沿原环面或缺口边缘读形，环境回照与散点是局部效果，不写成实体的第二层边界。"
+   ],
+   "acceptance": "放亮与撤光都能透过中空看见背后固定井缝，没有新层、实心盘或缺口转面换侧。",
+   "boundary": "不增写传送、攻击或吸引能力；仅在反复出现需要复用时单立特效资产。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s59-hollow-halo-persistent-core"
+   },
+   "example": "废弃观测井里的双层悬环，两圈中间留透空；外环右下方有指宽缺口。强亮时环缝映青在近处石沿，远井壁仍暗；光一收只剩原双圈和同侧缺口。"
   }
  ]
 }
