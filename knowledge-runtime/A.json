@@ -1,5 +1,5 @@
 {
- "sourceCommit": "8869d47ad91122de4b3eaf4b26c1e9a0aa4eac5a",
+ "sourceCommit": "92a1ced8282e16975488452cf86addc1bc1d7f58",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -9591,6 +9591,91 @@
     "anchor": "s68-loud-distraction-before-small-consequence"
    },
    "example": "庭外钟架猛响，刻印师抬头；他松开的布带让手边的印匣滑向桌边。微响使他低头，他才伸手扶住，没有因庭外响动查清远处发生了什么。"
+  },
+  {
+   "id": "s69-spectacle-retains-interrupted-task-progress",
+   "route": "a3",
+   "title": "异象还没收束，先写原本要做的事被迫停止在哪一步",
+   "when": "原作的大场面中断了另一件已经在进行的任务，任务的停点会影响后场。",
+   "steps": [
+    "留任务中断前最后一个完成动作，再写异象如何使下一步做不了。回来从这一步续，不重做已完成部分，也不把奇观单独写成插曲。"
+   ],
+   "acceptance": "能指出异象具体打断了什么、之后从哪里接起。",
+   "boundary": "原稿中断是人物主动停手时，不写成环境物理阻止。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s69-spectacle-retains-interrupted-task-progress"
+   },
+   "example": "放牌人压住了前两个角，光幕横过展台使他够不着第三角。光退后先补压悬着的那一角，而不是从头再摆整张牌。"
+  },
+  {
+   "id": "s69-recognize-habit-before-confirming-identity",
+   "route": "a3",
+   "title": "重逢时先认出习惯，不急着认出脸",
+   "when": "原作人物在看清身份以前，已从熟悉的动作获得足够理由改变接近方式。",
+   "steps": [
+    "留原文前面已经建立过的习惯，再在重逢时保留第一次被认出的动作。把态度变化放在看清姓名或面貌之前，按原文确定程度保留猜测。"
+   ],
+   "acceptance": "观众能明白初次态度改变的依据，不以为人物已经看清或提前知道真相。",
+   "boundary": "没有原文明确的习惯或反应，不制造识别暗号。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s69-recognize-habit-before-confirming-identity"
+   },
+   "example": "门外来客把伞尖朝外再敲门。屋里的人认出这套等候习惯，把原先要关紧的门留了一线，却仍等来客走到灯下才喊名字。"
+  },
+  {
+   "id": "s69-handoff-complete-but-use-condition-remains",
+   "route": "a4",
+   "title": "上集交了东西，下集先演接手人还不能用它的理由",
+   "when": "上一集已经完成交付，但续集明确保留一项使用条件，外观上容易被误读成任务已完。",
+   "steps": [
+    "从接手人第一次尝试时出示仍缺的原有条件；保留他实际进行的下一步，不倒放交付过程或让物件消失又回来。"
+   ],
+   "acceptance": "交付状态不倒退，观众也看懂为何新任务仍有戏可演。",
+   "boundary": "原稿一交付即可使用，不硬加手续制造拖延。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s69-handoff-complete-but-use-condition-remains"
+   },
+   "example": "上集交来布好的谱。下集它已经摊在台上，只是缺确认的速度记号；指挥让乐手暂不齐奏，先按原作请标记者走到台前补写。"
+  },
+  {
+   "id": "s69-keep-only-proposal-that-changes-collective-use",
+   "route": "a2",
+   "title": "压掉多个人的同类感想，留下唯一一次改变集体用途的提议",
+   "when": "原文一群人议论某项结果，只有一个人的提议使众人拿这结果去做别的事。",
+   "steps": [
+    "可合并意见和情绪，但保留这次提议之前大家实际在做的事，以及提议后首个执行动作。句子必要就短留，不把后来的用途说成所有人起初都知道。"
+   ],
+   "acceptance": "看得出是讨论改变了做法，而不是全体一直就为新用途忙碌。",
+   "boundary": "原稿只提议未采用时，保留未执行，不补集体行动。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s69-keep-only-proposal-that-changes-collective-use"
+   },
+   "example": "大家原本只围着辨识馆中旧路线图。管理员提出用它引导临时参观，接着一位志愿者真的把图移到入口，让下一批人照着走。"
+  },
+  {
+   "id": "s69-reduced-control-shows-chosen-coverage",
+   "route": "a3",
+   "title": "力量减弱不等于立刻放手，让控制者改为维持最小范围",
+   "when": "原作角色仍保持作用，但不得不舍弃原本覆盖的一部分，这个取舍影响后续。",
+   "steps": [
+    "先写最初确实覆盖的对象，再留原稿人物放掉哪一处、保住哪一处和实际代价。不要只把同一画面改暗，或另起一招掩盖控制变化。"
+   ],
+   "acceptance": "能明确是有目的地舍一保一，而不是效果整体失败。",
+   "boundary": "原稿没有主动取舍，只表现实际范围缩小，不添加角色计划。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s69-reduced-control-shows-chosen-coverage"
+   },
+   "example": "浮光原本托住两端的垂幕。持光人收掉左边亮线，左幕落回地上；右边仍定在半空，留给同伴搬完原先那一摞图册。"
   }
  ]
 }

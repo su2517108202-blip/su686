@@ -1,5 +1,5 @@
 {
- "sourceCommit": "8869d47ad91122de4b3eaf4b26c1e9a0aa4eac5a",
+ "sourceCommit": "92a1ced8282e16975488452cf86addc1bc1d7f58",
  "records": [
   {
    "id": "asset-use-design",
@@ -7106,6 +7106,91 @@
     "anchor": "s68-hinged-slot-reveal-keeps-body"
    },
    "example": "奇幻石书夹翻开一指宽时，内侧窄槽漏出暗琥珀光，铜合页根仅获短反亮；合上后外壳仍见同一平面接缝，没有第二条灯带。"
+  },
+  {
+   "id": "s69-public-private-pace-same-face-voice",
+   "route": "b1",
+   "title": "旧相识前恢复原说话速度，脸与声纹都不换",
+   "when": "都市或悬疑角色在公开场合刻意说得有条理，转到旧相识身边才显出原来更快的语流。",
+   "steps": [
+    "用同一句短语分配两种速度和停顿；共鸣、代表性咬字和末字质量保持一致。脸部只留唯一常态特写，表演变化用眼神和下颌松紧承担，不额外设计一张“真实表情”的脸。"
+   ],
+   "acceptance": "盲听能听懂语流变化但仍认出同一人；静态参考没有因语速变化换脸。",
+   "boundary": "不加过去关系或情绪；角色若原稿刻意伪声，按原设。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s69-public-private-pace-same-face-voice"
+   },
+   "example": "酒店经理在人前完整报出「账目我来核对」，转向旧同事说同一句时把中段连快；句尾仍是她本来的清晰降尾，眼神则第一次不回避对方。"
+  },
+  {
+   "id": "s69-discreet-daywear-craft-at-interaction",
+   "route": "b2",
+   "title": "昂贵日常装把精工藏在一次真实操作里",
+   "when": "角色在私下会谈要显个人品味，镜头里确会卷袖、抬腕或翻领，不需整身穿晚宴装。",
+   "steps": [
+    "先定干净的肩线、裤腿和鞋头；将高级细工集中到必定露出的折面，外层保留好的面料和剪裁但不抢光。发型沿常态理出一条净边，首饰只顺着操作方向保留原挂点，鞋用同层次的低光边与外套呼应。"
+   ],
+   "acceptance": "站姿、卷袖和侧背可对回同一衣片；近看能辨衣料、饰物和鞋的层次，表带不因卷袖换手。",
+   "boundary": "不补首饰身世或财富来源，原设是工作制服时不突破制式。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s69-discreet-daywear-craft-at-interaction"
+   },
+   "example": "家族画廊的年轻负责人穿黑茶色丝毛短夹克，简洁立领下由同色细提花组成窄幅折线，腰部以手工嵌缝收出明快比例；深烟棕高腰直裤垂坠平整，裤线与外套门襟相呼应。面部为清晰柔和的长圆轮廓，眉尾利落，低盘发以抛光黑木夹固定，夹端留极窄香槟金镶边。为搬画卷起右袖才露出暗红桑蚕丝里及细密回纹缝边，左手一只拉丝金细表协调发夹；方圆头烟棕低跟鞋用细腻皮面、深色包边和紧凑的切割鞋跟延续服装线条。站、走、坐均有定制成衣的比例与质感，不依赖满身商标。"
+  },
+  {
+   "id": "s69-two-sided-object-wear-contact-map",
+   "route": "b3",
+   "title": "双面道具的磨损按实际触点写，不用一处划痕贴满两面",
+   "when": "同一可手转实物两面会被拍到，角色用一处磨亮位置辨认正反。",
+   "steps": [
+    "固定翻转轴和两面对称或不对称结构；标哪一边长期贴桌、哪一处常由拇指推。两面的痕迹分别画在真实触点，不把正面裂和背面灰穿透成同一贴图。"
+   ],
+   "acceptance": "任一面都能认到同一外轮廓；翻牌时磨损随各自表面转动。",
+   "boundary": "不新增印文或物件使用次数，不把磨损宣判成损坏。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s69-two-sided-object-wear-contact-map"
+   },
+   "example": "印章保管员的木制临时印牌正面拇指常按在圆角后，背面只有靠桌两条平行浅擦痕；翻牌时圆角和木纹转向，擦痕不跑到正面。"
+  },
+  {
+   "id": "s69-backlit-stairwell-solid-inner-wall",
+   "route": "b4",
+   "title": "逆光梯井先留碰得到的内侧护墙，再给挑空深度",
+   "when": "狭高楼梯在上行与下行两种方向反复出现，强背光容易让墙、踏面和挑空混成一片。",
+   "steps": [
+    "固定扶墙、阶沿、唯一进光开口和能跨层确认的落点。高处透亮止在边界内，近处扶墙只留足够辨认材质厚度的暗灰；反向镜复用踏步鼻口与扶墙交点。"
+   ],
+   "acceptance": "不靠灯色也能沿原墙边走回同一层平台，亮区没有变成可进入的新房间。",
+   "boundary": "不加新层、灯具或暗门来制造纵深。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s69-backlit-stairwell-solid-inner-wall"
+   },
+   "example": "雾城清晨的旧影楼梯井顶端有矩形天窗，灰泥扶墙半高；俯看时每段台阶尽头仍落在同一墙折，仰看只见上端三道阶沿吃到窄光。"
+  },
+  {
+   "id": "s69-colored-gauze-light-vs-dye",
+   "route": "b5",
+   "title": "有色灯纱的谱光退去后，纱仍是同一种底料",
+   "when": "同一固定灯纱反复接收彩光，彩光易被误存成永久染色或外壳光纹。",
+   "steps": [
+    "先锁布纱的本色、织纹和骨架；亮态只让实际向光的内侧染亮，折面保留原色影。附近墙面根据真实角度承接少量色返；退光回到原纱，不把邻近反照加进资产形状。"
+   ],
+   "acceptance": "停光态仍能辨认纱和骨架，彩斑没有留成布印，也不独立生成第二面灯纱。",
+   "boundary": "不添颜色切换功能、控制手段或实体扩张。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s69-colored-gauze-light-vs-dye"
+   },
+   "example": "架空驿亭的米白灯纱接到旧蓝灯时下半圈呈青白，骨架拐角仍读得出灰铜，石墙只留极浅半段色返；灯退后恢复本色和原织隙。"
   }
  ]
 }

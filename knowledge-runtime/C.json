@@ -1,5 +1,5 @@
 {
- "sourceCommit": "8869d47ad91122de4b3eaf4b26c1e9a0aa4eac5a",
+ "sourceCommit": "92a1ced8282e16975488452cf86addc1bc1d7f58",
  "records": [
   {
    "id": "genre-action-design",
@@ -7737,6 +7737,91 @@
     "anchor": "s68-pullback-reveals-performance-boundary-through-same-action"
    },
    "example": "开场看纸船被长杆缓缓拨过水面，同动作未停镜头后退，才看到水面只是一座工作桌上的展览水槽，拨杆的是布展员。"
+  },
+  {
+   "id": "s69-listener-action-shows-how-much-promise-is-believed",
+   "route": "c1",
+   "title": "一句承诺不切正脸，拍它有没有改变另一人的动作",
+   "when": "对话的关键在承诺被相信到什么程度，听者手上正做着一件可进可退的事。",
+   "steps": [
+    "把听者和他的选择放进同一构图，承诺从画外进入，先看他继续、退回或只完成一半，再决定需不需要看说话者。"
+   ],
+   "acceptance": "观众能说出对方相信了多少，而不是只认出一张担忧的脸。",
+   "boundary": "不替尚未决定的角色下结论，不凭空加钥匙或新安排。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s69-listener-action-shows-how-much-promise-is-believed"
+   },
+   "example": "搬展人保证会回来，画面保留守展人手里的两串钥匙；他只把公用的一串摆在窗沿，私钥仍留在手中。"
+  },
+  {
+   "id": "s69-after-flash-return-to-shared-contact-and-ongoing-actors",
+   "route": "c2",
+   "title": "虚构对轰局部过亮时，从同侧回到两人都在影响的接触域",
+   "when": "原稿有双方持续交会，且一次强爆光会暂时盖过交点，前后易被误解成两次互无关联的攻击。",
+   "steps": [
+    "爆光前建立双方和交点旁的固定物；亮度峰可以局部遮盖，但退光后先回到同侧关系，看谁仍在维持，谁已退出，再编排后续。"
+   ],
+   "acceptance": "峰值前后仍可定位同一处交会，能区分持续者和已经退出者。",
+   "boundary": "没有遮挡风险就持续拍接触，不为显得炫目额外加入爆光。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s69-after-flash-return-to-shared-contact-and-ongoing-actors"
+   },
+   "example": "两股光织在石桥横栏上方相接；闪过之后先见同一栏杆和仍拉紧一端的阵师，另一人前方的光已松开垂落。"
+  },
+  {
+   "id": "s69-repeat-route-at-known-point-to-reveal-state-change",
+   "route": "c3",
+   "title": "反复经过同一路段时，镜头跟变化走，不重拍路线",
+   "when": "角色第二次走同一路段，剧本要观众比较行动状态，不需要重新认识路线。",
+   "steps": [
+    "第一次保留一个易识别的经过点；第二次从同点直接接变化后的步态、随行关系或任务，不重演进场。路线没发生变化就保持同一穿越方向。"
+   ],
+   "acceptance": "可读出是第二次经过，不是把同一次动作切成两个角度。",
+   "boundary": "折返方向本来不同，或路上出现新事件时按剧情如实展开。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s69-repeat-route-at-known-point-to-reveal-state-change"
+   },
+   "example": "社区排练两次经过公告栏，第一次领舞独自快步越过；第二次直接从公告栏接入，她为了等新搭档放慢，搭档终于并肩越过。"
+  },
+  {
+   "id": "s69-identical-acknowledgment-splits-into-distinct-targets",
+   "route": "c4",
+   "title": "双方都说看到了，让先动的人暴露看到的其实不同",
+   "when": "两人响应用词相同，但原稿要让观众分辨他们分别注意到什么。",
+   "steps": [
+    "用合景先立住两个合理目标。画面不随第一句立即切人，等两人朝不同目标采取各自的第一步，再给最容易被误认的目标一个小补镜。"
+   ],
+   "acceptance": "去掉两句相同对白，仍能分辨两人关注点不同，且前后空间不跳。",
+   "boundary": "原稿要求两人看到同一线索则不拆成两条发现。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s69-identical-acknowledgment-splits-into-distinct-targets"
+   },
+   "example": "楼管问是否发现问题，两位同事都说看见了，一个伸手关漏雨的窗，另一个把滴水下面的借书册挪开；画面最后才让窗缝与册页同见。"
+  },
+  {
+   "id": "s69-axis-holds-departure-until-stayer-makes-choice",
+   "route": "c6",
+   "title": "转身后的构图先找到送行人，再决定是否跟离场者",
+   "when": "同一场既要保留谁离开，也要让留下者的反应决定下一拍，而不是立刻割裂关系。",
+   "steps": [
+    "离场者转身时保留两人原有轴线，让留下者进入清楚层次；观察有意义的停步或跟上动作后才转入下一镜。"
+   ],
+   "acceptance": "能同时确定离开方向和留下者的主动选择，不把停步误读成追丢。",
+   "boundary": "戏眼在离场者的下一动作时，优先直接跟出，不给留下者强造反应。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s69-axis-holds-departure-until-stayer-makes-choice"
+   },
+   "example": "舞伴说下次不来并转向门厅。镜头在侧后方保留门厅和原站位，留下的人小走一步又止住，下一镜先沿他的视线看见空出的半侧舞池。"
   }
  ]
 }
