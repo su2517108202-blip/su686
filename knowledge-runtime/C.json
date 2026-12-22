@@ -1,5 +1,5 @@
 {
- "sourceCommit": "954161d59fd1a1ee6b825a1c02cc1196daddf3b0",
+ "sourceCommit": "0bca4b9906036dcc46ea9660c3e3987853070584",
  "records": [
   {
    "id": "genre-action-design",
@@ -7397,6 +7397,91 @@
     "anchor": "s64-same-contact-anchors-direction-reversal-across-cut"
    },
    "example": "陶艺工作室里，托板滑到桌边，被另一位工员的手停住；换侧面后仍从这只手所在的桌角起，托板滑回原持有人面前。"
+  },
+  {
+   "id": "s65-first-credible-cue-breaks-at-visible-identity-evidence",
+   "route": "c1",
+   "title": "遮挡前后都认同一人，身份变化留给露出的证据",
+   "when": "人物自己以为迎来的仍是熟人，但来人已换；需要观众看清错认何时被打破。",
+   "steps": [
+    "先给等待者依据不足但合理的识别线索。来人走过遮挡后同框，让一项改变判断的原有证据先露出来，随后才给等待者反应。"
+   ],
+   "acceptance": "能指出最初为何认错，以及改判断来自哪一刻的可见信息。",
+   "boundary": "不用替身造成无依据的巧合，也不靠剪辑伪造角色已看见的线索。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s65-first-credible-cue-breaks-at-visible-identity-evidence"
+   },
+   "example": "候场的演员看见熟悉的戏箱从布帘下经过，腾出一把椅子；布帘掀起，他才看见提箱的是剧团临时替班的人，把椅子推到另一侧。"
+  },
+  {
+   "id": "s65-shared-clash-holds-through-first-consequential-displacement",
+   "route": "c2",
+   "title": "两人的虚构力量交会，不让反应镜先于受力的变化",
+   "when": "双方动作都在改写同一次碰撞，一次明显的后果决定谁获得上风。",
+   "steps": [
+    "中远合景先读出双方发力与交点，再保留交点和受影响者到第一次明显位移；之后才切近确认对手反应。不是先拍脸再用光补碰撞。"
+   ],
+   "acceptance": "即使把近景去掉，也能确定两方都在做什么、哪一次交会造成了退步。",
+   "boundary": "留可读的关键因果，不规定每个交会都得完整展示；不造原稿没有的力量或结果。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s65-shared-clash-holds-through-first-consequential-displacement"
+   },
+   "example": "两名阵师从塔廊两端驱动浮环；交会时一侧缩环，另一侧稳住的半环随之从对手身前掠过，塔廊另一头的人先退离原位，随后才切他的惊愕。"
+  },
+  {
+   "id": "s65-stayer-inherits-unfinished-task-at-same-place",
+   "route": "c3",
+   "title": "一人退场不等于任务消失，留下的人先接住未完的事",
+   "when": "人物中途被叫走，下一镜的真正主角是留下来承担责任的人。",
+   "steps": [
+    "前镜明确走者已经离开，但未完任务留在两者原本共享的位置；后镜从留者接手的首个动作入，不从离开者背影跟走。"
+   ],
+   "acceptance": "看得见任务归谁、为何立即处理，空间和物件没有被断切复位。",
+   "boundary": "如果情节明确无人接手，就保留无人回应的结果，不创作代理人。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s65-stayer-inherits-unfinished-task-at-same-place"
+   },
+   "example": "社区广播响起时，值班员匆忙离开，没来得及关掉测试音。下一镜对着留下的志愿者，他先伸手让测试音停下，再看门外等着咨询的人。"
+  },
+  {
+   "id": "s65-single-shared-environment-change-hands-off-parallel-acts",
+   "route": "c4",
+   "title": "并行叙事不平均切，用两边都碰到的同一变化交棒",
+   "when": "两处行动共享同一时刻的场地变化；逐一重复说明会拖慢。",
+   "steps": [
+    "前镜让第一处的人先遇见可识别变化，只切一次到第二处的直接反应。先铺共享条件，避免形状相似被误读为因果相连。"
+   ],
+   "acceptance": "静音看得出两处发生在同一时刻，第二处不是又启动一件相似装置。",
+   "boundary": "不同时发生或不共享影响源时不用该接法。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s65-single-shared-environment-change-hands-off-parallel-acts"
+   },
+   "example": "闭馆时，中厅玻璃顶的活动遮阳板合上，志愿者抬头。切到隔廊展台，窗格亮线同时消失，讲解员结束靠自然光辨色的演示。"
+  },
+  {
+   "id": "s65-normal-traffic-measures-deliberate-social-distance",
+   "route": "c6",
+   "title": "构图疏离不是把人各切一边，让经过的同路人量出距离",
+   "when": "两人没有台词或接触，但故事要交代他们主动保持不自然的距离。",
+   "steps": [
+    "取能同时读到两人的侧视点，先让一名原本会经过的人或自然活动穿越两者之间，衬出实际距离；等两人先后各自停步，再切局部表演。"
+   ],
+   "acceptance": "不靠旁白即可区分没认出、偶然分开和认出却没靠近。",
+   "boundary": "不为量距离临增一个需要接话的角色，已有空景地标能表达时不增群演。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s65-normal-traffic-measures-deliberate-social-distance"
+   },
+   "example": "候船廊里，两位多年未见的同学认出对方，却隔着两截长椅没有走近；路过的引导员从中间自然通过，二人都让出半步仍没缩短间隔。"
   }
  ]
 }

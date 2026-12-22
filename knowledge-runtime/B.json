@@ -1,5 +1,5 @@
 {
- "sourceCommit": "954161d59fd1a1ee6b825a1c02cc1196daddf3b0",
+ "sourceCommit": "0bca4b9906036dcc46ea9660c3e3987853070584",
  "records": [
   {
    "id": "asset-use-design",
@@ -6766,6 +6766,91 @@
     "anchor": "s64-mist-bell-shell-vs-emission-volume"
    },
    "example": "山庙的陶雾铃斜悬梁下，青灰雾从不对称的两孔短短垂落；近梁只得到一点冷亮，雾散后铃腹仍然薄而完整。"
+  },
+  {
+   "id": "s65-paused-breath-keeps-phrase-voice",
+   "route": "b1",
+   "title": "一句话中途屏住呼吸，断点是表演不是换声",
+   "when": "同一人物说到一半因原稿已有的惊讶或迟疑停气，后半句容易被配成另一个人。",
+   "steps": [
+    "初次配声先用完整句锁自然的共鸣和核心咬字；再在指定词间停气，恢复时保持同一共鸣位置，只把重音落到故事真正改变的词上。角色设定保存常态而非这一次的气息。"
+   ],
+   "acceptance": "去掉停顿，前后半句仍听作同一人；停气也不会吞掉原句关键字。",
+   "boundary": "不凭空增加犹豫或疾病，不把已有情绪强行改写成说话习惯。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s65-paused-breath-keeps-phrase-voice"
+   },
+   "example": "夜班管理员说「原件在……右手那格」，认出标记后短停，「右手」稍重，句尾仍是他略拖后快速落下的原习惯。"
+  },
+  {
+   "id": "s65-winter-tailoring-soft-binding-hard-hardware",
+   "route": "b2",
+   "title": "高级冬装用软边包住硬件，鞋与饰物有同一抗寒逻辑",
+   "when": "冬季户外或架空寒地的正式套装要有质感，并能保住走路、弯臂和转身的便利。",
+   "steps": [
+    "把宽阔保暖体积集中到肩背和膝上，肘与踝减薄；原有扣件放进羊毛或皮包边的浅凹，避免表面金属满铺。鞋保留宽楦和弯折区，以与袖口相称的软里露边呼应服装，不把外套饰扣复制到鞋背。"
+   ],
+   "acceptance": "远看有人形且能走，近看触对软里、外层和硬件三种质感；开衩和鞋口不会随转面换位。",
+   "boundary": "只有确需抗寒才用保暖层，不改变原设衣式、资源或服装等级。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s65-winter-tailoring-soft-binding-hard-hardware"
+   },
+   "example": "冰原邮务官深靛长衣背肩挺阔，膝后开衩让步，镍扣陷在深色皮包边内；厚底宽头鞋露窄灰毡口，鞋身哑光不贴镍片。"
+  },
+  {
+   "id": "s65-offset-lift-preserves-prop-identity",
+   "route": "b3",
+   "title": "提绳不走正中，偏重物件要能从侧挂姿态认出来",
+   "when": "道具悬提时因内容或结构偏重，静置正视会掩盖其实际使用姿态。",
+   "steps": [
+    "明确绳孔相对重边的位置和被拉紧的一段。静置锚定原底面、孔眼及一处表面痕；拿起后整个道具可倾，但孔眼不滑、器身不拉伸。以手和固定端为两个方向依据。"
+   ],
+   "acceptance": "拿起和放下都能对回同一实体，侧挂姿态来自已画出的受力关系。",
+   "boundary": "不发明内部重物的剧情用途，不加不在原设计里的附吊点。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s65-offset-lift-preserves-prop-identity"
+   },
+   "example": "老钟房的空壳校音匣右侧较沉，单提环落在右肩，拎起只微偏，倾图仍露左棱旧漆缺和原来的皮绳结。"
+  },
+  {
+   "id": "s65-glazing-bounds-glare-in-two-views",
+   "route": "b4",
+   "title": "亮厅里的玻璃遮眩，室外还能看到建筑原来的分区",
+   "when": "商业或科幻建筑有一片连续立面，正反场次分别从街外与厅内拍，眩光不能让墙面看成洞口。",
+   "steps": [
+    "锁玻璃、实体墙裙和格扇的位置。外视把反光止在玻璃边，保留少量室内阴影；内视只让格扇外那片天光偏强，墙裙仍读得出厚度和分缝。"
+   ],
+   "acceptance": "从街和室内都能给出同样的窗宽、墙裙高度和格扇序列，不因曝光改变可通行区域。",
+   "boundary": "不补自动镀膜、隐门或另一个外部光源。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s65-glazing-bounds-glare-in-two-views"
+   },
+   "example": "城市水文馆的浅灰长窗外反出对面天空，窗脚一排黏土砖不接反光；进馆后朝外看，低砖与黑色格扇仍在原位切住亮天。"
+  },
+  {
+   "id": "s65-glaze-crack-emission-does-not-grow",
+   "route": "b5",
+   "title": "复亮的旧釉裂只在已有裂线出光",
+   "when": "同一个带裂纹的釉面实体会在不同场合短暂发光，需要区分载体旧痕与材质发光。",
+   "steps": [
+    "保留主裂走向、宽窄和原来不发光的支裂；亮态细光沿既定裂线升亮，并只让贴近釉面的凹边吃到回照。退光留下原裂，不凭一次亮态画出崩口或额外裂纹。"
+   ],
+   "acceptance": "亮暗两态透视对齐，反光随环境换而旧裂位置不换。",
+   "boundary": "不添爆裂、扩散或主动能力；只锁多镜要读得出的原裂。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s65-glaze-crack-emission-does-not-grow"
+   },
+   "example": "一枚古瓷顶灯每次经过原定状态，青白亮线只从下部贝壳状旧裂抵到侧沿；背面平整不亮，退去后留同一细裂。"
   }
  ]
 }

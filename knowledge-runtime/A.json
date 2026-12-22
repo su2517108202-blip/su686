@@ -1,5 +1,5 @@
 {
- "sourceCommit": "954161d59fd1a1ee6b825a1c02cc1196daddf3b0",
+ "sourceCommit": "0bca4b9906036dcc46ea9660c3e3987853070584",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -9251,6 +9251,91 @@
     "anchor": "s64-repeat-event-with-changed-responsibility"
    },
    "example": "开篇孩子把借来的谱放在读谱台边就退下。尾声别人送来缺页的谱，她留在原来的台边替大家翻页，直到曲子收完。"
+  },
+  {
+   "id": "s65-distinguish-contact-from-completed-handoff",
+   "route": "a3",
+   "title": "几人都伸手过，只留真正使持有人改变的那次接手",
+   "when": "原文一件东西经过几人身边，多次递接指向同一目标，但只有一次交出之后原主人确实失去支配。",
+   "steps": [
+    "可合并看、试拿、确认的重复动作。真正交出的一拍把两人的动作写在一起，下一拍让新持有人实际使用或带走，保留原文中同行与占有的区别。"
+   ],
+   "acceptance": "能指出交接真正完成的时点，也看得出以前谁只是碰过。",
+   "boundary": "物件交到手上不自动转移所有权或责任；使用原作实际权限。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s65-distinguish-contact-from-completed-handoff"
+   },
+   "example": "三人依次看过借单，前两人只伸手按住纸角。最后一人接过原件放进合上的包，出门后才由他到窗口办理。"
+  },
+  {
+   "id": "s65-retain-small-success-that-unlocks-next-action",
+   "route": "a2",
+   "title": "不是所有人都失手，合并群像时留下一次可用的成功",
+   "when": "原稿多人遇到同类障碍，其中一次成功虽小，却给后面的人提供办法或信息。",
+   "steps": [
+    "可合并相同的失手，把成功保留为独立动作，并在后场给真正用上它的人一个可见承接。不要把多人的不同实践压成全员束手无策。"
+   ],
+   "acceptance": "成功没有被写成全胜，也能指出它具体帮后场完成了什么。",
+   "boundary": "原稿没有角色看到、收到或利用结果，就不硬做传递。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s65-retain-small-success-that-unlocks-next-action"
+   },
+   "example": "众人都没能整页揭开湿谱；一人先分开了一角，抄谱者随后从那一角读出曲名去取另一份稿。"
+  },
+  {
+   "id": "s65-reveal-existing-object-by-removing-occlusion",
+   "route": "a3",
+   "title": "揭开的不是新东西，是此前遮住它的旧东西被移开",
+   "when": "原文的重要事物一直在场，晚些才因遮挡状态改变而被看见。",
+   "steps": [
+    "前场只留遮挡物和与后场一致的空间位置；揭晓时写什么在原文中确实退开了，再写第一次认出的人如何反应。不写成一个新事物刚到场。"
+   ],
+   "acceptance": "能看懂先前为什么没看到、什么时候有可能看到，不误认名牌后来才被放进来。",
+   "boundary": "不提前露出作者明确要隐藏的内容，也不以遮挡替代原作真实的到达事件。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s65-reveal-existing-object-by-removing-occlusion"
+   },
+   "example": "前场只见长布垂到柜侧。撤展时布被原样收起，早就在原位的旧名牌这才显露，整理员停下要装走的空框。"
+  },
+  {
+   "id": "s65-two-concurrent-task-states-across-episode",
+   "route": "a4",
+   "title": "上集两件事同时开始，下集先承接已经完成的那一件",
+   "when": "原稿把两条任务并存结束在一个集点，其中一项在续集开头已收束，另一项仍未完成。",
+   "steps": [
+    "先把已完任务的原有结果放到动手者身边；切到未完任务时从具体仍缺的一步续接。别把两条线都重设成原点，也别因为一项收尾就全部报完成。"
+   ],
+   "acceptance": "两条进度都能看出来，且任何一项都没有无故重复或跳过关键变化。",
+   "boundary": "原稿没有确认哪一项先完，就不替它排序。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s65-two-concurrent-task-states-across-episode"
+   },
+   "example": "上集锁门和抄册同时开始。下集门闩已扣住，值班人靠着门等；册子翻在末页，抄录人还在填最后一栏。"
+  },
+  {
+   "id": "s65-copied-action-precedes-original-correction",
+   "route": "a3",
+   "title": "小小的纠正若发生在别人效仿之后，保住错法已经传开",
+   "when": "原作一人做错后很快纠正，但另一个人看到了早先的做法，并据此行动。",
+   "steps": [
+    "先保留观察发生在纠正前的可见依据；随后分别写原行动被改正和被效仿的后果。若要省解释，保留第二人确实没能看到纠正的原文状况。"
+   ],
+   "acceptance": "能解释两个结果为何不同，不需要让人物忘记刚看过的事。",
+   "boundary": "原作没说第二人系模仿就不替他定动机，只交已证实的相同动作。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s65-copied-action-precedes-original-correction"
+   },
+   "example": "新人照看守者把蓝签挂到内门，见了便去外门也挂一张。看守者随后在内侧把自己的签换回白色；出门查验时，两扇门仍挂不同颜色。"
   }
  ]
 }
