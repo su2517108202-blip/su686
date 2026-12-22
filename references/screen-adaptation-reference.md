@@ -212,6 +212,7 @@
 - **适用场景**：原稿可合并一组关于同一方法的说明，却不能把不同角色承受的上限写成一样 → [压掉同类解释，保留两人采用同一办法却必须停在不同位置](#s66-shared-method-meets-different-limits)
 - **适用场景**：原文给某物很长的背景，但本集关键只是人物为什么现在从众物中取它 → [压掉一段来历，不压掉让旧物今天被重新选中的理由](#s67-choose-legacy-object-by-present-need)
 - **适用场景**：原稿已存在某处损耗或痕迹，而本场新增变化类似；如果一起交代，观众会把旧事归到当前行动者 → [错看顺序会误判谁先动手，就让旧痕和新变化分两拍出现](#s68-old-mark-precedes-new-increment)
+- **适用场景**：原文一群人议论某项结果，只有一个人的提议使众人拿这结果去做别的事 → [压掉多个人的同类感想，留下唯一一次改变集体用途的提议](#s69-keep-only-proposal-that-changes-collective-use)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -443,6 +444,9 @@
 - **适用场景**：原作某物逐步显形，第一阶段已迫使人应对，但身份要更迟才能认出 → [显形先改了人的动作，认出身份留到有证据时](#s68-partial-appearance-demands-action-before-identification)
 - **适用场景**：原稿有人反复帮助，拒绝理由从不需要变成不能接受，或反之，并为后场铺垫 → [同一个善意被拒绝两次，保住第二次真正改变的条件](#s68-same-refusal-distinct-ability-to-accept)
 - **适用场景**：原作大动静吸走人物注意，紧接着有另一个确实更小但更重要的现场变化 → [巨响引人抬头，真正的故事结果发生在他手边](#s68-loud-distraction-before-small-consequence)
+- **适用场景**：原作的大场面中断了另一件已经在进行的任务，任务的停点会影响后场 → [异象还没收束，先写原本要做的事被迫停止在哪一步](#s69-spectacle-retains-interrupted-task-progress)
+- **适用场景**：原作人物在看清身份以前，已从熟悉的动作获得足够理由改变接近方式 → [重逢时先认出习惯，不急着认出脸](#s69-recognize-habit-before-confirming-identity)
+- **适用场景**：原作角色仍保持作用，但不得不舍弃原本覆盖的一部分，这个取舍影响后续 → [力量减弱不等于立刻放手，让控制者改为维持最小范围](#s69-reduced-control-shows-chosen-coverage)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -567,6 +571,7 @@
 - **适用场景**：下一集回到观众熟悉的地点，原作此前对现场做过一项改变，本次人物恰好会用到它 → [同一地点重入时，只交代上次动作留下的可用变化](#s66-return-uses-previously-changed-setting)
 - **适用场景**：前集已交代某物如何离开；下集需要人因它不在而发现问题或改做法 → [上一集留下的空缺是实物证据，不必在下一集复述失去过程](#s67-first-need-reveals-previous-episode-absence)
 - **适用场景**：上一集有明确约定未到兑现时点，下集人物去做另一件事，约定仍约束他处理新任务的方式 → [下集换了任务，不要同时换掉还没履行的约定](#s68-open-commitment-constrains-next-episode-task)
+- **适用场景**：上一集已经完成交付，但续集明确保留一项使用条件，外观上容易被误读成任务已完 → [上集交了东西，下集先演接手人还不能用它的理由](#s69-handoff-complete-but-use-condition-remains)
 
 ## 影视改编案例正文
 
@@ -9183,6 +9188,91 @@
 
 <!-- end:s68-loud-distraction-before-small-consequence -->
 
+<a id="s69-spectacle-retains-interrupted-task-progress"></a>
+### 异象还没收束，先写原本要做的事被迫停止在哪一步
+
+**何时选用。** 原作的大场面中断了另一件已经在进行的任务，任务的停点会影响后场。
+
+**写法。** 留任务中断前最后一个完成动作，再写异象如何使下一步做不了。回来从这一步续，不重做已完成部分，也不把奇观单独写成插曲。
+
+**原创例。** 放牌人压住了前两个角，光幕横过展台使他够不着第三角。光退后先补压悬着的那一角，而不是从头再摆整张牌。
+
+**验收。** 能指出异象具体打断了什么、之后从哪里接起。
+
+**边界。** 原稿中断是人物主动停手时，不写成环境物理阻止。
+
+[出处与证据边界](#source-s69-spectacle-retains-interrupted-task-progress)（核查用）
+
+<!-- end:s69-spectacle-retains-interrupted-task-progress -->
+
+<a id="s69-recognize-habit-before-confirming-identity"></a>
+### 重逢时先认出习惯，不急着认出脸
+
+**何时选用。** 原作人物在看清身份以前，已从熟悉的动作获得足够理由改变接近方式。
+
+**写法。** 留原文前面已经建立过的习惯，再在重逢时保留第一次被认出的动作。把态度变化放在看清姓名或面貌之前，按原文确定程度保留猜测。
+
+**原创例。** 门外来客把伞尖朝外再敲门。屋里的人认出这套等候习惯，把原先要关紧的门留了一线，却仍等来客走到灯下才喊名字。
+
+**验收。** 观众能明白初次态度改变的依据，不以为人物已经看清或提前知道真相。
+
+**边界。** 没有原文明确的习惯或反应，不制造识别暗号。
+
+[出处与证据边界](#source-s69-recognize-habit-before-confirming-identity)（核查用）
+
+<!-- end:s69-recognize-habit-before-confirming-identity -->
+
+<a id="s69-handoff-complete-but-use-condition-remains"></a>
+### 上集交了东西，下集先演接手人还不能用它的理由
+
+**何时选用。** 上一集已经完成交付，但续集明确保留一项使用条件，外观上容易被误读成任务已完。
+
+**写法。** 从接手人第一次尝试时出示仍缺的原有条件；保留他实际进行的下一步，不倒放交付过程或让物件消失又回来。
+
+**原创例。** 上集交来布好的谱。下集它已经摊在台上，只是缺确认的速度记号；指挥让乐手暂不齐奏，先按原作请标记者走到台前补写。
+
+**验收。** 交付状态不倒退，观众也看懂为何新任务仍有戏可演。
+
+**边界。** 原稿一交付即可使用，不硬加手续制造拖延。
+
+[出处与证据边界](#source-s69-handoff-complete-but-use-condition-remains)（核查用）
+
+<!-- end:s69-handoff-complete-but-use-condition-remains -->
+
+<a id="s69-keep-only-proposal-that-changes-collective-use"></a>
+### 压掉多个人的同类感想，留下唯一一次改变集体用途的提议
+
+**何时选用。** 原文一群人议论某项结果，只有一个人的提议使众人拿这结果去做别的事。
+
+**写法。** 可合并意见和情绪，但保留这次提议之前大家实际在做的事，以及提议后首个执行动作。句子必要就短留，不把后来的用途说成所有人起初都知道。
+
+**原创例。** 大家原本只围着辨识馆中旧路线图。管理员提出用它引导临时参观，接着一位志愿者真的把图移到入口，让下一批人照着走。
+
+**验收。** 看得出是讨论改变了做法，而不是全体一直就为新用途忙碌。
+
+**边界。** 原稿只提议未采用时，保留未执行，不补集体行动。
+
+[出处与证据边界](#source-s69-keep-only-proposal-that-changes-collective-use)（核查用）
+
+<!-- end:s69-keep-only-proposal-that-changes-collective-use -->
+
+<a id="s69-reduced-control-shows-chosen-coverage"></a>
+### 力量减弱不等于立刻放手，让控制者改为维持最小范围
+
+**何时选用。** 原作角色仍保持作用，但不得不舍弃原本覆盖的一部分，这个取舍影响后续。
+
+**写法。** 先写最初确实覆盖的对象，再留原稿人物放掉哪一处、保住哪一处和实际代价。不要只把同一画面改暗，或另起一招掩盖控制变化。
+
+**原创例。** 浮光原本托住两端的垂幕。持光人收掉左边亮线，左幕落回地上；右边仍定在半空，留给同伴搬完原先那一摞图册。
+
+**验收。** 能明确是有目的地舍一保一，而不是效果整体失败。
+
+**边界。** 原稿没有主动取舍，只表现实际范围缩小，不添加角色计划。
+
+[出处与证据边界](#source-s69-reduced-control-shows-chosen-coverage)（核查用）
+
+<!-- end:s69-reduced-control-shows-chosen-coverage -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -11892,6 +11982,31 @@
 
 <a id="source-s68-loud-distraction-before-small-consequence"></a>
 ### 巨响引人抬头，真正的故事结果发生在他手边
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s69-spectacle-retains-interrupted-task-progress"></a>
+### 异象还没收束，先写原本要做的事被迫停止在哪一步
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s69-recognize-habit-before-confirming-identity"></a>
+### 重逢时先认出习惯，不急着认出脸
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s69-handoff-complete-but-use-condition-remains"></a>
+### 上集交了东西，下集先演接手人还不能用它的理由
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s69-keep-only-proposal-that-changes-collective-use"></a>
+### 压掉多个人的同类感想，留下唯一一次改变集体用途的提议
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s69-reduced-control-shows-chosen-coverage"></a>
+### 力量减弱不等于立刻放手，让控制者改为维持最小范围
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
