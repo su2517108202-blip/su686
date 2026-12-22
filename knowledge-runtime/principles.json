@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "stages": {
+    "source": [
+      {
+        "id": "adapt-switch-distant-flashback-position-by-active-dilemma",
+        "topic": "回忆怎样影响当下",
+        "method": "已有回忆能改变选择时，在人物必须作决定的当口给出必要片段，回到现在由行动显示它的影响。"
+      },
+      {
+        "id": "adapt-return-to-counterparty-with-terms",
+        "topic": "怎样把成长演出来",
+        "method": "前后处境相似时，让观众从谁先提出条件、谁能拒绝、谁要等待答复看出主动权的变化。"
+      },
+      {
+        "id": "reuse-contact-change-payoff",
+        "topic": "前面出现过的事怎样回收",
+        "method": "前文铺垫已经足够时，保留能识别的相同动作，只改变决定意义的那一步，观众能从差异读出新的用途。"
+      },
+      {
+        "id": "misreading-limited-true-evidence",
+        "topic": "误判和真相如何共存",
+        "method": "误判成立时让观众看见真实但有限的证据，人物可作错误解释，揭晓后原来的画面仍然成立。"
+      },
+      {
+        "id": "ambient-work-reappears-as-payoff",
+        "topic": "熟练能力如何铺垫",
+        "method": "原文已有的本领在关键处起效时，可在之前的日常行为里先让人认出同一种判断或技巧。"
+      }
+    ],
+    "assets": [
+      {
+        "id": "same-workwear-material-different-job-layer",
+        "topic": "同场同装如何辨人",
+        "method": "服制相同时，从不同动作对活动量与穿法的要求拉开轮廓。"
+      },
+      {
+        "id": "rolled-cuff-same-long-sleeve",
+        "topic": "穿戴状态怎样复原",
+        "method": "衣物临时收起或打开时，原有长度、叠量与固定方式要能解释怎样还原。"
+      },
+      {
+        "id": "permanent-room-movable-dressing",
+        "topic": "同一空间怎样保留变化",
+        "method": "重复使用的空间以固定结构为准，布置改变后仍能认出同一地点和动线。"
+      },
+      {
+        "id": "reverse-angle-same-floor-drain-slope",
+        "topic": "换方向如何稳定空间",
+        "method": "从相反方向核对同一高低差、坡向和实际去向，视角改变不改变空间结构。"
+      },
+      {
+        "id": "lookalike-props-silhouette-id",
+        "topic": "相似实物如何区分",
+        "method": "剧情需要区分两件相似物时，优先利用在实际观看距离能辨认的轮廓或结构差异。"
+      },
+      {
+        "id": "castor-types-fixed-to-handle",
+        "topic": "部件如何跨视角定位",
+        "method": "用物体自身不变的结构确定部件位置和活动方向，反向使用仍能还原同一件实物。"
+      }
+    ],
+    "design": [
+      {
+        "id": "soft-surface-contact-local-dent",
+        "topic": "局部受压产生形变，其余部分保持原状",
+        "method": "用固定参照显示作用范围。先看未受力的轮廓，施力后只在受力区及相连部分发生相应变化。解除后按实际结构与材质决定恢复、留痕或持续变形。整体确实在动时随整体运动观察局部。"
+      },
+      {
+        "id": "cut-through-action-or-result",
+        "topic": "跨镜动作在哪里切",
+        "method": "看过程就让后镜接前镜未完成的同一阶段，看结果就把决定性变化留到看清再切。贯穿物、方向和进度相接，完成点只出现一次。"
+      },
+      {
+        "id": "reaction-reversal-first-evidence",
+        "topic": "反转前先让观众发现证据",
+        "method": "选择足以改变判断的最小可见变化，让观众能自己辨认，再给实际看见它的人反应。保留原定揭示时机。"
+      },
+      {
+        "id": "plausible-wrong-read-then-evidence",
+        "topic": "让误读成立又能被纠正",
+        "method": "先用当时能看到的局部支持一种合理判断，再用已经安排好的补充证据改变解释。回看时先前的画面仍须真实。"
+      },
+      {
+        "id": "retain-one-affected-surface",
+        "topic": "作用结束后如何看清后果",
+        "method": "在作用前后保留同一受影响处作对照，干扰消退后给实际残留的变化以可见时间。短暂现象消散后仍按原定状态接续。"
+      },
+      {
+        "id": "merge-prop-evidence-and-reaction",
+        "topic": "同镜交代证据和人物反应",
+        "method": "若同一视点能同时看清证据与反应者，安排视线或清晰度的先后，证据可读后再把注意交给反应。"
+      },
+      {
+        "id": "wait-compressed-by-state-delta",
+        "topic": "压缩等待又保持空间连续",
+        "method": "保留相同空间关系或重复构图，用本来就会随时间变化的一处差异交代等待的长度。"
+      },
+      {
+        "id": "bodyweight-handoff-before-release",
+        "topic": "支撑或承重关系转移",
+        "method": "先交代原支点和受力方向，新支点承重得到确认后，原支点再卸力。切点两边能看清此刻重量由谁承担。"
+      },
+      {
+        "id": "offscreen-source-reveal",
+        "topic": "先听见还是先看清来源",
+        "method": "听者判断更重要时先给声音和听者的变化，来源身份更重要时在允许揭晓的时刻先建立声源。保持角色与观众各自的知情范围。"
+      },
+      {
+        "id": "doupo-two-effects-readability",
+        "topic": "同时出现的两股作用如何分清",
+        "method": "通过各自来源、轮廓与速度建立差异。同框时保留两条路径，按已定关系交代交会、错过或融合及各自后果。"
+      }
+    ],
+    "video": [
+      {
+        "id": "general-action-complete-before-next-start",
+        "topic": "两个动作被混成一次",
+        "method": "先写上一动作到达的可见状态，再从该状态写下一动作的开始。延续中的部分保持原进度。"
+      },
+      {
+        "id": "general-foreground-mask-exit-on-same-side",
+        "topic": "遮挡后保持方向和位置",
+        "method": "交代遮挡前的移动方向、遮挡时仍在继续的进度和重现的位置，用同一环境参照核对去向。"
+      },
+      {
+        "id": "general-single-prop-hand-transfer",
+        "topic": "换手或交接时保持同一件实物",
+        "method": "先交代实际持有者，再写另一方接稳的瞬间和原来一方松开的时机。交接后确认同一实物的唯一去向。"
+      },
+      {
+        "id": "general-embarrassment-interrupted-habit",
+        "topic": "用未完成的动作表现细微情绪",
+        "method": "在人物已经进行的习惯动作上，写出受刺激时短暂改变的节奏、幅度或停点，再写如何掩饰或接回。"
+      },
+      {
+        "id": "general-one-line-before-reaction-cut",
+        "topic": "一句话跨镜时保持发声者和反应次序",
+        "method": "沿用发声窗口。画面转到听者时原声按原时序延续，听者在收到改变判断的信息后才反应。"
+      },
+      {
+        "id": "general-light-reveal-first-surface",
+        "topic": "移动光源先后照到不同位置",
+        "method": "沿实际光路写最先受光处、扫过顺序与被挡住的范围。移开后按各处原有明暗关系恢复。"
+      },
+      {
+        "id": "general-offframe-response-pressure",
+        "topic": "画外刺激只给场内反应",
+        "method": "让已有声响或可见变化引起当前入画者的具体反应，保持已确认的画外范围和声源信息量。"
+      },
+      {
+        "id": "general-paired-actors-different-action-goals",
+        "topic": "相似人物怎样避免串动作",
+        "method": "按已定位置分别写每个人的动作目标、视线落点与受力关系，用各自的行动轨迹持续辨人。"
+      },
+      {
+        "id": "general-stable-subject-changing-exposure",
+        "topic": "明暗适应时稳定空间",
+        "method": "保持原有物体的位置、尺寸与轮廓，按环境亮度的变化先后恢复可见层次。"
+      },
+      {
+        "id": "general-release-pencil-stays",
+        "topic": "松开以后物体保持位置",
+        "method": "先让物体在已定支撑处停稳，接着交代分离空隙。原支撑和物体留在原位，撤回的部位单独离开。"
+      }
+    ]
+  }
+}
