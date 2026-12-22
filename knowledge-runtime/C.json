@@ -1,5 +1,5 @@
 {
- "sourceCommit": "1145ec484e6cbbe7a6fe4afb601254a08d505291",
+ "sourceCommit": "8869d47ad91122de4b3eaf4b26c1e9a0aa4eac5a",
  "records": [
   {
    "id": "genre-action-design",
@@ -7652,6 +7652,91 @@
     "anchor": "s67-resume-exact-interrupted-task-to-hide-awareness"
    },
    "example": "前台在压平票据时，余光看见原本说不来的同事出现在玻璃门边。他在同一张票的同一条折痕上顿住，再若无其事把它压平，来人仍未进门。"
+  },
+  {
+   "id": "s68-listener-reverses-preparation-before-dialogue-reverse",
+   "route": "c1",
+   "title": "对话改变了计划时，先拍另一人发现准备白做了",
+   "when": "一句通知的分量在于它推翻旁人已开始的准备，并非说话者的语气。",
+   "steps": [
+    "先立住已有准备与行动者的关系；通知可以由画外开始，画面留在听者身上，看他主动撤回准备的第一步，再把镜头交回话语需要的对象。"
+   ],
+   "acceptance": "听者是在接收通知后改变原计划，不能被读成碰巧结束手头动作。",
+   "boundary": "不擅自增加反对态度；原稿要求先确认讲述者身份时先交代身份。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s68-listener-reverses-preparation-before-dialogue-reverse"
+   },
+   "example": "旅馆领班说今晚不开放露台，画面留在刚为露台排好号码牌的同事；他听到中段先把号码牌朝向翻回内厅，之后才抬眼问原因。"
+  },
+  {
+   "id": "s68-first-gap-and-second-contact-separate-feint-from-clash",
+   "route": "c2",
+   "title": "一人试探另一人接不接招，用第二次才发生的接触交代判断",
+   "when": "虚构对阵原来就有试探和真正交锋，直接连切强光会把两次都看成真命中。",
+   "steps": [
+    "先同框固定两人和接触域。第一次保留清楚的空隙，让对方仅调整姿态而未交会；第二次从同侧保留两路能量在同一接触域合拢，再看胜负后果。"
+   ],
+   "acceptance": "不靠调色即可区分试探未碰、第二次真触及，以及谁对试探作了什么回应。",
+   "boundary": "原稿只有一次猛攻时不用；不增对手招式和接触结果。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s68-first-gap-and-second-contact-separate-feint-from-clash"
+   },
+   "example": "云阶上两阵师以浮叶与月轮争路，虚晃的一轮擦过阶上空隙，守方只立起月轮；再来时叶尖和轮边在同一阶口第一次接住。"
+  },
+  {
+   "id": "s68-hold-local-consequence-after-actor-exit",
+   "route": "c3",
+   "title": "离开一处空间时，先让留在原地的东西接住注意力",
+   "when": "角色离场后，叙事要把观众留在原处，重要线索或后果并不随离场人走。",
+   "steps": [
+    "让离场人在出画前和原地之物有最后一次可见关系；人一消失，机位不马上追随，留到观众认出仍在发生的后果，下镜再接同一状态。"
+   ],
+   "acceptance": "能区分离场者不在场与其动作仍有后果。",
+   "boundary": "余留之物不承担叙事时直接跟人离开，不做无意义停拍。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s68-hold-local-consequence-after-actor-exit"
+   },
+   "example": "学徒拉开气窗后冲出花房，镜头不追他，从还在抖动的插销接到光下慢慢翻过来的一片叶子；下一位来客推门时仍先见开着的气窗。"
+  },
+  {
+   "id": "s68-first-departure-from-group-shape-selects-cut",
+   "route": "c4",
+   "title": "群体迟迟不散，用一个先偏离队形的人打开剪辑",
+   "when": "人群本来共享一个目标，但原稿某一拍开始分散；同时给众人反应会遮掉变化。",
+   "steps": [
+    "先给足以读队形的远景。让最早改变去向的人从整队轮廓偏开，沿偏离后的目的位置切近；保持他身后群体暂时未动，后续才交代是否有人跟上。"
+   ],
+   "acceptance": "能说清谁最先偏走，其他人不是同时收到同一cue。",
+   "boundary": "原稿明确全体同拍行动时不人为错开；群演保持背景功能。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s68-first-departure-from-group-shape-selects-cut"
+   },
+   "example": "彩排散场信号未到，合唱队仍面向舞台；一位学生先退出合唱弧线走向幕边的空椅，剩余人还保持原队形，两拍后旁人方才跟过去。"
+  },
+  {
+   "id": "s68-pullback-reveals-performance-boundary-through-same-action",
+   "route": "c6",
+   "title": "镜头后退揭开表演边界，不让景别变化替代人物变化",
+   "when": "开场先呈现真实可见的表演局部，随后要让观众发现它发生在小舞台、模型或训练场。",
+   "steps": [
+    "选一个前后都能认出的动作，不切断它；退到足以同时看见表演和边界的位置后停住，让尺度由边缘证据揭示，不让主体尺寸随镜头变化。"
+   ],
+   "acceptance": "镜头退开才改变观众认知，但前半镜头没有提供互相矛盾的尺度线索。",
+   "boundary": "若本场不需要尺度揭晓，不故意先遮场所。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s68-pullback-reveals-performance-boundary-through-same-action"
+   },
+   "example": "开场看纸船被长杆缓缓拨过水面，同动作未停镜头后退，才看到水面只是一座工作桌上的展览水槽，拨杆的是布展员。"
   }
  ]
 }

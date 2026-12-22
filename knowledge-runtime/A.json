@@ -1,5 +1,5 @@
 {
- "sourceCommit": "1145ec484e6cbbe7a6fe4afb601254a08d505291",
+ "sourceCommit": "8869d47ad91122de4b3eaf4b26c1e9a0aa4eac5a",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -9506,6 +9506,91 @@
     "anchor": "s67-changed-placement-expresses-relationship"
    },
    "example": "起初来客把家信放在两人都能伸手取的桌中央。几轮交谈过后，她把家信折好收进自己的外袋，给对方留在桌上的只是归还清单。"
+  },
+  {
+   "id": "s68-partial-appearance-demands-action-before-identification",
+   "route": "a3",
+   "title": "显形先改了人的动作，认出身份留到有证据时",
+   "when": "原作某物逐步显形，第一阶段已迫使人应对，但身份要更迟才能认出。",
+   "steps": [
+    "给第一次出现的可见性质和足以应付它的动作。到原作身份凭据出现，才让具备条件的人改用针对性做法，不让第一反应预知谜底。"
+   ],
+   "acceptance": "第一反应不依赖身份；后一次改变有原稿证据。",
+   "boundary": "不为拖延身份揭示另造暗处或新人物。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s68-partial-appearance-demands-action-before-identification"
+   },
+   "example": "门里伸出的轮廓先挡住手推车，送件人停住；灯亮后看清纸边的卷标，他才认出这是先前失落的展卷，松开车把去接。"
+  },
+  {
+   "id": "s68-same-refusal-distinct-ability-to-accept",
+   "route": "a3",
+   "title": "同一个善意被拒绝两次，保住第二次真正改变的条件",
+   "when": "原稿有人反复帮助，拒绝理由从不需要变成不能接受，或反之，并为后场铺垫。",
+   "steps": [
+    "留下两次原作行动中的实质区别：第一次他手上仍有办法，或第二次已经失去接手条件。用不同的处置方向和实际后果说明理由，不重复问答。"
+   ],
+   "acceptance": "能分清为什么同样是拒绝，第二次需要改做别的事。",
+   "boundary": "原稿没给两次差异时，不新编过去经历或资格门槛。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s68-same-refusal-distinct-ability-to-accept"
+   },
+   "example": "第一次学徒把借来的纸推回，因为自己的抽屉还有纸。第二次抽屉空了，他仍把纸推回，却把待印样张交给持有工作许可的人继续。"
+  },
+  {
+   "id": "s68-old-mark-precedes-new-increment",
+   "route": "a2",
+   "title": "错看顺序会误判谁先动手，就让旧痕和新变化分两拍出现",
+   "when": "原稿已存在某处损耗或痕迹，而本场新增变化类似；如果一起交代，观众会把旧事归到当前行动者。",
+   "steps": [
+    "第一次必要接触之前，给一笔原来就存在的痕迹；动作发生，再写这次实际增量和当事人的反应。不靠补一句解释给人免责。"
+   ],
+   "acceptance": "能指出本场新增了哪部分，不误读以前已经存在的局面。",
+   "boundary": "不确定旧痕成因时不补解释，也不宣判本场人物对所有痕迹无责。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s68-old-mark-precedes-new-increment"
+   },
+   "example": "搬展板前便见角上旧折痕。抬起来时新折落在中间，助手托住新折处整理，旁人不把原有破角算作这次操作。"
+  },
+  {
+   "id": "s68-open-commitment-constrains-next-episode-task",
+   "route": "a4",
+   "title": "下集换了任务，不要同时换掉还没履行的约定",
+   "when": "上一集有明确约定未到兑现时点，下集人物去做另一件事，约定仍约束他处理新任务的方式。",
+   "steps": [
+    "在首次面临选择时留一项约定确实限制做法的动作。约定内容若已知，不复述；让原作已有的替代路径承担新任务，不新增违约。"
+   ],
+   "acceptance": "看得出新目标与旧约仍同时成立，不把暂缓当违约或忘记。",
+   "boundary": "若原作确有解除、违约或转交，则照实演，不为了连贯强写守约。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s68-open-commitment-constrains-next-episode-task"
+   },
+   "example": "讲解员答应把馆藏图留在阅读桌。下集临时要外出演示，她走到桌边却没有拿起原图，只带走原稿中已有的空白临摹纸。"
+  },
+  {
+   "id": "s68-loud-distraction-before-small-consequence",
+   "route": "a3",
+   "title": "巨响引人抬头，真正的故事结果发生在他手边",
+   "when": "原作大动静吸走人物注意，紧接着有另一个确实更小但更重要的现场变化。",
+   "steps": [
+    "保留大声响引发的第一反应，同时跟住小对象在这一拍发生什么。到人物有依据重新注意那处时再给他的下一步，不帮人物补一双额外的眼睛。"
+   ],
+   "acceptance": "区分声响的注意力作用与真正推动下一动作的小后果。",
+   "boundary": "若两件事没有因果，保持并行，不把大响写成直接震动物件。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s68-loud-distraction-before-small-consequence"
+   },
+   "example": "庭外钟架猛响，刻印师抬头；他松开的布带让手边的印匣滑向桌边。微响使他低头，他才伸手扶住，没有因庭外响动查清远处发生了什么。"
   }
  ]
 }

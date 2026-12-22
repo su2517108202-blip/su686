@@ -1,5 +1,5 @@
 {
- "sourceCommit": "1145ec484e6cbbe7a6fe4afb601254a08d505291",
+ "sourceCommit": "8869d47ad91122de4b3eaf4b26c1e9a0aa4eac5a",
  "records": [
   {
    "id": "asset-use-design",
@@ -7021,6 +7021,91 @@
     "anchor": "s67-pendant-sequin-glints-keep-spacing"
    },
    "example": "高塔候客厅的薄铜片帘少一枚第三片；暖风使临近三片斜翻，浅金反点在石拐角散开，风停回暗时缺位仍在。"
+  },
+  {
+   "id": "s68-proper-name-pronunciation-keeps-register",
+   "route": "b1",
+   "title": "念外来专名只标发音，不把整句换成另一地方的口音",
+   "when": "同一人物的自然声线已经确定，偶尔必须念剧情指定的异语地名或人名。",
+   "steps": [
+    "仅当剧本或已确认的实际音色素材具有该读法时，直接在相关对白表演中延用；不额外输出专名表或特殊读音字段。前后普通字仍跟人物的自然起声、节拍与收尾。把确知的读音与待确认的读音分开；不通过重命名人物或加整句口音来掩盖不确定。"
+   ],
+   "acceptance": "截取专名前后的字仍认得同一人；听到原名而非新的泛化叫法。",
+   "boundary": "不猜陌生读音、不复制真人音色，不凭一次专名推断人物籍贯。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s68-proper-name-pronunciation-keeps-register"
+   },
+   "example": "博物馆策展人报一处借展地名时按原登记读法转一个音节，随后「的作品」仍用她平时轻拖而快收的普通声线。"
+  },
+  {
+   "id": "s68-accordion-pleat-occasional-reveal",
+   "route": "b2",
+   "title": "长礼裙暂藏风琴侧褶，把识别纹留在不会折没的位置",
+   "when": "当代晚宴或架空典礼中，服装需静站显窄、迈步又能舒展，同时保留高级工艺。",
+   "steps": [
+    "在外侧长直衣片留一个稳定的哑线识别点；把容易被压没的华彩收进内侧风琴褶。搭配紧束短发或用一只低光结构发夹避免盖住肩线；细跟以内收鞋口接窄摆，鞋头留真实可跨阶的活动位。只在跨步张褶时亮一层，不把整条裙的颜色跟着替换。"
+   ],
+   "acceptance": "正侧背站姿都能对过同一腰、侧缝和鞋楦；跨步增加的是原褶可见面积，不是另一件飘带。",
+   "boundary": "现有鞋跟、角色行动能力和礼服结构已锁时，不以展示工艺改变动作。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s68-accordion-pleat-occasional-reveal"
+   },
+   "example": "晚宴主理人的青灰丝缎长裙，胸肩以同色银线疏密织花连接斜切领口与收腰，领缘和腰侧小珠饰精细而不浮夸；右侧腰缝藏带冷银细纹的风琴内褶，站时只见一根细竖线。头发梳成深棕低盘发，发髻有一枚银灰镶青玉弧夹，耳饰仅取同材质短坠呼应领口。上一级台阶时内褶层层舒展，露出深青软皮尖圆头低跟鞋，鞋侧细银线与内褶对应、细跟根部保留比例和承重结构；腰侧原竖线没转位。"
+  },
+  {
+   "id": "s68-fanned-samples-keep-common-pivot",
+   "route": "b3",
+   "title": "扇形样册只有被转开的样片改变位置",
+   "when": "同一有材料样片的实体道具要在剧中翻看，样片顺序是判断依据。",
+   "steps": [
+    "锁共用铰轴、初始叠放顺序与不随翻片走的外板；给相关样片一处已有色差或磨边。翻开的片仍绕同轴，未动的层保留原厚度和顺序。"
+   ],
+   "acceptance": "合上后与原样册吻合；动作中没有重复样片、悬空或翻到另一根轴上。",
+   "boundary": "不撰写未提供的材料名、价签或图中文字。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s68-fanned-samples-keep-common-pivot"
+   },
+   "example": "家具修复店的木色样册由六片小板共扣于一枚黄铜轴；店主扇开第三片偏灰橡木，磨白的外板和下方三片未跟着挪。"
+  },
+  {
+   "id": "s68-floor-material-join-follows-route",
+   "route": "b4",
+   "title": "大厅两段地材做真实过渡，不用长地毯把空间揉成一条",
+   "when": "同一正式场所有可通行的迎宾段和工作段，画面既需统一又要读出功能差。",
+   "steps": [
+    "用建筑固定轴线对齐两段墙柱和通行宽度，让石材到木材的交界落在真实伸缩缝、暗铜压条或门槛。反向镜仍保留同一条垂直于行路方向的边界，材质反光只到实物边缘。"
+   ],
+   "acceptance": "去掉人物与灯色，仍读得出固定动线与两种材质的分工；不过渡成第三条不合理的材料带。",
+   "boundary": "不预设门禁或增添机关，不把材质交界替换为台阶。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s68-floor-material-join-follows-route"
+   },
+   "example": "艺术馆迎宾石面到演出准备区改哑橡木，两端沿同一列白柱，矮铜压条从柱间横过。侍应穿行时亮鞋影只在石端可见，木端仍能找到铜条。"
+  },
+  {
+   "id": "s68-hinged-slot-reveal-keeps-body",
+   "route": "b5",
+   "title": "共鸣槽只在特定开角漏辉，亮面不变实体轮廓",
+   "when": "重复入镜的一件原有可动实体随原定开合呈现光效，开角变化时容易出现多余发光构件。",
+   "steps": [
+    "固定外框、活动片和槽的朝向；只有露出的槽内面出光，遮回时光边随活动片消失。近处回照与槽方向一致，落在原实体表面的影不另建资产。"
+   ],
+   "acceptance": "开合态外框和铰点能对齐，漏辉面积只随原槽可见范围变化。",
+   "boundary": "不添加解锁方法、共鸣能力或发光触发原因；只画原设变化。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s68-hinged-slot-reveal-keeps-body"
+   },
+   "example": "奇幻石书夹翻开一指宽时，内侧窄槽漏出暗琥珀光，铜合页根仅获短反亮；合上后外壳仍见同一平面接缝，没有第二条灯带。"
   }
  ]
 }
