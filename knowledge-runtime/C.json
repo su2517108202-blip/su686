@@ -1,5 +1,5 @@
 {
- "sourceCommit": "0bca4b9906036dcc46ea9660c3e3987853070584",
+ "sourceCommit": "8a77f81d309772dbaccfabb7acc80674a8d87b46",
  "records": [
   {
    "id": "genre-action-design",
@@ -7482,6 +7482,91 @@
     "anchor": "s65-normal-traffic-measures-deliberate-social-distance"
    },
    "example": "候船廊里，两位多年未见的同学认出对方，却隔着两截长椅没有走近；路过的引导员从中间自然通过，二人都让出半步仍没缩短间隔。"
+  },
+  {
+   "id": "s66-shared-work-object-determines-dialogue-reaction-cut",
+   "route": "c1",
+   "title": "边做事边对话时，让共享物件决定什么时候切脸",
+   "when": "两人并肩办同一件事，说话引起配合或分歧，面对面正反打反而割断行动。",
+   "steps": [
+    "先侧拍两人同朝工作面。话音留在共享物件上，等一方改变或停止手中动作、另一方的动作也受影响时，再给最有信息量的人物反应。"
+   ],
+   "acceptance": "不见说话者正脸，仍能对应谁改变共同工作、对方为何停手。",
+   "boundary": "原稿无共同事务时不硬塞道具；不因视觉安排夺走必要台词。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s66-shared-work-object-determines-dialogue-reaction-cut"
+   },
+   "example": "两名排字工并肩排旧招牌；听见同事说店名要改，年轻人没有立刻回嘴，而是抽走还没按紧的最后一字，同事的手停在立即要接上的空格。"
+  },
+  {
+   "id": "s66-old-clash-point-proves-opposed-rerouting",
+   "route": "c2",
+   "title": "双方法术同时变向，用原交点判断是跟随还是迎击",
+   "when": "虚构交锋中两道力量离开原交点，观众容易只看见两股光并行，不知两边有无回应。",
+   "steps": [
+    "在同侧合景先留住旧交点；一方改变后，等另一方的路线与前者形成新的迎面关系，再让旧交点退出重点。短暂切近也要从可定位的新交点返回。"
+   ],
+   "acceptance": "不凭颜色也能指出第一交点、谁先改向、第二交点为什么不是独立特效。",
+   "boundary": "原作写的是并行或擦过就照原设定，不一律转成第二次相撞。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s66-old-clash-point-proves-opposed-rerouting"
+   },
+   "example": "两道水纹阵在石臼上方相接；左侧操阵人把水纹移向檐口，右侧的水纹没有尾随，而是从檐柱另一边折回，双方在檐口重新相交。"
+  },
+  {
+   "id": "s66-adjacent-space-joins-first-arrival-not-second-departure",
+   "route": "c3",
+   "title": "人出画还没走远，下一镜先接到同一次到达",
+   "when": "地点相邻，前镜演员离开画面，后镜要证明他只是穿过一道空间边界。",
+   "steps": [
+    "到达端预留明确来向，先接行进中的状态，再进入到达后的动作。若只需展示到达结果，不重复门外启步或另拍一条走廊。"
+   ],
+   "acceptance": "首次出画、再次入画、第一次放下三件事各只发生一次。",
+   "boundary": "前后并非相邻，或存在有效时间省略时，不伪装成连续经过。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s66-adjacent-space-joins-first-arrival-not-second-departure"
+   },
+   "example": "图书馆员抱着书从登记桌右侧出画；隔间镜头先见书脊沿同一行进方向越过矮架，随后她才把书放到归还车上。"
+  },
+  {
+   "id": "s66-background-cycle-measures-unanswered-question",
+   "route": "c4",
+   "title": "对方还没反应，用原本在推进的背景动作给等待计时",
+   "when": "提出请求后重要的是沉默持续多久，切回发问者会使沉默像被省略了。",
+   "steps": [
+    "先把问话双方与场内某件不断发生的事一起立住；保持等待者的位置，让背景动作完成一个自然小周期后，再交给回答者，勿另加钟表。"
+   ],
+   "acceptance": "观众能读到沉默持续和期间真正错过的机会，而不只看到几张静脸。",
+   "boundary": "背景动作若和情境无关，或改写了既有列车时序，不使用。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s66-background-cycle-measures-unanswered-question"
+   },
+   "example": "站台上孩子问母亲会不会回去。列车门只在他们背后完成一次慢慢合拢；母亲始终没有伸手拦门，门合拢后才俯身回答。"
+  },
+  {
+   "id": "s66-small-camera-shift-distinguishes-deliberate-yield",
+   "route": "c6",
+   "title": "先保留被挡住的目标，侧移才揭示谁主动让路",
+   "when": "连续镜里某人一开始挡住另一人通往某处，但剧本要表现后来有意放行。",
+   "steps": [
+    "先让观众从同一方向同时认得被挡的目标和遮挡者边缘；放行瞬间侧移幅度小于人物真正离开的距离，确保通路变宽主要由表演造成。"
+   ],
+   "acceptance": "宽出来的路线不是相机绕出幻觉，且放行者、受让者和方向都清楚。",
+   "boundary": "对方并非有意阻拦时不拍成让步；不靠强行跨轴来制造通路。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s66-small-camera-shift-distinguishes-deliberate-yield"
+   },
+   "example": "修船棚门前，老技工挡着晚辈进门，只从他肩旁看见灯照着的工作台。老技工转身让出门中线，镜头稍侧到门边，晚辈走进先前已见的工作台方向。"
   }
  ]
 }

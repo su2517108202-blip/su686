@@ -1,5 +1,5 @@
 {
- "sourceCommit": "0bca4b9906036dcc46ea9660c3e3987853070584",
+ "sourceCommit": "8a77f81d309772dbaccfabb7acc80674a8d87b46",
  "records": [
   {
    "id": "asset-use-design",
@@ -6851,6 +6851,91 @@
     "anchor": "s65-glaze-crack-emission-does-not-grow"
    },
    "example": "一枚古瓷顶灯每次经过原定状态，青白亮线只从下部贝壳状旧裂抵到侧沿；背面平整不亮，退去后留同一细裂。"
+  },
+  {
+   "id": "s66-backlit-face-edge-known-voice",
+   "route": "b1",
+   "title": "面部被逆光压暗时，用可辨边缘接住原身份与原声",
+   "when": "同一重要人物在普通近景和逆光门槛间出现，剧情允许辨认本人但不补正面打光。",
+   "steps": [
+    "先写常态脸型与发际；找一处真实可读的下颌转折或额前碎发。造型只规定可被光掠到的轮廓，不把逆光边刻进妆面；若原稿有对白，保持原声纹，以清楚的既定咬字协助辨认。"
+   ],
+   "acceptance": "撤光后是同一张脸，亮边跟外部来光而不是固定在皮肤上；暗处不靠新声线认人。",
+   "boundary": "不提前揭露原稿要求隐藏的身份，不为逆光新增人脸参考。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s66-backlit-face-edge-known-voice"
+   },
+   "example": "裁缝店的老师傅逆光站在门槛，观众能认得左额一绺很短的卷发和下颌外弧；「先拿旧样」仍以他平日轻起、稳收的声音说。"
+  },
+  {
+   "id": "s66-kneeling-ceremonial-layer-release",
+   "route": "b2",
+   "title": "礼装须蹲跪时，裙裤叠片交错方向而不堆褶",
+   "when": "高等级幻想或仪式装束有明确蹲跪动作，仍需从站姿读出整套设计。",
+   "steps": [
+    "锁主衣肩线和腰位，以提花主衣、挺括外片、柔韧内层三个材质层级建立礼装气质；将纹章集中在领肩或外摆的有效视觉面，近看能辨纹样边缘与织物肌理。把膝部活动量放到内层裤或一条后开片。站时外片窄直，落膝时才让里料沿原接缝展开；饰件使用与主衣纹样呼应的有设计感挂坠，挂在不压腿的腰侧；鞋头留真实折区，皮面与织物鞋帮采用低光同色收边，鞋跟、鞋底和扣饰自成整体，不让元件都发亮。"
+   ],
+   "acceptance": "能对回站姿的固定衣片和唯一锁扣；侧面看得到屈膝空间，后摆不凭空缩短。",
+   "boundary": "不给原作没规定的跪姿、礼制或族纹新增设定。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s66-kneeling-ceremonial-layer-release"
+   },
+   "example": "架空石城守印官穿靛蓝缎质提花礼衣，肩领上银线绣出有疏密节奏的山脊纹，墨蓝外片叠在细纹宽裤前；腰带边缘有暗银镶线，雕刻小石坠偏后腰，跪姿才露一寸银灰里布。墨黑短靴以微光皮革包住前掌，靴筒镶一圈与腰带同材质的暗银窄边，脚背弯折而后跟保持挺立。"
+  },
+  {
+   "id": "s66-removable-insert-fixed-shell-index",
+   "route": "b3",
+   "title": "容器换内胆不换壳，提手和止转缺口给出连续锚",
+   "when": "同一小道具按原稿更换内部组件，外面仍需要被认出。",
+   "steps": [
+    "分开外壳、可替换件与相合的缺口，只给内件留原有拆装方向。外壳的旧釉点、提手与底部位置始终不动；交换前后不把包装或内胆的造型染到外壳。"
+   ],
+   "acceptance": "操作两态叠对，只更换许可组件；封上之后不误读为另一件道具。",
+   "boundary": "不新增测量能力、容量或剧情未提的备用件。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s66-removable-insert-fixed-shell-index"
+   },
+   "example": "近未来实验室有一只灰陶隔热杯，同一提把和外口缺口对正新旧量杯的短舌；换下浅蓝量杯后外壳肩部原来的白斑仍在。"
+  },
+  {
+   "id": "s66-deep-window-sight-audibility",
+   "route": "b4",
+   "title": "同一排窗看入和看出，厚墙的声与光边界一致",
+   "when": "旧建筑室内外都使用同一窗洞，原稿规定能隔窗听到部分声，但看不清全部说话人。",
+   "steps": [
+    "固定外锐内宽的窗洞截面与开启范围，先查眼高能看过的区域，再标声音经真实开启处进出；厚实体墙两侧明暗分开，反看复用窗台硬边与内坡位置。"
+   ],
+   "acceptance": "从两侧都能画对窗台厚度；声音可以到达但没有让视线穿过不透明墙。",
+   "boundary": "不改变说话者归属，不为听声把窗洞画成门。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s66-deep-window-sight-audibility"
+   },
+   "example": "老档案楼底层小窗上半扇开着，街外只见阅览桌角；办事员的近侧声音能从上窗传出，里面人抬头才见原来同一斜石窗台。"
+  },
+  {
+   "id": "s66-cyclic-marker-existing-groove",
+   "route": "b5",
+   "title": "周期性浮标纹从已有凹槽显影，四向仍认同一底座",
+   "when": "实物上的短暂标识在数场反复亮起，需要和固定雕工、地面回照分离。",
+   "steps": [
+    "先锁朝向、不发光凹槽和一处长短不齐的边界；显影时只沿原槽给薄亮，地面只接实际朝向的局部色返。灭后标识退回原槽，载体轮廓和表面粗糙处不变。"
+   ],
+   "acceptance": "亮暗正侧能对齐同一槽，另一侧无凭空的镜像纹或亮带。",
+   "boundary": "不加方向说明、运输控制或预警意义；单次扫光不立资产。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s66-cyclic-marker-existing-groove"
+   },
+   "example": "雾谷交通台中央的灰石标座上有半周斜纹，原稿规定间歇明亮；暖白沿半周取形，只有旁边靠槽的石脚获一笔回亮，退时仍是原斜纹。"
   }
  ]
 }

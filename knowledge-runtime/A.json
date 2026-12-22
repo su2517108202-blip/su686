@@ -1,5 +1,5 @@
 {
- "sourceCommit": "0bca4b9906036dcc46ea9660c3e3987853070584",
+ "sourceCommit": "8a77f81d309772dbaccfabb7acc80674a8d87b46",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -9336,6 +9336,91 @@
     "anchor": "s65-copied-action-precedes-original-correction"
    },
    "example": "新人照看守者把蓝签挂到内门，见了便去外门也挂一张。看守者随后在内侧把自己的签换回白色；出门查验时，两扇门仍挂不同颜色。"
+  },
+  {
+   "id": "s66-gift-removes-givers-own-allocation",
+   "route": "a3",
+   "title": "承诺要付代价时，保留人物把自己的份额划出去",
+   "when": "原稿人物答应帮忙，但这份承诺真正成立是因为他动用了本来留给自己的东西或机会。",
+   "steps": [
+    "在行动前保留该份额归谁、原来打算做什么的一项证据。随后写这份东西真正改给了谁及原主人当场少了什么，省去重复表忠心。"
+   ],
+   "acceptance": "能区分给予者是用了自己已有的份额，还是临时另找了一份无主物。",
+   "boundary": "原稿没写牺牲就不硬加代价，也不凭赠送猜一段隐藏关系。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s66-gift-removes-givers-own-allocation"
+   },
+   "example": "教员把早已印好自己姓名的末张乘车券塞给迷路的学生；下一班登车时，他没再摸出第二张，只把自己的伞留在站台。"
+  },
+  {
+   "id": "s66-same-goal-visible-route-change",
+   "route": "a3",
+   "title": "分清角色继续的是目标，换掉的是被事实否定的办法",
+   "when": "原稿中角色折返或掉头，看起来像态度突变，实际只是用另一种方式完成同一件事。",
+   "steps": [
+    "用同一要交付的物件或同一待完成任务串住改法。保留原路径被证实行不通的一处事实，再写人物带着同一目的转向新办法；删重复表态，不删否定原路径的依据。"
+   ],
+   "acceptance": "观众看得出方向虽反了，人物并没有撤回任务。",
+   "boundary": "原稿明确改变目标时，不能为了动作顺畅写成仍在坚持。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s66-same-goal-visible-route-change"
+   },
+   "example": "看见原来能进的收件口已改成只退不收，送表人带着同一沓原件折返，从仍受理的服务台递入。"
+  },
+  {
+   "id": "s66-return-uses-previously-changed-setting",
+   "route": "a4",
+   "title": "同一地点重入时，只交代上次动作留下的可用变化",
+   "when": "下一集回到观众熟悉的地点，原作此前对现场做过一项改变，本次人物恰好会用到它。",
+   "steps": [
+    "不再列地点陈设。写角色第一次在同处办事时如何实际用到那处已变的状态；没参与上次动作的角色不替观众回忆其过程。"
+   ],
+   "acceptance": "上集的动作在本集产生可见兑现，同地点却不重演同样的布置和介绍。",
+   "boundary": "若原稿未确认状态仍在，不凭同一个地点补延续。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s66-return-uses-previously-changed-setting"
+   },
+   "example": "上集仓员把搁板降了一格。下集她抱箱进来，第一次不用踮脚就把箱推进空层；同来的新人只递第二箱，没有讲起改架经过。"
+  },
+  {
+   "id": "s66-shared-method-meets-different-limits",
+   "route": "a2",
+   "title": "压掉同类解释，保留两人采用同一办法却必须停在不同位置",
+   "when": "原稿可合并一组关于同一方法的说明，却不能把不同角色承受的上限写成一样。",
+   "steps": [
+    "先让两个动作有同一个可比较的参照，再保留各自真实停点。只留原稿确认的差异与后续影响，不把差异补成一场评判输赢的比赛。"
+   ],
+   "acceptance": "不听技术讲解也看得出同一方式在哪一处失去作用，并理解为何有人要换法。",
+   "boundary": "条件不同不等于人物能力高低，不替原作贴排名。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s66-shared-method-meets-different-limits"
+   },
+   "example": "两人都把湿纸铺进同一宽度的干架，薄纸一推到底，厚纸一半处便皱住；第二人停手，另用原来空着的托板。"
+  },
+  {
+   "id": "s66-private-local-sound-motivates-separate-action",
+   "route": "a3",
+   "title": "人物脱离众人视野时，保留只供他自己判断的那份声音",
+   "when": "原文同场出现公用响动和只在一个人物所在位置能听到的响动，后者推动他单独行动。",
+   "steps": [
+    "公用声音保留一次即可；到原作可信的听觉位置，保留第二声真实发生及当事人的第一反应。旁人只延续其已知任务，不为强调声响让全员转头。"
+   ],
+   "acceptance": "不讲声音规则也知道谁为何单独离队，且没有让别处的人平白知情。",
+   "boundary": "原稿没给第二声的发声者，就留来源未知，不因角色听见而宣布是谁。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s66-private-local-sound-motivates-separate-action"
+   },
+   "example": "报幕铃响后，馆里众人排队入座。转到隔间，整理员独听柜背持续传来轻碰，放下手里的标签去查看；门外的队列仍旧移动。"
   }
  ]
 }
