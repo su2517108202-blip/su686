@@ -1,5 +1,5 @@
 {
- "sourceCommit": "350481927c43d3a9030138a537d343691a58a4cf",
+ "sourceCommit": "bf96cc54c48359770cab3a0114685a7aaedb3b9f",
  "records": [
   {
    "id": "genre-action-design",
@@ -6632,6 +6632,91 @@
     "anchor": "s55-mostly-opaque-continuous-track"
    },
    "example": "左行的白袋过磨砂窗，途中只剩向左滑的短影，随后从左侧旧门框边露出。"
+  },
+  {
+   "id": "s56-reply-reveals-unseen-speaker",
+   "route": "c1",
+   "title": "先看谁让出话头，再揭示帘后说话者",
+   "when": "观众需要辨明第一句来自帘后，而入场者不是说话人。",
+   "steps": [
+    "在第一句起音前留一拍给入场者停步，把其脸留在闭口的侧面；听者向声源转肩，再切帘后的发声者。用听者的注意转移组织揭示，不等每句结束才切。"
+   ],
+   "acceptance": "静音看得出访客在听；打开声音，首句归属帘后，拆掉揭帘镜也不会误认为访客发声。",
+   "boundary": "原故事要求隐藏说话人身份时只给声源方向，不露面。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s56-reply-reveals-unseen-speaker"
+   },
+   "example": "柜台访客刚放下伞，帘后工匠说「放那儿」，访客朝帘子点头；下一拍才见工匠手上仍持抹布。"
+  },
+  {
+   "id": "s56-round-table-three-attention-levels",
+   "route": "c2",
+   "title": "三人同桌，先定旁听者什么时候变成当事人",
+   "when": "同桌说话只有一位对象，第三人后半拍才接手。",
+   "steps": [
+    "短交代桌的两端和空侧；先用发话者与受话者的视线成轴，把第三人留在边缘可辨。第三人伸手接管已有物件那一刻再移焦，镜头主次随选择变化而非轮流切脸。"
+   ],
+   "acceptance": "不听台词也分清谁被问、谁接手，钥匙始终沿同一桌边移动。",
+   "boundary": "三人同框只是交代关系，不要求机械拆成三个单人镜头。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s56-round-table-three-attention-levels"
+   },
+   "example": "收银员问老板要不要留钥匙，学徒一直在桌边擦杯；老板把钥匙推到杯旁，学徒手停下并拿走它。"
+  },
+  {
+   "id": "s56-receiver-object-stall-before-latch",
+   "route": "c3",
+   "title": "两人交物先让承重转过去，再让原手退出",
+   "when": "同一件实物在两人之间交接，容易剪成重复抓取或漂浮。",
+   "steps": [
+    "把交接点放在看得到两只手的面上，接手者先托住重心并等物体停止晃动，原手才松。切另一边时接第二人的已承重姿态，不重新表演抬手。"
+   ],
+   "acceptance": "暂停在松手拍，盒子已有明确支撑；两边剪在一起只发生一次交接。",
+   "boundary": "原作明确失手时可改成失去支撑，不为了展示动作捏造掉落。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s56-receiver-object-stall-before-latch"
+   },
+   "example": "店员把装满报纸的纸盒递过柜口；另一人从盒底托住，盒角压实后，店员手指退出提孔。"
+  },
+  {
+   "id": "s56-gate-opens-sets-next-eyeline",
+   "route": "c4",
+   "title": "门只开半扇，切到里侧也保留同一条窄缝",
+   "when": "前后两侧都看同一扇门，门的开度限制角色实际能看见的区域。",
+   "steps": [
+    "外侧先定转轴、门边和视线缝隙；反向镜从门内沿同一条边取景，只见与缝相交的既定人物或物件。等角色改变门位后再扩大可见范围。"
+   ],
+   "acceptance": "正反镜中的开度、遮挡方向和出入位置能在同一平面画出来。",
+   "boundary": "不因观众看见另一区域就让角色提前得知那里发生了什么。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s56-gate-opens-sets-next-eyeline"
+   },
+   "example": "值班员抬眼，只从杂物间半开的门缝看见走廊上的票夹；走廊一侧回拍仍只见门内半张桌。"
+  },
+  {
+   "id": "s56-light-reflection-disclosure-separate",
+   "route": "c6",
+   "title": "亮斑先让人误看，实物露出才确认来源",
+   "when": "原场景既有反光，也有稍后出现的真正反光物。",
+   "steps": [
+    "先让亮斑掠过可辨的墙缝但保留画外来源；人物循迹只改变目光。待遮住实物的已有前景移开，再沿同一运动方向给实物和亮斑的空间关系。"
+   ],
+   "acceptance": "先看见现象，后确认来源；镜头不提前为角色解释。",
+   "boundary": "不追加第二盏灯、异能或需要靠旁白才能成立的因果。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s56-light-reflection-disclosure-separate"
+   },
+   "example": "候车室里墙上的弧光移动，工作人员只循着看；宣传板挪开后，玻璃钟面和它投出的弧光才同时可见。"
   }
  ]
 }

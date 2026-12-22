@@ -1,5 +1,5 @@
 {
- "sourceCommit": "350481927c43d3a9030138a537d343691a58a4cf",
+ "sourceCommit": "bf96cc54c48359770cab3a0114685a7aaedb3b9f",
  "records": [
   {
    "id": "asset-use-design",
@@ -6001,6 +6001,91 @@
     "anchor": "s55-local-glow-leaves-cast-shadow-unchanged"
    },
    "example": "旧瓷砖接缝短暂发亮，旁边椅脚影仍落向原墙。"
+  },
+  {
+   "id": "s56-ink-costume-full-body-silhouette-breaks",
+   "route": "b1",
+   "title": "水墨全身先锁三段剪影，再让淡墨退进留白",
+   "when": "写意玄幻角色要在长景凭造型认出，但大片墨面易吃掉身体比例。",
+   "steps": [
+    "用发冠或肩线、腰间比例与落地衣缘三段认形；先用一档浓墨锚定身份，再以干湿轻重分出相邻层次，留白不挖掉肢体。"
+   ],
+   "acceptance": "缩到全身小图还认得人，正背对应位置一致。",
+   "boundary": "不从墨色推断能力或阶级，也不改原来锁定的衣式。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s56-ink-costume-full-body-silhouette-breaks"
+   },
+   "example": "宽肩短披、收窄腰节、侧偏的长下摆构成三处辨识锚；抬臂时袖口仍在既定缝线上。"
+  },
+  {
+   "id": "s56-sparse-embellishment-keeps-garment-shape",
+   "route": "b2",
+   "title": "精致不等于铺满花纹，高级感来自一处结构收边",
+   "when": "水墨古装需要高质感，繁饰与墨晕会遮盖衣片交叠与动作。",
+   "steps": [
+    "先选一处能说明剪裁或开合的收边，远景保剪影，中近景再给有方向的纹理；抬手试衣时结构重点落在衣片本身而非飘饰。"
+   ],
+   "acceptance": "抽去颜色后仍看清开合和层次，细节不会成为动作遮罩。",
+   "boundary": "无时代或身份依据时不擅加冠礼、纹章或贵重配件。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s56-sparse-embellishment-keeps-garment-shape"
+   },
+   "example": "外襟素净，只在跨肩折边用细线描出两次收宽；袖背随抬臂转入阴面但纹理不断。"
+  },
+  {
+   "id": "s56-calligraphy-prop-character-plane-retention",
+   "route": "b3",
+   "title": "水墨道具上的字在既定面上，不随墨晕漂走",
+   "when": "原设道具上有已经确认的字或独特记号，转面时字迹和水墨表面易脱离。",
+   "steps": [
+    "确定字所在的实际面与两处器形锚；同一把角度下让墨晕只改对比，转到背面便按遮挡隐藏。"
+   ],
+   "acceptance": "从斜视图可对回字所在面，不出现第二份字。",
+   "boundary": "不补文本、别名或故事信物；原稿未给字义不自行解读。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s56-calligraphy-prop-character-plane-retention"
+   },
+   "example": "油纸筒的既定原字贴筒口斜边，转背后只见旧绳结和素纸。"
+  },
+  {
+   "id": "s56-ink-world-passable-negative-space",
+   "route": "b4",
+   "title": "山门留白是天空还是能走的地方，先用地面关系说明",
+   "when": "水墨空景大面积留白，剧情依赖一条可走路线和一处不可通道。",
+   "steps": [
+    "固定门槛、路面、山体或栏线的位置；留白中只用既定地面边接续可通区域，天空留白没有承重或足迹。"
+   ],
+   "acceptance": "不看色彩仍可画出实际可走路段。",
+   "boundary": "原作没说明远处可通时不连成新道路。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s56-ink-world-passable-negative-space"
+   },
+   "example": "山门外极淡雾白，脚下旧石路仍连上门槛，侧崖的白与地坪不相接。"
+  },
+  {
+   "id": "s56-voice-formal-ritual-still-ordinary-speaker",
+   "route": "b5",
+   "title": "仪式腔和日常短答是表演差异，不分两套角色音色",
+   "when": "同一具名角色要在肃穆场面说正式称呼，又需在私下自然说话。",
+   "steps": [
+    "同批固定不随场次改变的起声、音域和末音；正式版另记断句与节奏，私下版回到自然语流，对照同一句原已提供的话。"
+   ],
+   "acceptance": "听不到场景环境时能辨认同一人，不靠过分拉高或压低音域。",
+   "boundary": "不仿真人，不凭服饰、民族或地域添加口音。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s56-voice-formal-ritual-still-ordinary-speaker"
+   },
+   "example": "典礼时一句称呼分成两节，散场短答仍保持平缓起声和短尾音。"
   }
  ]
 }

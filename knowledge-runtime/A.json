@@ -1,5 +1,5 @@
 {
- "sourceCommit": "350481927c43d3a9030138a537d343691a58a4cf",
+ "sourceCommit": "bf96cc54c48359770cab3a0114685a7aaedb3b9f",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -8486,6 +8486,91 @@
     "anchor": "s55-resolved-result-open-witness-account"
    },
    "example": "门已修好，巡查员拽了两次确认；随后笔停在空白记录格上方。"
+  },
+  {
+   "id": "s56-quotation-role-through-response",
+   "route": "a1",
+   "title": "引号归属不明，先写动作中能确证的那部分",
+   "when": "小说引号可能是心里演练、题字或发声，只有某些人物的听见已经写明。",
+   "steps": [
+    "逐段看引号前后的说话、看字、听见与回应证据；可确认的发声照原归属保留，其余只呈现原文确有的停顿、目光或物件，不让旁人凭该句行动。"
+   ],
+   "acceptance": "可说清观众看到什么、谁实际听见；未知归属仍未知。",
+   "boundary": "不能把原稿已经确认的发声降成无声，也不凭引号补对白。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s56-quotation-role-through-response"
+   },
+   "example": "稿中夹着“别开门”，只确认主角看向门闩，没有人作答；改编写主角的动作，不补声源。"
+  },
+  {
+   "id": "s56-preparation-releases-only-prerequisite",
+   "route": "a2",
+   "title": "保留启动前唯一改变现场条件的准备",
+   "when": "幻想动作之前有多段准备，其中某次改变可见条件，缺了就会显得结果凭空出现。",
+   "steps": [
+    "缩掉同功能重复，只留改变条件的动作及其可见完成；接原有幻想变化，不写招式教程或具体操作机制。"
+   ],
+   "acceptance": "静音能指出之前为何看不见、准备后什么先变。",
+   "boundary": "只用原稿已设物件与表现，不补新能力、限制或危险用途。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s56-preparation-releases-only-prerequisite"
+   },
+   "example": "两次整理展台只留移走镜布的一次；先露出旧镜面，下一拍它才照出原稿已有的异色。"
+  },
+  {
+   "id": "s56-protection-keeps-time-for-separate-task",
+   "route": "a3",
+   "title": "保护动作争取的是一段时间，不等于挡住了所有后果",
+   "when": "原作保护和另一个人的工作同时发生，保护只让对方赶得上做完。",
+   "steps": [
+    "交叉写原保护范围与被保护者正在完成的那一步；以对方完成的可见状态证明争取到时间，保护撤去后仍保留原有后果。"
+   ],
+   "acceptance": "能分辨谁争取了什么、另一人趁这时做成什么。",
+   "boundary": "不扩大保护范围、改变对手或保障现实防护效果。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s56-protection-keeps-time-for-separate-task"
+   },
+   "example": "廊下拉起旧挡帘遮住卷纸，里侧同伴趁这会把最后一角压入框；挡帘落下时屋外光色照旧。"
+  },
+  {
+   "id": "s56-delay-is-a-choice-not-new-power",
+   "route": "a3",
+   "title": "拖延用原本耗时的动作表现，不造出额外阻断能力",
+   "when": "人物有意争取片刻，但原稿只用一个合理的现场动作而不是直接令事件暂停。",
+   "steps": [
+    "选原稿已写的动作；让对方仍能观察和回应，当前局势保持可继续，等不足或目标完成才交回下一拍。"
+   ],
+   "acceptance": "不靠“成功拖延”四字，能指出时间从哪来且什么没有停止。",
+   "boundary": "没有证据表明有意拖延时，不给角色追加计划。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s56-delay-is-a-choice-not-new-power"
+   },
+   "example": "来客把原本要核的两张票据摊平逐张比对；另一个人借这个间隙把号码抄好，窗口仍照常营业。"
+  },
+  {
+   "id": "s56-end-with-restored-visibility-not-cured-cause",
+   "route": "a4",
+   "title": "异象退了先看能用的东西恢复，别替原作宣告根因解除",
+   "when": "结尾只写现象退去、人物重新看清或取回既有功能，并未确认根因。",
+   "steps": [
+    "把恢复的可验证功能放在末拍，同时保留原稿未消的痕迹或问题；不补对未知机制的解释。"
+   ],
+   "acceptance": "观众能指出恢复了哪一项，也知道什么尚未解决。",
+   "boundary": "如原文明确已解除根因，不能人为留下疑问。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s56-end-with-restored-visibility-not-cured-cause"
+   },
+   "example": "幕上遮字的浅影消失，守馆人能重新数清旧名单；窗边未明来历的暗点仍在。"
   }
  ]
 }
