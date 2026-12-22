@@ -208,6 +208,7 @@
 - **适用场景**：前章成果已经完成，后章迟些才有人用上；合章容易把制作、交付和使用误写成一气呵成 → [章节并轨时，让做好的那一份结果等到能用的人](#s61-completed-output-waits-for-first-use)
 - **适用场景**：原稿早给了一个答案，人物又问过一次，但真正的验证要等到某项可见条件出现 → [省略第二次询问，保留答案为何只能在此刻被验证](#s63-answer-and-later-verification-different-beats)
 - **适用场景**：原作前章只有少数人知道结果，后章有人据此采取公开行动 → [删完跨章解释，别让一件事突然从私下变成人人知道](#s64-retain-proof-of-public-disclosure)
+- **适用场景**：原稿多人遇到同类障碍，其中一次成功虽小，却给后面的人提供办法或信息 → [不是所有人都失手，合并群像时留下一次可用的成功](#s65-retain-small-success-that-unlocks-next-action)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -427,6 +428,9 @@
 - **适用场景**：原作让观众先确认某人不会到场，留在原地的人并不知情 → [观众先知道人没赶上，人物却还在为他留位置](#s64-waiting-keeps-knowledge-asymmetry)
 - **适用场景**：原稿一人完成决定性动作，另一人负责使所得结果不再失去 → [角色动作已经成功，保住真正负责收尾的另一个人](#s64-distinguish-winning-from-preserving)
 - **适用场景**：原作从大范围异象转到一个很小的结果，并明确两者有关 → [场面忽然变小，保住原本很大的效果怎样落到一人身上](#s64-large-effect-resolves-into-small-proof)
+- **适用场景**：原文一件东西经过几人身边，多次递接指向同一目标，但只有一次交出之后原主人确实失去支配 → [几人都伸手过，只留真正使持有人改变的那次接手](#s65-distinguish-contact-from-completed-handoff)
+- **适用场景**：原文的重要事物一直在场，晚些才因遮挡状态改变而被看见 → [揭开的不是新东西，是此前遮住它的旧东西被移开](#s65-reveal-existing-object-by-removing-occlusion)
+- **适用场景**：原作一人做错后很快纠正，但另一个人看到了早先的做法，并据此行动 → [小小的纠正若发生在别人效仿之后，保住错法已经传开](#s65-copied-action-precedes-original-correction)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -547,6 +551,7 @@
 - **适用场景**：原作一群人经历跨时段或跨空间跳转，但有一个人或物明确留下，后续才单独回来 → [跳过中间时段，先复核岸这边的人有没有一起过去](#s62-jump-keeps-absent-member-separate)
 - **适用场景**：上集已发生一件不容否认的事，同时某人给它下过判断；下集行动仍沿用事实，却不沿用那句判断 → [续集开场接受上一集的后果，但不接受旁人的定性](#s63-next-episode-keeps-fact-not-interpretation)
 - **适用场景**：原文首尾有同类集体事件，但一位人物实际承担了与开头不同的角色 → [相似场面做结尾，看谁换到原来没人肯站的位置](#s64-repeat-event-with-changed-responsibility)
+- **适用场景**：原稿把两条任务并存结束在一个集点，其中一项在续集开头已收束，另一项仍未完成 → [上集两件事同时开始，下集先承接已经完成的那一件](#s65-two-concurrent-task-states-across-episode)
 
 ## 影视改编案例正文
 
@@ -8823,6 +8828,91 @@
 
 <!-- end:s64-repeat-event-with-changed-responsibility -->
 
+<a id="s65-distinguish-contact-from-completed-handoff"></a>
+### 几人都伸手过，只留真正使持有人改变的那次接手
+
+**何时选用。** 原文一件东西经过几人身边，多次递接指向同一目标，但只有一次交出之后原主人确实失去支配。
+
+**写法。** 可合并看、试拿、确认的重复动作。真正交出的一拍把两人的动作写在一起，下一拍让新持有人实际使用或带走，保留原文中同行与占有的区别。
+
+**原创例。** 三人依次看过借单，前两人只伸手按住纸角。最后一人接过原件放进合上的包，出门后才由他到窗口办理。
+
+**验收。** 能指出交接真正完成的时点，也看得出以前谁只是碰过。
+
+**边界。** 物件交到手上不自动转移所有权或责任；使用原作实际权限。
+
+[出处与证据边界](#source-s65-distinguish-contact-from-completed-handoff)（核查用）
+
+<!-- end:s65-distinguish-contact-from-completed-handoff -->
+
+<a id="s65-retain-small-success-that-unlocks-next-action"></a>
+### 不是所有人都失手，合并群像时留下一次可用的成功
+
+**何时选用。** 原稿多人遇到同类障碍，其中一次成功虽小，却给后面的人提供办法或信息。
+
+**写法。** 可合并相同的失手，把成功保留为独立动作，并在后场给真正用上它的人一个可见承接。不要把多人的不同实践压成全员束手无策。
+
+**原创例。** 众人都没能整页揭开湿谱；一人先分开了一角，抄谱者随后从那一角读出曲名去取另一份稿。
+
+**验收。** 成功没有被写成全胜，也能指出它具体帮后场完成了什么。
+
+**边界。** 原稿没有角色看到、收到或利用结果，就不硬做传递。
+
+[出处与证据边界](#source-s65-retain-small-success-that-unlocks-next-action)（核查用）
+
+<!-- end:s65-retain-small-success-that-unlocks-next-action -->
+
+<a id="s65-reveal-existing-object-by-removing-occlusion"></a>
+### 揭开的不是新东西，是此前遮住它的旧东西被移开
+
+**何时选用。** 原文的重要事物一直在场，晚些才因遮挡状态改变而被看见。
+
+**写法。** 前场只留遮挡物和与后场一致的空间位置；揭晓时写什么在原文中确实退开了，再写第一次认出的人如何反应。不写成一个新事物刚到场。
+
+**原创例。** 前场只见长布垂到柜侧。撤展时布被原样收起，早就在原位的旧名牌这才显露，整理员停下要装走的空框。
+
+**验收。** 能看懂先前为什么没看到、什么时候有可能看到，不误认名牌后来才被放进来。
+
+**边界。** 不提前露出作者明确要隐藏的内容，也不以遮挡替代原作真实的到达事件。
+
+[出处与证据边界](#source-s65-reveal-existing-object-by-removing-occlusion)（核查用）
+
+<!-- end:s65-reveal-existing-object-by-removing-occlusion -->
+
+<a id="s65-two-concurrent-task-states-across-episode"></a>
+### 上集两件事同时开始，下集先承接已经完成的那一件
+
+**何时选用。** 原稿把两条任务并存结束在一个集点，其中一项在续集开头已收束，另一项仍未完成。
+
+**写法。** 先把已完任务的原有结果放到动手者身边；切到未完任务时从具体仍缺的一步续接。别把两条线都重设成原点，也别因为一项收尾就全部报完成。
+
+**原创例。** 上集锁门和抄册同时开始。下集门闩已扣住，值班人靠着门等；册子翻在末页，抄录人还在填最后一栏。
+
+**验收。** 两条进度都能看出来，且任何一项都没有无故重复或跳过关键变化。
+
+**边界。** 原稿没有确认哪一项先完，就不替它排序。
+
+[出处与证据边界](#source-s65-two-concurrent-task-states-across-episode)（核查用）
+
+<!-- end:s65-two-concurrent-task-states-across-episode -->
+
+<a id="s65-copied-action-precedes-original-correction"></a>
+### 小小的纠正若发生在别人效仿之后，保住错法已经传开
+
+**何时选用。** 原作一人做错后很快纠正，但另一个人看到了早先的做法，并据此行动。
+
+**写法。** 先保留观察发生在纠正前的可见依据；随后分别写原行动被改正和被效仿的后果。若要省解释，保留第二人确实没能看到纠正的原文状况。
+
+**原创例。** 新人照看守者把蓝签挂到内门，见了便去外门也挂一张。看守者随后在内侧把自己的签换回白色；出门查验时，两扇门仍挂不同颜色。
+
+**验收。** 能解释两个结果为何不同，不需要让人物忘记刚看过的事。
+
+**边界。** 原作没说第二人系模仿就不替他定动机，只交已证实的相同动作。
+
+[出处与证据边界](#source-s65-copied-action-precedes-original-correction)（核查用）
+
+<!-- end:s65-copied-action-precedes-original-correction -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -11432,6 +11522,31 @@
 
 <a id="source-s64-repeat-event-with-changed-responsibility"></a>
 ### 相似场面做结尾，看谁换到原来没人肯站的位置
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s65-distinguish-contact-from-completed-handoff"></a>
+### 几人都伸手过，只留真正使持有人改变的那次接手
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s65-retain-small-success-that-unlocks-next-action"></a>
+### 不是所有人都失手，合并群像时留下一次可用的成功
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s65-reveal-existing-object-by-removing-occlusion"></a>
+### 揭开的不是新东西，是此前遮住它的旧东西被移开
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s65-two-concurrent-task-states-across-episode"></a>
+### 上集两件事同时开始，下集先承接已经完成的那一件
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s65-copied-action-precedes-original-correction"></a>
+### 小小的纠正若发生在别人效仿之后，保住错法已经传开
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
