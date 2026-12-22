@@ -1,5 +1,5 @@
 {
- "sourceCommit": "937d6a71b2f542a5de47e92bad3e5cc0220beb4f",
+ "sourceCommit": "af6cc4c6eb83753d98ecd3106d170e257c6e8b3e",
  "records": [
   {
    "id": "asset-use-design",
@@ -6341,6 +6341,91 @@
     "anchor": "s59-hollow-halo-persistent-core"
    },
    "example": "废弃观测井里的双层悬环，两圈中间留透空；外环右下方有指宽缺口。强亮时环缝映青在近处石沿，远井壁仍暗；光一收只剩原双圈和同侧缺口。"
+  },
+  {
+   "id": "s60-hat-shade-keeps-face-voice-anchors",
+   "route": "b1",
+   "title": "礼帽下仍认得人，妆发靠能留住的半张轮廓",
+   "when": "同一人物在正式露面时戴高帽、头巾或软檐帽，俯身后原本最显眼的发型不再露全。",
+   "steps": [
+    "在唯一脸部特写保留眉眼、发际和妆面；全身先定帽沿与肩颈的比例，找不会被帽遮光或碰掉的一处发束和一条妆面边界。转身只改变实际可见面，局部明暗随帽沿走。若这段仍有发声，沿用此人的原有起声与咬字，不用新嗓音补视觉遮挡。"
+   ],
+   "acceptance": "正、侧、背仍是同一个人；面部参考只有一幅，既没因为戴帽改发际，也没有以发光妆面抗阴影。",
+   "boundary": "不画帽下本不应可见的眼睛或额头，不凭新妆发改变年龄、身份和音色。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s60-hat-shade-keeps-face-voice-anchors"
+   },
+   "example": "港口乐师戴低檐毡帽，右鬓贴耳的深发束与无光眉骨让俯身的侧脸仍有辨识点；背面只见同一束头发的收口，她低头致意时仍按本人的轻起声说话。"
+  },
+  {
+   "id": "s60-load-bearing-ornament-tonal-shoe-edge",
+   "route": "b2",
+   "title": "外衣的垂饰装在承力处，鞋面只承接同一造型节奏",
+   "when": "角色的外衣、饰物和鞋要像同一人主动搭配，但不需要整身复制相同纹样。",
+   "steps": [
+    "先选一个主材料与一种连接工艺贯穿造型，再把真正带重的饰件固定到腰节、肩缝或承力带上。鞋用相近的收边宽窄或光泽呼应，不移植饰品。侧背给同一固定点和穿脱路径，动作时检视垂饰不会卡进腿侧开衩。"
+   ],
+   "acceptance": "缩小只见一套主色和相称的边线；放大能找到腰带受力处与鞋沿真实接缝，坐下不压住证套。",
+   "boundary": "不改锁定衣式及携带物，不为配套另添标志或珠宝。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s60-load-bearing-ornament-tonal-shoe-edge"
+   },
+   "example": "近未来礼宾员穿挺石灰短外衣，左腰织带挂一枚扁银证套，背后绕带过腰节。鞋为浅灰窄楦，哑银细沿条呼应扁证套的边缘，皮面不再堆银扣。"
+  },
+  {
+   "id": "s60-eccentric-knob-moving-index",
+   "route": "b3",
+   "title": "偏心旋钮的静态识别点跟轴走，不贴在面板上",
+   "when": "实物需要反复旋转，靠旋钮上的凸点或缺口判断是否到位。",
+   "steps": [
+    "分清固定刻位、旋钮轴和跟着转的偏心凸点。交两态草图时固定面板和旧磨痕，让凸点绕同一轴抵达指定位置，手握路径不与边框重叠。"
+   ],
+   "acceptance": "叠对两态只见应转部件移位；不用文字也能分清旧状态与已调妥。",
+   "boundary": "不补隐藏档位、工作原理或设备自动启动。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s60-eccentric-knob-moving-index"
+   },
+   "example": "手工陶窑记录器的黑铜转钮上有一枚偏心圆钉，停时指向左侧白点，拧到右侧时圆钉随钮过去，白点和边框磨痕原地不动。"
+  },
+  {
+   "id": "s60-cross-section-separated-walkways",
+   "route": "b4",
+   "title": "设备走廊与人行廊层高不同，不靠色带硬分空间",
+   "when": "机房、山城工坊等在同一剖面有相邻两条通路，需要看出谁能从哪里走。",
+   "steps": [
+    "从共用立柱画两条真实地面标高；固定分界选横梁下沿和连续台基，分别标人行净高和物件可过高度。给唯一已设连接位，让反向看时仍凭立柱和落差复认，不拿临时灯光划空间。"
+   ],
+   "acceptance": "前后视能把同一高差、横梁与扶梯落点画回剖面，车和人都不走错路线。",
+   "boundary": "不凭新楼梯和临时桥补通依剧情封住的路线。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s60-cross-section-separated-walkways"
+   },
+   "example": "高架印厂里人员从抬高木廊走，印版车经过低轨；中部两路共用灰柱，低轨横梁刚过车罩，扶梯只在已有检修平台旁落地。"
+  },
+  {
+   "id": "s60-recurring-frost-attachment-band",
+   "route": "b5",
+   "title": "会积霜的循环异象只锁附着边，不锁每颗晶尖",
+   "when": "已定同一实体上反复凝出、消退的薄霜需要跨场复认，生成容易把暂态画成实体长刺。",
+   "steps": [
+    "锁实体轮廓、霜的附着窄边和不被覆盖的识别点。亮态从附着边读成细密哑白，背光才露零星冷亮；退完回到原边界，具体晶尖随机，不变成新的硬件厚度。"
+   ],
+   "acceptance": "有霜、无霜两态能对齐同一物；把晶尖样式拿掉仍能认出原异象的附着范围。",
+   "boundary": "不添结冰蔓延、伤害或主动防护能力；一次性霜影不另立资产。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s60-recurring-frost-attachment-band"
+   },
+   "example": "架空渡口的黑瓷闸片会沿上缘结霜，中央一道短弧刻痕一直露出；霜峰时仅朝天面浅白，退完闸片厚度与原弧刻不变。"
   }
  ]
 }

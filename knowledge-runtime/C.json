@@ -1,5 +1,5 @@
 {
- "sourceCommit": "937d6a71b2f542a5de47e92bad3e5cc0220beb4f",
+ "sourceCommit": "af6cc4c6eb83753d98ecd3106d170e257c6e8b3e",
  "records": [
   {
    "id": "genre-action-design",
@@ -6972,6 +6972,91 @@
     "anchor": "s59-departure-leaves-comparable-vacancy"
    },
    "example": "棋室里对手从右侧空凳旁离开，留席者伸手准备递茶。下一镜看留席者，他的手还伸在桌沿，右侧空凳和茶杯都在，随后才收回茶杯。"
+  },
+  {
+   "id": "s60-parallel-gesture-keeps-opposite-intentions",
+   "route": "c1",
+   "title": "两人相同动作却不同意思时，让结果在构图里各归其主",
+   "when": "同场两个人做相似动作，但一个为了继续、另一个为了阻止；只拍动作特写会混淆意图。",
+   "steps": [
+    "先在同一空间建立各自面向的对象。把动作排成能对照的短拍，各自与应受影响的事物同框。观众见到两边结果不同才继续，而不是靠表情或一句解释给动作分类。"
+   ],
+   "acceptance": "静音仍能指出谁想推进哪件事、谁留下了什么阻碍。",
+   "boundary": "原稿没定动作意图时不用；不让同时抬手凭空产生联系，也不多加动作展示区别。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s60-parallel-gesture-keeps-opposite-intentions"
+   },
+   "example": "排演厅里两人同时向门口抬手；前景领班向演员发出继续的手势，后景管理员按住落下的帘绳。镜头先让演员起步，再看帘绳仍被握住，原有安排并未对调。"
+  },
+  {
+   "id": "s60-focus-passes-when-path-emerges-around-anchor",
+   "route": "c2",
+   "title": "要拍两人绕开同一障碍时，让翻转的遮挡而非脸部带焦点",
+   "when": "已有两人从不同方向绕同一个不动障碍；绕行改变谁看得到对方或目标，焦点需要在他们之间接力。",
+   "steps": [
+    "用一个能看见障碍边缘与前后层的主视点，先给第一人的路线。保留障碍在画面中，利用第二人从同一边缘露出有效部分时交接焦点。不靠镜头跟着绕一圈掩盖空间不清；必要时以同侧中性视点说明新关系。"
+   ],
+   "acceptance": "截取接力前后都能指认同一控制台和双方相对位置；发现发生在第二人露出以后。",
+   "boundary": "不改变锁定走位、障碍和知情时间。仅仅有前景掠过但不改变可见关系时不用。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s60-focus-passes-when-path-emerges-around-anchor"
+   },
+   "example": "维修库两人从控制台两侧走向检修口，先看前方工员手贴台前沿止步，焦点随后落在控制台后侧终于露出来的同事手中的维修牌。直到牌露出，前方工员才转向。"
+  },
+  {
+   "id": "s60-relay-support-starts-before-old-release",
+   "route": "c3",
+   "title": "对抗靠轮换顶住时，先拍接手成立再让前一人退出",
+   "when": "原稿有连续受压或持续对抗，两人依次承接同一作用；风险是把接替拍成两次重新开始，或让两方像一起发力。",
+   "steps": [
+    "选能见旧支点与新支点的同侧机位。第一人有效支撑期间，第二人进入可接位置；真正接上后才看到第一人松开。切前后保住作用方向和同一参照，不必重拍来源，局势变化由接手时状态仍连续来证明。"
+   ],
+   "acceptance": "能指出同一个作用处在什么时候由谁接住，并据此辨认为什么退出不会让现场归零。",
+   "boundary": "必须有原稿证实的接替；不凭空添加支撑、受力或防御动作，也不把有意失手拍没。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s60-relay-support-starts-before-old-release"
+   },
+   "example": "幻戏排演中，两人依次稳住同一面飘动的幕墙。主镜先见绷紧的垂边仍在，后到者按原路靠近接住布边，前一人手松开时那条垂边没有重落一次。"
+  },
+  {
+   "id": "s60-reverse-view-keeps-passed-landmark-behind",
+   "route": "c4",
+   "title": "反向追上同一地点时，用已过的地标恢复方向，而不是重复跑来",
+   "when": "主体运动中途切到对面，反向视角会让同一段运动像折返或重新出发；这次通过的位置还会影响下一拍。",
+   "steps": [
+    "切前给一处已越过、后续仍可见的真实地标。反面起幅将它放回主体真实身后，先保留一个足以辨方向的轮廓，再跟到实际即将抵达的位置。别把新的画面左右硬当成之前的相同方向。"
+   ],
+   "acceptance": "前末、后首都有同一接线槽，暂停能判断小车没回头且通过只发生一次。",
+   "boundary": "真折返、跳时或原文重演时不用。本条解决已越过地标的方向核对，不是穿越一道门缝的前后轮接法。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s60-reverse-view-keeps-passed-landmark-behind"
+   },
+   "example": "小车切过剧场后台，从地上黑白接线槽驶过。下一镜由另一边接住时，槽已在车后，车把沿同一条地面接缝向斜坡去。镜头不重拍车轮过槽。"
+  },
+  {
+   "id": "s60-aftermath-narrows-question-not-world",
+   "route": "c6",
+   "title": "高潮后安静只剩一个变化时，让画面主动缩小所问的问题",
+   "when": "原定大动作已结束，场面仍有多处余态，但观众接下来只需确认某个人能不能继续或一处损伤是否成立。",
+   "steps": [
+    "先在同场宽些的画面留住确实仍在的余态；接下来定机或收窄取景，只给需要确认的局部一次改变。保留少量同场参照，不追加再起势、环境空镜或全员反应。"
+   ],
+   "acceptance": "能说明从“发生了什么”转为“还做得到什么”，且下一镜从已结束的动作后果接起。",
+   "boundary": "对抗仍在进行、原稿还有多处必须确认的结果时不提前收窄。不是一律加静场或要求按同样节奏剪。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s60-aftermath-narrows-question-not-world"
+   },
+   "example": "排演台上的风纹已经过境，后台布面还在轻摆。中景收向掉在谱架边沿的页夹，演员试着扶起谱页，页夹留在裂缝里不动；观众知道她下一拍为何换手，把余风都留在背景。"
   }
  ]
 }
