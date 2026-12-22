@@ -1,5 +1,5 @@
 {
- "sourceCommit": "7bae667fb875d939e43cd45f7b637848e1939b2a",
+ "sourceCommit": "a974749803050d4442243b695ab7e8f5eb5dced7",
  "records": [
   {
    "id": "asset-use-design",
@@ -6171,6 +6171,91 @@
     "anchor": "s57-number-register-shares-voice-anchor"
    },
    "example": "博物馆值班员读「借展箱，二一，零五」时逐组停一下，平时说「这个箱先别挪」连成一气，两种读法都保留轻起声和偏低的收尾。"
+  },
+  {
+   "id": "s58-full-look-secondary-focus-below-face",
+   "route": "b1",
+   "title": "全身设计先选视觉停点，让脸下面还有第二读点",
+   "when": "多人衣着同样正式，主角既不能换统一礼色，也不宜靠全身饰品抢眼。",
+   "steps": [
+    "全身先分配三个重心：肩颈靠比例托脸，腰腿用一条干净长线，离脸较远处只留一个有用途的停点；停点可取袖扣、膝下衣缘或鞋帮。远看先认主人的整体，中近景才读细工。"
+   ],
+   "acceptance": "缩到全身小图，精致感先来自比例，细节不与表情抢同一块亮度。",
+   "boundary": "已有制服锁款时只在允许调整的合身度和配套物内作决定。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s58-full-look-secondary-focus-below-face"
+   },
+   "example": "当代合唱团均穿深灰，领唱的宽圆肩用缓收腰省过渡到高腰直裙，裙摆下露出一截偏窄的漆皮鞋口，舞台明面只在脚步间闪一下。"
+  },
+  {
+   "id": "s58-boot-last-flex-and-closure",
+   "route": "b2",
+   "title": "高帮鞋能跨步，皮面从鞋楦与开合读出档次",
+   "when": "人物鞋履会在上下台阶、坐下或转身时露出，不适合只写“精致黑靴”。",
+   "steps": [
+    "定鞋头楦形、脚背可收束的位置、踝口和裤脚是内塞还是外覆；再把鞋面分为能弯折的软区和维持轮廓的硬边。鞋跟后片和沿条沿同一实体连续到鞋侧，鞋底纹只给接地面。"
+   ],
+   "acceptance": "正侧背能对上同一踝口和后跟；迈阶时弯的是脚背软区，不是鞋跟。",
+   "boundary": "不强加金属鞋跟、尖鞋头或昂贵皮料，不随视角交换开合侧。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s58-boot-last-flex-and-closure"
+   },
+   "example": "架空山区的驿吏穿深棕圆楦系靴：内踝一条暗开口，后跟覆两片挺皮，鞋背留柔韧浅褶；迈阶时裤脚抬起露同一个低滚边，外侧没有新增扣件。"
+  },
+  {
+   "id": "s58-dangling-ornament-mount-and-swing",
+   "route": "b2",
+   "title": "垂饰先画固定件，再做静止和摆动范围",
+   "when": "耳侧、帽沿或肩侧饰物会随走动露出，容易被作成悬空珠子或随转面换边。",
+   "steps": [
+    "把固定座、铰接件和下垂件画成一条明确链路；饰物两面仅对称于原设计。先给静态触及位置，再给一个不会穿过下颌、立领或肩片的活动边界。"
+   ],
+   "acceptance": "去掉动态，仍能指出垂饰挂在哪和为何不会滑落；转背不出现第二套垂饰。",
+   "boundary": "未确认的徽章含义、珠宝等级和超自然能力不补。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s58-dangling-ornament-mount-and-swing"
+   },
+   "example": "旧城礼仪官左肩有一枚双层小坠，配重短的一层在肩缝内翻，长的一层止于外襟上沿；回身时只长坠贴外缘掠过，燕尾石座跟肩不动。"
+  },
+  {
+   "id": "s58-workshop-glazing-fixed-sight-corridor",
+   "route": "b4",
+   "title": "通透工坊与背后机房之间，只开一条真实视线",
+   "when": "科幻或工业场景既要给出纵深，又不能让隔墙后的所有设备都可见。",
+   "steps": [
+    "先分透明区、遮挡区与通行区三种真实建筑面，再沿一条明确视线标出能看见的单个后景锚。换面时透明区仍对准同一锚，不能让灯带替代门洞，也不能把封闭隔板拍成通道。"
+   ],
+   "acceptance": "在平面能画出视线与走线分别经过何处，透明材质不改变门的真实位置。",
+   "boundary": "原设设备不可见时不补检修窗，不为凸显纵深改变用途或平面。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s58-workshop-glazing-fixed-sight-corridor"
+   },
+   "example": "玻璃维护廊向内看，过了齐腰遮板只能见白色吊臂上端；沿廊到端部检修口才看清吊臂落在黑座上，遮板基座和玻璃支柱贯穿两个视点。"
+  },
+  {
+   "id": "s58-overlap-register-distinct-breath-phrases",
+   "route": "b1",
+   "title": "同批近似女声给相反的气句组织，不硬分高低音",
+   "when": "两位年龄、音域与口音相近的角色常同场，试音结果只有“清澈”和“温柔”之类形容。",
+   "steps": [
+    "保留重叠的自然音区，挑一对可复现的起声与收尾差异，例如先稳住首字再连后半句，对照轻起后在短句末清楚合住。用同一中性句、同一响度试听，再把情绪和距离分别交给场次。"
+   ],
+   "acceptance": "调平音量、去掉混响后仍能凭动作而非音高认人，换一句台词差异仍可复现。",
+   "boundary": "不按性别、职业臆造嗓音，不让短促或连读损害台词清楚度。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s58-overlap-register-distinct-breath-phrases"
+   },
+   "example": "咖啡店两位同事均以中音说「把那张单放这里」；一位首字清晰、后几个字顺势连下去，另一位轻吸起句、短句结尾干净收回。"
   }
  ]
 }
