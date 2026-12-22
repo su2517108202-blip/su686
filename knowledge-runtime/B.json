@@ -1,5 +1,5 @@
 {
- "sourceCommit": "8a77f81d309772dbaccfabb7acc80674a8d87b46",
+ "sourceCommit": "1145ec484e6cbbe7a6fe4afb601254a08d505291",
  "records": [
   {
    "id": "asset-use-design",
@@ -6936,6 +6936,91 @@
     "anchor": "s66-cyclic-marker-existing-groove"
    },
    "example": "雾谷交通台中央的灰石标座上有半周斜纹，原稿规定间歇明亮；暖白沿半周取形，只有旁边靠槽的石脚获一笔回亮，退时仍是原斜纹。"
+  },
+  {
+   "id": "s67-public-private-emphasis-same-voice",
+   "route": "b1",
+   "title": "礼貌话和真话用不同重音，别用两套声音",
+   "when": "同一角色先按礼数答复，后说出私下判断，原稿要观众听出立场转变。",
+   "steps": [
+    "常态锁定共鸣、声纹与说话节拍；礼貌段把重音放在惯用称谓，转认真时才让内容词落重，句末保留同一个人的收音。妆发只稳定脸侧辨识，不拿变妆解释心情。"
+   ],
+   "acceptance": "只听声音能认同一人，改变落点后也能听出态度转变。",
+   "boundary": "不新增弦外之意，不为此补台词或新情绪。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s67-public-private-emphasis-same-voice"
+   },
+   "example": "茶社主持先顺声说「您慢用」，对搭档说「这壶先留着」时才重压「留」，两句都保留短促落尾；颈后的一缕散发不因表情变化换边。"
+  },
+  {
+   "id": "s67-asymmetric-trim-unifies-dress-hair-shoes",
+   "route": "b2",
+   "title": "非对称礼衣用一条收边串联发饰与鞋，留出空白一侧",
+   "when": "都市舞台、仪式性幻想服装需要偏侧识别，但不能让全套亮点集中成一坨。",
+   "steps": [
+    "先定肩腰主廓与人物自身的一侧；以细密提花或细绒丝毛为主体质感，局部对比细粒皮革和拉丝金属；细收边沿对应前衣片、袖口和侧缝形成一条有起落的线，不跨到留白侧。发饰用同一冷暖的低反光雕弧小件配重，鞋仍保持成对同楦，鞋尖、鞋面接缝及鞋跟逻辑完整，只借收边的宽窄和材质等级。演动作时查肩扣不压领、鞋底能按原步态折弯。"
+   ],
+   "acceptance": "正侧背仍是一套衣服；远看认偏侧比例，近看清楚材质区别和三处收边，面部仍只有主特写。",
+   "boundary": "不为呼应擅加纹章、不把成对鞋改成异色，也不动已锁左右。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s67-asymmetric-trim-unifies-dress-hair-shoes"
+   },
+   "example": "当代舞台引导员穿石榴褐丝毛斜襟长外套，微光织物中隐现同色抽象叶脉，右肩以三粒拉丝铜扣扣合斜襟，窄铜棕皮包边从斜襟绕至侧缝收止；发型侧面梳出清晰弧度，后发横一枚弧形哑铜细夹呼应肩扣。收腰内搭用深褐缎面，低调短裙或裤装依原型延伸，深棕软皮鞋以圆润方头和压纹短跟形成都市礼装轮廓，近鞋底才露细棕沿条。左肩与左身保留纯粹丝毛质感，不复制右侧金属装饰。"
+  },
+  {
+   "id": "s67-nested-vessel-exposed-pull-rim",
+   "route": "b3",
+   "title": "嵌套样杯靠一处露边区分里外",
+   "when": "两件相近的实体按剧本嵌放、拆开，后续须认回各自用途。",
+   "steps": [
+    "给母杯真实止挡边，内杯保留连续抓缘和易复认的底面；装合时只露指定窄边，不让两件实体融成一个壁厚。抽出沿原开口走，不把母杯的表面纹搬到内杯。"
+   ],
+   "acceptance": "装合和拆开两态都能定位同一接触边，画面始终只有原来两件。",
+   "boundary": "未确认两件实体不得拆设，不增测量、保温或变色功能。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s67-nested-vessel-exposed-pull-rim"
+   },
+   "example": "近未来水样室的石白外杯里嵌墨绿样杯，合时只见内杯半指绿沿；提起后露原来小凹底，石白母杯既不跟升也不换纹路。"
+  },
+  {
+   "id": "s67-acoustic-surfaces-use-fixed-divider",
+   "route": "b4",
+   "title": "拱厅混凝土与软木墙分区，让房间能看出听感来源",
+   "when": "同一空间两端音感明显不同，原稿有对话或脚步经过两种表面。",
+   "steps": [
+    "承重拱、墙面吸声区和地面分别给固定材质；在两种表面的交界留结构缝或柱根作地标。跟拍时声音随走到实际表面变干或变散，场景正反不换材质。"
+   ],
+   "acceptance": "不听声音也能画出哪端是硬面哪端是软面，两向镜头都找到分界。",
+   "boundary": "不凭场材增添回声来源、隐藏扬声器或隔音剧情。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s67-acoustic-surfaces-use-fixed-divider"
+   },
+   "example": "剧院排练厅北端裸混凝土拱下较响，南端覆软木；演奏者绕过旧铸铁柱后，鞋声散尾缩短，地坪仍是同一灰砖。"
+  },
+  {
+   "id": "s67-pendant-sequin-glints-keep-spacing",
+   "route": "b5",
+   "title": "亮片帘反复翻光，原悬点与疏密先锁",
+   "when": "同一有实体的亮片帘反复出现，受既有气流翻动时易被画成整面光网。",
+   "steps": [
+    "固定悬线上片序、片距与缺片位置；翻亮只发生在实际迎光几片，墙上反光弱于本体并随角度离开。停下时片叶仍从原悬点垂落，光点不留下新图案。"
+   ],
+   "acceptance": "停与动都能认出同一悬线和缺片，墙面不凭短光长出永久斑纹。",
+   "boundary": "不新增风源、魔力或亮片数量；只在原片帘反复使用时设资产。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s67-pendant-sequin-glints-keep-spacing"
+   },
+   "example": "高塔候客厅的薄铜片帘少一枚第三片；暖风使临近三片斜翻，浅金反点在石拐角散开，风停回暗时缺位仍在。"
   }
  ]
 }

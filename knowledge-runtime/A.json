@@ -1,5 +1,5 @@
 {
- "sourceCommit": "8a77f81d309772dbaccfabb7acc80674a8d87b46",
+ "sourceCommit": "1145ec484e6cbbe7a6fe4afb601254a08d505291",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -9421,6 +9421,91 @@
     "anchor": "s66-private-local-sound-motivates-separate-action"
    },
    "example": "报幕铃响后，馆里众人排队入座。转到隔间，整理员独听柜背持续传来轻碰，放下手里的标签去查看；门外的队列仍旧移动。"
+  },
+  {
+   "id": "s67-unchanged-local-anchor-limits-spectacle",
+   "route": "a3",
+   "title": "异象越显眼，越要留下原作明确没被改变的那一处",
+   "when": "原作写强烈声画变化，却特意保留一处不受影响的物件或人物，并以此限制角色判断。",
+   "steps": [
+    "并列一个已经改变的现象和一处可以比对的未变状态；保留角色凭差别采取的下一步。不拿满场特效把这个例外盖掉。"
+   ],
+   "acceptance": "能分辨变化的覆盖范围，而不误以为整个现场同样受影响。",
+   "boundary": "未变只能证明局部例外，不替原作定义原因或能力机制。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s67-unchanged-local-anchor-limits-spectacle"
+   },
+   "example": "整排纸灯一起倒向院内，挂在门框里的纸穗却垂直不动；巡院人据此把手从门闩移开，先去看灯架的朝向。"
+  },
+  {
+   "id": "s67-repeated-result-different-bearer-of-cost",
+   "route": "a3",
+   "title": "结果看似相同，保留原稿真正写明不同的代价归宿",
+   "when": "原文两次获得相似结果，但代价先后落在不同人物或对象上，并改变后续选择。",
+   "steps": [
+    "可以省掉第二次相似的成功展示；务必分别保留谁或什么付出了代价、谁实际看到，及原作接出的选择。不把代价都并给最显眼的角色。"
+   ],
+   "acceptance": "不靠说“这次更严重”，也能指出变化在谁承担。",
+   "boundary": "原作没有已知损失时，不用消耗暗示凭空造代价。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s67-repeated-result-different-bearer-of-cost"
+   },
+   "example": "两次都赶在闭门前送入资料。第一次损坏的是送件人自己的夹板，第二次借来的夹层被压弯；他只能先把借物送还维修，不再径直离开。"
+  },
+  {
+   "id": "s67-choose-legacy-object-by-present-need",
+   "route": "a2",
+   "title": "压掉一段来历，不压掉让旧物今天被重新选中的理由",
+   "when": "原文给某物很长的背景，但本集关键只是人物为什么现在从众物中取它。",
+   "steps": [
+    "在选择之前保留一项当场可验证、真正有用的独特属性；让人物拒绝不合适的替代品，或从原处取出正确对象，不靠讲完物件身世才进入动作。"
+   ],
+   "acceptance": "观众能解释为何选它，而非只记住“它是祖传的”。",
+   "boundary": "来历若是身份或后来调查的必要前提，不能把相关事实一并删尽。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s67-choose-legacy-object-by-present-need"
+   },
+   "example": "修册人看过一列新封套，没有取任何一只；他从底层拿出宽口的旧套，把已经翘起的纸边完整滑进去，封住后不再压折。"
+  },
+  {
+   "id": "s67-first-need-reveals-previous-episode-absence",
+   "route": "a4",
+   "title": "上一集留下的空缺是实物证据，不必在下一集复述失去过程",
+   "when": "前集已交代某物如何离开；下集需要人因它不在而发现问题或改做法。",
+   "steps": [
+    "在新场第一次真正需要该物的动作里，留下原稿用于确认缺席的一处旧痕或空位，再接人物实际的应对。知道前情和不知道前情的人，用各自已经有的证据。"
+   ],
+   "acceptance": "观众看懂缺什么、为何此时有影响，又没有被重新讲一遍。",
+   "boundary": "空位只证明物不在，不能替未知角色指认带走者。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s67-first-need-reveals-previous-episode-absence"
+   },
+   "example": "原本盛备钥匙的挂钩还留下浅印，来取钥匙的人伸手摸空，转去向仍在场的守门人领回准入牌；不插演上集钥匙被取走的一幕。"
+  },
+  {
+   "id": "s67-changed-placement-expresses-relationship",
+   "route": "a3",
+   "title": "情绪转向后，再写人把同一件东西放回什么地方",
+   "when": "原作人物态度变了，但未必说出口；他处理同一物件的实际去向已经能说明差别。",
+   "steps": [
+    "前一次先写物件放在哪及其用处；后一次让他照实际动作改位置，以原作明确的关系变化为尺度。不把换位置改成夸张摔砸或额外对白。"
+   ],
+   "acceptance": "静音也看得出人物调整了信任或分享范围，不必猜他究竟说了哪句重话。",
+   "boundary": "原稿只有整理动作，没有关系变化依据，不把位置差别解读成决裂。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s67-changed-placement-expresses-relationship"
+   },
+   "example": "起初来客把家信放在两人都能伸手取的桌中央。几轮交谈过后，她把家信折好收进自己的外袋，给对方留在桌上的只是归还清单。"
   }
  ]
 }

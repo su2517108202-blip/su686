@@ -1,5 +1,5 @@
 {
- "sourceCommit": "8a77f81d309772dbaccfabb7acc80674a8d87b46",
+ "sourceCommit": "1145ec484e6cbbe7a6fe4afb601254a08d505291",
  "records": [
   {
    "id": "genre-action-design",
@@ -7567,6 +7567,91 @@
     "anchor": "s66-small-camera-shift-distinguishes-deliberate-yield"
    },
    "example": "修船棚门前，老技工挡着晚辈进门，只从他肩旁看见灯照着的工作台。老技工转身让出门中线，镜头稍侧到门边，晚辈走进先前已见的工作台方向。"
+  },
+  {
+   "id": "s67-shared-evidence-leads-before-speaker-reaction",
+   "route": "c1",
+   "title": "两人的解释冲突时，镜头先留给同一件可核对的东西",
+   "when": "双方说的是同一件事，但原稿给了可见的物证；硬切两张正脸会把重点变成语气。",
+   "steps": [
+    "先定两人的视线都能落到的证物。让第一句在证物全貌上开始，第二句则留在与说法可对照的一处细节。第一处真正的反应给重新判断的人，而非自动给下一位说话者。"
+   ],
+   "acceptance": "观众知道两人争的是什么、什么信息改变了判断，而不是从表情猜对错。",
+   "boundary": "证物不能单独证实结论时只拍成疑点，不把它升级成定论。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s67-shared-evidence-leads-before-speaker-reaction"
+   },
+   "example": "两名园丁争论棚窗昨晚有没有开。广角先见窗，画外第二人反驳时仍留在内沿连续的水痕，直到第一人也低头看到，才给他松开窗扣的手。"
+  },
+  {
+   "id": "s67-unchanged-target-proves-fantasy-redirection",
+   "route": "c2",
+   "title": "两股虚构力量短暂并向时，用一个预测落空证明反制成功",
+   "when": "原稿已有一方引走对方的术势，且防守目标并未移动；两股光同向容易被误读成合力。",
+   "steps": [
+    "在同一个合景先交代受威胁目标、来势和两位施术者。防守一方起势后保留目标在画内，直到来势越过目标侧边而未碰到它，最后再切双方结果。"
+   ],
+   "acceptance": "不靠字幕、光色或脸部反应也能区分主动引偏与两人合击。",
+   "boundary": "不附送反弹击伤或新能力；是否偏转必须来自既有剧本。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s67-unchanged-target-proves-fantasy-redirection"
+   },
+   "example": "幻剧中，浮钟上方的墨纹原朝钟口落下，另一位阵师舒展纸翼，墨纹随翼偏向空廊。浮钟始终立在原位，没有响；来势的操控者停住了手。"
+  },
+  {
+   "id": "s67-attempt-montage-ends-in-next-scene-usable-state",
+   "route": "c3",
+   "title": "蒙太奇不只交代忙碌，要让同一目的逐段换阻力",
+   "when": "原稿需要压缩一段连续尝试，但下一场必须承接最后一次留下的结果。",
+   "steps": [
+    "挑两三次有不同瓶颈的尝试，保留每次从动手到结果的一拍；最后不要在气氛最高处切走，要从下一场仍能看见的状态离开。"
+   ],
+   "acceptance": "各次尝试看得出解决了什么，下一场可见的是采用结果。",
+   "boundary": "重试没有任何变化时只取代表一步；不拿蒙太奇替代关键表演。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s67-attempt-montage-ends-in-next-scene-usable-state"
+   },
+   "example": "校园演出准备，先见换来的长布比舞台窄，再见拼宽后的布仍遮住侧门；最后把侧门位置留出并在地板贴一条标记，正式演出镜头直接从演员踏过同一标记进入。"
+  },
+  {
+   "id": "s67-overview-and-ground-follow-share-path-landmark",
+   "route": "c4",
+   "title": "从高位大景收回地面，第一眼仍要认得刚才的路径",
+   "when": "高位镜头建立群体行进，紧接低视点读一个人的行动，容易像跳到了另一条街。",
+   "steps": [
+    "从高位选出路径上可在低位辨认的地标；地面镜头先保留它的贴近部分，再让主体经过。地标在两镜都居于与运动逻辑一致的一侧。"
+   ],
+   "acceptance": "比对两帧能认出同一条路，同一人没有因视点降低而突然换向。",
+   "boundary": "不是承接同一路段则明确作空间跳转；不硬造重复装饰当定位信号。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s67-overview-and-ground-follow-share-path-landmark"
+   },
+   "example": "俯看傍晚的市集人流绕过一座空花台；切地面先见花台破掉的近角和旁边石纹，就在同侧接回提菜篮的人走到摊棚下。"
+  },
+  {
+   "id": "s67-resume-exact-interrupted-task-to-hide-awareness",
+   "route": "c6",
+   "title": "演员看了又回到原事，比直接切发现物更能表明故意装没看见",
+   "when": "剧本确认某人已察觉，但选择暂不暴露；需要区分克制和根本没看到。",
+   "steps": [
+    "留一个能同时看见原动作及新情况的中景。用短短的眼神停顿确认察觉，仍让同一动作从被打断的地方继续，暂不切外部视角抢先揭破。"
+   ],
+   "acceptance": "观众能指出一次短暂察觉与有意续做，但同场另一人还不能由此推断知情。",
+   "boundary": "角色是否察觉本来要留悬念时，不强加明确眼神信息。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s67-resume-exact-interrupted-task-to-hide-awareness"
+   },
+   "example": "前台在压平票据时，余光看见原本说不来的同事出现在玻璃门边。他在同一张票的同一条折痕上顿住，再若无其事把它压平，来人仍未进门。"
   }
  ]
 }
