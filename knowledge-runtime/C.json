@@ -1,5 +1,5 @@
 {
- "sourceCommit": "176aa6acbce0a6008c0e9ca6fcd923eb42b19205",
+ "sourceCommit": "350481927c43d3a9030138a537d343691a58a4cf",
  "records": [
   {
    "id": "genre-action-design",
@@ -6547,6 +6547,91 @@
     "anchor": "s54-keep-earlier-effect-as-ambient"
    },
    "example": "门槛还留一线绿光，抬箱的人肩头经过时短暂亮起，走出门槛后反光消失，绿线仍贴地。"
+  },
+  {
+   "id": "s55-hidden-stamp-then-witness-check",
+   "route": "c1",
+   "title": "章还未露出，不先拍人物安心",
+   "when": "结果被原有便笺遮住，人必须拿开便笺才有资格反应。",
+   "steps": [
+    "先给压住标记的便笺和操作者同框。等便笺离开印面才切近；第二拍给执行选择，不用微笑替代发现。"
+   ],
+   "acceptance": "无声也能把动作变化归因于新看见的标记，而不是观众先知。",
+   "boundary": "标记来源不明时，不让角色据此断言谁做过手脚。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s55-hidden-stamp-then-witness-check"
+   },
+   "example": "档案员揭开便笺见到红条，停下归档的手，改把纸放进待核格。"
+  },
+  {
+   "id": "s55-five-steps-keep-shared-destination",
+   "route": "c2",
+   "title": "多人错时抵达，空出的目的位不另换场",
+   "when": "两条行动到同一地点但到达并不同步，易被误剪成两处。",
+   "steps": [
+    "先短给目的位与两个可用来向；第一人抵达后保留一处空位，第二人从既定来向补入，再切局部。"
+   ],
+   "acceptance": "复看首尾，栓柱未换，人从两个既定来向到一处。",
+   "boundary": "原作并不同时抵达时不要为了对称让两人同拍落位。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s55-five-steps-keep-shared-destination"
+   },
+   "example": "清晨的渡口，背篓先放在栓柱内侧；提箱人随后由台阶走到栓柱外侧。"
+  },
+  {
+   "id": "s55-read-fabric-resistance-before-release",
+   "route": "c3",
+   "title": "布料有阻力时，松开的一刻不能先于拉紧",
+   "when": "画面只有受力变化，没有新能力或材质状态。",
+   "steps": [
+    "先把松余量放在可见处，再让布条绷出一条确定方向；后续放松保留回落沿原夹点发生。"
+   ],
+   "acceptance": "看得出先绷紧再变松，并看见位置相同的夹点。",
+   "boundary": "不编造布的断裂、拉伤或意外后果。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s55-read-fabric-resistance-before-release"
+   },
+   "example": "手提袋被柜门边暂夹，先给肩带由弯成直，柜门退开再给肩带软下。"
+  },
+  {
+   "id": "s55-insert-answer-preserves-count",
+   "route": "c4",
+   "title": "插镜后数目接着原处，不从第一项重数",
+   "when": "原作计数中短暂看向另处，返回时数目容易重置。",
+   "steps": [
+    "离开前给最后一个已完成项的可见状态；插镜只交次要新信息，回看从下一未完成项继续。"
+   ],
+   "acceptance": "不听计数也能指出插镜前后三加一，而非再摆前三。",
+   "boundary": "原作明确重数才允许复放同一动作。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s55-insert-answer-preserves-count"
+   },
+   "example": "三只木夹已摆好，切到窗外风向旗，回来手从第四只木夹起摆。"
+  },
+  {
+   "id": "s55-mostly-opaque-continuous-track",
+   "route": "c6",
+   "title": "半透明遮挡后只用已有轨迹，不换人换道具",
+   "when": "既有帘幕后主体仍在同一路线上活动，去向尚不可全见。",
+   "steps": [
+    "进帘前给原沿线与一处颜色或轮廓，幕后只按可辨程度保留影动；重新见到时从该方向进入。"
+   ],
+   "acceptance": "影与实物方向相接，遮挡段没有突然读出的新细节。",
+   "boundary": "藏得完全不见时不凭空补影，更不改变主体身份。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s55-mostly-opaque-continuous-track"
+   },
+   "example": "左行的白袋过磨砂窗，途中只剩向左滑的短影，随后从左侧旧门框边露出。"
   }
  ]
 }

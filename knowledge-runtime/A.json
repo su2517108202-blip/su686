@@ -1,5 +1,5 @@
 {
- "sourceCommit": "176aa6acbce0a6008c0e9ca6fcd923eb42b19205",
+ "sourceCommit": "350481927c43d3a9030138a537d343691a58a4cf",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -8401,6 +8401,91 @@
     "anchor": "s54-quiet-consequence-replaces-rereading"
    },
    "example": "收货人想过丢货、换箱、送错，最后只有存根和箱口编号对得上。他把已经拨出的责问电话挂掉，改打登记处。"
+  },
+  {
+   "id": "s55-anchor-opposite-queues",
+   "route": "a1",
+   "title": "开场让两条队伍共用同一条边线",
+   "when": "原作两批人站在不同侧等待不同条件，压缩后易被看成同一排。",
+   "steps": [
+    "用原边线同时交代双方各往哪看；各自首次前进只由其已设条件触发。"
+   ],
+   "acceptance": "静音能分辨双方等待的对象。",
+   "boundary": "不为解释凭空划线或安排插队。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s55-anchor-opposite-queues"
+   },
+   "example": "门外人朝柜台，门内人背向柜台等走廊开灯；画面中线始终由门线承担。"
+  },
+  {
+   "id": "s55-preserve-used-portion-of-letter",
+   "route": "a2",
+   "title": "合并读信但保留那一页后来确实被用掉",
+   "when": "原作多次读同一文书，只有一页后来转作具体证物。",
+   "steps": [
+    "先让目标页在整件文书里有明确位置，压去复读，最后只给这页按原稿离开其余纸张。"
+   ],
+   "acceptance": "能指出缺的是哪一页，不误以为整卷被拿走。",
+   "boundary": "不补原稿没写的拆毁或涂改。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s55-preserve-used-portion-of-letter"
+   },
+   "example": "读完登记清单，人物抽走有原签字的一页，剩余原件留柜中。"
+  },
+  {
+   "id": "s55-signal-acknowledged-not-authorized",
+   "route": "a3",
+   "title": "回应收到只表明听见，不等于批准执行",
+   "when": "原作接收者复述申请，但明确批准另有来源。",
+   "steps": [
+    "仅留收到的短回声，同时保留执行者尚未越过原边界，后续仍由真实批准触发。"
+   ],
+   "acceptance": "可以区分确认收悉与准许动作。",
+   "boundary": "原稿同一应答已授权时不能拆成两个手续。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s55-signal-acknowledged-not-authorized"
+   },
+   "example": "电话里重复门牌，另一端的人手仍离门把一掌，直到原信号响才推开。"
+  },
+  {
+   "id": "s55-private-proof-visible-but-unrecognized",
+   "route": "a3",
+   "title": "观众看见两件对应物，不让没认出的人突然会用",
+   "when": "线索在同一镜出现却只有一人懂原用途。",
+   "steps": [
+    "把辨认落到其后实际行动；另一人只对已见形状反应，不自动获得正确用法。"
+   ],
+   "acceptance": "同见不等于同知，角色行动符合所知。",
+   "boundary": "不新增秘密规则或专用能力。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s55-private-proof-visible-but-unrecognized"
+   },
+   "example": "两人看见信封折角，只有记得约定的人把它压在对应册页上。"
+  },
+  {
+   "id": "s55-resolved-result-open-witness-account",
+   "route": "a4",
+   "title": "结局可以明确，亲历者愿不愿意报告仍留原悬念",
+   "when": "事情已经结束但原作没有写角色是否提交说明。",
+   "steps": [
+    "先兑现已发生的结果，再让角色停在记录前的原动作，不剪成上交或销毁。"
+   ],
+   "acceptance": "可复述结果，无法断定报告去向。",
+   "boundary": "原作明确写完时不得故意取消。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s55-resolved-result-open-witness-account"
+   },
+   "example": "门已修好，巡查员拽了两次确认；随后笔停在空白记录格上方。"
   }
  ]
 }

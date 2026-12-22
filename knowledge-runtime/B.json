@@ -1,5 +1,5 @@
 {
- "sourceCommit": "176aa6acbce0a6008c0e9ca6fcd923eb42b19205",
+ "sourceCommit": "350481927c43d3a9030138a537d343691a58a4cf",
  "records": [
   {
    "id": "asset-use-design",
@@ -5916,6 +5916,91 @@
     "anchor": "s54-voice-profile-baseline-vs-acted-read"
    },
    "example": "一位常压低收尾的女修表演认栽时放慢首句，急赶同伴时加快中段；低部共鸣和薄而清楚的尾音仍属于同一个声线。"
+  },
+  {
+   "id": "s55-voice-distance-does-not-change-person-speed",
+   "route": "b1",
+   "title": "声源变远不自动改成另一套语速",
+   "when": "具名发声者从台前移到远侧，身份音色不变。",
+   "steps": [
+    "母样固定咬字和停连，距离版另记响度与清晰度，保留原稿规定的讲话速度。"
+   ],
+   "acceptance": "等响比较后仍可辨识同一声线。",
+   "boundary": "不借距离新增方言或发声设备。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s55-voice-distance-does-not-change-person-speed"
+   },
+   "example": "讲解员从近台走到窗边，同一短句尾仍利落。"
+  },
+  {
+   "id": "s55-separate-overlap-line-from-cast-shadow",
+   "route": "b2",
+   "title": "叠穿接缝与阴影分开，换光不换衣层",
+   "when": "已定双层衣料的搭接在背光中容易和投影合并。",
+   "steps": [
+    "同时锁层边、闭合位置、阴影可能转向的一面；正背回读必须仍追得出同一条搭接线。"
+   ],
+   "acceptance": "去除光影仍能看出哪层压住哪层。",
+   "boundary": "无既定叠穿不新增里衣。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s55-separate-overlap-line-from-cast-shadow"
+   },
+   "example": "外衣的浅叠边阴面发暗，转身后原收边位置不变。"
+  },
+  {
+   "id": "s55-hidden-tether-still-owned-by-prop",
+   "route": "b3",
+   "title": "牵带出框时仍归原物，不画成松脱",
+   "when": "带身暂被手挡但原稿没有解除连接。",
+   "steps": [
+    "登记连接端与自由端；遮挡态只隐住看不到的部分，重新出框时锚回原端。"
+   ],
+   "acceptance": "遮挡前后都能追到同一固定端。",
+   "boundary": "若原稿已经松开就另记释放后状态。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s55-hidden-tether-still-owned-by-prop"
+   },
+   "example": "提袋细带藏进手心，换握之后仍连在袋侧原环。"
+  },
+  {
+   "id": "s55-view-through-two-screens-keeps-real-distance",
+   "route": "b4",
+   "title": "隔两层屏看同一窗，不把两层空间压成一个房间",
+   "when": "同一空景从正反看多层半透遮挡，层距影响开口的可读性。",
+   "steps": [
+    "空景注册每层真实前后顺序与窗边，反向只反转视线，不挪屏的位置。"
+   ],
+   "acceptance": "两视角映回同一平面后屏距一致。",
+   "boundary": "不添加另一扇窗或可走路径。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s55-view-through-two-screens-keeps-real-distance"
+   },
+   "example": "从门朝内能看两道窄屏后面的高窗，回拍两屏仍隔着一条短地砖。"
+  },
+  {
+   "id": "s55-local-glow-leaves-cast-shadow-unchanged",
+   "route": "b5",
+   "title": "局部亮光只是表面层，原主光投影保持原方向",
+   "when": "剧本只抬亮固定材料的一小块但无明确新增照明。",
+   "steps": [
+    "分基础照明和表现层，画局部亮随原表面纹理走，主物阴影保持光源角度。"
+   ],
+   "acceptance": "关掉效果层，只去掉表面亮纹。",
+   "boundary": "有原文明确投光时保原新影，不强行保持。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s55-local-glow-leaves-cast-shadow-unchanged"
+   },
+   "example": "旧瓷砖接缝短暂发亮，旁边椅脚影仍落向原墙。"
   }
  ]
 }
