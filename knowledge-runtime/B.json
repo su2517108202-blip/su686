@@ -1,5 +1,5 @@
 {
- "sourceCommit": "2c3cde3d071684f2a8cae878db39d6e01c9b149b",
+ "sourceCommit": "867539fcf9fb17adcfc075994cdd81622003a87f",
  "records": [
   {
    "id": "asset-use-design",
@@ -6511,6 +6511,91 @@
     "anchor": "s61-lit-glyph-one-glass-carrier"
    },
    "example": "旧渡站的紫玻璃签嵌在窄铜座里，沿原有字槽亮起一点暖紫，石柱侧只吃到短短的色边；停光后还看得到原暗刻槽和铜座。"
+  },
+  {
+   "id": "s62-older-voice-intelligible-without-recasting",
+   "route": "b1",
+   "title": "年长人物在嘈杂处提高音量，不靠变年轻换清晰度",
+   "when": "年长角色在安静近声与嘈杂环境中反复出现，原设允许提高音量但没有另设发声身份。",
+   "steps": [
+    "用中性短句锁定自然共鸣、实声和一个可辨的收句习惯。嘈杂段只让重读字更集中，辅音适度清楚；调平音量后仍沿用原共鸣。造型保留实际可见的年龄线索，不把更有力的声线理解为减龄。"
+   ],
+   "acceptance": "盲听两段仍认得同一位说话者，且能听清动作所需关键词。",
+   "boundary": "不把年龄等同沙哑或气弱，不凭空添加听力障碍、扩音或背景声。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s62-older-voice-intelligible-without-recasting"
+   },
+   "example": "年长的船模师平常以低音缓缓落尾；在展厅机器运转时提醒「别碰第三格」，只加强「三」字，仍以原有的低尾收住，脸颊与耳侧白发保留。"
+  },
+  {
+   "id": "s62-tailored-stitch-cadence-coordinates-footwear",
+   "route": "b2",
+   "title": "高质感短外套用工艺节奏统合包带与鞋，不复制图案",
+   "when": "都市人物需有完整通勤或会客造型，外套、包带和鞋在画面中都有辨识任务。",
+   "steps": [
+    "拉短上身明暗交界、保持裤线向下连续；外套选有软硬反差的短肩型，用一段双道压线提示版型。鞋只在真沿条留相近针距，包带采用纯面渐收的同重边缘，不把针线当印花复制。走步时包带不能压没外套结构或截断裤线。"
+   ],
+   "acceptance": "远看先认短上衣和直下装，侧背找得到同一肩缝与包带走向；手臂摆动仍能看清原廓形。",
+   "boundary": "不新增品牌标识、贵族等级或已锁定套装之外的饰件。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s62-tailored-stitch-cadence-coordinates-footwear"
+   },
+   "example": "夜间策展助理穿烟茶羊毛短外套、深灰直筒裤、低跟方圆头皮鞋，外套袋盖以细双线收住，包带末端削窄，鞋沿以小针距结束；三者只有近看相呼应。"
+  },
+  {
+   "id": "s62-portable-prop-keeps-integral-feet",
+   "route": "b3",
+   "title": "搁下去听得出回稳，底脚不是临时背景",
+   "when": "小型实体道具必须被拿起又放回，落桌后需稳定并保留底部辨识。",
+   "steps": [
+    "固定重心、底脚数量和可抓边。底脚属于道具永久结构，单物图保住接触面的开口和高度差；桌上状态只改变接触，不因静置多画托座。若后续需要收声，落点由原材质决定。"
+   ],
+   "acceptance": "手持、翻看和放回三态底脚位置一一对应，倒看可认同一个底板。",
+   "boundary": "不增设磁吸、充电底座或新提示音。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s62-portable-prop-keeps-integral-feet"
+   },
+   "example": "霜白手持测温器有两道低灰橡胶底脚，携带时侧面仍露同一对暗边；放上旧木柜先轻响一声，底脚压实后机身未再摇晃。"
+  },
+  {
+   "id": "s62-restored-stair-same-levels-and-joins",
+   "route": "b4",
+   "title": "修过的楼梯保留原层高，用踏面新旧接合说明维修",
+   "when": "同一栋旧建筑横跨修缮前后，剧情要认回同一楼梯。",
+   "steps": [
+    "锁两平台的高差、阶数、扶手支点和一处旧基材；只换已有依据的踏板表层或前沿保护条。新层与旧层接触处留下可对照的窄缝或榫口，反拍时同一位置可复认。"
+   ],
+   "acceptance": "前后两场能数出同样的台阶，哪两级变新有画面依据，而不是整个楼梯换了一套。",
+   "boundary": "未设维修时不擅加施工，也不把表面修复写成新增路线。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s62-restored-stair-same-levels-and-joins"
+   },
+   "example": "社区旧阅览室的最后两级只换浅橡木踏面，灰石侧墙和楼梯中段第一根弯铁柱不改，新板下沿仍露旧磨圆的石鼻。"
+  },
+  {
+   "id": "s62-looped-water-curtain-keeps-slot",
+   "route": "b5",
+   "title": "循环水幕的明边贴住已有槽口，不把水量存成新资产",
+   "when": "人工或幻想水幕在数场出现且沿固定槽落水，画面需要区分固定架和水光。",
+   "steps": [
+    "锁槽口截面、落水宽度和底部受水位置；强光时只让向光的薄水边变亮，背面仍能看出支架位置。停水态只留既定槽、湿线和支撑，不把峰值反光固化在实体表面。"
+   ],
+   "acceptance": "明暗和停流时都定位到原槽，水幕远边不扩成另一片屏或挡门新墙。",
+   "boundary": "不增加吸力、法术屏障、异常水源或蔓延范围。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s62-looped-water-curtain-keeps-slot"
+   },
+   "example": "雾港展厅的横槽沿哑黑石架落下一片细水，偏青天光在左边缘形成窄亮，地面回照止于已有排水缝；水停时只剩同一排深口与湿带。"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "sourceCommit": "2c3cde3d071684f2a8cae878db39d6e01c9b149b",
+ "sourceCommit": "867539fcf9fb17adcfc075994cdd81622003a87f",
  "records": [
   {
    "id": "genre-action-design",
@@ -7142,6 +7142,91 @@
     "anchor": "s61-exclusive-unfinished-state-identifies-followed-group"
    },
    "example": "乐团在后台分流，领奏人琴盒未扣严，同行者替她扶住盒盖；其余乐手停在门内。切到舞台侧廊，先跟这双手一起把琴盒放稳，再交代先前同行的两人已到侧台。"
+  },
+  {
+   "id": "s62-replay-only-the-side-the-original-framing-withheld",
+   "route": "c1",
+   "title": "迟到的关键事实，回放的不是整场，只是原镜头漏掉的一侧",
+   "when": "当前段揭开先前动作的真正对象，而且剧情允许观众第一次没看全。",
+   "steps": [
+    "首次拍到动作的起止及表面结果，挡掉真正对象但不伪造假证据。揭晓时用连续动作的同一瞬间对齐，换到更开阔的一侧，让新信息直接修正旧理解。只重复能对上的动作切点。"
+   ],
+   "acceptance": "两次的手、支点与先后对得上，新角度只增加对象信息。",
+   "boundary": "没有延迟揭晓需要时一次拍清，不把普通动作做成回放。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s62-replay-only-the-side-the-original-framing-withheld"
+   },
+   "example": "木偶戏落幕后，观众第一次只见学徒把桌沿的绳头压下；揭晓从桌下看同一只手停住时，才见绳头未接幕帘，而接到台底仍晃动的小木马。"
+  },
+  {
+   "id": "s62-second-exchange-inherits-first-round-terrain",
+   "route": "c2",
+   "title": "大场面的第二轮，从第一轮留下的地貌开始",
+   "when": "两轮虚构交锋在同一空间连续发生，上一轮改变了环境，而且变化会牵动下一轮走位或能量路线。",
+   "steps": [
+    "第一轮结束要给一次可认出的残留；第二轮用原地标连回残留，先交代它怎样改变双方选择，再进入新攻防。第三步不补额外招式或细化材料与亮度。"
+   ],
+   "acceptance": "两轮相接能看出同一地点、同一缺口和第二轮改走的原因。",
+   "boundary": "残留只作装饰或原设定会立即复原时，不强加路线变化。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s62-second-exchange-inherits-first-round-terrain"
+   },
+   "example": "玄幻棋台的第一轮交会使正中的浮石沉下；第二轮起镜仍认得到两侧刻柱和空出的中央，守阵人从边沿迎上，对方的浮光沿缺口上翻，原来能直进的路线不再成立。"
+  },
+  {
+   "id": "s62-visible-gap-proves-interrupted-action-unfinished",
+   "route": "c3",
+   "title": "打断发生之前，先让观众知道动作差最后哪一步",
+   "when": "原稿情绪落点是主动停手、被叫住或迟疑；动作是否已经完成会改变情节。",
+   "steps": [
+    "让画面同时看清执行端和完成面，再把真正的打断落在两者之间。切反应时留住未完成状态，回镜不重起也不默认完成。"
+   ],
+   "acceptance": "静音也能看清动作没完成，退回、坚持还是继续有据可接。",
+   "boundary": "已完成后才察觉的剧情不能提前停住；不为每个日常动作补插镜。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s62-visible-gap-proves-interrupted-action-unfinished"
+   },
+   "example": "装裱师抬起印章，近景同时能看见章面和未盖的落款；身后学徒叫住他，镜头停在印章离纸的缝隙；切回时落款仍空白。"
+  },
+  {
+   "id": "s62-foreground-clears-to-reveal-silent-co-presence",
+   "route": "c4",
+   "title": "遮挡退开后仍看同一个人，镜头移动只改变对关系的理解",
+   "when": "主体行为不变，而剧情希望观众发现看似独处的行为其实有一个未参与的对象在场。",
+   "steps": [
+    "固定主体的画内位置；让前景遮挡随一次轻移退开，逐步显出对方，不跟焦抢走主体。揭开以后保留两者之间可读的距离，交代谁仍不知道谁在场。"
+   ],
+   "acceptance": "新信息来自相对位置变化，主体没有被剪成瞬移或突然改变行为。",
+   "boundary": "对方的身份必须秘密到后面才揭晓，或场景空间不支持遮挡时不用。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s62-foreground-clears-to-reveal-silent-co-presence"
+   },
+   "example": "候船厅里，女孩面对窗外叠起一封信。镜头沿长椅侧移，近处广告板移出画面后，才露出坐在同一条椅子尽头、一直没有靠近的父亲。"
+  },
+  {
+   "id": "s62-hold-default-exit-to-prove-deliberate-reroute",
+   "route": "c6",
+   "title": "先把观众放进错误预期，再用下一步行动纠正它",
+   "when": "原稿允许角色做一个不合常理的选择，观众需要先看到常理选项才能体会这次改变。",
+   "steps": [
+    "用主观线或空间构图摆出显眼的默认去向；主体真正行动时让默认去向仍可见，同时露出他选的路径和直接结果。镜头可以晚半拍转向，但不把新路线剪成无来源的转场。"
+   ],
+   "acceptance": "不靠旁白也能看出本来要去哪儿、为何改向、改向确实导向何处。",
+   "boundary": "原稿没有选择冲突时不制造虚假悬念；不借构图改写动机。",
+   "status": "ready",
+   "reference": {
+    "file": "design-reference-library.md",
+    "anchor": "s62-hold-default-exit-to-prove-deliberate-reroute"
+   },
+   "example": "停电剧场里，值班员已把手搭在明亮出口的横杆上；她听见后台发出一声短促应答，松手转向另一侧，用微亮的脚灯走回幕边。原出口留在背景，转向是选择而非迷路。"
   }
  ]
 }

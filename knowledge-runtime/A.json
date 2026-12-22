@@ -1,5 +1,5 @@
 {
- "sourceCommit": "2c3cde3d071684f2a8cae878db39d6e01c9b149b",
+ "sourceCommit": "867539fcf9fb17adcfc075994cdd81622003a87f",
  "records": [
   {
    "id": "adapt-withheld-prior-cause-not-two-facts",
@@ -8996,6 +8996,91 @@
     "anchor": "s61-lookalikes-separated-by-real-action-limit"
    },
    "example": "橱窗内外都有相同的提灯人。雾退后，只有路边那人会因实门闭合而被挡住；门房于是去为路边的人开门，而非转向玻璃。"
+  },
+  {
+   "id": "s62-preserve-choice-before-execution",
+   "route": "a3",
+   "title": "两步只能留一步时，保住选择发生的一瞬",
+   "when": "原文将人物的选择与随后的执行分开，执行很长，但决定本身只用一个细小动作表现。",
+   "steps": [
+    "先写两条原本都可行的路，在人物真的作出取舍处落笔；执行压到第一个不能误认的后果。不让执行结果替人表态。"
+   ],
+   "acceptance": "隐去结果仍能辨认选择，且能指出未走哪一条路。",
+   "boundary": "原稿没有可选的另一条路，不补假选项制造戏剧性。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s62-preserve-choice-before-execution"
+   },
+   "example": "归档时两格都开着。书记捏着原件停在私人格前，抽回手，改放公开格；下一拍只需写第一位查阅者取到了原件。"
+  },
+  {
+   "id": "s62-task-transfer-reveals-concealed-strain",
+   "route": "a3",
+   "title": "人物说自己没受影响，用他真正放下的任务反证",
+   "when": "原稿有掩饰性的自我陈述，后面用放弃或移交一项具体任务揭出影响。",
+   "steps": [
+    "原话若无人因它改变行动，可删；保留任务本来由谁做、哪一下改由别人接手。先让观众看出工作改变，不替人物诊断情绪。"
+   ],
+   "acceptance": "不靠角色说“没事”，仍能分出表面照常和实际变了哪件事。",
+   "boundary": "不能把临时分工擅写成关系破裂。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s62-task-transfer-reveals-concealed-strain"
+   },
+   "example": "赴约者笑着摆齐两副耳机。原本每场总亲手开机的他，这次把开关推给同伴，自己腾手去接一直震动的电话。"
+  },
+  {
+   "id": "s62-jump-keeps-absent-member-separate",
+   "route": "a4",
+   "title": "跳过中间时段，先复核岸这边的人有没有一起过去",
+   "when": "原作一群人经历跨时段或跨空间跳转，但有一个人或物明确留下，后续才单独回来。",
+   "steps": [
+    "跳转前保留留下者实际在做的最后一件事；跳转后只让跨过去者承担新的任务。留下者再出现，从其有据的进度接，不让他已经知道另一边发生的事。"
+   ],
+   "acceptance": "没有连演走路，也知道谁不在、去过哪里、再出现时多了什么。",
+   "boundary": "原稿没确证留在何处时只保留缺席，不补独处行动。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s62-jump-keeps-absent-member-separate"
+   },
+   "example": "乐班收起谱架去厅外，抄谱人把手压在没写完的末行。下场厅外先演其余人开始布置；抄谱人后来带着补齐的末页出现，而非已在外面跟着排练。"
+  },
+  {
+   "id": "s62-one-response-outlasts-apparent-common-cause",
+   "route": "a3",
+   "title": "误把一串响应写成同源时，保留不跟着变的那一样",
+   "when": "原稿几种变化相邻发生，人物起初把它们归给同一个原因，后面有一项持续状态支持区分。",
+   "steps": [
+    "写原稿确证的同起点，再保留其中一项状态没随另一项终止的可见反例。角色看到反例后照原作换调查对象，不靠新增解释跳到谜底。"
+   ],
+   "acceptance": "能看出第一次归因为什么合理，也知道哪一个持续状态让它不够解释全局。",
+   "boundary": "时间相邻不是严格因果；原稿只排除单一原因时不宣布完整机制。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s62-one-response-outlasts-apparent-common-cause"
+   },
+   "example": "帘影和门铃一齐晃，值班人先以为都被风带动；帘布落稳后门铃仍按原节奏动，他不再去关窗，改去看门边正在牵动的旧线。"
+  },
+  {
+   "id": "s62-delay-acts-by-maintaining-support",
+   "route": "a3",
+   "title": "两人互相等待，不把不行动剪成空拍",
+   "when": "原稿关键信息在两人各按住本来能做的动作，直到其中一个改变局面。",
+   "steps": [
+    "保留可辨认的动作预备、双方保持不动所保护的具体对象，以及第一个真的放弃等待的人。压缩时间可以，不能删掉使对方等待有理由的状态。"
+   ],
+   "acceptance": "观众知道没动是在维持什么，谁先动，以及为什么现在能动。",
+   "boundary": "原稿没有相互等待，不把普通停顿改成对峙。",
+   "status": "ready",
+   "reference": {
+    "file": "screen-adaptation-reference.md",
+    "anchor": "s62-delay-acts-by-maintaining-support"
+   },
+   "example": "两人各扶一端歪斜的旧牌，谁都没先抽手。后来的馆员把支架托到牌下时，手腕发抖的那位才松开，另一人紧接着把牌扶正。"
   }
  ]
 }
