@@ -103,6 +103,7 @@
 - **适用场景**：同一事件被两个目击者描述成不兼容的行为 → [两个目击者各自看到真事](#s52-witness-incompatible-viewing-access)
 - **适用场景**：原作从一次交手结果切入，观众只需要知道为什么眼前局面失衡 → [开场从交手后的局面起步，不倒放整场交锋](#s53-interrupt-during-visible-aftermath)
 - **适用场景**：原文先让角色看见异常倒影，后面才知道是谁留下的 → [先保留可见异象，再揭示异象归谁](#s54-keep-image-and-owner-separate)
+- **适用场景**：原作两批人站在不同侧等待不同条件，压缩后易被看成同一排 → [开场让两条队伍共用同一条边线](#s55-anchor-opposite-queues)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -197,6 +198,7 @@
 - **适用场景**：原作人物的外显身份与他暗中具备的本领冲突 → [公开身份不等于操作能力](#s52-public-role-private-competence)
 - **适用场景**：原稿连续描写数轮交手，但前几轮都没有改变人物的处境或目标 → [多轮打斗只留改变局面的接触与结果](#s53-compress-repeat-keep-last-change)
 - **适用场景**：连用同一种虚构能力后，人物失去的是不同程度的行动余地 → [能力反复使用时，让代价逐次改变行动](#s54-plot-running-cost-in-changes)
+- **适用场景**：原作多次读同一文书，只有一页后来转作具体证物 → [合并读信但保留那一页后来确实被用掉](#s55-preserve-used-portion-of-letter)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -385,6 +387,8 @@
 - **适用场景**：两人同时帮忙但原作目的互不相同 → [同做一事却不是同一阵线](#s52-apparent-cooperation-different-goals)
 - **适用场景**：交锋结束后，两人对已见后果一致，对事件原因或责任仍有真正分歧 → [事后对话只争发生了什么，不重说双方都看见的结果](#s53-witness-denies-seen-cause-not-loss)
 - **适用场景**：原稿里看不见的来电人只提供一个关键信息 → [场外声音先改在场人的行为](#s54-held-voice-absent-cause)
+- **适用场景**：原作接收者复述申请，但明确批准另有来源 → [回应收到只表明听见，不等于批准执行](#s55-signal-acknowledged-not-authorized)
+- **适用场景**：线索在同一镜出现却只有一人懂原用途 → [观众看见两件对应物，不让没认出的人突然会用](#s55-private-proof-visible-but-unrecognized)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -497,6 +501,7 @@
 - **适用场景**：胜负已经明确，但原稿后半还要处理交锋造成的紧迫后果 → [交手结束剪在新问题开始，不等所有人各说一句](#s53-exit-fight-by-new-problem)
 - **适用场景**：原作人物因服装相似误认身份，还需要别的证据才脱离误会 → [认人需要第二个证据时，不提前确认](#s54-identity-confirmed-by-second-clue)
 - **适用场景**：一段犹豫同时涉及几种猜想，但原文只证实了其中一个 → [长段内心判断只外化此刻能成立的一条](#s54-quiet-consequence-replaces-rereading)
+- **适用场景**：事情已经结束但原作没有写角色是否提交说明 → [结局可以明确，亲历者愿不愿意报告仍留原悬念](#s55-resolved-result-open-witness-account)
 
 ## 影视改编案例正文
 
@@ -7923,6 +7928,91 @@
 
 <!-- end:s54-quiet-consequence-replaces-rereading -->
 
+<a id="s55-anchor-opposite-queues"></a>
+### 开场让两条队伍共用同一条边线
+
+**何时选用。** 原作两批人站在不同侧等待不同条件，压缩后易被看成同一排。
+
+**写法。** 用原边线同时交代双方各往哪看；各自首次前进只由其已设条件触发。
+
+**原创例。** 门外人朝柜台，门内人背向柜台等走廊开灯；画面中线始终由门线承担。
+
+**验收。** 静音能分辨双方等待的对象。
+
+**边界。** 不为解释凭空划线或安排插队。
+
+[出处与证据边界](#source-s55-anchor-opposite-queues)（核查用）
+
+<!-- end:s55-anchor-opposite-queues -->
+
+<a id="s55-preserve-used-portion-of-letter"></a>
+### 合并读信但保留那一页后来确实被用掉
+
+**何时选用。** 原作多次读同一文书，只有一页后来转作具体证物。
+
+**写法。** 先让目标页在整件文书里有明确位置，压去复读，最后只给这页按原稿离开其余纸张。
+
+**原创例。** 读完登记清单，人物抽走有原签字的一页，剩余原件留柜中。
+
+**验收。** 能指出缺的是哪一页，不误以为整卷被拿走。
+
+**边界。** 不补原稿没写的拆毁或涂改。
+
+[出处与证据边界](#source-s55-preserve-used-portion-of-letter)（核查用）
+
+<!-- end:s55-preserve-used-portion-of-letter -->
+
+<a id="s55-signal-acknowledged-not-authorized"></a>
+### 回应收到只表明听见，不等于批准执行
+
+**何时选用。** 原作接收者复述申请，但明确批准另有来源。
+
+**写法。** 仅留收到的短回声，同时保留执行者尚未越过原边界，后续仍由真实批准触发。
+
+**原创例。** 电话里重复门牌，另一端的人手仍离门把一掌，直到原信号响才推开。
+
+**验收。** 可以区分确认收悉与准许动作。
+
+**边界。** 原稿同一应答已授权时不能拆成两个手续。
+
+[出处与证据边界](#source-s55-signal-acknowledged-not-authorized)（核查用）
+
+<!-- end:s55-signal-acknowledged-not-authorized -->
+
+<a id="s55-private-proof-visible-but-unrecognized"></a>
+### 观众看见两件对应物，不让没认出的人突然会用
+
+**何时选用。** 线索在同一镜出现却只有一人懂原用途。
+
+**写法。** 把辨认落到其后实际行动；另一人只对已见形状反应，不自动获得正确用法。
+
+**原创例。** 两人看见信封折角，只有记得约定的人把它压在对应册页上。
+
+**验收。** 同见不等于同知，角色行动符合所知。
+
+**边界。** 不新增秘密规则或专用能力。
+
+[出处与证据边界](#source-s55-private-proof-visible-but-unrecognized)（核查用）
+
+<!-- end:s55-private-proof-visible-but-unrecognized -->
+
+<a id="s55-resolved-result-open-witness-account"></a>
+### 结局可以明确，亲历者愿不愿意报告仍留原悬念
+
+**何时选用。** 事情已经结束但原作没有写角色是否提交说明。
+
+**写法。** 先兑现已发生的结果，再让角色停在记录前的原动作，不剪成上交或销毁。
+
+**原创例。** 门已修好，巡查员拽了两次确认；随后笔停在空白记录格上方。
+
+**验收。** 可复述结果，无法断定报告去向。
+
+**边界。** 原作明确写完时不得故意取消。
+
+[出处与证据边界](#source-s55-resolved-result-open-witness-account)（核查用）
+
+<!-- end:s55-resolved-result-open-witness-account -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -10282,6 +10372,31 @@
 
 <a id="source-s54-quiet-consequence-replaces-rereading"></a>
 ### 长段内心判断只外化此刻能成立的一条
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s55-anchor-opposite-queues"></a>
+### 开场让两条队伍共用同一条边线
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s55-preserve-used-portion-of-letter"></a>
+### 合并读信但保留那一页后来确实被用掉
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s55-signal-acknowledged-not-authorized"></a>
+### 回应收到只表明听见，不等于批准执行
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s55-private-proof-visible-but-unrecognized"></a>
+### 观众看见两件对应物，不让没认出的人突然会用
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s55-resolved-result-open-witness-account"></a>
+### 结局可以明确，亲历者愿不愿意报告仍留原悬念
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
