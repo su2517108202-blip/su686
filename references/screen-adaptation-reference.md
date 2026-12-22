@@ -104,6 +104,7 @@
 - **适用场景**：原作从一次交手结果切入，观众只需要知道为什么眼前局面失衡 → [开场从交手后的局面起步，不倒放整场交锋](#s53-interrupt-during-visible-aftermath)
 - **适用场景**：原文先让角色看见异常倒影，后面才知道是谁留下的 → [先保留可见异象，再揭示异象归谁](#s54-keep-image-and-owner-separate)
 - **适用场景**：原作两批人站在不同侧等待不同条件，压缩后易被看成同一排 → [开场让两条队伍共用同一条边线](#s55-anchor-opposite-queues)
+- **适用场景**：小说引号可能是心里演练、题字或发声，只有某些人物的听见已经写明 → [引号归属不明，先写动作中能确证的那部分](#s56-quotation-role-through-response)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -199,6 +200,7 @@
 - **适用场景**：原稿连续描写数轮交手，但前几轮都没有改变人物的处境或目标 → [多轮打斗只留改变局面的接触与结果](#s53-compress-repeat-keep-last-change)
 - **适用场景**：连用同一种虚构能力后，人物失去的是不同程度的行动余地 → [能力反复使用时，让代价逐次改变行动](#s54-plot-running-cost-in-changes)
 - **适用场景**：原作多次读同一文书，只有一页后来转作具体证物 → [合并读信但保留那一页后来确实被用掉](#s55-preserve-used-portion-of-letter)
+- **适用场景**：幻想动作之前有多段准备，其中某次改变可见条件，缺了就会显得结果凭空出现 → [保留启动前唯一改变现场条件的准备](#s56-preparation-releases-only-prerequisite)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -389,6 +391,8 @@
 - **适用场景**：原稿里看不见的来电人只提供一个关键信息 → [场外声音先改在场人的行为](#s54-held-voice-absent-cause)
 - **适用场景**：原作接收者复述申请，但明确批准另有来源 → [回应收到只表明听见，不等于批准执行](#s55-signal-acknowledged-not-authorized)
 - **适用场景**：线索在同一镜出现却只有一人懂原用途 → [观众看见两件对应物，不让没认出的人突然会用](#s55-private-proof-visible-but-unrecognized)
+- **适用场景**：原作保护和另一个人的工作同时发生，保护只让对方赶得上做完 → [保护动作争取的是一段时间，不等于挡住了所有后果](#s56-protection-keeps-time-for-separate-task)
+- **适用场景**：人物有意争取片刻，但原稿只用一个合理的现场动作而不是直接令事件暂停 → [拖延用原本耗时的动作表现，不造出额外阻断能力](#s56-delay-is-a-choice-not-new-power)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -502,6 +506,7 @@
 - **适用场景**：原作人物因服装相似误认身份，还需要别的证据才脱离误会 → [认人需要第二个证据时，不提前确认](#s54-identity-confirmed-by-second-clue)
 - **适用场景**：一段犹豫同时涉及几种猜想，但原文只证实了其中一个 → [长段内心判断只外化此刻能成立的一条](#s54-quiet-consequence-replaces-rereading)
 - **适用场景**：事情已经结束但原作没有写角色是否提交说明 → [结局可以明确，亲历者愿不愿意报告仍留原悬念](#s55-resolved-result-open-witness-account)
+- **适用场景**：结尾只写现象退去、人物重新看清或取回既有功能，并未确认根因 → [异象退了先看能用的东西恢复，别替原作宣告根因解除](#s56-end-with-restored-visibility-not-cured-cause)
 
 ## 影视改编案例正文
 
@@ -8013,6 +8018,91 @@
 
 <!-- end:s55-resolved-result-open-witness-account -->
 
+<a id="s56-quotation-role-through-response"></a>
+### 引号归属不明，先写动作中能确证的那部分
+
+**何时选用。** 小说引号可能是心里演练、题字或发声，只有某些人物的听见已经写明。
+
+**写法。** 逐段看引号前后的说话、看字、听见与回应证据；可确认的发声照原归属保留，其余只呈现原文确有的停顿、目光或物件，不让旁人凭该句行动。
+
+**原创例。** 稿中夹着“别开门”，只确认主角看向门闩，没有人作答；改编写主角的动作，不补声源。
+
+**验收。** 可说清观众看到什么、谁实际听见；未知归属仍未知。
+
+**边界。** 不能把原稿已经确认的发声降成无声，也不凭引号补对白。
+
+[出处与证据边界](#source-s56-quotation-role-through-response)（核查用）
+
+<!-- end:s56-quotation-role-through-response -->
+
+<a id="s56-preparation-releases-only-prerequisite"></a>
+### 保留启动前唯一改变现场条件的准备
+
+**何时选用。** 幻想动作之前有多段准备，其中某次改变可见条件，缺了就会显得结果凭空出现。
+
+**写法。** 缩掉同功能重复，只留改变条件的动作及其可见完成；接原有幻想变化，不写招式教程或具体操作机制。
+
+**原创例。** 两次整理展台只留移走镜布的一次；先露出旧镜面，下一拍它才照出原稿已有的异色。
+
+**验收。** 静音能指出之前为何看不见、准备后什么先变。
+
+**边界。** 只用原稿已设物件与表现，不补新能力、限制或危险用途。
+
+[出处与证据边界](#source-s56-preparation-releases-only-prerequisite)（核查用）
+
+<!-- end:s56-preparation-releases-only-prerequisite -->
+
+<a id="s56-protection-keeps-time-for-separate-task"></a>
+### 保护动作争取的是一段时间，不等于挡住了所有后果
+
+**何时选用。** 原作保护和另一个人的工作同时发生，保护只让对方赶得上做完。
+
+**写法。** 交叉写原保护范围与被保护者正在完成的那一步；以对方完成的可见状态证明争取到时间，保护撤去后仍保留原有后果。
+
+**原创例。** 廊下拉起旧挡帘遮住卷纸，里侧同伴趁这会把最后一角压入框；挡帘落下时屋外光色照旧。
+
+**验收。** 能分辨谁争取了什么、另一人趁这时做成什么。
+
+**边界。** 不扩大保护范围、改变对手或保障现实防护效果。
+
+[出处与证据边界](#source-s56-protection-keeps-time-for-separate-task)（核查用）
+
+<!-- end:s56-protection-keeps-time-for-separate-task -->
+
+<a id="s56-delay-is-a-choice-not-new-power"></a>
+### 拖延用原本耗时的动作表现，不造出额外阻断能力
+
+**何时选用。** 人物有意争取片刻，但原稿只用一个合理的现场动作而不是直接令事件暂停。
+
+**写法。** 选原稿已写的动作；让对方仍能观察和回应，当前局势保持可继续，等不足或目标完成才交回下一拍。
+
+**原创例。** 来客把原本要核的两张票据摊平逐张比对；另一个人借这个间隙把号码抄好，窗口仍照常营业。
+
+**验收。** 不靠“成功拖延”四字，能指出时间从哪来且什么没有停止。
+
+**边界。** 没有证据表明有意拖延时，不给角色追加计划。
+
+[出处与证据边界](#source-s56-delay-is-a-choice-not-new-power)（核查用）
+
+<!-- end:s56-delay-is-a-choice-not-new-power -->
+
+<a id="s56-end-with-restored-visibility-not-cured-cause"></a>
+### 异象退了先看能用的东西恢复，别替原作宣告根因解除
+
+**何时选用。** 结尾只写现象退去、人物重新看清或取回既有功能，并未确认根因。
+
+**写法。** 把恢复的可验证功能放在末拍，同时保留原稿未消的痕迹或问题；不补对未知机制的解释。
+
+**原创例。** 幕上遮字的浅影消失，守馆人能重新数清旧名单；窗边未明来历的暗点仍在。
+
+**验收。** 观众能指出恢复了哪一项，也知道什么尚未解决。
+
+**边界。** 如原文明确已解除根因，不能人为留下疑问。
+
+[出处与证据边界](#source-s56-end-with-restored-visibility-not-cured-cause)（核查用）
+
+<!-- end:s56-end-with-restored-visibility-not-cured-cause -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -10397,6 +10487,31 @@
 
 <a id="source-s55-resolved-result-open-witness-account"></a>
 ### 结局可以明确，亲历者愿不愿意报告仍留原悬念
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s56-quotation-role-through-response"></a>
+### 引号归属不明，先写动作中能确证的那部分
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s56-preparation-releases-only-prerequisite"></a>
+### 保留启动前唯一改变现场条件的准备
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s56-protection-keeps-time-for-separate-task"></a>
+### 保护动作争取的是一段时间，不等于挡住了所有后果
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s56-delay-is-a-choice-not-new-power"></a>
+### 拖延用原本耗时的动作表现，不造出额外阻断能力
+
+**证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
+
+<a id="source-s56-end-with-restored-visibility-not-cured-cause"></a>
+### 异象退了先看能用的东西恢复，别替原作宣告根因解除
 
 **证据边界。** 原创方法与原创例，不是第三方作品资料或实拍验证。
 
