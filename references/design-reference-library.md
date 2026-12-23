@@ -217,6 +217,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：角色在原文所述的刺激或不适下突然咳嗽，正在说的话被真正截断，随后重新开口；咳声、身体反应与说话不同，却需要从始至终保持人物声音身份 → [咳嗽突然打断一句话时，短促的非词语声与恢复后的发声仍属于同一人](#s88-cough-interrupts-original-voice)
 - **适用场景**：剧本明确角色因为某个事件笑出声，笑声进入本人说话过程，或一句话在笑停后才说完；需要区别真正的笑声与只是含笑的说话语气 → [笑出声与说完一句话需要实际交替，角色的笑声可辨认但不另换音色](#s89-laughter-breaks-and-restores-live-speech)
 - **适用场景**：现代礼服、年代装或幻想礼仪服需要精致的同色纹理，设计选用经真实整饰产生水波纹的织物，而非印花或异色经纬织物 → [水波纹织物用压光组织反光](#s91-watered-textile-light-pattern)
+- **适用场景**：同一个角色在当前剧情时期已有明确年龄阶段、体态或已确认的角色定装，现在只需改善服装设计、神态、画风、局部状态或设定表述；原小说在其它时间又描写过同名人物，生成时容易把少年身份和成年阶段混起来 → [重设计同一时期角色，年龄不跟着神态改](#s93-same-period-redesign-keeps-age-and-stable-face)
 
 <a id="route-b2"></a>
 ### B2｜服装、饰纹和接触表情资产
@@ -359,6 +360,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：历史、侦探、实验或奇幻故事中，作者已确定利用暗箱成像展示外界，需设计一处空间资产或盒形道具让观众看懂实体成像关系 → [暗箱场景固定取景孔与倒像承面](#s91-camera-obscura-projection-surface)
 - **适用场景**：原设需要礼仪、舞台、复古或现代时装中的明显增高鞋，尤其要用鞋的造型强化角色全身纵向比例，不能只写一双通用高跟鞋或凭空拉长小腿 → [厚底鞋的增高和脚掌倾角分别设计](#s92-platform-sole-height-foot-angle)
 - **适用场景**：角色原设已有高耸、重叠或多脊状的仪式发式、舞台造型或架空礼仪发型，普通天然发量无法可靠表达其轮廓，而故事没有赋予头发悬浮能力 → [有骨架的高耸发式先定隐藏承托](#s92-supported-high-coiffure-hair-routing)
+- **适用场景**：已定角色需要夜间工作服、运动装备、未来都市通勤服或其他具有回归反光材料的衣装；局部标识在暗处的可见程度有实际叙事作用，不能把它当成全时自发光饰条 → [回归反光织带按光源和观察方向设计](#s93-retroreflective-trim-source-observer)
 
 <a id="route-b3"></a>
 ### B3｜道具、屏幕、识别读数和尺寸
@@ -588,6 +590,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：都市酒店、商业大堂、近未来空间等原文明示角色经旋转门进入，需拍门外、门内和跟随穿行的多个方向 → [旋转入口的边界须分固定外筒和绕同一轴运动的扇片，人物进出不穿过另一扇墙](#s87-revolving-door-fixed-and-moving-sectors)
 - **适用场景**：现代、科幻或悬疑场景的透明观景通道原设需展示水中的生物或物体，并让角色在通道中停留、行走、回看同一水域 → [海洋馆水下观景通道必须固定干燥通行空间与水体边界，沿弧形透明壁维持室内外的不同光色](#s88-aquarium-dry-tunnel-water-boundary)
 - **适用场景**：戏剧、晚会、奇幻仪式或影视基地的场景原设含可绕轴转动的舞台承台，上面摆放几个场景区，人物留在台面换到不同观众视角，不是移动整座剧场 → [整块旋转舞台和固定观众厅建立共同空间基准，换景来自承台真实转向](#s89-turntable-stage-fixed-auditorium)
+- **适用场景**：既定场景是有较深进深的办公区、车站大厅、学校或科幻公共建筑，既要人物能从低窗看到室外，也需要借白天自然光解释室内深处为何可辨，建筑设定允许上部有真实的定向导光窗材 → [导光高窗与平视窗分工照亮室内](#s93-daylight-redirecting-upper-window)
 
 <a id="route-b5"></a>
 ### B5｜特效资产和状态图
@@ -1128,6 +1131,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：追赶、交接或隔障对峙中，两个本来纵深分离的主体需要被拍得紧迫或貌似贴近，而接近的真实完成时刻又关系剧情 → [长焦压近不等于身体抵达](#s90-telephoto-apparent-proximity-not-arrival)
 - **适用场景**：剧情要求在同一个固定构图中把注意力从近处物件切到远处人物，或相反，特别是画框边缘恰好还有决定站位、持物归属的证据 → [换焦不是镜头推近](#s90-rack-focus-keeps-framing-not-camera-push)
 - **适用场景**：连续剧里已有同一固定场地被多次访问，本场人物的立场、行动目的或情绪与前一次明显不同；不应为了新鲜感改建资产，也不必每次照抄同一套机位和布光 → [旧场地重访，按人物处境改变视觉语法](#s92-revisited-standing-set-character-visual-treatment)
+- **适用场景**：剧本已确定较长的连续行动，摄影方向主要在人物侧后或背后，观众先需共享人物面前的行动与可见空间；稍后又有一处真实的心理转折必须让表情被看见，并希望保持同一连续观看而非剪断行动 → [连续随行先为关键反应预留绕前路线](#s93-follow-to-reaction-path-in-continuous-shot)
 
 <a id="route-c5"></a>
 ### C5｜转场、镜头交接与跨镜连续
@@ -1295,6 +1299,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：原文已有某人的声音记录，并且此人也在当前场内说话或沉默听自己的记录；两段话虽由同一人发出，却属于不同的时间和声源 → [同一人的录制声音与当场发话都存在时，先分清两次发声所归的时空再组织表演](#s87-present-speaker-versus-own-recorded-voice)
 - **适用场景**：原稿明确两名角色共同参与一段发言，前者尚准备继续时后者主动接管话头，前者因此作出细小但明确的情绪或行为变化；不是两人合声，也不是按轮次正常回答 → [同一场中角色只是替另一人接完公开的话，先给原发话者失去发言机会的行为证据](#s87-speech-takeover-retains-unfinished-gesture)
 - **适用场景**：原稿中第三个人在双方僵持、争论或共同工作时主动提供一件物品或一个帮助动作，受助者尚未决定接受，且这个拒绝、接受或迟疑会改变几人关系 → [第三方的协助尚未被接受时，把仍然悬着的善意留在关系中，而不是提前完成同意](#s89-unused-third-party-offer-held-open)
+- **适用场景**：原设以访问、工作汇报、独立证词或面向同一画外对象的单人表演为主，已确定说话人始终朝同一个具体目标；需要切换中景和较近景去强调表演，却不希望观众误认他把注意力交给另一位听者 → [同一受访目线的双景别保持近同方位](#s93-stacked-shot-size-preserves-interview-eyeline)
 
 <a id="route-d1"></a>
 ### D1｜从已定分镜写提示词：相机、起落时间、特效证据
@@ -1541,6 +1546,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：已确认的连续镜头同时出现物件移动的幅度、两个实体最终相隔的距离，且下一镜有人或物需要跨越这处余隙；写作容易把移动量直接当作剩余间隔 → [移动量与最终余隙分写](#s91-displacement-not-final-clearance)
 - **适用场景**：已确认正常人形角色的双眼可清楚入画，剧情有从暗处到较亮环境或一侧眼睛接到新光的具体时点，且细微的生理反应有助于近景可信度 → [单侧受光时双眸自然缩瞳](#s92-consensual-pupil-response-unilateral-light)
 - **适用场景**：已确认角色在短小的身体或头部调整中仍需看着同一个可见目标，特别是同一个观察动作被模型误写为跟随头转向或重新寻找目标的近景 → [头部转动时双眼保持既定观察目标](#s92-compensating-gaze-during-small-head-turn)
+- **适用场景**：已确认的机位须隔着玻璃、浅水或其他非金属反射表面拍到内侧原本可见的实物和人物，反射干扰阅读，原定分镜不需要借该倒影叙事；不需要改变机位或环境光 → [偏振减反光不等于玻璃或水体消失](#s93-polarization-reflection-not-surface-disappearance)
+- **适用场景**：原文与分镜已经确认现实或科幻水下场景中两名角色使用已有面罩通话或相应的水下声学通信设备，且原句、发话人与接收者已经确定 → [水下通话沿既定设备传声，不把水体当空气](#s93-underwater-communication-receiver-not-direct-speech)
 
 <a id="route-d2"></a>
 ### D2｜图/视频参考怎么分工：身份、外观、动作与机位
@@ -9727,6 +9734,57 @@ B 用原人物基准图为唯一身份锚；同机位同中性灯再留一张局
 
 <!-- end:s92-supported-high-coiffure-hair-routing -->
 
+<a id="s93-retroreflective-trim-source-observer"></a>
+### 回归反光织带按光源和观察方向设计
+
+**何时选用。** 已定角色需要夜间工作服、运动装备、未来都市通勤服或其他具有回归反光材料的衣装；局部标识在暗处的可见程度有实际叙事作用，不能把它当成全时自发光饰条。
+
+**写法。** 先定服装本色、衣片、鞋帽与真实标识分布，把反光织带或饰面固定在既有裁片且正侧背皆能对应。母图用普通照度呈现其原来颜色、微细表面和边界；再按同一材质的光学条件写明：有外来的定向照明并且观察位置接近该光源方向时，这些小区域显著明亮，远离返回方向的观察位置可能只见普通织带。把这一关系附在同一套服装说明里，只有剧情确实需要且已有资产能力允许时才呈现不同光态参考，不能生成另一套服装。区分普通镜面反射、漫反射和回归反光，织带不等于光源，对周围物体不凭空提供照明；暗处仍保有身体轮廓与原衣片。
+
+**原创例。** 虚构现代城市的夜间轨道巡查员身穿深墨蓝短外套，窄银灰反光布条沿袖腕和背部肩胛横向布置，鞋后有同材质小片，普通白光下低调可见。沿已有路灯走过时，近车灯的观察方向能看到袖带短暂特别清楚，而侧面同事站在远离车灯方向，看到的袖带仍是相对普通的银灰。后者没有因看不到强反光就换衣，车灯移走后同一位置的饰条不再异常明亮。
+
+**验收。** 两种观察状态仍能通过衣片和标识结构认出同一人；回归反光强弱与已有照明和观察方向相符，未照亮区域不主动发光，服装三面固定材质范围未被放大或重画。
+
+**边界。** 非回归反光的普通金属丝缎、荧光底色、主动发光织物和蓄光材料有各自行为，不能一律套用。仅为虚构资产和可见逻辑设计，不提供实际安全认证或指定职业防护规格。
+
+[出处与证据边界](#source-s93-retroreflective-trim-source-observer)（核查用）
+
+<!-- end:s93-retroreflective-trim-source-observer -->
+
+<a id="s93-daylight-redirecting-upper-window"></a>
+### 导光高窗与平视窗分工照亮室内
+
+**何时选用。** 既定场景是有较深进深的办公区、车站大厅、学校或科幻公共建筑，既要人物能从低窗看到室外，也需要借白天自然光解释室内深处为何可辨，建筑设定允许上部有真实的定向导光窗材。
+
+**写法。** 固定外墙窗洞、上部导光区和下部平视区的位置及比例。导光区可采用微结构棱镜玻璃层，使适合角度的日光改变方向朝室内顶棚传播并由顶面反射扩散；下部窗依原设提供对外清楚视野，可有独立的遮阳物。场景空图保存上部玻璃分区、顶面实材、真实墙线和进深，明确顶面不是独立光源。如果需要体现局部光态的差别，就使顶面和室内深处的亮度依据既定日照角度与窗材变化，不让所有光都从低窗直射地面。由于导光层可能使透过它看到的外部景物变形，人物查看外部关键证据时应选原有平视窗而非默认每格导光层都能提供清楚景物。用相同空间的前后两个方向验证资产结构，而不把顶棚照明单独制作成虚构特效物件。
+
+**原创例。** 虚构城市档案馆为南侧高窗与下部透明窗一体的深进深工作厅，上部窄窗有细密半透明光学纹理，浅米哑面顶棚伸到尽头，低窗下沿可见街道与栏杆。冬日设定允许斜照日光经上窗转向顶面，顶棚中部温暖偏亮，较深的阅览台获得柔和反照；靠窗人物仍能透过下窗认出外面的红色路标。反打仍有相同窗格、台面位置与浅色顶棚，不出现凭空发亮的另一扇天窗。
+
+**验收。** 空场景的上窗、低窗、顶面、深处工作区保持固定关系；顶面亮区可追到上窗自然光且低窗保留实际取景能力。未出现无依据的室内直射亮柱或高窗景色在各角度随意变化。
+
+**边界。** 只有原设确有合适导光结构及日照时才采用；普通透明玻璃不自动具有这种导光能力。阴天、不同太阳高度、遮阳和顶材可能减弱或改变光线分布，不承诺空间亮度、节电量或任意方向均有效，也不擅自增加窗户与建筑科技。
+
+[出处与证据边界](#source-s93-daylight-redirecting-upper-window)（核查用）
+
+<!-- end:s93-daylight-redirecting-upper-window -->
+
+<a id="s93-same-period-redesign-keeps-age-and-stable-face"></a>
+### 重设计同一时期角色，年龄不跟着神态改
+
+**何时选用。** 同一个角色在当前剧情时期已有明确年龄阶段、体态或已确认的角色定装，现在只需改善服装设计、神态、画风、局部状态或设定表述；原小说在其它时间又描写过同名人物，生成时容易把少年身份和成年阶段混起来。
+
+**写法。** 先从当前场次及确认的人物设定确定这一时期的身份、年龄阶段与体型，在本幅设计中持续使用这组依据。再分开描述本图的姿态、疲惫、惊惧、受伤或湿发等当前状态，以及允许重新设计的衣装、材质与造型细节。重新设计眼部或面容的表现时，不用改变年龄、颅面比例或固定眼形来代替情绪；原有疲惫可用眼睑、肌肉张力与气色表现。其它时期同名的人物描述不能仅由名字带进来；若确有原著确认的时光推移或换龄情节，则按新阶段另设计并保留身份锚点。
+
+**原创例。** 虚构悬疑动画当前集的主角仍是瘦削少年，他刚跑过夜市，头发湿乱、眼神因惊恐暂失焦；很久以后的章节另有同一人作为成年调查员出现。本次只重设计少年现有的城市外套和三视图，保留少年的脸部结构、体型和发际。中性设定中眼睛保持原眼形，焦急与疲惫由表情和画内状态表达；衣装可以更考究，但不能把他改成成年调查员或写成固定呆滞眼形。
+
+**验收。** 当前场次、采用的人物设定与重设计文字指向同一时期，同一人的年龄阶段和固定身份不被局部表情或服饰改写；若后续有正式年龄版本，它有原文支持且明确区分。
+
+**边界。** 不要求为原作未定的年龄编造精确数值，不推断未声明的身高，不限制本来需要改动的设计项。原文确认的换龄或特殊变化须照剧情做，而不是机械锁死。该方法不是像素级身份保证，也不要求额外生成图。
+
+[出处与证据边界](#source-s93-same-period-redesign-keeps-age-and-stable-face)（核查用）
+
+<!-- end:s93-same-period-redesign-keeps-age-and-stable-face -->
+
 ## C｜打斗、特效、运镜、转场和表演
 
 <a id="genre-action-design"></a>
@@ -17574,6 +17632,40 @@ D 按同版 C 编译：“同侧平视，推车经过第一扇窗时才开始向
 
 <!-- end:s92-comic-physical-sequence-turning-point-punctuation -->
 
+<a id="s93-follow-to-reaction-path-in-continuous-shot"></a>
+### 连续随行先为关键反应预留绕前路线
+
+**何时选用。** 剧本已确定较长的连续行动，摄影方向主要在人物侧后或背后，观众先需共享人物面前的行动与可见空间；稍后又有一处真实的心理转折必须让表情被看见，并希望保持同一连续观看而非剪断行动。
+
+**写法。** 先确定观众何时必须知道人物的反应，以及在这之前仍应看见的路线、道具和事件。以真实场地与人物已经发生的运动设计取景从随行转为侧前的合理起动点、经过空间和到达点：在有关刺激已可读之后，镜头有足够的连续运动时间来到能看见那一反应的位置。若反应来自角色前方正在发生的事，仍需让该事与眼线成立，不因看脸而无故把它提前移出画面。落幅可以继续随行或停在原有行动所需的方向；人物不必为了摄影机突然转脸。若受场地或既定时长限制无法在关键拍前到达，就用合理剪切，不虚称一镜到底。
+
+**原创例。** 虚构的港城救援剧中，一名值班员沿仓库通道前往配电间，背侧随行画面先让观众看清开着的通道和前方报警灯。到原稿确定的窗口旁，报警灯忽然熄灭，值班员意识到远处有人先完成了紧急操作。摄影机沿原有通道外侧提前安排到达侧前的短路径，在灯灭后一拍看清他松开的下颌和逐渐减慢的步伐，同时窗口与行进方向仍能辨认；不让他突然回头朝镜头解释。下一拍继续他原定的确认行动，不把路线重走一次。
+
+**验收。** 连续行动的地标、推进方向、动作位置始终一致；真正的叙事刺激及其后反应都被读到，机位变换没有让角色重做动作或凭空转身。关键反应在机位抵达时仍有真实表演可读，不只拍到反应后的脸。
+
+**边界。** 若反应并不重要或背后的动作已足以表达它，继续原机位即可。若必须看见的反应极短、无可行相机路线或剪切更自然，就不强求连续镜。用于虚构画面调度，不是现实危险动作指导。
+
+[出处与证据边界](#source-s93-follow-to-reaction-path-in-continuous-shot)（核查用）
+
+<!-- end:s93-follow-to-reaction-path-in-continuous-shot -->
+
+<a id="s93-stacked-shot-size-preserves-interview-eyeline"></a>
+### 同一受访目线的双景别保持近同方位
+
+**何时选用。** 原设以访问、工作汇报、独立证词或面向同一画外对象的单人表演为主，已确定说话人始终朝同一个具体目标；需要切换中景和较近景去强调表演，却不希望观众误认他把注意力交给另一位听者。
+
+**写法。** 先确定受访者与画外对象的方向、距离、头朝向和可见背景。另一个景别仍选择主机位附近的同一水平朝向，可采用微小相机高度差并重新取景，尽量减小换景别造成的水平眼线变化，不另造明显侧面的采访机位。前一镜的说话进度、听者方位与肢体位置原样进入后一镜；切点选在原动作或情绪变化有意义的一拍，同时把背景参照的透视改变限制在实际新机位允许的范围内。该方法保证的是方位近似，不是要求画面像素完全相同。没有信息或情绪变化需要强调时，无需多切。
+
+**原创例。** 虚构悬疑剧中，一名实验室职员向画外的同一调查员交代昨夜情况。中景里他的双手按在文件夹上，右侧略偏的目线始终朝向调查员。说到原稿已有的迟疑处，切到主机位邻近略高处的更近取景，仍能看清他看向原方位、文件夹边缘及继续进行的手势。观众感觉观察变亲近，却没有出现他对另一个人重新开口或突然改作直视镜头的假事件。
+
+**验收。** 前后均可读为同一条话轮、同一真实画外对象和同一时空；景别差异具有表达意义，头部朝向及眼线没有无理由横向跳变。若直接接切造成突兀的近似构图跳切，能依原片风格接受才保留，否则另选真正有意义的覆盖镜或连续推近。
+
+**边界。** 不是所有对话都要用近同轴机位，尤其多人发言有真实换视线时不能把不同交流对象挤作同一条轴。也不保证轻微机位差不会产生跳切感。原稿故意转向新听者、直视镜头或揭示另一侧空间时，应按剧情重设机位。
+
+[出处与证据边界](#source-s93-stacked-shot-size-preserves-interview-eyeline)（核查用）
+
+<!-- end:s93-stacked-shot-size-preserves-interview-eyeline -->
+
 ## D｜视频提示词与模型参考绑定
 
 <a id="h3-ref2va-audio-roles"></a>
@@ -24381,6 +24473,40 @@ D 按同版 C 编译：“同侧平视，推车经过第一扇窗时才开始向
 
 <!-- end:s92-compensating-gaze-during-small-head-turn -->
 
+<a id="s93-polarization-reflection-not-surface-disappearance"></a>
+### 偏振减反光不等于玻璃或水体消失
+
+**适用。** 已确认的机位须隔着玻璃、浅水或其他非金属反射表面拍到内侧原本可见的实物和人物，反射干扰阅读，原定分镜不需要借该倒影叙事；不需要改变机位或环境光。
+
+**写法。** 指定减弱的是镜头所见的特定表面反光，而非玻璃、水、窗外物件或发光源本体。以摄影偏振减反光的视觉观感使原有反光不再压住关键主体；保住窗框、水面波动、实体边缘的遮挡、原应有的透射与折射，令透射层在原地变得较易辨认。如果本镜已经确定采用这种表现，从起幅到落幅维持相容的反光强度，镜头移动时仍服从真实观察角度。只有确有摄影期或授权的光学效果改变才允许反光在同镜中渐变；不让人物把摄影效果错认成世界发生变化。
+
+**原创例。** 虚构的矿石博物馆里，分镜定为玻璃展柜前固定斜侧近景，展柜中已放一块蓝灰结晶矿石，工作人员站在后景核对展品编号。画面取偏振减反光的摄影观感，展柜玻璃上的顶灯白片减弱，矿石本来的晶棱和内侧标签较容易读清；仍看得见玻璃边、柜框以及工作人员自然经过造成的部分反光，矿石位置不动，顶灯照常打亮周边实体。后续不把玻璃画空或将灯闪灭。
+
+**验收。** 初末画面确认玻璃或水面仍存在且正确遮挡、透射，原主体在同一实际位置；反光降低而非新增照明、改变场景或凭空显影；如果镜头或人物换位，残余反射按原空间关系变化。
+
+**边界。** 不是所有反射都可被偏振法去除，效果取决于表面及观察角度，尤其不能将其写为金属镜面的通用消失指令。原定叙事需要人物在玻璃中看见倒影时保留线索；不能让普通摄影滤镜使画中人物获得本来没有的视野。通常仅描述目标视觉状态，不宣称文本生成入口支持真实光学滤镜参数。
+
+[出处与证据边界](#source-s93-polarization-reflection-not-surface-disappearance)（核查用）
+
+<!-- end:s93-polarization-reflection-not-surface-disappearance -->
+
+<a id="s93-underwater-communication-receiver-not-direct-speech"></a>
+### 水下通话沿既定设备传声，不把水体当空气
+
+**适用。** 原文与分镜已经确认现实或科幻水下场景中两名角色使用已有面罩通话或相应的水下声学通信设备，且原句、发话人与接收者已经确定。
+
+**写法。** 先明确说话人在哪个位置、接收人从哪一条通话途径取得声音。人物的发声动作依原定面罩或可见身体状态描述；观众在接收端的听感仍属原说话人，但可以呈现已有通信设备的音质，不将它伪装成水中直接传来的一句清楚的现场人声。保住既定呼吸气泡、潜具操作、可见手势、水下自然声及原台词各自的时间点，气泡不自动生成另一个词。若镜头接回水上或干舱，依据原定监听途径和接收者身份决定哪里仍能听到同一句；声源不随画面切换改成现场另一人口型。
+
+**原创例。** 虚构的海底考察戏，两位考察员各佩已设有通话模块的面罩，一名在礁石外侧查看原文指定的样本，另一名在远侧照看记录仪。前者按既定原句说“这里记录完了”，从面罩通话端收进同一人声纹；镜头切到后者时只显示其目光与原定点头，接收音仍是前者的声音，背景水流与呼吸气泡另外维持，不让听者对口型念一遍。若下一镜切至无通话接收器的游客舱，则不把这条声音变成该舱的现场广播。
+
+**验收。** 原发话与接收者不混同，发话次数、时窗及设备的既定作用范围一致；水下背景声不充当人声，水下声场和干舱声场不被无缘由地混成一条，设备遮住的脸也不被重画成裸脸对话。
+
+**边界。** 只有原设存在通话设备或明确可通过其他机制交流时使用。普通潜水角色无这类设备时不能为方便配音擅加通话能力；依据原文采用手势、文字板或已约定的其他表现。真实水下通信的频响、可懂度和延时取决于具体设备、条件与距离，不在没有资料时写死；有超自然水域语音机制的故事按设定，不将现实设备限制强加给它。
+
+[出处与证据边界](#source-s93-underwater-communication-receiver-not-direct-speech)（核查用）
+
+<!-- end:s93-underwater-communication-receiver-not-direct-speech -->
+
 ## D｜提示词实写对照
 
 先有可见镜头事实，再选当前模式的表达。下面是官方请求/结果和原创改写的对照，不能拿示范片参数替代本项目合同。
@@ -26165,3 +26291,38 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 头部转动时双眼保持既定观察目标
 
 **原始证据** UTHealth Houston 神经科学电子教科书 [Vestibular System: Structure and Function](https://nba.uth.tmc.edu/neuroscience/s2/chapter10.html) 说明头部转动时反向眼动可稳定注视；[Ocular Motor Control](https://nba.uth.tmc.edu/neuroscience/m/s3/chapter08.html) 区分稳定已经建立的注视与目标改变时的眼动。研究者论文 [Vestibuloocular reflex signal modulation during voluntary and passive head movements](https://pure.johnshopkins.edu/en/publications/vestibuloocular-reflex-signal-modulation-during-voluntary-and-pas/) 说明保持或转移注视目的决定反射调节，因此不应把方法用于真的改换视线。与 general-gaze-separated-from-body-turn 的眼动但身体不转、working-eyeline-distinct-from-addressed-listener 的手头工作与说话对象区分以及 C s87-work-gaze-held-through-offscreen-message 的画外声来去时不转头不同，本条限定头部自身发生已确认的小幅转动时仍稳定既有目标。原创例未实拍。
+
+<a id="source-s93-retroreflective-trim-source-observer"></a>
+### 回归反光织带按光源和观察方向设计
+
+**原始证据** 3M生产商原理资料 [How retroreflection works](https://www.3m.com/3M/en_US/scotchlite-reflective-material-us/industries-active-lifestyle/active-lifestyle/how-retroreflection-works/) 直接区分漫反射、镜面反射及回归反光，说明回归反光材料对接近原光源方位的观察者更亮；[The science behind Scotchlite reflective material](https://multimedia.3m.com/mws/media/1614613O/3mtm-scotchlitetm-reflective-material.pdf#page=6) 说明玻璃微珠或微棱镜的实际光路。原创人物、造型和光态为迁移示例。与 B 旧 strip-reflection-separate-from-temporary-light 区别：旧条讨论固定反光带与另加虚构光效分层，本条处理同一真实反光材料在同一光源下的不同观察角度，不要求发生虚构光效；material-family-distinguishes-light-native 为不同材质区分，亦未规定回归反射的观察特性。未实拍。
+
+<a id="source-s93-daylight-redirecting-upper-window"></a>
+### 导光高窗与平视窗分工照亮室内
+
+**原始证据** Lawrence Berkeley National Laboratory 研究团队 [Empirical Assessment of a Prismatic Daylight-Redirecting Window Film in a Full-Scale Office Testbed](https://windows.lbl.gov/publications/empirical-assessment-prismatic) 2013年发表摘要直接说明微结构窗膜在高窗分区应用，透过窗膜观看景物有变形，特定晴天条件提高较深空间照度；其 [Technology Assessments of High Performance Envelope with Optimized Lighting, Solar Control, and Daylighting](https://eta-publications.lbl.gov/sites/default/files/lbnl-2001051.pdf#page=37) 研究报告图示上导光窗与下方独立遮阳视窗、阳光转向顶面，依入射角变化。只借资产几何和光路，不把具体节电效果外推。与 B 旧 s61-high-side-window-direct-vs-bounced 同一高窗照两间房时分直射与反射、weather-constrained-bounce-shaft 极端天气下遮热结构反光、s65-glazing-bounds-glare-in-two-views 玻璃遮眩不同，本条是同一立面上下窗材的固定分工及导光转向顶面。原创场景未实拍。
+
+<a id="source-s93-same-period-redesign-keeps-age-and-stable-face"></a>
+### 重设计同一时期角色，年龄不跟着神态改
+
+**原始证据** 经授权的匿名化实际制作记录中，人物定装的按名字附加的异时段描述曾混入另一年龄；后续质量修订虽然返回了结构化身份，但将已登记少年改成成年，故未采用；疲惫还曾被写成固定眼形。依据是原回稿、已采用设定及修订版本对照。此处只提取同一时期身份与本幅状态分离的方法，示例原创，未做重新出图证明。
+
+<a id="source-s93-follow-to-reaction-path-in-continuous-shot"></a>
+### 连续随行先为关键反应预留绕前路线
+
+**原始证据** s93-follow-to-reaction-path-in-continuous-shot：ASC [Lives Under Siege: The Goldfinch and 1917](https://theasc.com/article/lives-under-siege-the-goldfinch-and-1917/) 摄影师 Roger Deakins 第一人称解释，其连续镜头没有普通反应切镜的便利，须先找到合理的移动起点，将摄影机到人物可见反应的位置编排进行动；并认为长时间只见演员背面应有前方内容支持。实际网页经HTTP访问核对该段。原创例仅迁移视点与运动安排，未实拍。区别于 doorframe-occluded-reaction-after-result 门框固定遮挡的解决、slow-orbit-reveal-one-new-side 绕物揭示新一侧、s83-readable-framing-before-event 关键接触前形成可读画幅：此条针对连续随行中由环境叙事视点过渡到行进者关键情绪，重点是起动点提前安排和反应位置的实际到达。
+
+<a id="source-s93-stacked-shot-size-preserves-interview-eyeline"></a>
+### 同一受访目线的双景别保持近同方位
+
+**原始证据** s93-stacked-shot-size-preserves-interview-eyeline：ASC [Shot Craft: The Talking Head — Shooting Interviews](https://theasc.com/article/shot-craft-the-talking-head-shooting-interviews/) 的 Incorporating Multiple Cameras 段，ASC associate member、技术编辑 Jay Holben 的文章实际网页核对：第二机有时设在主机位正上方或下方保持眼线近似而获得不同景别，并明确这种轻微视角切换可能成为风格化跳切；不把它冒充无痕剪辑保证。迁移到虚构访问场景的原创示例，未实拍。区别于 three-person-two-eyelines-before-reverse 三人眼线辨识、s54-same-direction-reset-with-landmark 以同一地标重新定位不同景别和双方、c-same-axis-contact-has-visual-witness 同轴动作接触证明；本条核心是同一画外访谈对象、不同景别但减少水平机位偏移，并承认相近视角的剪切突兀性。
+
+<a id="source-s93-polarization-reflection-not-surface-disappearance"></a>
+### 偏振减反光不等于玻璃或水体消失
+
+**原始证据** Nikon 官方 [Polarizing Filters Add POW to Pictures](https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/polarizing-filters-add-pow-to-pictures) 实读 L34–52、L92–102，实例显示玻璃及水表面反射经偏振控制降低、可读透射层，同时存在光损失及依角度变化。Nikon [Total Digital Imaging System](https://www.nikonusa.com/fileuploads/pdfs/TOTAL-DIGITAL-IMAGING-SYSTEM.pdf#page=11) L996–1006 明示适用于玻璃、水等非金属表面的反射。只迁移摄影可见表现，不承诺平台参数，不宣称实际成片。区别已存在 C reflective-surface-local-glare（真实机位横挪或授权跟踪遮罩局部消反光），D general-storefront-reference-no-reflection-geometry（静态资产与镜中实体区分），s55-repair-wrong-reflection-not-actor（修错误倒影），本条是保持既定机位的角度相关摄影光学状态，而非移动物体或局部遮罩。
+
+<a id="source-s93-underwater-communication-receiver-not-direct-speech"></a>
+### 水下通话沿既定设备传声，不把水体当空气
+
+**原始证据** University of Rhode Island/Inner Space Center 科学教育项目 Discovery of Sound in the Sea [How is sound used to communicate underwater?](https://dosits.org/people-and-sound/communication/how-is-sound-used-to-communicate-underwater/) 实读 L563–574，水下人声不能普遍作为空气中直达对话，潜水面罩通信设备将语音转化并由相应接收器还原，手势和文字板也是正常通讯方式。NOAA [What are hydrophones?](https://oceanservice.noaa.gov/facts/hydrophones.html) 对水中拾音与空气拾音的区别提供补充依据，不等于观众实际听声必用水听。例子原创，不提供设备搭建参数，不保证频响或成片。区别 D s70-camera-crosses-actual-water-surface（摄影机越水面及介质视觉变化），s87-private-receiver-removal-continuity（摘耳机的听觉中断），s89-transparent-sound-boundary-opening（透明隔声通路开闭），本条限定已设水下说话设备与实际收听场，分开口型、通信和水中背景音。
