@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 481 条、场景特效 485 条、纯特效 484 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 482 条、场景特效 486 条、纯特效 484 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -51,3 +51,18 @@
 - Caltech Undergraduate Research Journal, [Acoustic Levitation for Terahertz Spectroscopy](https://curj.caltech.edu/2020/06/22/acoustic-levitation-for-terahertz-spectroscopy-optimization-implementation-and-application/)；实验图8记录多个不同节点悬浮一、二和三粒液滴，证实可见的分层停位关系。
 - University of Memphis Department of Physics and Materials Science, [Acoustic Levitation](https://www.memphis.edu/physics/demonstrations/acoustic_levitation.php)；站波声辐射力与物体重量相抵托浮小物体。Illinois Institute of Technology [Acoustically Levitated Liquid Droplet](https://www.iit.edu/events/acoustically-levitated-liquid-droplet)；稳定悬滴仍有细微多方向运动。仅借现象，由原创示例组织视觉，不保证普通声场、任意尺度能做到。
 - 区别 fx-1446 实板低振动区砂纹、fx-598 虚构滴声无实际液滴及 fx-1448 独立悬摆相位形态：本条为有既定声场托浮微小物体、在若干实空间位置稳定悬住的独立现象，不是实板上聚粒，不是声尾，也不依赖悬线。
+
+## B93 新增专项资料依据
+
+仅为来源核证及原创场景方法，不代表实拍或模型选用。
+
+### fx-1451（招式）｜叠柔膜承接
+- Courbin & Stone (2006), *Impact, puncturing, and the self-healing of soap films*, Physics of Fluids 18 091105, https://www.princeton.edu/~stonelab/Publications/pdfs/From%20Howard/PhysicsFluids/CourbinStonePosterPhysicsofFluid06-SoapFilms.pdf 。原研究图2/3展示液滴或小球使液膜局部拉伸、穿越后复原；图4为小球依次经过多层液膜，部分运动能量被耗散，最后停在一层。上述证据仅支持实验条件下的可见外形与前后状态，虚构种核及承托法术写法为原创，不宣称任何尺寸的实物或虚构设定能按现实实验推导。
+- 区别 fx-004 单穹膜受重及回稳、fx-1052 发光液膜受拉后留下破口、fx-1341 相贴两水膜囊的共同接面；本条是同一物件按原设逐个接触并穿过分离膜层，上一层复原而真正承托者持有物件，非破障、反弹或双囊接面。
+
+### fx-1452（场景）｜黏流回卷落纹
+- MIT Non-Newtonian Fluid Dynamics group, [Viscoelastic jets](https://web.mit.edu/nnf/research/phenomena/viscoelastic_jet.html)；研究组说明高黏度液流撞及固体表面能够连续变细并发生卷曲，网页附实验图像和视频示例。
+- MIT News, [Boiling down viscous flow](https://news.mit.edu/2015/predict-patterns-viscous-fluids-0423)；研究人员第一手访谈与研究发布，概述实验及模型显示运动承面减速时，特定黏性液流可从直线落纹转成波浪和回卷，取决于相对运动及流体曲率。不复制研究示例，不给工程参数，原创工艺台视觉写法不是实拍验证。
+- 检索现库黏液、黏稠、黏丝、蜂蜜、液绳、糖浆、流体盘绕等，未见同一机制。与 fx-1365 停风复风引发既有飘絮沉散及复卷、fx-1076 风退薄尘露出矿皮已有纹不同，此条以连续液流在运动承面形成并保留实际沉积纹为关键，不写空气携带的自由颗粒或预存纹样露出。
+
+淘汰候选：彩色多灯影与 fx-650 相近；热空气折射与 fx-402、fx-989、fx-1034 相近，避免同义增补。
