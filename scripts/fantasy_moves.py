@@ -43,14 +43,32 @@ def one_line(value, label, limit):
     return value
 
 
-def published_video(path, with_sections=False):
+def unique_json_object(pairs):
+    result = {}
+    for key, value in pairs:
+        require(key not in result, f"duplicate JSON field: {key}")
+        result[key] = value
+    return result
+
+
+def load_catalog(path):
+    # This is an editable source file, not an individual network response.
+    # Decode the entire UTF-8 source and validate every record below. Transport
+    # and packed-shard limits belong to the legacy/v2 release verifiers.
+    blob = (path / CATALOG).read_bytes()
+    require(bool(blob), "fantasy moves catalog is empty")
+    rows = json.loads(blob.decode("utf-8", errors="strict"), object_pairs_hook=unique_json_object)
+    require(isinstance(rows, list) and len(rows) >= 1, "expected nonempty fantasy moves array")
+    return rows
+
+
+def published_video(path, with_sections=False, *, rows=None):
     original = (path / GUIDE).read_text(encoding="utf-8")
     if not (path / CATALOG).exists():
         require(BEGIN not in original and END not in original, "fantasy move section has no source catalog")
         return (original, 0, []) if with_sections else (original, 0)
-    blob = (path / CATALOG).read_bytes()
-    require(0 < len(blob) <= 2 * 1024 * 1024, "fantasy moves catalog exceeds byte budget")
-    rows = json.loads(blob)
+    if rows is None:
+        rows = load_catalog(path)
     require(isinstance(rows, list) and len(rows) >= 1, "expected nonempty fantasy moves array")
     sections, search_names = [], set()
     for number, row in enumerate(rows, 1):
@@ -94,8 +112,10 @@ def published_video(path, with_sections=False):
 
 
 
-def move_index(path, count, sections):
-    rows = json.loads((path / CATALOG).read_text(encoding="utf-8"))
+def move_index(path, count, sections, *, rows=None):
+    if rows is None:
+        rows = load_catalog(path)
+    require(len(rows) == count == len(sections), "catalog/sections changed during rendering")
     by_kind = {key: [] for key in BROWSE_PAGES}
     for row, section in zip(rows, sections):
         by_kind[case_kind(row)].append((row, section))
@@ -126,14 +146,16 @@ def main():
     parser.add_argument("--release", type=Path, default=Path(__file__).resolve().parents[1] / "knowledge-runtime")
     args = parser.parse_args()
     try:
-        updated, count, sections = published_video(args.release, with_sections=True)
+        # Both human-readable products use one immutable in-memory source.
+        rows = load_catalog(args.release) if (args.release / CATALOG).exists() else None
+        updated, count, sections = published_video(args.release, with_sections=True, rows=rows)
         target = args.release / GUIDE
         if args.check:
             require(target.read_text(encoding="utf-8") == updated, "fantasy move sections are stale; render before publishing")
         elif target.read_text(encoding="utf-8") != updated:
             target.write_text(updated, encoding="utf-8")
         if count:
-            for filename,expected in move_index(args.release,count,sections).items():
+            for filename,expected in move_index(args.release,count,sections,rows=rows).items():
                 target_index=args.release/filename
                 if args.check:
                     require(target_index.is_file() and target_index.read_text(encoding="utf-8")==expected,
