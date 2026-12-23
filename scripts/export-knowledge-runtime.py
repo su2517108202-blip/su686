@@ -255,7 +255,8 @@ def knowledge_artifact(letter, sha, rows, effects):
     data = {'sourceCommit':sha,'records':rows}
     if letter=='D' and effects:
         data['sceneEffectCards']=effects
-    return encode(data,1)
+    # Keep runtime D compact without changing its parsed content or the schema.
+    return (json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '\n').encode() if letter == 'D' else encode(data,1)
 
 
 def manifest_for(batch, sha, payload):
