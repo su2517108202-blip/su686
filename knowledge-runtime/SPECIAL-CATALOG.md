@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 481 条、场景特效 484 条、纯特效 483 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 481 条、场景特效 485 条、纯特效 484 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -37,3 +37,17 @@
 ### fx-1448（纯特效）｜独立异周期悬摆列
 - Harvard Natural Sciences Lecture Demonstrations, *Pendulum Waves*, https://sciencedemonstrations.fas.harvard.edu/presentations/pendulum-waves — 实验展示独立、长度递增的十五个摆以不同周期运行，相位差可形成视在行波、驻波和交替重合图案，建议自上方或沿装置观察。卡片不照搬实验尺寸、周期或摆数，写法为原创并限定周期配置。
 - 区别 fx-1216 相连串珠受力沿链传播、fx-1284 钟群受风错时摆动；本条不是逐级受力，而是彼此独立振子间因周期变化造成的视觉形态。
+
+## B92 新增专项资料依据
+
+仅为来源核证及原创场景方法，不代表实拍或模型选用。
+
+### fx-1449（场景）｜腐枝发状冰
+- Hofmann, Preuss & Mätzler (2015), [Evidence for biological shaping of hair ice](https://bg.copernicus.org/articles/12/4261/2015/index.html), *Biogeosciences* 12, 4261–4273. 实验与观察表明冰发在适宜温区的腐朽阔叶木形成，真菌生物活动对冰发形态必要，冰分离驱动冰的形成，并非真菌产冰热量驱动。
+- EGU 原研究发布：[Fungus shapes hair ice](https://www.egu.eu/news/180/fungus-shapes-hair-ice-researchers-identify-fungus-responsible-for-peculiar-ice-filaments-that-grow-on-dead-wood/)；描述湿冷林中极细、似发纤维的冰与木孔关联。原创镜头据该形状及发生条件设计；光照融化是按剧情已有时间经过的视觉推论，不冒充成片验证。
+- 区别 fx-1378 薄海冰晶羽，fx-1306 过冷液体触点扇晶，fx-023 窗面树状冰晶：本条是腐木表面水分及特定真菌相关的根附密集长纤细冰丝，而非海冰结晶、液面锋线或玻璃霜。
+
+### fx-1450（纯特效）｜驻声场节点悬滴
+- Caltech Undergraduate Research Journal, [Acoustic Levitation for Terahertz Spectroscopy](https://curj.caltech.edu/2020/06/22/acoustic-levitation-for-terahertz-spectroscopy-optimization-implementation-and-application/)；实验图8记录多个不同节点悬浮一、二和三粒液滴，证实可见的分层停位关系。
+- University of Memphis Department of Physics and Materials Science, [Acoustic Levitation](https://www.memphis.edu/physics/demonstrations/acoustic_levitation.php)；站波声辐射力与物体重量相抵托浮小物体。Illinois Institute of Technology [Acoustically Levitated Liquid Droplet](https://www.iit.edu/events/acoustically-levitated-liquid-droplet)；稳定悬滴仍有细微多方向运动。仅借现象，由原创示例组织视觉，不保证普通声场、任意尺度能做到。
+- 区别 fx-1446 实板低振动区砂纹、fx-598 虚构滴声无实际液滴及 fx-1448 独立悬摆相位形态：本条为有既定声场托浮微小物体、在若干实空间位置稳定悬住的独立现象，不是实板上聚粒，不是声尾，也不依赖悬线。
