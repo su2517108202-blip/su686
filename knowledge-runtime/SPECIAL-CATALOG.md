@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 482 条、场景特效 486 条、纯特效 484 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 482 条、场景特效 487 条、纯特效 485 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -66,3 +66,17 @@
 - 检索现库黏液、黏稠、黏丝、蜂蜜、液绳、糖浆、流体盘绕等，未见同一机制。与 fx-1365 停风复风引发既有飘絮沉散及复卷、fx-1076 风退薄尘露出矿皮已有纹不同，此条以连续液流在运动承面形成并保留实际沉积纹为关键，不写空气携带的自由颗粒或预存纹样露出。
 
 淘汰候选：彩色多灯影与 fx-650 相近；热空气折射与 fx-402、fx-989、fx-1034 相近，避免同义增补。
+
+## B94 新增专项资料依据
+
+仅为来源核证及原创场景方法，不代表实拍或模型选用。
+
+### fx-1453（纯特效）｜尘旋扫尘留痕
+- NASA/JPL, [Dust Devil Tracks](https://www.jpl.nasa.gov/images/pia19437-dust-devil-tracks/)：任务实际观测图像，暗条记录尘卷风触及表面而带去松尘，露出较暗的底面；NASA [Dust Devil Dance](https://science.nasa.gov/photojournal/dust-devil-dance/) 实际轨迹可见绕转及交叠；[Bright Dust Devil Tracks](https://science.nasa.gov/photojournal/bright-dust-devil-tracks/) 反例说明底面也可能比覆尘亮，不应固定所有尘痕为暗。原创虚构写法并非实拍，不扩张原设能力。
+- 全库检索尘旋、旋风、沙柱、扫尘、轨迹、暗线、底色等；区别 fx-414 尘旋枕谷（尘自身外形和散去后空穴），fx-1076 风退薄尘露出已有矿面纹理（非追随旋风轨迹形成新露底路径），fx-1434 水龙卷（接水飞沫和漏斗，不留下清扫痕迹）。本条关键为风柱接地路径成为自身持久的表面记录，颜色由覆尘与底面决定而非光效固定。
+
+### fx-1454（场景）｜辫状河分汇
+- USGS, Leopold & Wolman (1957), [River channel patterns: Braided, meandering, and straight](https://www.usgs.gov/publications/river-channel-patterns-braided-meandering-and-straight)；研究讨论河心沉积洲发展及水流进入侧翼水道；USGS [Find-A-Feature: Confluence](https://www.usgs.gov/educational-resources/find-feature-confluence) 明确描述因岛屿分隔的水道可在下游再次会合；[PROFESSIONAL PAPER 422-D](https://pubs.usgs.gov/pp/0422d/report.pdf#page=33) 原始研究配文说明多水道围绕冲积岛形成辫状格局。例中镜头、色泽、渡口为原创示例，不承诺所有河段形态、深度或流量相同。
+- 全库检索分汊、辫状、沙洲、河心、河滩、河流相交等，区别 fx-378 埋沙洄汊（洲尖背面局部逆水及暗沟）及 fx-129 二河拒合（两股能量稳定隔开），此条核心为同一水系实际绕洲分开重汇、切换机位仍有同一地形定位，非逆流或水体对抗。
+
+舍弃其他候选：鸟翼收合/展开制动与多个既有羽翼及翻身条目接近，未找到足以新增的独立证据；普通水道合流不添加独立条目，避免同义扩写。
