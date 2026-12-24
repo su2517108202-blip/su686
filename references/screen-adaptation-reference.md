@@ -531,6 +531,7 @@
 - **适用场景**：原著已有用幽默缓解或掩饰自己紧张的角色，本场总体却是严肃剧情、危险行动或重要抉择 → [紧张场景的幽默不借他人放弃任务](#s92-drama-humor-independent-scene-objectives)
 - **适用场景**：原作已经建立某种双向的关怀习俗：一方以确实可辨认的方式照料或欢迎对方，接受这一行为对双方而言也有表达亲近的含义 → [接住善意的动作本身成为情绪考验](#s94-accepting-care-conflicts-with-private-emotion)
 - **适用场景**：原文已写角色因失败或恐惧而迟迟不敢继续，长辈、权威或既有指导未能真正解除其顾虑；另一个已有角色面对相同或可类比的难处，以自己的办法实际行动，使主角作出新的判断 → [畏惧者从弱小同伴的行动发现办法，再自行完成任务](#s96-peer-observed-action-enables-own-choice)
+- **适用场景**：原稿中两位原本没有正常往来渠道的人，因一次确实发生的错送、误接或日常事务的意外转手而取得联系；之后双方逐渐主动让同一既有渠道承担沟通功能，并因此改变对自己生活的决定 → [偶然错送之后有意续用旧路径才形成新的关系](#s98-accidental-delivery-becomes-mutual-chosen-channel)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -11235,6 +11236,23 @@
 
 <!-- end:s97-apparently-private-record-reveals-intended-reader -->
 
+<a id="s98-accidental-delivery-becomes-mutual-chosen-channel"></a>
+### 偶然错送之后有意续用旧路径才形成新的关系
+
+**何时选用。** 原稿中两位原本没有正常往来渠道的人，因一次确实发生的错送、误接或日常事务的意外转手而取得联系；之后双方逐渐主动让同一既有渠道承担沟通功能，并因此改变对自己生活的决定。重点不只是运气使二人相遇，而是偶然如何从一次事件变成他们的主动选择。
+
+**写法。** 先交代旧事务真正的目的、原接收者和实际收到的人，保留原稿发现错送的具体依据。区分第一次无意转手与后续主动回应：接收者若选择回馈，写清回馈如何经已有渠道抵达；另一方明白发生了错送以后，照原作选择中断、纠正或继续。关系变化应在这一串真实往返中逐渐落地，例如角色开始为对方留下必要的内容、调整原本的工作或生活行动，继而产生一个独立于渠道的真实选择。压缩数次性质相同的往返时，保留第一次意外、第一次有意回应和后来改变具体行动的区别，而非每轮复述全部消息。原作若安排二人尚未见面，画面只用各自可接触的内容和实际发生的事组织联系，不凭空补见面、已知长相或共享全部信息。
+
+**原创例。** 虚构的轨道工厂，两名错班的陶艺维护员各用回收传送箱归还破损瓷牌。某次箱内装错了一个未完成的小样，夜班人员辨认出不属于自己工作台的编号，依本来制度在回程箱注明问题。白班人员读到答复，发现有另一名使用者懂得同类工艺，此后把已允许共享的修复记录随回程箱送出；夜班人员开始给出实测结果。最终白班人员根据收到的可靠试验改变自己原来放弃展品的决定，把材料送进正式复审，夜班人员也依原剧情主动参加公开评审。两人不必在压缩段中直接见面；关系进展看得见，不用每个交换都读一遍文字。
+
+**验收。** 能辨认旧渠道的正常用途、第一次实际错误及其纠正依据、两人分别开始主动选择的时点，以及这种联系带来哪项独立行动变化。删去重复传递动作后仍能理解谁知道什么、回复何时到达，不能把初次误投拍成两人事先策划或让角色凭空得到对方隐私。
+
+**边界。** 仅在原剧情确有从意外到主动联系的因果时采用，不为普通误送新增爱情或友谊，不将一次误投合理化为反复泄漏私人物品；应尊重原作渠道、权限、物件归属及真正接收者。若后续仍是独立误送而非自愿往来，不混成一条关系线。方法是虚构叙事组织，不指示现实截取他人物品或私信。
+
+[出处与证据边界](#source-s98-accidental-delivery-becomes-mutual-chosen-channel)（核查用）
+
+<!-- end:s98-accidental-delivery-becomes-mutual-chosen-channel -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -14516,6 +14534,11 @@
 ### 看似给自己写的记录，揭晓时才发现有预定读者
 
 **原始证据** 《The Prestige》原著作者 Christopher Priest 自站访谈 https://christopher-priest.co.uk/books/the-prestige/interview-abou-the-prestige （L29–31）说明创作中利用读者对所读内容的预设理解来制造反转；导演兼编剧 Christopher Nolan 与编剧 Jonathan Nolan 的原访谈 https://emanuellevy.com/interviews/prestige-with-christopher-nolan-4/ （L29–39）讲述把小说的日记结构改编为控制视点与信息出场的电影叙事；BFI 官方节目资料 https://bfidatadigipres.github.io/bowie%3Cbr%3Estarman%20and%20the%20silver%20screen/2022/01/01/prestige/ （L23–27）描述原片两位互读日记的人在关键处发现记述其实直接面向自己。这是已实际核对的原始创作者说明与原片结构的节目资料互证，原创例不复刻原片、不声称新写法实拍。
+
+<a id="source-s98-accidental-delivery-becomes-mutual-chosen-channel"></a>
+### 偶然错送之后有意续用旧路径才形成新的关系
+
+**原始证据** s98-accidental-delivery-becomes-mutual-chosen-channel：戛纳影评人周导演 Ritesh Batra 原访谈 https://www.semainedelacritique.com/en/articles/interview-with-the-director-ritesh-batra 说明《The Lunchbox》中原本难以相交的二人因送餐系统出错相识，随后以盒中信件与便条建立沟通并取得信心；NPR 对同一导演的访谈 https://www.northcountrypublicradio.org/news/npr/284825611/when-a-lost-lunchbox-leads-to-love-a-mistake-becomes-a-miracle 解释误送物件使双方形成可持续的联系，Sony Pictures Classics 官方发行公告 https://www.sonyclassics.com/downloads/TheLunchbox-Release.pdf#page=1 互证初始误送机制。本条只迁移偶然入口和主动延续的戏剧因果，不复述电影对白、复制原片情节或声称原创例已实拍。
 
 ## 退库存档（不参与选用）
 
