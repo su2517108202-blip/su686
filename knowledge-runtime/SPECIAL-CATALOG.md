@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 485 条、场景特效 503 条、纯特效 496 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 485 条、场景特效 505 条、纯特效 496 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -249,3 +249,10 @@
 
 - fx-1483：碱湖退水显露水下成形的灰质塔群：加州州立公园《Geology of the Mono Basin》Tufa 段公开政府地质说明 https://www.parks.ca.gov/pages/514/files/MonoLakeFinalWeb2014.pdf#page=4 说明钙质淡水泉与碱水碳酸根相遇在湖中长期沉积成塔，水位下降后露出，露出后停止该种生长。州立公园自然保护区说明 https://www.parks.ca.gov/?page_id=514 复核。全文检索 tufa、Mono Lake、石塔、灰华、凝灰岩、钙华、碳酸钙、石灰岩及湖/泉尖柱矿柱岩柱等。近邻 fx-1164 地热梯池是流经阶壁矿膜显色；fx-1420 洞穴天窗浮尘是光束和石灰岩空间关系；无碱湖水下成塔与退水显露的同机制。写法的跨时显露固定塔体、近景湿干差与倒影系原创视觉迁移，不保证特定真实景区水色或实际水位变化。
 - fx-1484：冷溪晶浆沿主水道堆积并在局部卡点滞留：NPS《Yosemite National Park Geologic Resources Inventory Report》 https://irma.nps.gov/DataStore/FileSource/Get/2188442?filename=yose_gri_rpt_view.pdf#page=53 明确瀑雾冰晶随流合为浆、局部阻滞累积成暂时堆积并改变水向；同报告页28说明近冰点湍流结细晶和实际安全风险： https://irma.nps.gov/DataStore/FileSource/Get/2188442?filename=yose_gri_rpt_view.pdf#page=28 ；NPS Frazil Ice https://www.nps.gov/yose/planyourvisit/frazilice.htm?vm=r 说明低温、较高水流下的瀑雾结冰并漂下溪流。全文检索 冰浆、frazil、针状冰、悬浮冰晶、冰晶溪流、雪泥、冰沙、冰泥、河水冰晶等；近邻 lift-trapped-material-delayed-release 为举重物时脚下雪泥被带起的释放；fx-1482 为圆饼海冰片独立抬落；fx-1306 为过冷水触结晶面的扩展冰花；无细冰晶浆顺溪聚散、局部卡点增厚和水缝绕流的组合。仅原稿指定阻滞才编写；原创数字例未实拍，不接触实地冰浆。
+
+## B136 新增专项资料依据
+
+仅为来源核证及原创场景方法，不代表实拍或模型选用。
+
+- fx-1485：暮地入暗后高空夜光云仍呈银蓝波纹：独立复查 B135 五类全部 3900 条、3900 唯一稳定 ID，按现象专称、光照高度、时间与结果关系检索并计算全字段中文2–3字TF-IDF近邻。既有无夜光云／极地中层云；最邻 fx-1391 落日穿孔冰晶垂丝、fx-1479 末日缘短绿闪、fx-1305 幻日、fx-1289 极光帘、fx-941 冰湖倒影，均不等同于地平线外日光仍照高层冰晶云。NASA Earth Observatory《Another Lively Season of Night-Shining Clouds》（2020-07-09）https://science.nasa.gov/earth/earth-observatory/another-lively-season-of-night-shining-clouds-146950/ 正文 L270–274 及 AIM/CIPS 段，支持高层薄波状冰云于暮晓受已在地平下的日光、蓝白色及季节地点依赖；《Glow-in-the-Dark Clouds》（2016-12-02）https://science.nasa.gov/earth/earth-observatory/glow-in-the-dark-clouds-89203/ L243、268–272 明确非自发光，支持高层受光分层。NASA APOD 2019-06-26 https://science.nasa.gov/image-article/apod-2019-june-26-noctilucent-clouds-reflections-and-silhouettes/ L243–249 的原景说明验证云层、暗地景和湖面镜像关系，未下载/复制受版权照片。原创写法只调用原设云层、水域、观察方向、光角和时程，无自发光、添灾、规定时长或全场增亮；遮挡和水面倒影均以原场景存在为前提。各文字字段最长192字≤420，线索最长16字≤32；在独立临时目录为组合格式跑正式 fantasy_moves.published_video，旧1484+候选2全部1486条成功，此候选稿仍无正式编号。不代表实拍或实际模型应用。
+- fx-1486：水下熔岩从暗玻璃壳的局部新口伸出圆鼓枕叶：独立复查 B135 全部3900条、3900唯一稳定ID，全字段现象专称、冷壳、岩浆入水与接合形态检索及中文2–3字TF-IDF近邻。无枕状岩／水下熔岩已有机制；最邻 fx-1329 坡向裂缝显热芯、fx-1444 熔岩湖浮壳覆沉、fx-411 坡面冷却玻纹、fx-1021 熔面硬化、fx-1389 海崖柱状节理，均非水下熔岩局部挤出新圆枕、表壳急冷而内部续鼓并保持各叶之堆积。USGS California Volcano Observatory《Don’t try to have a pillow fight with these pillows!》（2026-07-29）https://www.usgs.gov/observatories/calvo/news/dont-try-have-a-pillow-fight-these-pillows/ L7–16 图注及正文，验证遇水外壳快速玻璃化、里部膨胀、再次挤出并堆叠；NOAA PMEL NeMO《Pillow lava》https://www.pmel.noaa.gov/eoi/nemo/explorer/concepts/pillows.html L10–13，验证低挤出速率时形成球鼓、短管、擦纹、相连供给、独立堆积而非熔成铺面，也非中空；NOAA Ocean Exploration《Pillow Lava》2016马里亚纳实测图说明 https://oceanexplorer.noaa.gov/multimedia/edu-themes-vents-and-volcanoes-media-multimedia-pillow/ L58–63 支持新熔体穿过冷壳及擦纹形成。USGS James G. Moore原研究《Mechanism of Formation of Pillow Lava》（1975）https://www.usgs.gov/publications/mechanism-formation-pillow-lava L6–11 复核遇水冷凝成枕机制及原始观察边界。原创数字写法仅当已有活动过程才显新叶和局部暖亮，原设为凝固岩群则只呈静态，不虚构爆发或增灾，没有危险接近操作或新能力。各文字字段最长179字≤420，线索最长15字≤32；在独立临时目录为组合格式跑正式 fantasy_moves.published_video，旧1484+两候选全部1486条通过，此候选稿仍无正式编号。不代表实拍或实际模型应用。
