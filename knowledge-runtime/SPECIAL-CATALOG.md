@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 485 条、场景特效 496 条、纯特效 492 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 485 条、场景特效 497 条、纯特效 493 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -193,3 +193,14 @@
 ### fx-1473（纯特效）｜玻璃泪滴速裂
 - 研究者Srinivasan Chandrasekar的一手回顾与高速摄影说明 [17th-century mystery solved: Prince Rupert’s drops](https://engineering.purdue.edu/IE/news/2022/chandrasekar-coe-blog) 已打开，133–143行。1994原论文摘要 [The explosive disintegration of Prince Rupert's drops](https://www.tandfonline.com/doi/abs/10.1080/01418639408240284) 检索结果可读，直开受限；研究者本人说明已完整核证。只迁移特定材料已有裂纹前缘方向、快速分叉和整体细碎，拒绝任何实物制作或破坏指导，不复制图片或原文。
 - 查F全库与A–D相关关键词玻璃尾、玻璃滴、残余应力、细尾、粉末、鲁珀特等，无同义条目；已有一般玻璃裂纹、遮罩破碎、冰裂范围等并非具特殊残余应力的泪滴形透明玻璃的贯入速度与整体崩解。原创教学例未实拍。
+
+## B105 新增专项资料依据
+
+仅为来源核证及原创场景方法，不代表实拍或模型选用。
+
+### fx-1474（场景）｜浅水薄冰推石及新泥痕
+- NPS发布的研究者本人观测报道 [Mystery Solved Mysterious “sailing stones” of Death Valley seen in action for the first time](https://www.nps.gov/deva/learn/news/racetrack.htm) 已打开，25–34行证实罕见的浅水、薄冰、晴日碎裂浮板、轻风驱动挪石、露出水面且不被冰抬起、软泥留痕与多石同步移动；远看极慢，静止参照特别重要。原型研究没有观察到最大石块的实际移动，故不夸成巨石通用。仅迁移视觉结构，不复制图片或原文，未实拍。
+- 查完整F库相关关键词与语义：fx-1374 湖岸冰堆是浮冰自身积聚上翘，不是薄浮板推挪裸石；fx-1435 湖床泥裂积雨是静态裂隙积水，不是石块随冰缓慢移位留下成组泥痕；fx-1363 河道潮涌已覆盖涌潮，舍弃此轮涌潮候选。
+### fx-1475（纯特效）｜冰内滞留气泡
+- USGS原始科考照片及说明 [Methane bubbles trapped in thermokarst lake ice](https://www.usgs.gov/media/images/methane-bubbles-trapped-thermokarst-lake-ice) 已打开，8–17行确认冬季气泡陷于热融湖的冰中；同机构实际科考报道 [EROS Aids in Surveys of Greenhouse Gas-emitting Arctic Lakes](https://www.usgs.gov/news/eros-aids-surveys-greenhouse-gas-emitting-arctic-lakes) 8–14行确认可从透明冰下观察不透明圆斑。仅迁移固体内部静态圆斑的视觉与观察层次，反光视差为原创表现建议，不复制图或文字、不涉及气体处理或点燃、不声称实拍。
+- 查F全库关键词冰泡、冰下气泡、冻湖、气泡封存、圆斑；fx-020 冻湖底古城显现属于透视显形非冻冰内气泡；fx-1306 接触结晶为动态冰花；fx-1378 霜花在冰表生长；fx-1392 盐壳水镜与fx-1467 冰下冷盐流外围中空冰管均不同。另查双折射发现 fx-1275 已覆盖故弃。
