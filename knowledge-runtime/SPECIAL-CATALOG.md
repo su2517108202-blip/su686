@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 484 条、场景特效 487 条、纯特效 487 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 485 条、场景特效 487 条、纯特效 487 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -104,3 +104,12 @@
 ### fx-1458（纯特效）｜透反现影
 - Australian Centre for the Moving Image [Pepper's ghost effect, triangles, cyan and red](https://www.acmi.net.au/works/107655--peppers-ghost-triangles-cyan-and-red/) 2018 年 Taree Mackenzie 作品藏品及艺术家原话说明透明斜介质同时反射、透射光，将两图像合为可见幻景；The Children's Museum of Indianapolis [Pepper's Ghost](https://www.childrensmuseum.org/page/482) 馆方实际展览制作说明同一玻璃中同时看到传来的反射影像与背景。所写虚构光形只迁移可见机制，不等于实际体积成像或已实拍。
 - 全库查重虚像、玻璃、幻影、透反、佩珀、反射等并检索 A–D。fx-1274 相向双镜强调层层映像渐暗，B glass-normal-and-anomalous-reflections 强调同一真实物正常/异常映像而非另处独立光形叠入背景；本条为独立两路光在同一介质和观察关系中重合并随源强变化退场。无证据时不增加此效果。
+
+## B97 新增专项资料依据
+
+仅为来源核证及原创场景方法，不代表实拍或模型选用。
+
+### fx-1459（招式）｜合驭兽相
+- Smithsonian Asian Pacific American Center 馆藏原始影片及说明 [Lion dancers from the Chinese Youth Club at a Double Ten (Taiwan National Day) festival in DC’s Chinatown, ca. 1968](https://learninglab.si.edu/resources/view/6955624) 记录二人分别操持狮首和后身、协调步伐与动作共同演绎一头狮。Smithsonian National Museum of Asian Art [Lion Dancing for Lunar New Year](https://asia.si.edu/whats-on/blog/posts/lion-dancing-for-lunar-new-year/) 原表演参与者 Michael Smith 亲述九人团队中两人分别扮头和尾，队员轮换各自职责，描述表演中的动物姿态和礼仪。两篇原资料均核实；本文仅从共同操持和整身姿态应答迁移至原创虚构视觉场景，不声称真实舞狮具有法力，不搬用文化寓意，不提供现实武术训练或危险动作指导。
+- F 全库检索狮与首尾操持、A–D 检索双人操持、同一兽体等；区别 fx-1457 双龙逐珠（两条长身主体各自跟随引珠及首身尾递进路径）、fx-1455 幕影斗偶（两位分别控制两具影偶）、fx-1086 青狮吹开空塔群（风作用于塔门），本条核心是两个已有操持者共同组织一具兽形前后段的姿态和回应，不是把舞龙方法换兽名。
+- 另查雾旋环：与 fx-1442 气泡环翻卷上浮及同类旋环现有机制相近；风成雪卷已由 fx-1376 覆盖；不为了数量追加。
