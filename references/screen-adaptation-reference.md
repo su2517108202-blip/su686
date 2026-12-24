@@ -134,6 +134,7 @@
 - **适用场景**：原作已明确一份看似私人日记、独白记录、工作笔记或回顾材料其实预先考虑了一个特定读者，而读者开始时把它当作写给作者自己的材料，因此错误估计了信息的可靠性或用途；这个认识变化直接改变接下来的行动 → [看似给自己写的记录，揭晓时才发现有预定读者](#s97-apparently-private-record-reveals-intended-reader)
 - **适用场景**：原稿中主角的请求十分迫切，但接待者、同事或公共机构已经在处理另一项同样有真实需求的事务；主角逐渐认识到对方的世界并不以自己为中心 → [主角的急事碰上别人的正事，保留两件事争夺同一资源的事实](#s101-existing-work-competes-with-lead-request)
 - **适用场景**：原稿中人物反复出现烦躁、消沉、疏远等实际行为，却未能意识到自己所处的真正困境；直到一次既有的谈话，他才开始认识到此前说不清的感受与哪段关系或生活选择有关 → [人物长期不知自己为何痛苦，用原有问话让感受第一次有指向](#s102-external-question-makes-own-distress-recognizable)
+- **适用场景**：原著中某项需要对公众或宾客维持固定外观、顺序的活动会反复举行；实际执行人员的私下冲突和补救措施持续积累，后一次公开结果的偏差必须依赖观众先明白本来的活动流程 → [把重复公开演示的幕后干扰分次揭示，让破绽有来由](#s103-repeated-public-performance-backstage-consequences)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -11325,6 +11326,23 @@
 
 <!-- end:s102-external-question-makes-own-distress-recognizable -->
 
+<a id="s103-repeated-public-performance-backstage-consequences"></a>
+### 把重复公开演示的幕后干扰分次揭示，让破绽有来由
+
+**何时选用。** 原著中某项需要对公众或宾客维持固定外观、顺序的活动会反复举行；实际执行人员的私下冲突和补救措施持续积累，后一次公开结果的偏差必须依赖观众先明白本来的活动流程。常见于职场喜剧、文娱演出、接待礼仪、科幻展示或带隐情的仪式。若每次都同时交代公开活动全程和幕后经过，信息容易过载。
+
+**写法。** 在第一次已有活动中选取最能建立应然流程、固定分工及公众期待的少量可见动作，允许有原作已有的小偏差，不一定要补一场完美演示。后一次活动优先承载后台真实冲突、角色为了维持台面秩序采取的改变，以及改变后实际产生的状态；让此前熟悉的公开流程成为观众理解这些行动的参照，而不逐句重演整套解释。等到原作规定的再次公开活动，保留因先前冲突和补救而无法按惯例完成的具体后果。不同次活动要有可辨认的时间与状态，不将后台其他时间发生的事情剪成正在同时发生，也不任意增加第三次活动。每个破绽倒查原稿相关动作的前后关系。
+
+**原创例。** 虚构社区展览反复举办旧式机械画屏讲解。首次展览观众见到讲解员亮出画屏上半幅，助手再按约定将下半幅依次展开。下一场另一次展览已到后台，两名工作人员因调度冲突将原定负责展开下半幅的助手提前调去入口，另一人临时接替但并未收到完整说明；台上响起讲解员继续介绍的原有声音，后台急着寻找已收走的提示卡。后一次公开展览按原稿呈现讲解员发出第二次指示时负责展开的人还在处理上半幅，宾客实际看见错序。既有活动没有重新增添台词或突发事故，也没有让台下人全知后台私情。
+
+**验收。** 不靠旁白能辨识本来该怎样完成、为何运行中的公开表象尚能维持、后来的哪一个公开偏差由哪一次独立发生的后台行为造成。重复活动不是抽取相同素材的循环；观众能区分哪次发生于过去、谁看到哪个结果、何时才有理由识破。
+
+**边界。** 仅适用于原著已有公开活动的多次实施及与其确实相连的幕后经过，不适用于纯粹同一事件两遍不同视角，也不强制拆三幕。实际剧情靠实时同时性产生悬念时仍保留必要并行，不能为了分次呈现牺牲原著的时间因果。不要借后台内容编造专门制造笑点的事故、补救失败、目击者或公开失态；原创例未进行生成实测。
+
+[出处与证据边界](#source-s103-repeated-public-performance-backstage-consequences)（核查用）
+
+<!-- end:s103-repeated-public-performance-backstage-consequences -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -14631,6 +14649,11 @@
 ### 人物长期不知自己为何痛苦，用原有问话让感受第一次有指向
 
 **原始证据** s102-external-question-makes-own-distress-recognizable：Museum of the Moving Image 引述 Mike Leigh 与演员 Timothy Spall、Lesley Manville 的公开原始交流《A Pinewood Dialogue with Mike Leigh》https://movingimage.org/wp-content/uploads/2020/12/66287_programs_transcript_pdf_243.pdf#page=3 （全文 L28–42、55–58）。演员解释人物的压抑长期存在，直至别人询问他的亲密关系才逐渐认识到此前不明白的困境，后面另一件原有事件使长期隔阂中的两人终于能够面对彼此。此条仅迁移这几个认识与行动阶段的差别，原创例不是原片剧情。
+
+<a id="source-s103-repeated-public-performance-backstage-consequences"></a>
+### 把重复公开演示的幕后干扰分次揭示，让破绽有来由
+
+**原始证据** s103-repeated-public-performance-backstage-consequences：剧作家 Michael Frayn 就《Noises Off》接受 Roundabout Theatre Company 的访谈，由 Arvada Center 2024 正式剧目手册节录 https://9bf81b91-cdn.agilitycms.cloud/files/Noises%20Off%20Playbill.pdf#page=3 （L26–39），其初版短剧同时承载前台后台各时点，后来改为按阶段展示，并强调多次演出和后台动作相互牵连。作者另述结构次序 https://www.theguardian.com/culture/2023/jan/08/its-my-mousetrap-michael-frayn-on-noises-off-a-farce-to-be-reckoned-with 。仅迁移叙事信息分配与约束，原创教学例不复述该剧。
 
 ## 退库存档（不参与选用）
 
