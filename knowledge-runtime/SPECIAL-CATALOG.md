@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 483 条、场景特效 487 条、纯特效 486 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 484 条、场景特效 487 条、纯特效 487 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -92,3 +92,15 @@
 ### fx-1456（纯特效）｜落衣显形
 - 日本艺术文化振兴会、国立剧场 [Hikinuki / Bukkaeri](https://www2.ntj.jac.go.jp/unesco/kabuki/en/production/performance1.html) 官方演出教学含演出实例；Bukkaeri 是外层衣装上部退落后挂在腰间，用下层服装显露人物真实性格或身份的舞台方法。其[官方术语释义](https://www2.ntj.jac.go.jp/dglib/modules/kabuki_dic_en/entry.php?entryid=1260) 同样记载腰下留着原外层的外观变化。条目为原创影视写法，不将歌舞伎舞台技法视为幻想魔法证据，也不保证生成质量。
 - 全库查重变装、外衣内衣、退落、伪装、真身、衣层等，跨 A–D 检索歌舞伎、早替、内外换装。区别 fx-006 砂衣换骨（外壳开裂后新形），fx-783 甲片折裙透缝（材料片材翻角），B reversible-coat-shared-seams（原衣翻穿），本条不破坏或消除外衣、不把内层露出视为光色替换，强调同一次身份揭示的前后可见连接。
+
+## B96 新增专项资料依据
+
+仅为来源核证及原创场景方法，不代表实拍或模型选用。
+
+### fx-1457（招式）｜双龙逐珠
+- Smithsonian National Museum of Asian Art [Dragon Dance](https://asia-archive.si.edu/learn/for-educators/teaching-china-with-the-smithsonian/videos/dragon-dance/) 官方教学附该馆 2014 民俗节浙江婺剧团演示，文字说明龙体多个连接关节、引珠的上下左右运动带动长龙波形，表演者需协调；Macao Cultural Heritage [Dragon Dance](https://www.culturalheritage.mo/%28X%281%29S%28vtiivkiqqv1s1tgtii23s4ka%29%29/en/detail/102242?AspxAutoDetectCookieSupport=1) 非遗档案说明持龙头、身、尾随引珠完成交叉、绕行等形态。新加坡国家图书馆 [Dragon dance](https://www.nlb.gov.sg/main/article-detail?cmsuuid=848b0702-f59e-4ab6-8dc7-3f7f218131b7) 资料补充双龙追珠、绕而不缠的表演形态。本文原创虚构场面从长身协调与引物变化提炼，不代表实际法术或已验证AI生成质量。
+- 全库查重龙珠、龙首、舞龙、双龙、长身、龙形等；fx-980 云海龙形卷住赤火长鞭强调实际牵制缠绕；fx-1324 法龙停时强调法域刻度；fx-1433 金火苍龙与鳞墙交锋强调接触受火鳞片转动。该方法是两方长身追同一对象时分段跟随、轮廓和归属，不改变原作胜负。
+
+### fx-1458（纯特效）｜透反现影
+- Australian Centre for the Moving Image [Pepper's ghost effect, triangles, cyan and red](https://www.acmi.net.au/works/107655--peppers-ghost-triangles-cyan-and-red/) 2018 年 Taree Mackenzie 作品藏品及艺术家原话说明透明斜介质同时反射、透射光，将两图像合为可见幻景；The Children's Museum of Indianapolis [Pepper's Ghost](https://www.childrensmuseum.org/page/482) 馆方实际展览制作说明同一玻璃中同时看到传来的反射影像与背景。所写虚构光形只迁移可见机制，不等于实际体积成像或已实拍。
+- 全库查重虚像、玻璃、幻影、透反、佩珀、反射等并检索 A–D。fx-1274 相向双镜强调层层映像渐暗，B glass-normal-and-anomalous-reflections 强调同一真实物正常/异常映像而非另处独立光形叠入背景；本条为独立两路光在同一介质和观察关系中重合并随源强变化退场。无证据时不增加此效果。
