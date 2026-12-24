@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 485 条、场景特效 490 条、纯特效 488 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 485 条、场景特效 492 条、纯特效 488 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -136,3 +136,15 @@
 ### fx-1463（场景）｜风行鳞幕
 - Ned Kahn 艺术家原作品档案 [Articulated Cloud](https://nedkahn.com/portfolio/articulated-cloud) 记载由大量可随风运动的半透明白色方片构成建筑表层，固定金属空间框承担支持。[Children's Museum of Pittsburgh 原馆方资料](https://pittsburghkids.org/about/our-story/) 记录该作覆盖中央馆区作为风动艺术。[Pittsburgh 公共艺术导览](https://opapgh.org/wp-content/uploads/2020/08/OPA_ArtinPublicPlaces_Full_2016.pdf#page=86) 记录单块活动与光影变化，原创只迁移风动活动层与固定建筑的辨识，不是工程或安装方案，不保证实拍结果。
 - 查重 A–D/F 风动幕墙、风、可动片、鳞片、风幕、阵列及活动网架；fx-765 受压羽片依次开合，fx-1053 法相光翼收合遮光，fx-1259 两层细网错位游移纹，fx-1370 镜群承火流依次偏转均与建筑固定网架上的局部风动外皮不同。原风响应与独立片位置才是本条核心，不把风格颜色换皮当增量。
+
+## B100 新增专项资料依据
+
+仅为来源核证及原创场景方法，不代表实拍或模型选用。
+
+### fx-1464（场景）｜取物止步
+- Kyoto National Museum 原馆藏 [Karakuri Doll (Automaton), Tea Server](https://knmdb.kyohaku.go.jp/eng/31019.html) 记录江户时期机关偶运杯、头部随行进而动、空杯放回后转向返程。日本国立文化财机构 ColBase 的 [Japan Search 同馆藏条目](https://jpsearch.go.jp/item/cobas-171924) 日文解注明托盘置杯出发、客人取杯时停步、放回后归返。Japan Tourism Agency 官方 [Karakuri Exhibition Hall](https://www.mlit.go.jp/tagengo-db/en/R1-00942.html) 原网页同样说明其放杯前行、取杯停步。网页均实际打开核实。只迁移可见取放与行动状态因果，不复制馆藏造型或提供机关制造方法，原创场面未实拍。
+- 全 F 与 A–D 检索茶运、机关偶、杯盘、承托取放与停止返程。旧 fx-1381 是杯底水迹，fx-1455、1459 分别是双方独立幕影操持和双人共控兽相；一般道具交接条目记录握持状态而非取放造成独立机关侍者的有限行止，故不属于同机制换名。
+
+### fx-1465（场景）｜阶盏循环
+- 艺术家 Tony Bloom [Waterwork 原作品档案](https://tonybloom.ca/portfolio/waterwork/) 实际打开核实，说明上层装置受注水倾转，向下层排水后恢复，图示两层处于不同的排水与重蓄阶段。King County 公共艺术机构 4Culture [Donald Fels: Water Plant](https://www.4culture.org/public_art/water-plant/) 原作品介绍同样记载独立承水构件渐满、倾注和复位。仅迁移真实画面可见的两层接力水量、落点及动作先后，不直接复刻原作品或宣称已验证生成质量。
+- F 与 A–D 检索蓄水倾转、排水复位、翻斗、容器重心和上下层；fx-298 是水面承托实体后局部凹陷溢流、fx-526 是整体海面倾斜与回正、fx-1271 屋棚积水改变柔性棚面。此卡重点为两个既有承水单位之间交接水量及各自回稳时序，不同于单整体倾斜或风动幕片。
