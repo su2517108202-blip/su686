@@ -682,6 +682,7 @@
 - **适用场景**：原著某种外界变化有明确的作用条件，只影响正在做某件事的物体、设备或人；现场其他相似对象虽然外观或位置相近，却并不符合条件，后续情节要用到这种差异 → [同一外界变化只影响当时正在运行的对象时，保住未运行对象不随之改变的结果](#s88-active-state-selective-event-scope)
 - **适用场景**：原文存在两项有独立启动节点与持续时间的既有过程，哪一项先达到截止点取决于真实启动时间，而不是单看持续时长；其先后影响行动或结尾 → [两段独立计时有不同起点时，压缩等待仍保留各自真正到期的先后](#s89-independent-timers-different-start-points)
 - **适用场景**：原著明确主人公会周期性地失去最近一段经历的记忆，而他每次面对眼前的人和事时缺少这一段的关键因果，故事的主要叙事体验正是他的有限知情与判断 → [逆序剧情让观众经历角色的记忆断层](#s93-reverse-sequences-share-character-memory-gap)
+- **适用场景**：原作明确人物将稳定的日常、仪式或连续手艺视为值得专注的生活方式，而不是令人厌倦、等待挣脱的困境；这些日常本身表达角色的价值观，短篇改编既需保存这种选择，也要防止机械照搬每一次全过程而拖慢节奏 → [珍视重复日常，以熟悉的前后状态省略中段](#s99-affirmative-routine-skip-familiar-middle-keep-care)
 
 ## 影视改编案例正文
 
@@ -11253,6 +11254,23 @@
 
 <!-- end:s98-accidental-delivery-becomes-mutual-chosen-channel -->
 
+<a id="s99-affirmative-routine-skip-familiar-middle-keep-care"></a>
+### 珍视重复日常，以熟悉的前后状态省略中段
+
+**何时选用。** 原作明确人物将稳定的日常、仪式或连续手艺视为值得专注的生活方式，而不是令人厌倦、等待挣脱的困境；这些日常本身表达角色的价值观，短篇改编既需保存这种选择，也要防止机械照搬每一次全过程而拖慢节奏。
+
+**写法。** 选一段原作确实存在、能说明人物如何珍惜当下的常规活动，第一次完整交代它的实际起止和人物为什么愿意做，让观众能认识其中固定顺序、物件或空间参照。之后重现时保留足以辨认同一活动的起点与完成后的一个事实，以已经建立的过程作为不必再解释的联系；中间若原作没有新的障碍、决定或实际变化，可以直接略过，不要制造冲突来证明这次重复有价值。把原文已经存在的一点不同，如当时的自然环境、被留意的人、成品的细微差异或人物对同一工作持续认真的表现放在这次真正需要展示的部分。观众理解时序确已推进，也明白人物并非漫不经心地执行循环，而是每次完成真实的工作。若后来发生真正打断或改变习惯的事件，保留这个分水岭和其后果，不因前面建立了常规而省略关键变化。
+
+**原创例。** 虚构的小型星际旅店中，管理员每天愿意亲自整理同一排公共书箱。第一次完整保留他取出归还的书、查好标签、擦去灰尘并使书背整齐的行动。第二天依原稿先给出刚送来的几本书与他认真检查磨损的手，不重复整个整理流程；下一画面已经是对应书格恢复齐整，他此时注意到窗外出现清晨的绿光，依原有设定停片刻再继续日常工作。后来新人第一次归还一本需要修复的书时，才保留原文要求的判断和修补经过。无需增加旁白说明平凡生活的意义，也不凭空引发争执。
+
+**验收。** 第一次观看者能从建立的日常识别后段省略了什么、何时已完成，仍能分辨时间推进和真实办事结果。角色的认真、主动选择与原作一致；被保留的小变化本来存在且可辨，不把平凡本身强制写成挫折，不把经过省略误作人物没有完成工作。
+
+**边界。** 只用于原作已肯定或有明确叙事价值的重复日常；原作把重复作为困境、危险累积、代价改变或每次条件不同的试错时，要保留相应因果，不由本条代替。原文没有出现实际完成或存在结果争议的事务不能用前后画面假定成功；不能凭空增添职业、习惯、情绪或一段无作用的生活蒙太奇。此法属于改编结构与节奏选择，并非要求第三步固定机位或第四步强制重复镜头。
+
+[出处与证据边界](#source-s99-affirmative-routine-skip-familiar-middle-keep-care)（核查用）
+
+<!-- end:s99-affirmative-routine-skip-familiar-middle-keep-care -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -14539,6 +14557,11 @@
 ### 偶然错送之后有意续用旧路径才形成新的关系
 
 **原始证据** s98-accidental-delivery-becomes-mutual-chosen-channel：戛纳影评人周导演 Ritesh Batra 原访谈 https://www.semainedelacritique.com/en/articles/interview-with-the-director-ritesh-batra 说明《The Lunchbox》中原本难以相交的二人因送餐系统出错相识，随后以盒中信件与便条建立沟通并取得信心；NPR 对同一导演的访谈 https://www.northcountrypublicradio.org/news/npr/284825611/when-a-lost-lunchbox-leads-to-love-a-mistake-becomes-a-miracle 解释误送物件使双方形成可持续的联系，Sony Pictures Classics 官方发行公告 https://www.sonyclassics.com/downloads/TheLunchbox-Release.pdf#page=1 互证初始误送机制。本条只迁移偶然入口和主动延续的戏剧因果，不复述电影对白、复制原片情节或声称原创例已实拍。
+
+<a id="source-s99-affirmative-routine-skip-familiar-middle-keep-care"></a>
+### 珍视重复日常，以熟悉的前后状态省略中段
+
+**原始证据** s99-affirmative-routine-skip-familiar-middle-keep-care：《Perfect Days》编导 Wim Wenders 第一人称 Screen Slate 采访 https://www.screenslate.com/articles/another-little-fleeting-moment-wim-wenders-perfects-days （L42–46），解释主角珍视的稳定日常如何直接成为剧作结构；观众熟悉顺序后，可以选择略去部分日常，只展示其前后并加以变奏。InSession Film 原访谈 https://insessionfilm.com/interview-wim-wenders/ （L200–203）进一步说明主角对重复工作仍保持每次都认真对待的新鲜关注，区别于只想赶紧做完的机械循环。仅迁移剧作结构与行动选择，不复用原片剧情、音乐或台词；原创例未实拍。
 
 ## 退库存档（不参与选用）
 
