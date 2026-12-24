@@ -38,8 +38,8 @@
   },
   "shards": {
     "manifest-v2.json": {
-      "bytes": 2865,
-      "sha256": "31f2f8d59ebb5639b093abf47ec7e4e9f124c1193cb1936c45434df36a7f2623"
+      "bytes": 2866,
+      "sha256": "90cfe67a8151eac439b232d632f4a62fdccbc86f19c8f48d31beba4025772cd9"
     }
   }
 }
