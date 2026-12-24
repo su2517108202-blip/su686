@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 485 条、场景特效 499 条、纯特效 495 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 485 条、场景特效 501 条、纯特效 496 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -227,3 +227,18 @@
 - 欧洲南方天文台 ESO P. Horálek 原始序列摄影 [Green flashes at sunset over Paranal](https://www.eso.org/public/images/2015_01_26_paranal_green-cc/) 1–8行：14张末段上缘的连续观测，暖片与从黄色转鲜绿色的另一薄片，温层折射导致日轮形态变化；NASA [A Green Flash from the Sun](https://science.nasa.gov/image-article/apod-2000-may-07-a-green-flash-from-the-sun/) 解释低远地平线短秒级可见而太阳本体未变色。原创虚构迁移未实拍，不另推荐真实观日方法。
 - 全1477条查绿闪/日缘/日盘/太阳与绿色/日落/折射，fx-1061 山缘绿色闪电、fx-402 热浪裂光、fx-1089 白崖改变日落视野、fx-1466 逆照火瀑均与末片日缘的折射色分离不同。
 - 本轮另查美国 USGS/NPS 泥锅及 Scripps 浮游生物受扰发光；fx-1209 与泥泡喷口同机制，fx-1151、1183、1292、1393已覆盖海湾浪脊/桨尾发光，因此弃掉两个重复候选，不凑数。未找到独立招式类依据，未补招式。
+
+## B108 新增专项资料依据
+
+仅为来源核证及原创场景方法，不代表实拍或模型选用。
+
+### fx-1480（场景）｜冰川融水竖穴
+- NASA IceBridge 原始航拍记录 [Chutes and Fissures in Greenland](https://science.nasa.gov/earth/earth-observatory/chutes-and-fissures-in-greenland-85858/) 269–273行：2015年5月6日Ryder冰川冰磨及其作为表面融水进入冰下的通道；[Moulin on Ryder Glacier](https://airbornescience.nasa.gov/image/Moulin_on_Ryder_Glacier) 原图说明水从冰面沟槽进入洞；NPS [Anatomy of a Glacier](https://home.nps.gov/glba/learn/nature/anatomy-of-a-glacier.htm) 冰磨与冰裂缝区分。仅借观察事实和通道遮挡逻辑，原创画面未实拍。
+- 查全1479条：fx-1346冰穴顶窗透光、fx-1195黑火山沙地面融雪低沟、fx-1421红土沟汇水、fx-162虚构阵体穿城心竖井，均不涉及冰川原生融水进入贯冰竖穴和未知洞底的同一关系。
+### fx-1481（纯特效）｜乳状云云腹
+- NOAA [Weather Glossary: M's](https://www.noaa.gov/jetstream/appendix/weather-glossary-m) 138–139行形态及天气关联，NOAA [Types of Clouds](https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/types-of-clouds) 乳状云可附着在多类母云底部。原事实只支持袋状云腹与母云关系，不因其外观推断雷暴强度；原创侧光与镜头未生成。
+- 全1479条查乳状、乳房、袋状、云底下垂、云砧、圆钝云袋：fx-1391穿孔云下冰晶垂丝、fx-1434海面水龙卷、fx-1334云隙光与fx-1271柔性遮雨棚积水形变无同义。
+### fx-1482（场景）｜饼状海冰
+- NASA [Sea Ice](https://science.nasa.gov/earth/earth-observatory/sea-ice/) 308–310、416行粗糙水面圆饼浮冰与堆叠、碰撞结构及摄影图；海冰物理研究 [Physics of the Seasonal Sea Ice Zone](https://ntrs.nasa.gov/api/citations/20240008423/downloads/LRoachAnnRevMarSciPhysicsAcceptedA.pdf?attachment=true#page=8) 474–482、492–506行说明碰撞导致翘起边沿并随波浪运动，形成时间、合并条件有差别。只转译真实独立浮冰短时互动，不加快自然结冰或虚构必然永久骑叠。
+- 全1479条查冰盘、圆冰、冰饼、雪筒、海冰及薄冰；fx-1378霜花生长、fx-1422平面海冰潮汐抬落、fx-1436冰川冰崩浮渣及fx-1475冰内气泡均异于冰饼碰缘和随波浪的独立浮动。
+- 雪卷及钙华梯池研究因fx-1376、fx-1164已覆盖，弃两近义候选；没有证据独立的招式，不补招式。不使用私有项目资料，无实片与模型采用声明。
