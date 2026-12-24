@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 485 条、场景特效 488 条、纯特效 488 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 485 条、场景特效 490 条、纯特效 488 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -124,3 +124,15 @@
 ### fx-1461（纯特效）｜观孔连帧幻动
 - Science Museum Group 原馆藏 [Zoetrope strip: Seesaw](https://collection.sciencemuseumgroup.org.uk/objects/co8593659/zoetrope-strip) 记录筒内一列描绘连续动作不同相位的图带，转筒从侧面观孔观看产生循环动作；Tokyo Photographic Art Museum [Art Class Animation](https://magicaloop.topmuseum.jp/history_en.html) 馆方教学说明快速移动的相位图和观察小孔的相关条件；Veras 等作者 [The Silhouette Zoetrope](https://pmc.ncbi.nlm.nih.gov/articles/PMC5407514/) 原始实验论文展示不同剪影相位、遮挡窗口与观察到的动作并非实际实体的一种特定装置。没有将论文原型独有的大小、镜反等现象套给普通转筒。仅迁移通用离散图形与条件性运动错觉，未实拍，不指导设备制造或频闪设置。
 - 跨库查重转筒、走马盘、西洋镜、频闪、观孔、分帧、图形连续动作；C s89-periodic-occluder-steady-source 讨论定光源的周期遮挡而非图形相位动画；fx-1448 独立摆球呈现相位行波为实体真实摆动，fx-1460 是完整图形沿实体环行路径依次经过灯壁，并非不同动作相位在同一局部形成连贯动画。因此两条不属同机制换名。
+
+## B99 新增专项资料依据
+
+仅为来源核证及原创场景方法，不代表实拍或模型选用。
+
+### fx-1462（场景）｜移步合纹
+- MAC VAL 艺术博物馆原展览资料 [Felice Varini](https://www.macval.fr/Felice-Varini?id_serie=10) 记录画在墙、窗和顶面上的作品跨实际室内深度展开，整合形状须由精确视点观察。[La maison rouge 展览档案](https://archives.lamaisonrouge.org/en/exhibitions-past-detail/activities/felice-varini-quatorze-triangles/) 说明作品基于建筑空间和材料选择观看点，从该点读出图形；[Christie's 委托作品原发布及艺术家说明](https://press.christies.com/felice-varini-disques-evides-excentriques-a-new-spatial-painting-created-for-christies-spaces-on-view-from-10-october/) 互证观察点改变时完整构形与碎片的关系。仅借视觉机制，不复制原作品，不声称真实建筑变化或AI已实拍。
+- 查重 A–D/F，检索错视、变形画、视点、碎片拼合、柱镜、视差等，区别 fx-1278 圆柱镜将变形铺面图还原（反射媒介），fx-997 双扉折半街景（空间门中投影相接）及 B s98-trompe-loeil-knit-vs-physical-accessory（衣片错视平面装饰）。此条没有反射媒介或移动拼片，完整形状源于跨固定建筑承面的单一观察关系。
+
+### fx-1463（场景）｜风行鳞幕
+- Ned Kahn 艺术家原作品档案 [Articulated Cloud](https://nedkahn.com/portfolio/articulated-cloud) 记载由大量可随风运动的半透明白色方片构成建筑表层，固定金属空间框承担支持。[Children's Museum of Pittsburgh 原馆方资料](https://pittsburghkids.org/about/our-story/) 记录该作覆盖中央馆区作为风动艺术。[Pittsburgh 公共艺术导览](https://opapgh.org/wp-content/uploads/2020/08/OPA_ArtinPublicPlaces_Full_2016.pdf#page=86) 记录单块活动与光影变化，原创只迁移风动活动层与固定建筑的辨识，不是工程或安装方案，不保证实拍结果。
+- 查重 A–D/F 风动幕墙、风、可动片、鳞片、风幕、阵列及活动网架；fx-765 受压羽片依次开合，fx-1053 法相光翼收合遮光，fx-1259 两层细网错位游移纹，fx-1370 镜群承火流依次偏转均与建筑固定网架上的局部风动外皮不同。原风响应与独立片位置才是本条核心，不把风格颜色换皮当增量。
