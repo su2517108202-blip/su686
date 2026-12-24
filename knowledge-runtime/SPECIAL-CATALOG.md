@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 485 条、场景特效 487 条、纯特效 487 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 485 条、场景特效 488 条、纯特效 488 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -113,3 +113,14 @@
 - Smithsonian Asian Pacific American Center 馆藏原始影片及说明 [Lion dancers from the Chinese Youth Club at a Double Ten (Taiwan National Day) festival in DC’s Chinatown, ca. 1968](https://learninglab.si.edu/resources/view/6955624) 记录二人分别操持狮首和后身、协调步伐与动作共同演绎一头狮。Smithsonian National Museum of Asian Art [Lion Dancing for Lunar New Year](https://asia.si.edu/whats-on/blog/posts/lion-dancing-for-lunar-new-year/) 原表演参与者 Michael Smith 亲述九人团队中两人分别扮头和尾，队员轮换各自职责，描述表演中的动物姿态和礼仪。两篇原资料均核实；本文仅从共同操持和整身姿态应答迁移至原创虚构视觉场景，不声称真实舞狮具有法力，不搬用文化寓意，不提供现实武术训练或危险动作指导。
 - F 全库检索狮与首尾操持、A–D 检索双人操持、同一兽体等；区别 fx-1457 双龙逐珠（两条长身主体各自跟随引珠及首身尾递进路径）、fx-1455 幕影斗偶（两位分别控制两具影偶）、fx-1086 青狮吹开空塔群（风作用于塔门），本条核心是两个已有操持者共同组织一具兽形前后段的姿态和回应，不是把舞龙方法换兽名。
 - 另查雾旋环：与 fx-1442 气泡环翻卷上浮及同类旋环现有机制相近；风成雪卷已由 fx-1376 覆盖；不为了数量追加。
+
+## B98 新增专项资料依据
+
+仅为来源核证及原创场景方法，不代表实拍或模型选用。
+
+### fx-1460（场景特效）｜灯内巡影
+- Royal BC Museum [Chinese Freemason’s Lantern](https://royalbcmuseum.bc.ca/assets/2013-02-07-Tradition-in-Felicities-Backgrounder.pdf#page=1) 馆藏背景资料记录半透纸围合的六角彩灯、内层小骑者环行及原有局部装饰活动，现物受保护而不恢复实际运行。文化和旅游部文化传播网 [Chinese Colored Lanterns](https://en.chinaculture.org/2014-12/01/content_579132_2.htm) 说明苏州走马灯中内层剪纸图形围绕灯体巡行的传统。两原页已核对。仅迁移固定与活动部分的可见空间组织，原创戏台例不是原馆藏复原、不是操作教程，也不声称AI已经生成合格效果。
+- F全库检索灯罩、走马灯、灯影、旋影和投影等；fx-1187 固定光的旋转遮挡片仅改变透光量，fx-1345 风机旋叶投影在坡面掠过为外部影子，fx-1293 影形从地面折立成界而非固定透光灯壁内的一组图案。此条核心是原有灯面逐面同组图形巡行与外框装饰位置不变。
+### fx-1461（纯特效）｜观孔连帧幻动
+- Science Museum Group 原馆藏 [Zoetrope strip: Seesaw](https://collection.sciencemuseumgroup.org.uk/objects/co8593659/zoetrope-strip) 记录筒内一列描绘连续动作不同相位的图带，转筒从侧面观孔观看产生循环动作；Tokyo Photographic Art Museum [Art Class Animation](https://magicaloop.topmuseum.jp/history_en.html) 馆方教学说明快速移动的相位图和观察小孔的相关条件；Veras 等作者 [The Silhouette Zoetrope](https://pmc.ncbi.nlm.nih.gov/articles/PMC5407514/) 原始实验论文展示不同剪影相位、遮挡窗口与观察到的动作并非实际实体的一种特定装置。没有将论文原型独有的大小、镜反等现象套给普通转筒。仅迁移通用离散图形与条件性运动错觉，未实拍，不指导设备制造或频闪设置。
+- 跨库查重转筒、走马盘、西洋镜、频闪、观孔、分帧、图形连续动作；C s89-periodic-occluder-steady-source 讨论定光源的周期遮挡而非图形相位动画；fx-1448 独立摆球呈现相位行波为实体真实摆动，fx-1460 是完整图形沿实体环行路径依次经过灯壁，并非不同动作相位在同一局部形成连贯动画。因此两条不属同机制换名。
