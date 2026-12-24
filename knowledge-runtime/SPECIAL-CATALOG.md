@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 485 条、场景特效 501 条、纯特效 496 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 485 条、场景特效 503 条、纯特效 496 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -242,3 +242,10 @@
 - NASA [Sea Ice](https://science.nasa.gov/earth/earth-observatory/sea-ice/) 308–310、416行粗糙水面圆饼浮冰与堆叠、碰撞结构及摄影图；海冰物理研究 [Physics of the Seasonal Sea Ice Zone](https://ntrs.nasa.gov/api/citations/20240008423/downloads/LRoachAnnRevMarSciPhysicsAcceptedA.pdf?attachment=true#page=8) 474–482、492–506行说明碰撞导致翘起边沿并随波浪运动，形成时间、合并条件有差别。只转译真实独立浮冰短时互动，不加快自然结冰或虚构必然永久骑叠。
 - 全1479条查冰盘、圆冰、冰饼、雪筒、海冰及薄冰；fx-1378霜花生长、fx-1422平面海冰潮汐抬落、fx-1436冰川冰崩浮渣及fx-1475冰内气泡均异于冰饼碰缘和随波浪的独立浮动。
 - 雪卷及钙华梯池研究因fx-1376、fx-1164已覆盖，弃两近义候选；没有证据独立的招式，不补招式。不使用私有项目资料，无实片与模型采用声明。
+
+## B131 新增专项资料依据
+
+仅为来源核证及原创场景方法，不代表实拍或模型选用。
+
+- fx-1483：碱湖退水显露水下成形的灰质塔群：加州州立公园《Geology of the Mono Basin》Tufa 段公开政府地质说明 https://www.parks.ca.gov/pages/514/files/MonoLakeFinalWeb2014.pdf#page=4 说明钙质淡水泉与碱水碳酸根相遇在湖中长期沉积成塔，水位下降后露出，露出后停止该种生长。州立公园自然保护区说明 https://www.parks.ca.gov/?page_id=514 复核。全文检索 tufa、Mono Lake、石塔、灰华、凝灰岩、钙华、碳酸钙、石灰岩及湖/泉尖柱矿柱岩柱等。近邻 fx-1164 地热梯池是流经阶壁矿膜显色；fx-1420 洞穴天窗浮尘是光束和石灰岩空间关系；无碱湖水下成塔与退水显露的同机制。写法的跨时显露固定塔体、近景湿干差与倒影系原创视觉迁移，不保证特定真实景区水色或实际水位变化。
+- fx-1484：冷溪晶浆沿主水道堆积并在局部卡点滞留：NPS《Yosemite National Park Geologic Resources Inventory Report》 https://irma.nps.gov/DataStore/FileSource/Get/2188442?filename=yose_gri_rpt_view.pdf#page=53 明确瀑雾冰晶随流合为浆、局部阻滞累积成暂时堆积并改变水向；同报告页28说明近冰点湍流结细晶和实际安全风险： https://irma.nps.gov/DataStore/FileSource/Get/2188442?filename=yose_gri_rpt_view.pdf#page=28 ；NPS Frazil Ice https://www.nps.gov/yose/planyourvisit/frazilice.htm?vm=r 说明低温、较高水流下的瀑雾结冰并漂下溪流。全文检索 冰浆、frazil、针状冰、悬浮冰晶、冰晶溪流、雪泥、冰沙、冰泥、河水冰晶等；近邻 lift-trapped-material-delayed-release 为举重物时脚下雪泥被带起的释放；fx-1482 为圆饼海冰片独立抬落；fx-1306 为过冷水触结晶面的扩展冰花；无细冰晶浆顺溪聚散、局部卡点增厚和水缝绕流的组合。仅原稿指定阻滞才编写；原创数字例未实拍，不接触实地冰浆。
