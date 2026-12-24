@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 485 条、场景特效 493 条、纯特效 489 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 485 条、场景特效 494 条、纯特效 490 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -160,3 +160,14 @@
 ### fx-1467（纯特效）｜海冰盐流管
 - Testón-Martínez 等，实验论文 [Experimental modelling of the growth of tubular ice brinicles from brine flows under sea ice](https://tc.copernicus.org/articles/18/2195/2024/index.html)，The Cryosphere 18（2024），DOI 10.5194/tc-18-2195-2024。已打开正文，图1–2为自然海冰下冰管及机制，图4–5、7–9记录冷流外围先形成薄壁、增长和加厚，图3为窄空间不能形成正常管形的反例。仅移用其可见空间关系与过程，不抄实验参数或使用受限素材；无实际生成或成片验证。
 - 全F及A–D检索冰下、海冰、冰锥、冰管、空心结晶、盐流、卤水。fx-1378 为薄冰表面向上生长的霜花，过冷水接触既有晶面扇形冰花为液面触点平面扩展，并非冷盐流外围三维中空冰管向下持续生长，故不同。另查卷浪状风切云已存在fx-1445、磁响应液面尖峰已存在fx-1291，明确剔除而非同义重发。
+
+## B102 新增专项资料依据
+
+仅为来源核证及原创场景方法，不代表实拍或模型选用。
+
+### fx-1468（纯特效）｜高空红色精灵
+- NASA Science [A Gigantic Jet Caught on Camera](https://science.nasa.gov/science-research/heliophysics/a-gigantic-jet-caught-on-camera-a-spritacular-moment-for-nasa-astronaut-nicole-ayers/) 原始机构观测与项目科学说明已打开：红色精灵常在雷暴高空独立出现，和云顶向上贯通的巨大喷流不同；[NASA SVS 2012原始拍摄说明](https://science.nasa.gov/svs/elusive-red-sprite/) 核实短至毫秒级。仅借鉴自然现象的可见高度、因果和闪现边界，未使用图像、未实拍。
+- 已查全F及A–D：红色精灵、sprite、闪电、云顶、云上、高空、雷暴等；fx-1142 云内雷光显云体形态、fx-964 高空冰幕受落雷、fx-1061山缘绿色闪电非此类与云顶之间保留暗区的独立短辉。
+### fx-1469（场景）｜深海有机絮雪
+- NOAA [Snowstorm Under the Sea](https://oceanexplorer.noaa.gov/expedition-feature/19gulfofalaska-logs-aug1/) 原始2019年科考参与者说明及录像记录，及 [What is marine snow?](https://oceanexplorer.noaa.gov/ocean-fact/marinesnow/) 官方自然事实记录均打开，验证有机絮团下沉、团聚、生物利用、密度与海流影响。不复制原影像或正文，仅迁移水中三维颗粒的观察与灯光关系；未实拍。
+- 全F及A–D检索海雪、marine snow、海底浮粒、有机碎屑、下沉、滤食、悬浮颗粒等。区别于 fx-1231 流道荧光示踪的涡流和稀释、fx-1183 潮水浮藻发光、fx-1390 空气中雪烟、既有水底泥沙和碎屑受力；本条是沉降有机团粒作为原生水下环境层次，不靠搅起底泥或自发光。
