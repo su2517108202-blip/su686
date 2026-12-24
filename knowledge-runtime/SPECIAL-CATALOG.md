@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 485 条、场景特效 497 条、纯特效 493 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 485 条、场景特效 498 条、纯特效 494 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -204,3 +204,14 @@
 ### fx-1475（纯特效）｜冰内滞留气泡
 - USGS原始科考照片及说明 [Methane bubbles trapped in thermokarst lake ice](https://www.usgs.gov/media/images/methane-bubbles-trapped-thermokarst-lake-ice) 已打开，8–17行确认冬季气泡陷于热融湖的冰中；同机构实际科考报道 [EROS Aids in Surveys of Greenhouse Gas-emitting Arctic Lakes](https://www.usgs.gov/news/eros-aids-surveys-greenhouse-gas-emitting-arctic-lakes) 8–14行确认可从透明冰下观察不透明圆斑。仅迁移固体内部静态圆斑的视觉与观察层次，反光视差为原创表现建议，不复制图或文字、不涉及气体处理或点燃、不声称实拍。
 - 查F全库关键词冰泡、冰下气泡、冻湖、气泡封存、圆斑；fx-020 冻湖底古城显现属于透视显形非冻冰内气泡；fx-1306 接触结晶为动态冰花；fx-1378 霜花在冰表生长；fx-1392 盐壳水镜与fx-1467 冰下冷盐流外围中空冰管均不同。另查双折射发现 fx-1275 已覆盖故弃。
+
+## B106 新增专项资料依据
+
+仅为来源核证及原创场景方法，不代表实拍或模型选用。
+
+### fx-1476（场景）｜深海高盐水聚成水下湖
+- NOAA 2018 实际下潜原始科考日志，科研人员 Adam Skarke [A Waterfall Under the Sea](https://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1803/logs/apr27/welcome.html)，66–74 行：深海底低洼浓盐水、白色贝壳、浅褐色斜坡及深色沉积条纹，明确区分观测流痕与推断流路；高密度卤水可沿海底流入地形洼地。另见 NOAA [Brine Pool 2014 expedition photo](https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20200917/) 59–60 行和 [2017 expedition photo](https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20200720/) 59 行，另一个池中岛屿、碳酸盐岩及池缘生物。只迁移嵌套液体空间和可辨流痕，非复刻影像，未实拍。
+- 检查1475条原始库。fx-1059 地下盐海反灯影非海中分层，fx-1360 两河在同一水平汇口水色分界非密度使液体在海床低洼保持独立层，fx-1467 冷盐流结冰管非浓卤水聚池。现有雪卷已由fx-1376覆盖，弃掉此轮雪卷候选。
+### fx-1477（纯特效）｜色素波在体表分区传播
+- 研究团队第一手发布 [Passing clouds in cuttlefish](https://www.mpg.de/8336540/colour-waves-cuttlefish)，116–125行说明体表色素细胞、暗带叠加静态底纹、四个传播分区及独立方向；同时工作的分区同拍同步，功能仍不明。原始论文 Laan et al. 2014 [Behavioral Analysis of Cuttlefish Traveling Waves and Its Implications for Neural Control](https://www.sciencedirect.com/science/article/pii/S096098221400743X) 摘要及讨论公开索引可核相同机制，DOI 10.1016/j.cub.2014.06.027。PubMed索引可见研究摘要，直开浏览器验证 https://pubmed.ncbi.nlm.nih.gov/25042589/ 。原研究和实验者官方报告互证。仅迁移体表非发光色素变化、稳定底纹及运动方式为原创数字视觉示例。
+- 查全1475条体表、皮肤、色素、乌贼、变色龙、暗带、色带、行进纹、波形等关键词。fx-1307 虹膜符辉随瞳孔收放、fx-1448 悬球物理摆动产生群体行波错觉、fx-1440 已绘荧光暗纹由外部激发可见均不同；不是实体、照明变化或发光纹。
