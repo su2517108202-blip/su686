@@ -566,6 +566,7 @@
 - **适用场景**：原著已经交代两人得到同类成果（或同一人物先后得到相近成果），明示其中一人此刻在想差一点获得的更高资格，另一人想到的是差一点失去眼下所得，并因此对既成结果作出不同反应与下一步选择；二者当前真实权益未必不同 → [当前所得一样，保住人物各自想到的未发生结果](#s148-counterfactual-reference-boundary-after-same-outcome)
 - **适用场景**：原著已经建立人物针对一项临时目标的明确行动意图及其触发条件，任务确实完成、人物已经获知该动作不再需要执行，随后在另一项正常事务中再次遇到原有提示，并且原著明确这次错误重做及其后果 → [旧任务已经结束，旧提示却让人物误做一次旧动作](#s149-finished-intention-cue-erroneously-repeats-action)
 - **适用场景**：原著已交代人物实际经历或观察过的事件，事后又接触与该事件相关但不正确的细节，下一次关于同一事件的复述真的采用了该错误信息，并造成原有的判断、办事或关系后果 → [事后听来的一项错误细节混进复述，保留它怎样进入人物的说法](#s150-postevent-misinformation-reported-without-replacing-event)
+- **适用场景**：原著已写明人物因某项露怯、失误、衣着异常或出格发言而高估自己在旁人眼中的显眼程度，并因此改变接下来的行动；原稿同时交代部分在场者实际关注的事、真正注意到该失误的人或之后有限的澄清 → [人物以为人人都注意到自己的窘事，让原稿中各个见证人真正注意到的事说话](#s151-overestimated-self-salience-versus-witness-attention)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -12281,6 +12282,25 @@
 
 <!-- end:s150-postevent-misinformation-reported-without-replacing-event -->
 
+<a id="s151-overestimated-self-salience-versus-witness-attention"></a>
+### 人物以为人人都注意到自己的窘事，让原稿中各个见证人真正注意到的事说话
+
+**何时选用。** 原著已写明人物因某项露怯、失误、衣着异常或出格发言而高估自己在旁人眼中的显眼程度，并因此改变接下来的行动；原稿同时交代部分在场者实际关注的事、真正注意到该失误的人或之后有限的澄清。适用于带有窘迫感的生活戏、职场戏、轻喜剧或人物成长戏，不用于否定原作确有的群体嘲弄、霸凌、公开问责或声誉损失。
+
+**写法。** 专业技法：聚光灯效应（Spotlight Effect）的主观显著性与见证人实际注意分层。先确定原文中已经公开发生的那项具体失误或外表变化，参加场合的人谁实际看见、各自在做什么、主角估计哪些人注意到了自己，分别保留事实与人物判断。将主角的窘迫落实在原定的回避、掩饰、解释或迟疑动作上，不借全员停下工作、齐刷刷转头、恶意笑声等未经原稿支持的反应替他证实估计。保留原作中个别已知旁观者继续处理原事、针对确实注意到的细节作回应、或在后续对话交代其关注点的具体行为，使该场原本的他人任务与主角的困窘同时成立；不因某人继续工作就断言他没有看到失误。原稿有实际核对、误会解除或新的选择时，只在对应节点更新人物估计；还没有查明的观众态度仍保持未定。可迁移实写：「虚构社区读书会故事中，志愿者搬书时按原稿蹭上粉笔字，衣襟留下半个白色号码。他看到后把夹在身侧的登记册挪到胸前，原定递交的书单没有立即交出去，因为原作明确写他认定在场人都已经注意到白字，怕被大家当成不熟悉工作。另一位志愿者依原稿继续按作者名单找漏登记的书，主持人正在核对借阅编号；邻桌同伴原本看到衣襟上的白字，私下递给他一张纸巾。保留这些独立任务和实际帮助，不把整屋人都写成在看他，也不把递纸巾写成认定他失职。后场原作安排主持人回头催交书单并说明此前一直在核对编号，主角才确认主持人当时的关注点，擦去白字、递交书单。若原稿有另外两人的取笑或未查实的反应，分别保留，不让一句澄清代替全场的真实知情范围。」在A阶段写成原有事件、人物实际估计、可见的任务和行动变化，不新增解释性群戏或规定镜头时长。
+
+**原创例。** 志愿者衣襟蹭到白字，误把自己的困窘当成全场焦点，迟交登记单；同伴确实看见并递纸巾，主持人原本忙着核对书号，到真正催交时才交代其注意点。人物据原稿更新估计，不能由此推断所有人都没看见。
+
+**反例。** 若原著明确全场因失误停下活动、主持人当众点名、有人发出评价，不能把真实的社会后果改写成主角多想；若旁观者只是没有出声，也不足以证明他未曾注意或没有任何判断；若主角自知失误，但原作没有夸大别人是否注意的判断和相应后续行动，不要为了套用方法新增这种窘迫。
+
+**验收。** 能从改编稿区分一次真实失误、主角如何估计他人的关注程度、他真正改变的一项行动、其他人物各自有依据的关注或回应；后续核实仅改变已有证据可以支持的部分。剧本没有因人物尴尬便擅自增加群体围观，也没有把确有的嘲弄和问责删掉。
+
+**边界。** Gilovich、Medvec、Savitsky 2000年在服饰图案辨认和小组讨论实验中观察到参与者常高估自身服饰或发言在他人眼中的显著性。Savitsky、Epley、Gilovich 2001年另在四项研究中发现人们常过分担心别人对社交失误的负面评价；注意到了什么与如何评价是不同的问题。这里只将其转化为剧本中对人物主观估计、已知见证人注意与真实后果的区分，不从实验判断个别现实人物的心理或要求所有原稿误会都必须消失，不声称已验证成片效果。
+
+[出处与证据边界](#source-s151-overestimated-self-salience-versus-witness-attention)（核查用）
+
+<!-- end:s151-overestimated-self-salience-versus-witness-attention -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -15752,6 +15772,11 @@
 ### 事后听来的一项错误细节混进复述，保留它怎样进入人物的说法
 
 **原始证据** Elizabeth F. Loftus、David G. Miller、Helen J. Burns，Semantic integration of verbal information into a visual memory，Journal of Experimental Psychology: Human Learning and Memory 4(1), 19–31 (1978)，DOI 10.1037/0278-7393.4.1.19；研究摘要 https://pubmed.ncbi.nlm.nih.gov/621467/ ，作者所在校方论文档案 https://bpb-us-e2.wpmucdn.com/faculty.sites.uci.edu/dist/c/571/files/2024/08/LoftusMillerBurns_StopYield_JEP-HLM78.pdf 。机制边界：Maria S. Zaragoza、J. W. Koshmider III，Misled subjects may know more than their performance implies，Journal of Experimental Psychology: Learning, Memory, and Cognition 15(2), 246–255 (1989)，DOI 10.1037/0278-7393.15.2.246；原研究摘要 https://pubmed.ncbi.nlm.nih.gov/2522514/ 。剧团道具箱为原创情境，不复制实验材料。
+
+<a id="source-s151-overestimated-self-salience-versus-witness-attention"></a>
+### 人物以为人人都注意到自己的窘事，让原稿中各个见证人真正注意到的事说话
+
+**原始证据** Thomas Gilovich、Victoria Husted Medvec、Kenneth Savitsky，The spotlight effect in social judgment: an egocentric bias in estimates of the salience of one's own actions and appearance，Journal of Personality and Social Psychology 78(2), 211–222 (2000)，DOI 10.1037/0022-3514.78.2.211，原研究摘要 https://pubmed.ncbi.nlm.nih.gov/10707330/ ，作者任职高校论文档案 https://hub.williams.edu/science/wp-content/blogs.dir/72/files/RS00html/RS00-FACULTY.html ；Kenneth Savitsky、Nicholas Epley、Thomas Gilovich，Do others judge us as harshly as we think? Overestimating the impact of our failures, shortcomings, and mishaps，Journal of Personality and Social Psychology 81(1), 44–56 (2001)，DOI 10.1037/0022-3514.81.1.44，原研究摘要 https://pubmed.ncbi.nlm.nih.gov/11474724/ ，作者研究档案 https://www.nicholasepley.com/publications?2b1c8f61_page=2 。读书会情境为原创，不复制实验材料。
 
 ## 退库存档（不参与选用）
 
