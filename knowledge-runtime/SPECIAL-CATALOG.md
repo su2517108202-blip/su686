@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 487 条、场景特效 505 条、纯特效 498 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 487 条、场景特效 507 条、纯特效 498 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -270,3 +270,10 @@
 
 - fx-1489：残存照影法片重现同一虚像而缩窄可见取向：独立核对B137 raw A678/B582/C602/D564/F1488=3914条、3914唯一ID，未将D的镜像专项重复计数；自建中文2–3字TF-IDF全文余弦，另按全息/全像/存影/照影/残片/视角等机制检索。近邻s72-returned-object-incomplete-components为归还物缺件状态而非光像，s88-curved-transparent-optical-image-boundary为即时透镜折像，fx-1462多建筑承面纹段仅特定视点拼合，fx-1458是透反合成异处已有光形，fx-1262是柱纹板切换不同图像，fx-1274相向双镜多次反像；定向复读fx-149存影抽离、fx-283碑上受照旧影局部、fx-285双镜各有独立内容空缺、fx-1461旋筒相位图、fx-059实体碎片修复，均非分布式记录局部重现原尺度旧像且观察角/细节受限。实际打开Schnars、Falldorf一手原文https://www.light-am.com/en/article/doi/10.37188/lam.2022.028 （2022）L91–93,201–207,285–306，确认有限孔径分辨率下降及实验图8–10从同一记录边部读同一物不同小角度像；独立打开Ohio State托管Christopher Outwater、Van Hamersveld原著https://www.asc.ohio-state.edu/kagan.1/holography/links/book.html 第三章L257–267，明确同一旧物原尺度与观察窗缩窄以及部分部位不可视；UCSB Physics128原教材https://web.physics.ucsb.edu/~phys128/experiments/holography/HolographyFall06.pdf （PDF印刷页6，Activity I–II，本次网页提取L123–140，作者行号为另提取版）核视差、分布信息与破片观察边界。原虚构照影法器已具有分布记录、部分调用及原唤影动作才可迁移，不承诺任意残片全角度或恢复未记录信息，不新增真实制作参数、情节能力、隐秘事件或修复。场面具体可执行，原尺度深度与缺片物态都不变；原稿未实拍。字段最长203字、各线索最大15字及各2条；官方published_video临时内存校验旧1488+新2合计1490通过，无实际分配稳定ID或仓库修改。
 - fx-1490：单面法带绕行一周使随面标记反向而轨路不断：独立核对B137全3914条/唯一ID3914；全文2–3字TF-IDF加语义复读及定向检索莫比乌斯/莫比厄斯/单面/不定向/半扭/定向翻转/一周两周复位等。近邻fx-1173是符叶绕自身轴的正反观察，fx-089空间闭环返同塔但不重置时间，fx-257朝向翻面反照，s88-two-sided-object-distinct-reader-knowledge是双面道具两人认知差，s89-one-sided-ability-traversal-reverse-position是同一界面两向穿过结果不同，fx-076同纹转移，s73-route-distance-not-site-relocation是路程改变但地物不移动，均无理想单面薄曲面同一中心线绕行后切向不变而横向翻转、再一周恢复的定向搬运。独立查UW–Madison原展项https://www.physics.wisc.edu/ingersollmuseum/exhibits/mechanics/mobiusstrip/ L30–49与79–88单面半扭连续性；Nykamp原互动稿https://cse-docker-mathinsight-prd-01.cse.umn.edu/moebius_strip_not_orientable L20–29逐圈沿带连续搬运法向反向；Open University原教学https://www.open.edu/openlearn/science-maths-technology/mathematics-statistics/surfaces/content-section-3.2 L195–216图56实际沿中心闭曲线搬运不对称标记，回到同位置时沿途方向仍同、横向已倒；Berkeley设计者https://people.eecs.berkeley.edu/~sequin/moebius/moebius.html The Moebius Property L24–33明确数学薄面与有厚度构筑物区别。候选局限原已有单面闭合、贴面标记与方向异象，不创造重力/空间门/传送或时间重置，不强迫第二圈，真实前进轴与人物/环境固定参照保持，描述背向是局部朝镜方向而非另立第二面。只提供数字虚构画面，无现实制作或实拍。字段最长228字、线索最长16字及每类2条；官方published_video临时内存校验旧1488+新2合计1490通过，无实际分配稳定ID或改仓。
+
+## B139 新增专项资料依据
+
+仅为来源核证及原创专项技法，不代表实拍或模型选用。
+
+- fx-1491：同高密林的冠羞缝随风微合又显露互补冠缘：Putz 等1984实地论文（静风互补、风中相碰、并非唯一机制、漏光条件）https://repository.si.edu/bitstream/handle/10088/17792/serc_Putz_etal_1984_AmMidlNat_112_24_28.pdf ；van der Zee 等2021原论文（表面三维互补）https://pmc.ncbi.nlm.nih.gov/articles/PMC8557382/ ；Markham 与 Fernández Otárola 2020真实研究数据 https://datadryad.org/dataset/doi%3A10.5061/dryad.34tmpg4hk 。独立全库3924唯一ID逐字检索、2/3-gram两套TF-IDF及实际最近邻fx-1256、fx-1210、fx-359、fx-1347等已人工对照，不重复，场景写法合格。原作者已将第三项作者姓名纠正为出版商及原始数据共同确认的 Mauricio Fernández Otárola，复核仅修改该姓名，正文SHA不变，来源SHA更新；证据可核 https://onlinelibrary.wiley.com/doi/abs/10.1111/btp.12877 。
+- fx-1492：封闭长湖单节点涌荡时两端水线反相往复：Greeson 1971 USGS 72-139 正式原始湖泊水位观测 p60/对应PDF75页显示单节点纵向振荡约2.4小时且两端分属升降、两岸幅度可不同，实际下载核过PDF https://pubs.usgs.gov/of/1972/0139/report.pdf ；NOAA驻波机制和时间尺度 https://oceanservice.noaa.gov/facts/seiche.html ；USGS码头2021-06-13全天实际厘米级水位重复曲线 https://www.usgs.gov/media/images/plot-yellowstone-lake-level-june-13-2021-showing-a-repeating-seiche-wave 。独立全3924唯一ID全文2/3-gram TF-IDF与关键词，近邻fx-321、fx-1483、fx-422、fx-1180、d-continuation-fluid-rest-respects-wet-dry-line、receded-waterline-wet-mark、fx-976机制不同。正确区分湖盆反相驻波与单向水量变化、局部波形叠加，不缩短真实周期、仅按已有时序显示。用正式手册渲染器对旧1490条和新增2条只读合并校验，1492行的固定schema、名称/别名唯一性和线索格式均通过；不宣称实际模型选读或实拍。
