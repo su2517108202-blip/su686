@@ -567,6 +567,7 @@
 - **适用场景**：原著已经建立人物针对一项临时目标的明确行动意图及其触发条件，任务确实完成、人物已经获知该动作不再需要执行，随后在另一项正常事务中再次遇到原有提示，并且原著明确这次错误重做及其后果 → [旧任务已经结束，旧提示却让人物误做一次旧动作](#s149-finished-intention-cue-erroneously-repeats-action)
 - **适用场景**：原著已交代人物实际经历或观察过的事件，事后又接触与该事件相关但不正确的细节，下一次关于同一事件的复述真的采用了该错误信息，并造成原有的判断、办事或关系后果 → [事后听来的一项错误细节混进复述，保留它怎样进入人物的说法](#s150-postevent-misinformation-reported-without-replacing-event)
 - **适用场景**：原著已写明人物因某项露怯、失误、衣着异常或出格发言而高估自己在旁人眼中的显眼程度，并因此改变接下来的行动；原稿同时交代部分在场者实际关注的事、真正注意到该失误的人或之后有限的澄清 → [人物以为人人都注意到自己的窘事，让原稿中各个见证人真正注意到的事说话](#s151-overestimated-self-salience-versus-witness-attention)
+- **适用场景**：原作已经交代一个事件的结果、人物曾听到的错误原因，以及他后来确实收到并理解了更正，却仍在推断新的问题或选择下一步行动时沿用了已被否定的旧原因 → [错误因果已被撤回，人物仍据它作出下一项判断](#s152-corrected-causal-claim-still-guides-next-inference)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -12301,6 +12302,25 @@
 
 <!-- end:s151-overestimated-self-salience-versus-witness-attention -->
 
+<a id="s152-corrected-causal-claim-still-guides-next-inference"></a>
+### 错误因果已被撤回，人物仍据它作出下一项判断
+
+**何时选用。** 原作已经交代一个事件的结果、人物曾听到的错误原因，以及他后来确实收到并理解了更正，却仍在推断新的问题或选择下一步行动时沿用了已被否定的旧原因。适合调查、家庭误会、组织协作等有实际关系或行动后果的段落；不是其他角色尚未收到更正，也不是由作者替人物补一段不存在的偏见。
+
+**写法。** 专业技法：持续影响效应（Continued Influence Effect）的纠错后因果推断。把原本已发生的结果、先前报道的原因、对该原因的明确撤回与人物此刻的下一项判断分开写；保留他已接收更正的行动或应答依据，使接下来的错误推断不能被误看成没有收到消息。只用原作确有的后续行为表现他仍在依赖旧解释，不复现旧原因仿佛它是客观事实。若原作直到后来才提供能够解释同一结果的另一项原因，就让那个原有证据与结果的联系真正出现，再承接角色原本发生的做法改变；仅有一条否定证据时不代填真因，也不另加顿悟。可迁移实写：「虚构社区演出故事中，访客到门口找不到名字，最初有人说领票桌漏做了登记。负责人随后亲见回单齐全、确认此前说法已被撤回，仍按原作拦住下一批来客要他们到领票桌再登记一次；志愿者因此重复了原本已做过的工作。直至原作后场，他看到入口比对的是前一天的名单，现场人员按当日清单立即核对到来客姓名，他才将入口核对改为取当天名单，恢复原作规定的接待顺序。」原作若没有最终改法，停在更正之后仍沿用旧因果的真实选择及其已知后果，不补结果或给所有人安排同样反应。
+
+**原创例。** 门口确有姓名查不到的情况，早先漏登说被明确撤回；负责接待的角色仍要求来客重新登记，直到原著交代前日名单造成核对偏差，才改变自己的安排。更正已接收与其事后推断能否正确是两件事。
+
+**反例。** 若原作仅说更正没有送到另一个角色，对方不知道新消息而继续旧行动，应当保留传达范围而非此方法；若后续坚持是一项明确的借口、策略或仍存在的合理怀疑，照原著保留真实动机，不将之强判成认知偏误。仅有原说法被否定，不能编出另一个真实原因。
+
+**验收。** 观众能从改编稿分别判断最初结果是什么、旧解释何处被撤回、角色何时实际获得更正、他此后依据旧因果做了哪一项原有推断或决定、造成什么原有后果。若后场确有另一原因，能分清证据、旧解释被替代与角色真正改变行动的时点；未获证的真因、未定的态度仍保持未定。
+
+**边界。** Johnson 与 Seifert 1994年的文本理解实验发现，在特定故事材料中，信息已遭更正仍可能参与后续推断，特别是当它曾组织过事件的因果关系时；提供另一项可信的因果解释可减少该影响，不保证消除。Laurent 等2023年以一组法语参与者复核了原研究实验1A的现象，没有因此证实所有更正方式或所有人都会出现此效应。此处仅将其转换为改编中角色确知更正、后续推断、已知事件与行动后果的分离写法；不诊断人物、不假定认知机制、不声称成片实证。
+
+[出处与证据边界](#source-s152-corrected-causal-claim-still-guides-next-inference)（核查用）
+
+<!-- end:s152-corrected-causal-claim-still-guides-next-inference -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -15777,6 +15797,11 @@
 ### 人物以为人人都注意到自己的窘事，让原稿中各个见证人真正注意到的事说话
 
 **原始证据** Thomas Gilovich、Victoria Husted Medvec、Kenneth Savitsky，The spotlight effect in social judgment: an egocentric bias in estimates of the salience of one's own actions and appearance，Journal of Personality and Social Psychology 78(2), 211–222 (2000)，DOI 10.1037/0022-3514.78.2.211，原研究摘要 https://pubmed.ncbi.nlm.nih.gov/10707330/ ，作者任职高校论文档案 https://hub.williams.edu/science/wp-content/blogs.dir/72/files/RS00html/RS00-FACULTY.html ；Kenneth Savitsky、Nicholas Epley、Thomas Gilovich，Do others judge us as harshly as we think? Overestimating the impact of our failures, shortcomings, and mishaps，Journal of Personality and Social Psychology 81(1), 44–56 (2001)，DOI 10.1037/0022-3514.81.1.44，原研究摘要 https://pubmed.ncbi.nlm.nih.gov/11474724/ ，作者研究档案 https://www.nicholasepley.com/publications?2b1c8f61_page=2 。读书会情境为原创，不复制实验材料。
+
+<a id="source-s152-corrected-causal-claim-still-guides-next-inference"></a>
+### 错误因果已被撤回，人物仍据它作出下一项判断
+
+**原始证据** Hollyn M. Johnson、Colleen M. Seifert，Sources of the Continued Influence Effect: When Misinformation in Memory Affects Later Inferences，Journal of Experimental Psychology: Learning, Memory, and Cognition 20(6), 1420–1436 (1994)，DOI 10.1037/0278-7393.20.6.1420；第二作者公开的原研究全文及结论 https://www.researchgate.net/publication/232501255_Sources_of_the_Continued_Influence_Effect_When_Misinformation_in_Memory_Affects_Later_Inferences 。Victor Laurent、Thierry Kosinski、Stéphane Rusinek，I know it's false, but I keep thinking as if it were true: A replication study of Johnson and Seifert’s (1994) continued influence effect，Acta Psychologica 241, 104094 (2023)，DOI 10.1016/j.actpsy.2023.104094，出版者原研究摘要 https://www.sciencedirect.com/science/article/pii/S0001691823002706 。社区演出情境为原创，非研究实验复现。
 
 ## 退库存档（不参与选用）
 
