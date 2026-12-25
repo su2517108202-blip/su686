@@ -564,6 +564,7 @@
 - **适用场景**：原著明确存在两个以上群体成员各自不认同某项惯例，却把其他成员在公开场合的顺从误读为真心认同，因而继续维持同一项集体做法；后续关系或事件又确实受这一误判影响 → [互相误判的群体不要写成真正共识](#s146-mutual-norm-misperception-perpetuates-public-choice)
 - **适用场景**：原著明确某人正在专注监测、分类或核对一项任务，同时可视范围内真实出现了他不曾预期的另一件事；原著确认他未经察觉便继续原任务或按旧认知决定，且漏察影响后续情节 → [眼前的意外没被察觉，保留人物正在完成的任务](#s147-visible-unexpected-event-missed-during-monitoring)
 - **适用场景**：原著已经交代两人得到同类成果（或同一人物先后得到相近成果），明示其中一人此刻在想差一点获得的更高资格，另一人想到的是差一点失去眼下所得，并因此对既成结果作出不同反应与下一步选择；二者当前真实权益未必不同 → [当前所得一样，保住人物各自想到的未发生结果](#s148-counterfactual-reference-boundary-after-same-outcome)
+- **适用场景**：原著已经建立人物针对一项临时目标的明确行动意图及其触发条件，任务确实完成、人物已经获知该动作不再需要执行，随后在另一项正常事务中再次遇到原有提示，并且原著明确这次错误重做及其后果 → [旧任务已经结束，旧提示却让人物误做一次旧动作](#s149-finished-intention-cue-erroneously-repeats-action)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -12241,6 +12242,25 @@
 
 <!-- end:s148-counterfactual-reference-boundary-after-same-outcome -->
 
+<a id="s149-finished-intention-cue-erroneously-repeats-action"></a>
+### 旧任务已经结束，旧提示却让人物误做一次旧动作
+
+**何时选用。** 原著已经建立人物针对一项临时目标的明确行动意图及其触发条件，任务确实完成、人物已经获知该动作不再需要执行，随后在另一项正常事务中再次遇到原有提示，并且原著明确这次错误重做及其后果。适用于有任务交接、程序变更、平凡生活差错或人物自身失误推动情节的场面；不同于未完成的愿望重新被唤起，也不同于收到新命令后合理重复。
+
+**写法。** 专业技法：已完成前瞻记忆意图的误执行（Prospective Memory Commission Error）。从整集原文分辨三个事实层次：原任务进行期间哪一个具体信号要求主角做哪项动作；任务确已终止且人物知道无需再做的原有交账证据；后续信号再次出现时他正在进行什么已经改变的正事。压缩旧工作时保留一处实际信号与动作的对应，以及结束通知或实际完成状态，不把它剪成仍未交账的任务。随原著进入不同目标的下一场，让同一个已见过的信号在新的语境里出现，再保留人物真实做出的旧动作与本不该发生的结果；不新增外部命令、不把旧任务写成重新生效。人物按原作何时察觉、是否修正及接下来如何承担造成的后果，就在后面兑现。可迁移实写：「虚构印刷工坊故事中，校样时主管约定蓝菱形标记的纸页进入复核托盘；装订员见标就把该页放进去。校样已结束，托盘清空，所有稿纸复核完毕，主管原稿明确告知接下来按页码直接装订、蓝菱形已不表示待复核。正式装订过程中，装订员翻到仍留下旧标记的一页，下意识又把它放进复核托盘，然后继续装订。交付前按原著清点时发现页码断档，原本已经完成复核的那一页仍单独躺在托盘里。装订员认出自己沿用了停用的旧操作，再按原著处理缺页及交付进度。」把原任务真实结束、旧信号重现、新任务中的错误动作和后果串成完整事件，不以解释失误的内心独白代替实际缺页，不强加瞬时动作、固定镜头或新的情节障碍。
+
+**原创例。** 校样期间蓝菱形曾提示暂扣复核；校样完成后，原样纸标记仍在，却不再是指令。原作者写明装订员错误地再次扣留该页，正式册因此缺页；纠正从发现真实缺页和旧托盘里的稿纸开始。
+
+**反例。** 若上一次复核尚未完成，人物看到旧标后继续复核是有效的未完任务；若第二次确实收到新通知需要重审，或原著明确人物有意扣留纸页追求另一目的，则不是无效旧意图的误执行。仅有动作相似而没有旧任务结束、再次遇到旧提示及真实错误的依据，不擅自写成记忆问题。
+
+**验收。** 观众不看原著也分得清原工作已经完成、同一标记为何不再要求旧动作、人物为何在另一项工作中产生真实的重复差错，以及这次差错如何改变后续进度。查找因果不能依赖后来突然增加的命令或补写一次此前未出现过的信号。若原著未揭示具体心理机制，只写可见的错误延续与结果，不替角色下诊断。
+
+**边界。** 不是用心理学概率推定所有人物必然失误，只用于原稿已给出完成/撤销状态、已知旧提示与错误重复的叙事。2013年 Scullin、Bugg 的受控前瞻记忆实验中，明确告知任务已经结束后重现旧提示，仍观察到误执行，且结果支持自发提取已完成意图的可能性；2019年 Schaper、Grundgeiger 在强制延迟响应等条件下仍观察到错误，质疑瞬时反应未能被抑制是必需机制的说法。故本条不固定潜意识、迟钝、年龄、疲劳或动作反应速度为必然原因，也不声称研究验证了影视改编成效。
+
+[出处与证据边界](#source-s149-finished-intention-cue-erroneously-repeats-action)（核查用）
+
+<!-- end:s149-finished-intention-cue-erroneously-repeats-action -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -15702,6 +15722,11 @@
 ### 当前所得一样，保住人物各自想到的未发生结果
 
 **原始证据** Victoria Husted Medvec、Scott F. Madey、Thomas Gilovich，When Less Is More: Counterfactual Thinking and Satisfaction Among Olympic Medalists，Journal of Personality and Social Psychology 69(4), 603–610 (1995)，DOI 10.1037/0022-3514.69.4.603，原论文 https://persweb.wabash.edu/facstaff/hortonr/articles%20for%20class/medvec%20and%20others%20medalists.pdf ；见603–604页结果参照区分及第605–608页三项研究、讨论。补充边界：Mark S. Allen 等，Happiness and counterfactual thinking at the 2016 Summer Olympic Games，Journal of Sports Sciences 37(15), 1762–1769 (2019)，DOI 10.1080/02640414.2019.1592803，原研究摘要 https://pubmed.ncbi.nlm.nih.gov/30907245/ ；William M. Hedgcock 等，Counterfactual thinking and facial expressions among Olympic medalists: A conceptual replication of Medvec, Madey, and Gilovich's (1995) findings，Journal of Experimental Psychology: General 150(6), e13–e21 (2021)，DOI 10.1037/xge0000992，原研究摘要 https://pubmed.ncbi.nlm.nih.gov/33166162/ 。仅迁移既成结果、原稿已经支持的不同参照类别、情绪及后续行动之间的叙事联系；展览故事完全原创。
+
+<a id="source-s149-finished-intention-cue-erroneously-repeats-action"></a>
+### 旧任务已经结束，旧提示却让人物误做一次旧动作
+
+**原始证据** Michael K. Scullin、Julie M. Bugg，Failing to Forget: Prospective Memory Commission Errors Can Result from Spontaneous Retrieval and Impaired Executive Control，Journal of Experimental Psychology: Learning, Memory, and Cognition 39(3), 965–971 (2013)，DOI 10.1037/a0029198；原研究摘要 https://pubmed.ncbi.nlm.nih.gov/22799284/ ，作者所属大学档案 https://profiles.wustl.edu/en/publications/failing-to-forget-prospective-memory-commission-errors-can-result/ 。机制边界：Philipp Schaper、Tobias Grundgeiger，Commission errors with forced response lag，Quarterly Journal of Experimental Psychology 72(10), 2380–2392 (2019)，DOI 10.1177/1747021819840583；原研究摘要 https://pubmed.ncbi.nlm.nih.gov/30862247/ 。印刷工坊例为原创的叙事迁移，未复制论文实验素材。
 
 ## 退库存档（不参与选用）
 
