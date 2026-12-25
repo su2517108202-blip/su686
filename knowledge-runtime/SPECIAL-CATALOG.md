@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 489 条、场景特效 509 条、纯特效 502 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 491 条、场景特效 509 条、纯特效 502 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -305,3 +305,10 @@
 
 - fx-1499：曲面与平面透明件贴合处的牛顿环反射干涉：独立核实Harvard实际原讲演记录 https://sciencedemonstrations.fas.harvard.edu/presentations/newtons-rings （L30–39/63–72：两内界面反射、薄气层、真正接触暗心、首亮带近白及后继色彩、环半径平方根规律）；本机实际取University of Colorado Boulder原演示 https://physicslabs.colorado.edu/demos/optics/interference/thin-films/newtons-rings/ （实际反射暗心、半径增大环距变小、不同波长不同半径及真实观测图描述）与UMass原目录 https://courses.umass.edu/plecprep/optics/6d3010.html （改变间距时图案变化）。原稿仅适用原已有近接曲面/平面和实际反射观察，保留已有背景光、几何和接面动作，白光才彩纹，非接触/透射/镀层不强求暗心；不新增操作或光源。独立核B142全部28载荷字节/SHA、全3958唯一ID四查询2/3/4gram TF-IDF及机制关键词（f-review-independent.log），实际读近邻fx-1184膜自身厚度虹彩、fx-1321夹气银反泡移、fx-1439触近全反射逸光、fx-1230固体应力偏振、fx-976及fx-1426交叠波干涉、fx-1493固液谱选择等，均非实体曲平接面薄气层反射等厚环，未实质重复。正式原renderer只读内存1500条全字段、ID与分类索引通过。仅数字创作，无实际生成。
 - fx-1500：流致双折射液经既有圆柱障碍显出偏振观察光纹：独立核Moss/Rothstein 2010 JNNFM原论文作者机构可读全文 https://www.ecs.umass.edu/mie/faculty/rothstein/pub_files/JNNFM2010v165p1505_1515.pdf#page=2 （§3.2 L234–260；Fig.4–6 L242–298，交叉偏振观察方向区别剪切与拉伸区域，前停滞区及柱后亮纹，柱后延展及材料响应差异）；该PDF本机TLS错误但网页原论文全文实际读通，另作者机构同源版本 https://people.umass.edu/jpr/pub_files/JNNFM2010v165p1505_1515.pdf#page=2 与出版者原摘要 https://www.sciencedirect.com/science/article/pii/S0377025710002107 核书目。实际取ETH Lane/Rode/Rösgen作者原研究记录 https://hdl.handle.net/20.500.11850/492916 （原摘要实验与光学偏振测量），以及独立下载作者论文原PDF https://www.research-collection.ethz.ch/server/api/core/bitstreams/844ce047-74c7-4ed8-8e54-44ce842f9b3b/content （p1摘要、p2引言、结果与讨论：随机取向、流动定向、真实几何及历史影响）。原稿明确仅原各向异性组分、透明流道、柱体与既有偏振视图，流态/光程/偏振方向共同决定亮暗，条纹不是速度箭头、自发光或染料，原材料确有响应才延展或松弛，保持原圆柱与动作，不新增设备或破裂。独立全3958唯一ID四查询2/3/4gram TF-IDF、机制关键词与近邻全文：fx-1230固体应力彩纹、fx-1275双折射晶体双像、fx-1231荧光示踪、fx-1246方向性高光、fx-1494聚合物损伤白化、fx-1493固液谱选择、fx-1261真实混合发光等均区别液体流动取向的偏振透光纹，no重复。28载荷SHA及正式原renderer内存1500条字段、连续ID、索引通过。仅数字视觉，无付费生成。
+
+## B144 新增专项资料依据
+
+仅为来源核证及原创专项技法，不代表实拍或模型选用。
+
+- fx-1501：六楔法环的闭链翻面：独立实际下载OIST作者机构原PNAS论文 https://oist.repo.nii.ac.jp/record/1001/files/Schonke-2019-Single%20degree%20of%20freedom%20everting.pdf （独立PDF SHA同作者，原刊90页Classical Kaleidocycles段与Fig.2 Upper确认K6六全等四面体、周期翻面显不同实体面、三重对称与完整翻面对相邻碰撞的条件）；实际取得OIST研究者原采访 https://www.oist.jp/news-center/press-releases/m%C3%B6bius-kaleidocycles-sensational-structures-practical-applications （正文区分经典六三棱锥和新非定向闭链）。原稿不提供原论文的实体尺寸或建造法，只将已设可翻环转换成虚构数字视觉，法环整体姿位与实体局部朝向独立，保相邻关系、符面、原光色，停在原末态；明确非任意全等棱体能连续翻面，既无武器或人物额外操作，也无新增能力。独立验证28载荷bytes/SHA、3966唯一ID完整2–4gram TF-IDF两核心和两全文查询、机制关键词和实际近邻原文；fx-1490单面法带定向反转、fx-1495独立三环整体联结解除、fx-1496双视同体曲缘、fx-692整体空心三角转向、fx-1173单符叶翻面、fx-793单矿片转亮、fx-1463分别转角固定骨架、s140条板门与旋转道具单件连续不重复本法。正式原renderer1502条内存全字段/连续ID/分类索引通过，文本最大278字、cue最大15字。无实际成片声明。
+- fx-1502：双菱法纹的非周期同边续接：独立实际下载Roger Penrose原刊1979 PDF https://web.ma.utexas.edu/users/radin/Pentaplexity.pdf （SHA同作者、原刊36页Figs.13–15及另一对四边形段，适宜匹配规则才限制两菱形形成非周期铺图），核Bielefeld数学研究项目原始页面 https://tilings.math.uni-bielefeld.de/substitution/penrose-rhomb/ （Info正文明确同一块砖的弧应连接相邻砖的弧，匹配规则确保非周期铺砌）。原稿以已有合法图案边标显隐/续接，宽窄双形同边长、共边完整、旧位置朝向保留、有限画面不声称证明无穷，不承诺任意局部摆放可延展；仅原已许可阵纹及动作时使用，未复制来源具体图案或新增剧情、操作或能力。独立核28载荷bytes/SHA及全3966唯一ID，全文2–4gram TF-IDF两机制两完整稿、关键词及实际近邻逐读，fx-435原菱砖解冻、fx-831四角电闪、fx-859错时光斑扫退、fx-867符边回纹推进、fx-1496异视轮廓、fx-001独立阵形归位、s140互补图底镶嵌、s137石纹配图及surface-reaction-trails-source-with-a-limit既有表面反应和continuous-pen-stroke-over-cut连续未完成笔划，均非双菱边标匹配非周期构图。正式原renderer1502条字段、连续ID、分类索引内存校验通过，文本最大263字，cue最大15字，纯虚构数字效果、无实拍声明。
