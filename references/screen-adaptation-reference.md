@@ -554,6 +554,7 @@
 - **适用场景**：原作的双方并非一直针锋相对：商定一项共同任务时，在若干真实提议或行动上确实一致，直到其中一项具体决定或条件出现，原先自然合作的节奏才变为核对、质疑或拒绝 → [真正的共识推进到第一项分歧才转向](#s138-genuine-agreement-to-first-dissent)
 - **适用场景**：原作人物已经取得一项对自己重要的好结果，主动把这个消息分享给特定的人；情节真正要体现的是听者是否理解这件事对分享者的意义，以及分享者据其实际回应如何继续与对方相处 → [报喜之后的回应也是关系行动](#s139-positive-event-response-is-relational-action)
 - **适用场景**：原作中人物谈起一项自己的困难或目标，明知对方在场却不希望对方接管，或不愿将交谈变成单方接受指导 → [共享经验帮助对方自行解题](#s139-subtle-support-own-judgment-through-shared-experience)
+- **适用场景**：原作较早已经建立一个角色自己的未决目标，中间却完整展开他本人另一件具有独立目标的事，之后角色确实返回较早的目标 → [让间隔情节后的具体行动重新唤起旧目标](#s140-backgrounded-goal-reactivated-by-purposeful-action)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -12059,6 +12060,23 @@
 
 <!-- end:s139-subtle-support-own-judgment-through-shared-experience -->
 
+<a id="s140-backgrounded-goal-reactivated-by-purposeful-action"></a>
+### 让间隔情节后的具体行动重新唤起旧目标
+
+**何时选用。** 原作较早已经建立一个角色自己的未决目标，中间却完整展开他本人另一件具有独立目标的事，之后角色确实返回较早的目标。间隔段并非早先任务的持续操作，也不需要每场都口述旧目标；压成短剧时容易把最后的行动写得像突然产生的新动机，或反复让他提醒观众早先的计划。
+
+**写法。** 专业技法：背景化目标的行动再激活（Goal Reactivation）。先从原文区分一开始的目标及其可识别对象、间隔段的独立目标、以及之后哪一个真实行动重新推进旧目标；确认旧目标未实现、未取消且在此时仍可执行。中间一段按照自身因果和当事人的真实选择写完，不反复插入对早先计划的心理说明；再进入原作已经存在的旧目标相关地点、对象或人时，优先保留角色真正启动的、能按最初目标理解的特异性行动。如果隔了太多信息导致只靠该行动无法识别，保留最短的一项原有具体对象或关系提示，而不是重播整个前情。可迁移实写：「清早，车站工作人员在公告栏看见晚间老车票展览的开放安排，决定下班后去找自己出生那年本地车站的票样。白天他独立处理一次失物认领，把失物依原情节还给失主，完成当日工作。到晚间，同事走向常坐的回家站台，他依原作走向展厅，把展柜内那一年份的票样逐张核对。眼前真实进行的选择与开头的具体个人目标吻合；无需中插反复想起票样的画面或再声明自己的计划。」不同叙事目标依各自因果成立，旧目标在实际执行时获得重新呼应，而非把间隔内容偷偷改写成对早先目标的准备。
+
+**原创例。** 虚构站务员日初得知展览开放，计划去寻找特定年份的票样；失物事件是他当天真正的工作任务，与参观无关。两件事之间只有角色身份连贯，不必强配物件转手或同一操作的进度；原情节先完成失物归还，后再表现他在展厅实际搜寻。若原来还有临时闭馆的转折，则要继续保留这项阻碍及其真实后续选择。
+
+**验收。** 删除间隔场里所有无关的旧动机复述后，观众仍可分别说明角色白天为何处理失物、夜间为何去展厅；两个目标、执行行为与先后状态不混淆。返回的动作或原有对象足以指向开头具体目标，不是通用走路、发呆或任意停顿。若旧目标实际被放弃而后因新事实改变，则改编必须先交代改变的事实，不能把它写成无故持续。
+
+**边界。** 与跨场接回仍在进行的同一事务不同，这里同一角色中途处理真正独立的另一目标；与未履约承诺约束新任务不同，旧目标并不需要决定中间行动；与改变原有完成路径不同，这里先后存在分别有意义的两项目标。没有原先目的和后来真实对应行动时，不为追求呼应新增道具、心愿或完成结果，不硬套固定间隔时长。实验只测文本理解，不能声称任何镜头长度或配景已经证实有效。
+
+[出处与证据边界](#source-s140-backgrounded-goal-reactivated-by-purposeful-action)（核查用）
+
+<!-- end:s140-backgrounded-goal-reactivated-by-purposeful-action -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -15470,6 +15488,11 @@
 ### 共享经验帮助对方自行解题
 
 **原始证据** Maryhope Howland、Jeffry A. Simpson，原始研究《Getting in Under the Radar: A Dyadic View of Invisible Support》，Psychological Science 21(12), 1878–1885 (2010)，DOI 10.1177/0956797610388817，https://pubmed.ncbi.nlm.nih.gov/21097721/ ；Yuthika U. Girme、Nickola C. Overall、Matthew D. Hammond，原始研究《Facilitating Autonomy in Interdependent Relationships: Invisible Support Facilitates Highly Avoidant Individuals’ Autonomy》，Journal of Family Psychology 33(2), 154–165 (2019)，DOI 10.1037/fam0000488，https://pubmed.ncbi.nlm.nih.gov/30730184/ ，作者公开补充材料 https://supp.apa.org/psycarticles/supplemental/fam0000488/FAM-2018-1444_Suppl.pdf 第3–4页 VISCS行为编码原则及 OSM Table 1，明确间接性为必要观察特征、弱化供受双方角色差异和借共享经验拓宽认识是具体可能表现；第5–6页补充讨论也说明某些人可能更需要明确可见支持。这里只转为有原稿依据的关系动作写法，不从相关性声称人人必然受益。展馆例原创、未实拍。
+
+<a id="source-s140-backgrounded-goal-reactivated-by-purposeful-action"></a>
+### 让间隔情节后的具体行动重新唤起旧目标
+
+**原始证据** J. S. Huitema、S. Dopkins、C. M. Klin、J. L. Myers，《Connecting Goals and Actions During Reading》，Journal of Experimental Psychology: Learning, Memory, and Cognition 19(5), 1053–1060 (1993)，DOI 10.1037/0278-7393.19.5.1053，作者原始研究摘要 https://pubmed.ncbi.nlm.nih.gov/8409848/ ，实验1–3观察后来动作与早先背景化目标的一致性影响读时，实验3的间隔内容还包含另一目标；Tracy Linderholm、Morton Ann Gernsbacher、Paul van den Broek、Lana Neninde、Rachel R. W. Robertson、Brian Sundermier，《Suppression of Story Character Goals During Reading》，Discourse Processes 37(1), 67–78 (2004)，DOI 10.1207/s15326950dp3701_4，作者原刊稿 https://gernsbacherlab.org/wp-content/uploads/LabWebsiteUploads/3-Research/2-LanguageComprehension/Papers/Linderholm_Story_Character_Reading_DiscP_2004.pdf ，第69–73页的目标条件与探测词实验、第73–75页结果及讨论，旧目标的可及性会随新目标引入或原目标再提而变化。此处将文字叙事研究转为原稿已有目的与后续具体行动的改编原则，不作影视实测或固定因果保证；站务员例原创、未实拍。
 
 ## 退库存档（不参与选用）
 
