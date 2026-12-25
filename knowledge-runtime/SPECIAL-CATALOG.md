@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 499 条、场景特效 518 条、纯特效 519 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 499 条、场景特效 518 条、纯特效 521 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -396,3 +396,10 @@
 - fx-1534：云雾下视的反日彩环围绕观察者投影：WMO International Cloud Atlas, Glory §3.2.3.4: https://cloudatlas.wmo.int/en/glory.html；WMO Photometeors associated with Clouds §2.5.1.6: https://cloudatlas.wmo.int/photometeors-associated-with-clouds.html
 - fx-1535：背日天空的反曙暮光束向反日点收拢：WMO International Cloud Atlas, Crepuscular rays §3.2.3.11.4: https://cloudatlas.wmo.int/crepuscular-rays.html；WMO 1973图册例证（云影实际上平行而观察呈放射）：https://cloudatlas.wmo.int/docs/wmo_407_en-v2.pdf#page=204
 - fx-1536：背日地平的地影和玫紫曙暮光弧：WMO International Cloud Atlas, Twilight arch §3.2.3.11.2: https://cloudatlas.wmo.int/zh-hans/twilight-arch.html；NASA Science, What's Up: April 2021: https://science.nasa.gov/resource/whats-up-april-2021-video/；NASA APOD实地影像，Earth Shadow over Damavand: https://science.nasa.gov/image-article/apod-2017-april-14-earth-shadow-over-damavand/
+
+## B156 新增专项资料依据
+
+公开来源仅用于事实核证与原创数字视觉技法迁移，不表示新作品已经选用或实拍。
+
+- fx-1537：同一二向色片分别显出反射色与透射色：一手来源：Edmund Optics 自有光学器件产品族技术说明 45° Reflective Dichroic Color Filters，https://www.edmundoptics.com/f/45-reflective-dichroic-color-filters/12836/ 。读取标题下技术说明 L48–54、Coating Curves 入口 L58/76；具体红波段反射产品 https://www.edmundoptics.com/p/25mm-diameter-45deg-red-dichroic-filter/7286/ （光学性质与指定反射带、透射其他可见波段说明）。关联一手产品总说明 https://www.edmundoptics.com/c/dichroic-filters/1344/ 。实际制造商为特定斜入射条件的器件规定反射一个波段、透过其余波段，从入射、反射、透射的不同光路产生可分辨的色分离。其给出的高透/反比例属于特定产品设计，不推广。绝非要求制作或调试光学仪器，不使用功率、安装角度操作、制造参数；从现象转化为纯视觉送拍。
+- fx-1538：主观暗适应时红与蓝绿材质相对明度改变：一手来源 1：Stuart Anstis, The Purkinje rod-cone shift as a function of luminance and retinal eccentricity, Vision Research 42 (2002) 2485–2491, DOI 10.1016/S0042-6989(02)00267-5。原作者实验室所存论文全文 https://quote.ucsd.edu/anstislab/files/2012/12/2002-The-Purkinje-rod-cone-shift.pdf ，本地读回PDF SHA a3944c2b4d6a8e7e78a630aab0b9ec654fc796fe59e4224c2abc29e4d5a2e597；全文§1.1（p2486–2487）明确比较不同适应亮度、视网膜偏心下蓝/红相对光效率而不研究适应随时间改变；§2/3、图3（p2488–2489），3名受试者已适应相应亮度后以运动零点比较相对亮度，蓝对红的相对敏感度随偏心、低照适应条件改变。PubMed https://pubmed.ncbi.nlm.nih.gov/12445842/ L43–46 可独立核验。小样本与实验条件，不把函数或具体阈值套到视频。；一手来源 2：Uta Wolfe & Nasim Ali, Dark Adaptation and Purkinje Shift: A Laboratory Exercise in Perceptual Neuroscience, Journal of Undergraduate Neuroscience Education 13(2), 2015, A59–63。原期刊全文 https://www.funjournal.org/wp-content/uploads/2015/09/june-13-59.pdf ，公开网页回读第1页（暗适应时间受既往照度、时长、视网膜位置等影响；阈值适应曲线与视杆视锥转换）、第2页（红/蓝相对明度与全暗视觉丧失色觉）、第3–4页（课堂实测暗适应灰阶阈值随时间、红蓝色片适应前后比较，个体差异）；索引 https://pubmed.ncbi.nlm.nih.gov/25838803/ ，全文 https://pmc.ncbi.nlm.nih.gov/articles/PMC4380301/ 的材料方法可对照。论文有时间过程证据但不是逐秒色彩曲线，不能把Anstis实验说成时间曲线或强行给出完整适应所需秒数；不同材质和照明未必逆转亮度排序。
