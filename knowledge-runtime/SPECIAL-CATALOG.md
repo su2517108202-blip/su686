@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 487 条、场景特效 507 条、纯特效 498 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 487 条、场景特效 507 条、纯特效 500 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -277,3 +277,10 @@
 
 - fx-1491：同高密林的冠羞缝随风微合又显露互补冠缘：Putz 等1984实地论文（静风互补、风中相碰、并非唯一机制、漏光条件）https://repository.si.edu/bitstream/handle/10088/17792/serc_Putz_etal_1984_AmMidlNat_112_24_28.pdf ；van der Zee 等2021原论文（表面三维互补）https://pmc.ncbi.nlm.nih.gov/articles/PMC8557382/ ；Markham 与 Fernández Otárola 2020真实研究数据 https://datadryad.org/dataset/doi%3A10.5061/dryad.34tmpg4hk 。独立全库3924唯一ID逐字检索、2/3-gram两套TF-IDF及实际最近邻fx-1256、fx-1210、fx-359、fx-1347等已人工对照，不重复，场景写法合格。原作者已将第三项作者姓名纠正为出版商及原始数据共同确认的 Mauricio Fernández Otárola，复核仅修改该姓名，正文SHA不变，来源SHA更新；证据可核 https://onlinelibrary.wiley.com/doi/abs/10.1111/btp.12877 。
 - fx-1492：封闭长湖单节点涌荡时两端水线反相往复：Greeson 1971 USGS 72-139 正式原始湖泊水位观测 p60/对应PDF75页显示单节点纵向振荡约2.4小时且两端分属升降、两岸幅度可不同，实际下载核过PDF https://pubs.usgs.gov/of/1972/0139/report.pdf ；NOAA驻波机制和时间尺度 https://oceanservice.noaa.gov/facts/seiche.html ；USGS码头2021-06-13全天实际厘米级水位重复曲线 https://www.usgs.gov/media/images/plot-yellowstone-lake-level-june-13-2021-showing-a-repeating-seiche-wave 。独立全3924唯一ID全文2/3-gram TF-IDF与关键词，近邻fx-321、fx-1483、fx-422、fx-1180、d-continuation-fluid-rest-respects-wet-dry-line、receded-waterline-wet-mark、fx-976机制不同。正确区分湖盆反相驻波与单向水量变化、局部波形叠加，不缩短真实周期、仅按已有时序显示。用正式手册渲染器对旧1490条和新增2条只读合并校验，1492行的固定schema、名称/别名唯一性和线索格式均通过；不宣称实际模型选读或实拍。
+
+## B140 新增专项资料依据
+
+仅为来源核证及原创专项技法，不代表实拍或模型选用。
+
+- fx-1493：固液折射率选择性匹配使透光与侧向散射呈异色：独立核实庆应义塾大学作者原文摘要及2022年完整出版信息 https://www.keio.ac.jp/en/researcher/100011406/published-papers/ （原论文记录L198–207：开孔聚合物膜浸液后选择透过匹配波段、散射产生色彩，温度及固液折射率可改变匹配颜色）；ACS原摘要 https://pubs.acs.org/doi/abs/10.1021/acsapm.2c01230 及庆应原论文记录 https://keio.elsevierpure.com/en/publications/control-in-coloration-and-estimation-of-the-refractive-index-by-p/ 的检索内容一致；另Friedrich-Alexander大学作者论文原PDF https://open.fau.de/server/api/core/bitstreams/eb9c83d1-c5d4-48f2-afdd-4c20837c4857/content （Fig17、Fig22–24、结论）核实粒填固液材料光源轮廓在相应光路下为匹配波长的色彩、散射与源距及观察方向有关，机构原始摘要 https://cris.fau.de/publications/200854738/ 同证。原稿将色例与真实材料结果区分，有原始照明、入射源、透光方向、侧向散射、适用条件与无条件不变色反例；未固定精确互补色，不凭空加光源。独立全3933唯一ID全文2–4gram TF-IDF及机制关键词检索（f-review-independent.log），读近邻fx-1441、fx-1488、fx-644、fx-1200、fx-1232、fx-1425、fx-977、fx-1241：分别衍射、定向吸收、棱镜分色、调光、温敏底色、双侧光染雾和染料透色，均非同一固液复合介质折射率相合通道的透射及散射色差。正式渲染器全部1494条模拟验证，字段合规，未真实生成。
+- fx-1494：半透明聚合物发生实质拉伸损伤后局部应力白化：独立研读Pawlak公开原研究 https://pmc.ncbi.nlm.nih.gov/articles/PMC3602635/ （Fig9–11和结论，L317–336：PE拉伸微空穴的光散射、颈缩段同一处反照较白与透射较暗；应力释放后晶相复原与白化不等同），原Polymer实验论文 https://www.sciencedirect.com/science/article/abs/pii/S0032386197856170 （L29–55：Liu等1997，实际拉伸iPP试样中有白化及类似银纹形态、也有屈服后仍透明的试样）。原稿只选原设材料真实有此损伤的场景，局部同形变、乳白与失透不强加同步、原定不可恢复损伤才继承白痕，不用白度推具体缺陷或强度，也不新增断裂。独立全3933唯一ID全文2–4gram近邻和关键词复核逐读fx-1230、fx-1184、fx-993、fx-1276、fx-1337、fx-1473、fx-726、fx-786及medium-changes-first-visible-material-cue、fx-097：各为偏振应力彩纹、膜厚干涉、网格回弹、受力发光、封存气泡、玻璃崩解、釉层脱壳、雾夹层、状态转化或亮痕，均非普通光下局部真实损伤内部散射变化与透反差。正式渲染器1494条模拟格式通过；未实际生成。
