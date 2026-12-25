@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 491 条、场景特效 509 条、纯特效 502 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 491 条、场景特效 511 条、纯特效 502 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -312,3 +312,10 @@
 
 - fx-1501：六楔法环的闭链翻面：独立实际下载OIST作者机构原PNAS论文 https://oist.repo.nii.ac.jp/record/1001/files/Schonke-2019-Single%20degree%20of%20freedom%20everting.pdf （独立PDF SHA同作者，原刊90页Classical Kaleidocycles段与Fig.2 Upper确认K6六全等四面体、周期翻面显不同实体面、三重对称与完整翻面对相邻碰撞的条件）；实际取得OIST研究者原采访 https://www.oist.jp/news-center/press-releases/m%C3%B6bius-kaleidocycles-sensational-structures-practical-applications （正文区分经典六三棱锥和新非定向闭链）。原稿不提供原论文的实体尺寸或建造法，只将已设可翻环转换成虚构数字视觉，法环整体姿位与实体局部朝向独立，保相邻关系、符面、原光色，停在原末态；明确非任意全等棱体能连续翻面，既无武器或人物额外操作，也无新增能力。独立验证28载荷bytes/SHA、3966唯一ID完整2–4gram TF-IDF两核心和两全文查询、机制关键词和实际近邻原文；fx-1490单面法带定向反转、fx-1495独立三环整体联结解除、fx-1496双视同体曲缘、fx-692整体空心三角转向、fx-1173单符叶翻面、fx-793单矿片转亮、fx-1463分别转角固定骨架、s140条板门与旋转道具单件连续不重复本法。正式原renderer1502条内存全字段/连续ID/分类索引通过，文本最大278字、cue最大15字。无实际成片声明。
 - fx-1502：双菱法纹的非周期同边续接：独立实际下载Roger Penrose原刊1979 PDF https://web.ma.utexas.edu/users/radin/Pentaplexity.pdf （SHA同作者、原刊36页Figs.13–15及另一对四边形段，适宜匹配规则才限制两菱形形成非周期铺图），核Bielefeld数学研究项目原始页面 https://tilings.math.uni-bielefeld.de/substitution/penrose-rhomb/ （Info正文明确同一块砖的弧应连接相邻砖的弧，匹配规则确保非周期铺砌）。原稿以已有合法图案边标显隐/续接，宽窄双形同边长、共边完整、旧位置朝向保留、有限画面不声称证明无穷，不承诺任意局部摆放可延展；仅原已许可阵纹及动作时使用，未复制来源具体图案或新增剧情、操作或能力。独立核28载荷bytes/SHA及全3966唯一ID，全文2–4gram TF-IDF两机制两完整稿、关键词及实际近邻逐读，fx-435原菱砖解冻、fx-831四角电闪、fx-859错时光斑扫退、fx-867符边回纹推进、fx-1496异视轮廓、fx-001独立阵形归位、s140互补图底镶嵌、s137石纹配图及surface-reaction-trails-source-with-a-limit既有表面反应和continuous-pen-stroke-over-cut连续未完成笔划，均非双菱边标匹配非周期构图。正式原renderer1502条字段、连续ID、分类索引内存校验通过，文本最大263字，cue最大15字，纯虚构数字效果、无实拍声明。
+
+## B145 新增专项资料依据
+
+仅为来源核证及原创专项技法，不代表实拍或模型选用。
+
+- fx-1503：密度内波显出交替海面粗滑光带：独立实际打开UCSD Scripps作者机构原刊全文 https://airsea.ucsd.edu/wp-content/uploads/sites/10/2021/08/2021_Lenain_Pizzo-Journal_of_Physical_Oceanography.pdf#page=2 ，摘要及原刊2736页Fig.1确认2017年Point Sal实测内波诱发流调制短表面波，形成粗滑带；长涌方向可另于短风波及内波，部分实测有泡沫集中。另独立核NASA原2016观测说明 https://science.nasa.gov/earth/earth-observatory/waves-above-and-below-the-water-87519/ 第276–281行，说明高位反光区光滑浅亮、粗糙散射深暗及非水面巨浪；NASA原STS98影像 https://science.nasa.gov/earth/earth-observatory/internal-waves-strait-of-gibraltar-1224/ 第260–264行确认地形折绕与明暗取决于太阳/地球/观察位几何。原稿把机制写成C/D可复用的贴水连续粗滑纹与反光角依赖，保原长涌、岸线、视点、原剧情，明确无对应条件则不用、可反差反转、不是发光、油膜、水色差、巨浪灾害或新能力。独立逐项读3974唯一ID，2–4gram TF-IDF全文及机制查询、关键词实质近邻；fx-1476高盐池、fx-372潮洞透蓝、fx-992水下焦散、fx-1183浮藻发光、fx-1487斯涅尔窗、fx-1405溪底苔色、fx-1447片晶竖光带/其他照明等均不同。B144 V2 28载荷bytes/SHA全一致，正式renderer内存1504条全字段连续ID与3类索引通过，最大候选文本230字、线索12字。无实际成片声明。
+- fx-1504：风成雪脊的贴地斜光纹理：独立打开Studinger等原始同行评议实测全文 https://tc.copernicus.org/articles/14/3287/2020/ ，图2与3.1第329–348行核同一区域自然色低角光图像的实体雪脊亮面短影、主脊平行长期平均主风、局部次要相交方向可反映历史季节风向；3次测量资料另见第369–373行，同一段3日重复测量无显著整体变化。独立开NSIDC附NOAA Fred Walton原照片 https://nsidc.org/learn/cryosphere-glossary/sastrugi 确认风成雪纹尺度复杂度可变、常平行主风。原稿固定地貌/现有地标与人物落脚、原机位及侧阳光真实局部阴影，与原本有的瞬态飞雪分层；没有多期风证据不强加交织，也不把脊纹当瞬时测风或雪刃消融、冰山、规则栅栏、冰挤压或云层漂移，不规定时间窗、不添剧情。独立全3974唯一ID、2–4gram TF-IDF全文及机制检索/关键词逐读近邻；fx-1376滚动空心雪卷、fx-1498干寒阳光消融雪峰、fx-1390瞬时旗形雪烟、fx-1406雪粒晶闪、fx-1014天窗雪帘、fx-513纸灯遮远雪山、fx-1478岩壁蜂窝风化孔、fx-1453尘旋扫痕及C通用地标切换非风成实体定向雪脊。B144 V2 28载荷bytes/SHA一致；正式renderer1504条内存全字段及连续编号和3类索引通过，候选最大文本230字、线索12字，无实拍声明。
