@@ -145,6 +145,8 @@
 - **适用场景**：原著以喜剧或荒诞为主要叙事风格，开头需要建立观众对笑料尺度、主要角色与世界规则的预期；直接改成设定讲述或随机插入不相干冷笑话都会丢失喜剧的辨识度 → [喜剧开场要在主角的行动里兑现本剧的笑法](#s133-opening-comic-action-promises-tone)
 - **适用场景**：原文确有一场在演练、角色扮演或特殊用途场所进行的真实行动，最初仅让观众接触室内事件，稍后才交代这是什么场所，人物并不一定有同样的认知疑问；揭晓场所会重释刚才的言行，而不是仅补一处背景地名 → [借一次离场揭晓此前未明示的场所身份](#s135-reverse-entrance-reveal-place-context)
 - **适用场景**：原作一条话意清楚、当场并不反常的消息，只对某位拥有额外私人经历或约定的人具有特殊意义，他随即出现有情节作用的情绪或行动变化；观众原本要等后文才得知这一私人关联 → [已知的普通消息为何使一个人突然改变行动](#s136-ordinary-answer-reveals-private-significance-later)
+- **适用场景**：系统流开局，原文初次给出任务、金手指或规则，并且本场已经有角色面临的实际困境；其余系统说明可以后移。 → [系统首次出现：一条规则立刻改变选择](#system-a-first-contract-need-before-panel)
+- **适用场景**：系统文明确面板／提示只对指定宿主、绑定对象或拥有权限者可见，而观众必须读到其中真正推动剧情的信息。 → [仅宿主可见的系统面板：守住知情边界](#system-a-private-hud-perception-boundary)
 
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
@@ -279,6 +281,12 @@
 - **适用场景**：原文有先发现问题、再调查辨认、最后处理的连续几场，情节的核心其实是人物之间一次认错、信任或决策变化，而非逐步展示所有调查过程；短篇改编需要减少完整进出场，却仍要保住已知事实、转折何以发生及其结果 → [合并连续场次时，保住真正改变关系的那一拍](#s134-collapse-adjacent-scenes-keep-dramatic-turn)
 - **适用场景**：原作连续铺设一个观众和主角都想见到的结果，经过多次实质阻碍才终于达成；紧接着另有新事件，而改编容易从达成一瞬直接跳到新冲突，令前面积累的期待没有情绪落点 → [悬念真的解开后，保住人物亲历结果的释放拍](#s135-suspense-payoff-experience-before-next-conflict)
 - **适用场景**：原作里两名熟悉同一规程的人必须交流一次已经执行但效果异常的工作，原文的专业流程信息又是观众看懂为何改换办法的必要条件；银幕时间容不下重复工序，也无需让老搭档突然装作新手提问 → [熟手汇报常规办法为何没得出预期结果](#s136-shared-procedure-exposition-through-unexpected-outcome)
+- **适用场景**：原文有系统任务启动、目标计数、失败尝试、个人或团队共享进度，改编要压缩多次执行但不能把无效行为计入完成。 → [任务进度：只记录实际符合条件的行动](#system-a-task-progress-count-valid-event)
+- **适用场景**：系统任务达成，原文区分可领奖、已经领取、实际获得道具或余额，或背包容量使奖励尚未交付。 → [任务奖励：达成、领取和到账不是一回事](#system-a-reward-entitlement-claim-settlement)
+- **适用场景**：原作正向积累经验或属性达到门槛，使等级或境界改变并实际开放某项能力、权限或可做之事。 → [升级兑现：把阈值、权限和新用法拍成一条因果](#system-a-level-threshold-unlock-action-payoff)
+- **适用场景**：原稿有虚构抽签、抽奖、随机宝物选择、礼包揭晓，且明确当次是否启动、可用次数、结果和物件是否取得。 → [系统抽奖：只承接原作一次真实结算](#system-a-random-draw-single-confirmed-outcome)
+- **适用场景**：原稿中同一任务回执、等级提示、奖励通知可能多次查阅或重复显示，而实际进度或领取事件已发生一次。 → [通知重复出现：不把提示次数当作事件次数](#system-a-system-message-repeat-not-event-replay)
+- **适用场景**：原文的经验、积分、道具计数或属性值对本集选择构成约束，压缩叙事需要保留前后真实数值和单位。 → [原文数字：让账户变化接到可见结果](#system-a-resource-balance-keep-original-units)
 
 <a id="route-a3"></a>
 ### A3｜对白、人物关系与可见反应
@@ -569,6 +577,11 @@
 - **适用场景**：原著已写明人物因某项露怯、失误、衣着异常或出格发言而高估自己在旁人眼中的显眼程度，并因此改变接下来的行动；原稿同时交代部分在场者实际关注的事、真正注意到该失误的人或之后有限的澄清 → [人物以为人人都注意到自己的窘事，让原稿中各个见证人真正注意到的事说话](#s151-overestimated-self-salience-versus-witness-attention)
 - **适用场景**：原作已经交代一个事件的结果、人物曾听到的错误原因，以及他后来确实收到并理解了更正，却仍在推断新的问题或选择下一步行动时沿用了已被否定的旧原因 → [错误因果已被撤回，人物仍据它作出下一项判断](#s152-corrected-causal-claim-still-guides-next-inference)
 - **适用场景**：原著中一位长期离开或从未在本集现身的人仍通过已留下的空间布置、物件、惯例或关系影响当下，而在场人物对这些遗留事物的处理并不相同 → [人不在场，他留下的做法仍在改变现时人物的决定](#s153-absent-character-legacy-changes-present-choice)
+- **适用场景**：原文在接受委托、确认启用或发动能力前明确有消耗、损失、放弃资格等代价，剧本要保住选择而非机械完成任务。 → [系统代价：先让主人公知情，再真实支付](#system-a-cost-before-activation-commit)
+- **适用场景**：原文中金手指已经持有某项能力，却受冷却、资源、场地或前置条件限制，剧情依此产生困境。 → [已解锁仍不能用：让发动限制决定选择](#system-a-owned-ability-limited-activation)
+- **适用场景**：系统给出多个可选任务、兑换方案、职业或路线，原作人物做了确定选择，或明确暂未确认。 → [系统选项：只让已选分支改变世界](#system-a-explicit-selected-branch-only)
+- **适用场景**：原文中系统能以声音交互、宿主也有内心独白或外部对白，且可听范围或发声身份会影响信息揭晓和人物反应。 → [系统声与心声分开：发声者、听者和实际反应](#system-a-system-voice-not-host-or-inner-monologue)
+- **适用场景**：原文有积分兑换、背包合成、凭证门槛、系统商店或资格检查，剧情依赖条件是否满足或原物是否被消耗。 → [兑换条件：持有凭证不等于扣掉凭证](#system-a-requirement-is-not-resource-consumption)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -722,6 +735,10 @@
 - **适用场景**：原作明确人物将稳定的日常、仪式或连续手艺视为值得专注的生活方式，而不是令人厌倦、等待挣脱的困境；这些日常本身表达角色的价值观，短篇改编既需保存这种选择，也要防止机械照搬每一次全过程而拖慢节奏 → [珍视重复日常，以熟悉的前后状态省略中段](#s99-affirmative-routine-skip-familiar-middle-keep-care)
 - **适用场景**：原稿明确人物珍视一项长期积累的成果，它不可完整取回，而人物依然具有继续进行这项活动的能力或后来重新取得真实条件；本集结尾的情节转折是人物选择重新开始，并非真正恢复旧成果 → [旧成果确实失去时，以重新开始而非奇迹复原完成转折](#s100-restart-new-work-with-old-result-still-lost)
 - **适用场景**：小说有两条以上反复交叉却不完全同步的情节线，或同一真实时刻因地理位置而呈现不同昼夜；读者从文字得知各线分别在何时，而短剧直接把两场排列在一起容易使观众误以为紧邻发生、时间推进等长 → [交叉叙事切回不同地方时，保住各线独立的时点](#s137-crosscut-independent-local-story-time)
+- **适用场景**：系统流里本次升级、限时增益、持续状态或减益并存，跨场或跨集要延续原稿真实的失效与保留。 → [临时加成消失：基础属性和增益分账](#system-a-buff-expiry-base-vs-current)
+- **适用场景**：连续制作的小说系统流存在任务进度、等级、能力、资源、道具、奖励状态或剩余次数，下一集使用上一集成果。 → [跨集系统状态：上一集真实末态接到下一次选择](#system-a-episode-ledger-exact-numbers-and-state)
+- **适用场景**：原文明确读档、复活、重置房间或系统轮回，并且只有部分身体、记忆、道具、任务或已消耗资格被恢复。 → [复活与重置：只恢复原设那一层状态](#system-a-respawn-what-restores-what-does-not)
+- **适用场景**：原文的系统计时任务、能力冷却或倒计时有明确起算、暂停、截止或再次可用条件，且影响事件先后。 → [限时任务：保真实起算、暂停与过期状态](#system-a-countdown-start-expire-not-montage-reset)
 
 ## 影视改编案例正文
 
@@ -12341,6 +12358,329 @@
 
 <!-- end:s153-absent-character-legacy-changes-present-choice -->
 
+<a id="system-a-first-contract-need-before-panel"></a>
+### 系统首次出现：一条规则立刻改变选择
+
+**何时选用。** 系统流开局，原文初次给出任务、金手指或规则，并且本场已经有角色面临的实际困境；其余系统说明可以后移。
+
+**写法。** 专业技法：按本集正在发生的麻烦筛选第一次系统信息，只提前交理解当下决定所需的触发条件、可用能力或代价；原文若已让角色尝试普通办法，就保有真实尝试与失败；若只有困境，就直接演既有困境而不另添试错。原文系统提示到来后，让人物按新信息改变下一步真实行动。没有当场可兑现结果则保住等待结果的悬念，不编造即时成功。可迁移实写：先呈现【当前普通办法的困境】；【系统原提示，仅含此处必要规则】出现，人物辨认能不能使用、需不需要付出；转向【原文接下来真正发生的行动】，留下原稿暂未解释的功能。
+
+**验收。** 观众知道人物为何现在需要系统，读懂本次规则如何改变其决定；移走提示后行为因果应有缺口，其他说明未丢失必要前因。
+
+**边界。** 不要自创开场危机、免费赠送新能力、伪造教程角色、把系统界面首现规定成实体浮窗。若原文本来以系统声开场且悬念有价值则沿用。
+
+**原创例。** 假设原文：老旧站台快关闭，程舟原通行章在闸门识别区被退回，系统首次提示可用一张旧票兑换临时准入。影视改编：程舟按在闸门识别区的章被退回。他掏出最后一张旧票，系统文字只提示这一项兑换。程舟本来要往出口走，停下，改去原设的兑换点；仍未兑现，不提前拍进站。
+
+**反例。** 开场连念十几项功能、职业、等级上限和商店说明，然后让他直接站进站台，观众不知道哪条规则实际改变进场行为。
+
+[出处与证据边界](#source-system-a-first-contract-need-before-panel)（核查用）
+
+<!-- end:system-a-first-contract-need-before-panel -->
+
+<a id="system-a-task-progress-count-valid-event"></a>
+### 任务进度：只记录实际符合条件的行动
+
+**何时选用。** 原文有系统任务启动、目标计数、失败尝试、个人或团队共享进度，改编要压缩多次执行但不能把无效行为计入完成。
+
+**写法。** 专业技法：先辨认任务被分配给谁、初始计数、什么行为才算一次、目标和达成时系统实际反馈，明确是否共享或各自累计。压缩重复工作时先保一次符合条件的有效行动，从可见进度变动证明有效；再留真正改变判断的一次不计入或反向变化；最后演出原定最后一次合格事件再更新为完成。计数未完时结尾停在实际已达状态。可迁移实写：人物完成【有效对象】，系统显示【前值→后值】；下一次对象不符合原条件，计数不动；他按原稿改选正确对象或继续，直到原稿确认的实绩到位。
+
+**验收。** 正确区分行为发生、任务计入、任务完成；压缩前后进度和任务责任主体一致，最后一项有效事件可在画面上指出。
+
+**边界。** 未计入不自动添加失败惩罚，目标未达不写成完成，原作不写数字可用确定的任务状态而不造进度；不把游戏设备规则强加到小说。
+
+**原创例。** 假设任务要送回三本带登记印的藏书，已完成一本。她带来一本无印的册子，进度仍为1/3；换回两本已登记的册子，逐本入柜；第二本落稳才出现3/3与完成提示。两趟找书可压缩。
+
+**反例。** 把所有搬书镜头连成快速蒙太奇后直接跳3/3，连未登记的册子也被算作有效，系统声宣布任务完成但画面只有两本合格书。
+
+[出处与证据边界](#source-system-a-task-progress-count-valid-event)（核查用）
+
+<!-- end:system-a-task-progress-count-valid-event -->
+
+<a id="system-a-cost-before-activation-commit"></a>
+### 系统代价：先让主人公知情，再真实支付
+
+**何时选用。** 原文在接受委托、确认启用或发动能力前明确有消耗、损失、放弃资格等代价，剧本要保住选择而非机械完成任务。
+
+**写法。** 专业技法：把原文的信息到达、接受或拒绝、实际扣除和能力生效区分开。代价在人物知晓的时点进入选择场：先让此前保有的资源、期限或资格对他有用途，再保留系统原定条件。人物许可或强制受理的方式按原稿处理，到真正扣除的时点用同一资源的前后状态和下一步可做／不可做的事使代价成立。若原作事后才揭晓隐性代价，不能提前让人物知情；从他当时可知的信息出发，再在原揭晓点兑现损失。可迁移实写：【已有资源】事关另一需求；系统明确【原代价】，人物按原选择确认；【支付真实生效】，后续【原受影响事项】无法照旧进行。
+
+**验收。** 观众看懂付了什么、何时付、人物当时是否知情；代价不只是一句系统声，后续影响有画面证据；系统的威胁没有被无因提前执行。
+
+**边界。** 不创造倒计时、惩罚、交互确认或资源数；原文任务强制不可拒绝就不增加假选择；不能把未成功发动当作已扣除，除非原规则如此。
+
+**原创例。** 假设原文晚饭需要两枚兑换章，临时查阅档案消耗其中一枚，且确认查询才扣除。程舟先看一眼饭票摊位，系统提示成本。他攥住两枚章，终于确认查询；余额从2变1。到售货人面前他只拿得出一枚，达不到两枚的原条件，不能换到晚饭。
+
+**反例。** 查询还没确定便画章消失，或主人公点击后只播“扣除1点”，下场仍花两枚章；把原稿直到查完才告知的隐藏条件提前当成他主动接受。
+
+[出处与证据边界](#source-system-a-cost-before-activation-commit)（核查用）
+
+<!-- end:system-a-cost-before-activation-commit -->
+
+<a id="system-a-reward-entitlement-claim-settlement"></a>
+### 任务奖励：达成、领取和到账不是一回事
+
+**何时选用。** 系统任务达成，原文区分可领奖、已经领取、实际获得道具或余额，或背包容量使奖励尚未交付。
+
+**写法。** 专业技法：从源文先核奖励的取得方式：达成自动发放、需再领取、条件未满足仍待发放三者不能互相替代。压缩重复提示时保最后合格行为和系统真实达成回执；若需领取，保原领取动作或明确原声授权；只有收到确认、库存变化或物件真正入手后才写为到账，已到账未装备也不当作角色已经使用。可迁移实写：【任务末项】落实，系统标记【可领／完成】；人物按原操作领取，若库存拦截则保持待领；实际发放后写【原名物件或余额】进入原始归属，首次使用依原作时点。
+
+**验收。** 观众能区分奖励资格与真实所有权；仅在原文到账时改变可用物、资源和人物后续行为；重复显示同一回执不导致重复发放。
+
+**边界。** 不凭系统提示虚构实体道具、额外背包空间、补偿奖励或领取按钮；自动发放型无需加一次手势；延期发放不得偷换成任务没完成。
+
+**原创例。** 假设任务奖励是“夜行许可”，任务完成时显示可领，背包装满未领成功。她完成登记，系统显示任务完成、许可待领；尝试领取时已有满格包提示，她把原稿允许移出的普通卷轴收回交给同伴，成功领取并记入许可；下一场凭许可登记，才兑现通行。
+
+**反例。** 任务一响成功便让她拿着许可通过门口，后面又拍她领取同一许可；或因背包满把原本任务已完成改成未合格。
+
+[出处与证据边界](#source-system-a-reward-entitlement-claim-settlement)（核查用）
+
+<!-- end:system-a-reward-entitlement-claim-settlement -->
+
+<a id="system-a-level-threshold-unlock-action-payoff"></a>
+### 升级兑现：把阈值、权限和新用法拍成一条因果
+
+**何时选用。** 原作正向积累经验或属性达到门槛，使等级或境界改变并实际开放某项能力、权限或可做之事。
+
+**写法。** 专业技法：按原文先建立人物曾经做不到、无权做或做得不够的具体事项。保住决定性的那一次增量及实际触发的数值或门槛；系统升级信息出现后，核对它开放的是哪一个能力／权限，不把等级本身写成已经使用。进入原稿第一次有效应用时，再以同一对照物、目标或约束的可见结果兑现升级意义。原文仅到解锁就停在解锁和人物新选择，不强行加测试戏。可迁移实写：旧等级时【同一门／工具／法则】不允许完成；【原最后经验来源】达标，系统确认【原等级】并开放【已有新权限】；人物在原稿使用该权限的时刻得到【具体改变的结果】。
+
+**验收。** 等级名称、增量来源及结果无冲突；同一观众可比较升级前后真正不同的行动能力，而非仅亮光或说“更强了”；未用的解锁仍是待用状态。
+
+**边界。** 不加能力、属性、武器或新战果，不自动升级全部数值；未到阈值或经验超额时遵循原稿结算规则，不猜倍率。
+
+**原创例。** 假设抄写员当前一级，可辨纸墨却不能启用古册校读许可；完成最后一次登记后经验8/8升至二级，开启校读。到原作下场，她把先前无法读取的册页重新放上桌，原本空着的目录被她准确识别，完成新许可对应的工作。
+
+**反例。** 只拍金光冲顶与“突破二级”，下一拍无故能控制整座档案库；或把校读许可刚出现便当作她已经看完古册。
+
+[出处与证据边界](#source-system-a-level-threshold-unlock-action-payoff)（核查用）
+
+<!-- end:system-a-level-threshold-unlock-action-payoff -->
+
+<a id="system-a-owned-ability-limited-activation"></a>
+### 已解锁仍不能用：让发动限制决定选择
+
+**何时选用。** 原文中金手指已经持有某项能力，却受冷却、资源、场地或前置条件限制，剧情依此产生困境。
+
+**写法。** 专业技法：把长期所有权、当前可用性与真实发动分开。角色试图用既有能力时，按原设呈现真正阻断它的条件；若是冷却或资源不足，原先可用的记忆不等同本次可以启动。保住他据此改变策略或等待实际恢复的行为。恢复只由原文已成立的条件发生，发动仍需要原稿的触发动作。可迁移实写：人物准备【已解锁能力】；系统指出【原阻断条件】，能力本体未发生；角色改用原稿允许的办法，同时保留失去捷径的紧迫性，条件达到后才拍原定发动结果。
+
+**验收。** 观众可以解释为什么不是主角忘记使用能力；已解锁不是临时获得，也不误扣额外资源；由原剧情决定的恢复或再次发动明确衔接。
+
+**边界。** 不自创冷却和限制来制造悬念；不把被阻断的发动表演成失败招式已造成效果，除非原文确有局部发生；已失去能力与暂时禁用不混。
+
+**原创例。** 假设林薇已有读印术，但当前纸页被原设屏障遮住功能。她伸手准备识印，系统提示在此条件下不可用，纸面仍旧。她收手而不是气势失败，按原文借同伴提供的纸拓去核对，让已有线索带她完成下一步。屏障解除之前不显示重新可用。
+
+**反例。** 只写“读印术失败”，却画整张纸页发光、答案已出现；再据观众看到的结果让她自行找到真相，反而消灭了原作尝试的意义。
+
+[出处与证据边界](#source-system-a-owned-ability-limited-activation)（核查用）
+
+<!-- end:system-a-owned-ability-limited-activation -->
+
+<a id="system-a-buff-expiry-base-vs-current"></a>
+### 临时加成消失：基础属性和增益分账
+
+**何时选用。** 系统流里本次升级、限时增益、持续状态或减益并存，跨场或跨集要延续原稿真实的失效与保留。
+
+**写法。** 专业技法：先还原原文明确的基础状态、临时修正、起效时点及失效条件。用改变当前能力的同一可见事项把增益兑现；若中途跨场，仍在有效期内就继续产生原稿规定的结果。过期或解除时只撤去对应增益，对真正新增的等级、技能、道具及已经造成的事实不作恢复重置。可迁移实写：【既有基础值】未变；【限时状态】原有效时，人物完成原定超出其常态的动作；时间／解除事件发生，状态到期，同一动作回到原稿规定的水平，同时保留已改变的剧情结果。
+
+**验收。** 基础能力和临时状态分开、起止原因可指出，跨集不让增益从头开始；需要消失的只消失该层，已永久取得的变化不被抹去。
+
+**边界。** 没有原文数值就用原定文字状态，不自造持续秒数；强度和结果依据作品规则，不能使用通用游戏公式。若效果结束后永久残留本来就是规则，照原设保留。
+
+**原创例。** 假设剧本原文：二级抄写员借“静悟”状态十分钟读懂一段卷轴，结束后仍为二级但不能继续快速读下一卷。状态期间她完成第一卷；铃响，系统明确静悟到期，她重新逐字核对第二卷；第一卷已写下的记录没有消失。
+
+**反例。** 静悟结束时系统把她改回一级，先前已抄完的卷轴也恢复空白；或者下一集进入另一房间，状态自动恢复满十分钟且没有原文原因。
+
+[出处与证据边界](#source-system-a-buff-expiry-base-vs-current)（核查用）
+
+<!-- end:system-a-buff-expiry-base-vs-current -->
+
+<a id="system-a-random-draw-single-confirmed-outcome"></a>
+### 系统抽奖：只承接原作一次真实结算
+
+**何时选用。** 原稿有虚构抽签、抽奖、随机宝物选择、礼包揭晓，且明确当次是否启动、可用次数、结果和物件是否取得。
+
+**写法。** 专业技法：把抽取资格、真实启动、原稿已经确定的抽取结果和实际所得分开。剧情真正要保的不是界面反复滚动，而是人物为何决定启动、原有不确定性、以及结果怎样改变下一步行动。按原作只呈现既定次数及确认所得；中途如果原作写的是结果未确认，保持悬念，不先宣布奖励；确认后已知结果不因切镜、重复弹窗或下一集开头再随机。可迁移实写：【原抽取资格及剩余次数】可见，人物依据已知规则启动；保留结果正式揭示的一拍；【原确定结果】归属明确，人物以原稿规定方式处理；若结果尚未领取，则停在待领取。
+
+**验收。** 能够逐次比对启动次数、每次已确认结果、真正获得及后续状态；每次扣减只一次，重复展示不改变抽得物；抽奖推动人物选择或后果而非无目的特效。
+
+**边界。** 仅虚构故事改编；不设计现实赌博、下注、真实概率策略或付费促赌。原文未提供概率、稀有度、保底或重抽机制便不增加；不为爽点擅换奖品。
+
+**原创例。** 假设原文系统有一张一次性签，抽中一把旧工具钥匙而非他期待的勋章。人物犹豫后用签，次数由1归零；系统只显原钥匙名，实际领取后他把钥匙比对原本打不开的工具柜。勋章不出现，未能打开前不提前交结果。
+
+**反例。** 为刺激反复播放同一次滚动，每个镜头闪出不同奖品，末段又显示一次抽取机会；或为爽感增添原文没有的大奖和保底规则。
+
+[出处与证据边界](#source-system-a-random-draw-single-confirmed-outcome)（核查用）
+
+<!-- end:system-a-random-draw-single-confirmed-outcome -->
+
+<a id="system-a-explicit-selected-branch-only"></a>
+### 系统选项：只让已选分支改变世界
+
+**何时选用。** 系统给出多个可选任务、兑换方案、职业或路线，原作人物做了确定选择，或明确暂未确认。
+
+**写法。** 专业技法：把备选方案看作人物当下所见的信息，不是已经发生的多条情节。维持原作每项真正可用的门槛和利益、约束；用角色实际犹豫、判断、已完成的确认行为表现选择，而不是把每个选项都朗读一遍。只有已选且生效的分支接入下一段；未点选的选项、尚未完成的确认或原作关闭的分支不能成为真实剧情。可迁移实写：系统给出【原两个选择及各自关键约束】，人物衡量其与当前需要的矛盾，按原作宣布或执行选中的一项；本场末写【该分支实际初始状态】，另一项保持未选或按原稿关闭。
+
+**验收。** 观众能说清他最终选了哪项以及为何；未选择方案的收益和效果不实际发生；选择在原稿规定的确认点之前仍未生效。
+
+**边界。** 不能为制造交互风格新增选项、提示框、按钮、技能树或分支；系统不是真的给选择就按原文受理，无须增加“确认”。同选项是否可撤回照原规则。
+
+**原创例。** 假设原稿系统让主人公选择“延修一天”或“改用旧工具”，他舍不得已承诺的工期，最终选后者。提示出现时只写两项不同的真实后果；他看了一眼门外等人、确认旧工具方案，系统只登记旧工具状态；后续按旧工具方案继续，不得到一天延修。
+
+**反例。** 为了展示每条路线而把延修、旧工具两种收益都给他；或仅因画面上显示“延修一天”，下一场所有人都按延误已经发生来反应。
+
+[出处与证据边界](#source-system-a-explicit-selected-branch-only)（核查用）
+
+<!-- end:system-a-explicit-selected-branch-only -->
+
+<a id="system-a-private-hud-perception-boundary"></a>
+### 仅宿主可见的系统面板：守住知情边界
+
+**何时选用。** 系统文明确面板／提示只对指定宿主、绑定对象或拥有权限者可见，而观众必须读到其中真正推动剧情的信息。
+
+**写法。** 专业技法：从源文分别确定实体世界发生什么、谁真实看见系统信息、哪些只为观众提供理解。若明确只有宿主可见，把界面信息记在其私人感知层：以当前需要的原文文字、角色视线或因该信息做出的决定连接外部情境；旁人只对宿主外部可见行为反应，不凭空获得界面信息。若原稿界面有实体投影、他人共享或已经公开信息，则保该例外和实际权限。可迁移实写：宿主短暂停下阅读【原提示】，对方仍照常行动；宿主据此改选原设办法；对方只在看到新的外部行动后表现疑惑或应对。
+
+**验收。** 可逐场指出谁能看／不能看、观众为何知道、旁人下一步反应依据何在；没有权限的角色不盯读面板、不回答其内容、无需界面实体照亮环境。
+
+**边界。** 不是每个系统都只给宿主看；不添加全息浮屏、固定面板造型、光效、UI布局和无来源系统文字；面板具体表现交后续资产与镜头/后期依已定事实处理。
+
+**原创例。** 假设原文旅馆门房看不到程舟私有提示“左边那份记录已过期”。程舟视线稍停，改取右边记录；门房只问“怎么不用这一份？”，等程舟按原稿说出公开理由才知道他改变了主意。观众可以读到原提示，其他人没有同步看到。
+
+**反例。** 两人所站空间出现人人可见的巨大蓝色窗口，旁人立刻指向“记录已过期”说出答案；导致原作只有宿主知道的秘密提前公开。
+
+[出处与证据边界](#source-system-a-private-hud-perception-boundary)（核查用）
+
+<!-- end:system-a-private-hud-perception-boundary -->
+
+<a id="system-a-system-voice-not-host-or-inner-monologue"></a>
+### 系统声与心声分开：发声者、听者和实际反应
+
+**何时选用。** 原文中系统能以声音交互、宿主也有内心独白或外部对白，且可听范围或发声身份会影响信息揭晓和人物反应。
+
+**写法。** 专业技法：逐句识别是谁在发声，是系统原有语音、宿主未说出的心声、宿主真实开口、他人声音还是仅有文字提示；再核谁实际听到。把独立系统声记为系统来源，不借宿主嘴代说，也不以模糊旁白混掉宿主反应。系统原来仅私下发声时，宿主可以随信息停顿、内心回应或按原文开口，旁人不因系统声转头；公开广播型则保在场者实际反应；只有文字无声音的事件不补系统念字。可迁移实写：系统在【条件发生】后交出原句；主人公【看或听】到，保留其原作心声或真实台词方式；在场人只回应实际听到的那一项。
+
+**验收。** 对照原文的发声者、文字／声音渠道和知情者；无形或画外系统的独立发声不借在场人物口型；原作可见实体系统真实开口时，保系统自身发声、实际口型或原有发声方式，不转嫁其他人；宿主发声和私人思维不互换；另一人只对可感事实产生反应。
+
+**边界。** 不把所有系统规定成同一个机器人声或女声，不擅加声音、字幕、旁白或声线资产数量；原稿用真实开口操作系统则保开口，原稿仅心里呼唤仍保私下。
+
+**原创例。** 假设原文系统只在林薇意识中播报：“还剩一次查询。”她心想“留着吧”，手从登记台撤回；同伴看见她撤手，问“不查了？”林薇才开口说“等一会儿”。观众可听见独立系统声与内心思路，现场只有最后一句被同伴听到。
+
+**反例。** 让林薇张嘴念“还剩一次查询”，同伴听到后立即替她答应；把系统、主角心声、公开对话都变成旁人可听的一段独白。
+
+[出处与证据边界](#source-system-a-system-voice-not-host-or-inner-monologue)（核查用）
+
+<!-- end:system-a-system-voice-not-host-or-inner-monologue -->
+
+<a id="system-a-system-message-repeat-not-event-replay"></a>
+### 通知重复出现：不把提示次数当作事件次数
+
+**何时选用。** 原稿中同一任务回执、等级提示、奖励通知可能多次查阅或重复显示，而实际进度或领取事件已发生一次。
+
+**写法。** 专业技法：先把本集及相邻集的真实事件表与系统显示历史分开：通知出现是在告诉人物已有状态还是触发新的状态？如果只是再次查看同一状态，可压缩重复阅读，只在原稿信息改变决定或必要承接时保留一次。若二次通知本身带有真实功能（提醒、失效、再次获得）则保新事件和对应状态。可迁移实写：上一场已经明确【实际变化和结果】；新场人物查阅时沿用【同一次结果的现有状态】，据其做下一步；不重演领取／升级动作，原稿另有新触发才出现下一个新结果。
+
+**验收。** 系统的事件次数、状态变化次数和重复显示次数可分别核对；删提示不抹掉理解后续决定所需信息，重复通知不会被编成重复消耗、到账或升级。
+
+**边界。** 不因提示文本相同就删真实重复事件；若原作正以误认重复提示作为剧情证据，应保角色的误解和后来实际核验；不新增消息队列等作品没有的功能。
+
+**原创例。** 假设前集她已领到一次资料券，后集系统仍显示“已领取”，因确认券有效她走向服务台，服务台收到唯一一张券。可省略第二次颁发的装饰性提醒，但保“已领取”帮助观众读懂她为什么无需再次去领奖。
+
+**反例。** 后集每读一次“领取成功”便重新画一张券出现，最终使用两张券；或把所有重复状态文字删净，使观众以为她尚未取得原先的券。
+
+[出处与证据边界](#source-system-a-system-message-repeat-not-event-replay)（核查用）
+
+<!-- end:system-a-system-message-repeat-not-event-replay -->
+
+<a id="system-a-episode-ledger-exact-numbers-and-state"></a>
+### 跨集系统状态：上一集真实末态接到下一次选择
+
+**何时选用。** 连续制作的小说系统流存在任务进度、等级、能力、资源、道具、奖励状态或剩余次数，下一集使用上一集成果。
+
+**写法。** 专业技法：先对齐上集已采用剧情实际末态与本集原文上下文：以这次行动会用到的项目为单位，继承原名、数量及单位、余额、剩余机会、未完成任务、待领奖状态和已经确认的能力。只把本次决定有关的差异写进画面与系统信息，不机械复读整个面板。跨集用本集新行动证明上一集结果仍然有效，若原文明示时间过去产生资源变化，则保变化证据；资料不足时用原文已确认的状态或留待确认，不替数字补算未知变项。可迁移实写：开场人物依据【上集实际已获得的资格和未完事项】做【本集新行动】，系统仅显示这次有用的原值；【本集新事件】发生后明确更新该项，末态与下一集原文能接上。
+
+**验收。** 与相邻集对照，已完成不被重复完成、未领取不变到账、已消费不恢复、任务剩余不跳回初始；原文数字和标识仍可核对，无新状态被偷补。
+
+**边界。** 忠实于作品的跨集保存与真实时间变化，不另设“每日刷新”、重置经验、自动领奖；不要为每集重放系统初次绑定动画。
+
+**原创例。** 假设上一集末已做完2/3份登记、钥匙券剩1、许可待领，本集首段直接持已有钥匙券去完成最后一份。第三份登记上交后任务变3/3；按原稿仍待领取许可，钥匙券随后在明确使用时由1归0。本集没有重新给三份任务和钥匙券。
+
+**反例。** 上一集已经2/3，下一集因换场重写为0/3、自动补回用过的道具，又把上集待领许可当成手中可用物；整个系统弧线重开。
+
+[出处与证据边界](#source-system-a-episode-ledger-exact-numbers-and-state)（核查用）
+
+<!-- end:system-a-episode-ledger-exact-numbers-and-state -->
+
+<a id="system-a-respawn-what-restores-what-does-not"></a>
+### 复活与重置：只恢复原设那一层状态
+
+**何时选用。** 原文明确读档、复活、重置房间或系统轮回，并且只有部分身体、记忆、道具、任务或已消耗资格被恢复。
+
+**写法。** 专业技法：先拆开回到的时点或地点、身体恢复范围、记忆是否持续、资源及永久／本轮任务状态。只按原著指定恢复对象改写回归；用同一原地标和下一步角色知情行为证明何处重回旧状态、何处仍不同。与第一次经历相同的过程可压缩成有变化的一拍，不重复领取此前已结算成果，除非原文明示可再取得且本轮真的完成。可迁移实写：回归原点【复位地标】；人物仍知道原文保留的【信息】，因此做不同选择；系统显示【保留／重置的原项目】，再由本轮原动作建立新的变化。
+
+**验收。** 能够指出重置的层次、何处不是完整时间倒带及跨轮仍然成立的状态；已用机会或奖励依原作规则结算，重复经历不无因变成双倍所得。
+
+**边界。** 仅虚构超自然／游戏叙事，不创作真实伤害或实施方法；不擅自增加复活手段、次数、保存点、身体恢复程度或重置世界范围。
+
+**原创例。** 假设主人公读档回到同一间档案室，原文规定家具位置复位，但他记得上轮查错箱子，已经兑换的查阅券却不退回。开场相同立柜回到未开状态，他不再去错柜，改取正确记录；系统里的券仍为0，不能因回到早一时刻再次兑换。
+
+**反例。** 只要读档便让所有道具和次数回满、人人失去记忆，主人公又从头做同一任务，还多领一次最初奖励。
+
+[出处与证据边界](#source-system-a-respawn-what-restores-what-does-not)（核查用）
+
+<!-- end:system-a-respawn-what-restores-what-does-not -->
+
+<a id="system-a-requirement-is-not-resource-consumption"></a>
+### 兑换条件：持有凭证不等于扣掉凭证
+
+**何时选用。** 原文有积分兑换、背包合成、凭证门槛、系统商店或资格检查，剧情依赖条件是否满足或原物是否被消耗。
+
+**写法。** 专业技法：区分原著仅要求持有的资格、实际消耗的原料或积分、换来的新物件。先写人物拥有多少或缺什么，保留失败的明确原因；满足条件后若原文规定消耗，在真实兑换时呈现原账户或器物消耗，只有实物或库存确已取得再交代所得。原文只作资格验证则保原凭证还在，下一场仍可使用；多个原料只处理真正参与兑换的部分。可迁移实写：【已有材料／积分和原资格】明确；系统校验【原条件】后，人物实施已授权的兑换；【需消耗的项目】按原值结算，【新所得】实际到账，不重复扣除。
+
+**验收。** 既有持有量、消耗量与所得能分别核对；失败不会无因扣除，通行资格不被误当一次性材料；下场可用物与本场真实结果一致。
+
+**边界。** 不得生成作品没有的价格、折扣、物料配方、返利、兑换方式或现金交易；如原文失败也扣资源则按明确代价保留，不以该方法改原设。
+
+**原创例。** 假设原文系统要求出示一块身份木牌，并用两张旧票兑换一本目录。第一次只有一张票，系统提示不足，木牌与票都仍在；取得第二张后兑换，两票按原设消耗，目录入手。她下场仍用同一木牌登记身份。
+
+**反例。** 资格校验一过就把木牌画没了，票尚未足够却收到目录；或补足票据以后又把先前那张重复扣掉一遍。
+
+[出处与证据边界](#source-system-a-requirement-is-not-resource-consumption)（核查用）
+
+<!-- end:system-a-requirement-is-not-resource-consumption -->
+
+<a id="system-a-resource-balance-keep-original-units"></a>
+### 原文数字：让账户变化接到可见结果
+
+**何时选用。** 原文的经验、积分、道具计数或属性值对本集选择构成约束，压缩叙事需要保留前后真实数值和单位。
+
+**写法。** 专业技法：为每个具有剧情作用的数字区分角色自己的余额／库存、单次变化量、任务进度及阈值，不能因为都显示成数字就互换。先提取相邻原文确认的起值、原原因和增减值，按原设结算，不自行填没有依据的缺漏、倍率和上限。只在数值真正影响选择时让观众看见需要的那几项，并用角色能做或不能做的行动验证含义。可迁移实写：【已有余额或数量】＝原值；【发生的奖励或消耗事件】导致【已确认变化】；更新后人物能／不能进行原稿规定的下一步；其他静态属性不复述。原文同一数字用于不同单位时保具体名称及单位。
+
+**验收。** 对照原文数字和单位，余额变动与已上演事件对应；没有出现原稿未支持的额外点数、变动、上限或等级；不能把三次奖励与累计值混作同一数字。
+
+**边界。** 只有原稿明确数值才写准确数字；数据前后矛盾则保留当时已明确事实/待确认，不以虚构数学修补原著设定。避免会遮掉动作的长数字报表。
+
+**原创例。** 假设原稿积分余额10，完成一次整理奖励3，兑换目录消耗5，读者还需知道任务计数仍为2/4。完成整理后显示积分13，兑现目录后显示8；下一次原设兑换要求9，她不能兑换。任务计数2/4仍然不变，因为整理这次只奖励积分不属于任务计入项。
+
+**反例。** 把积分13误作任务13/4，升级等级也跳变；兑换5后余额仍13或显示8却让她购得需9分的项目。
+
+[出处与证据边界](#source-system-a-resource-balance-keep-original-units)（核查用）
+
+<!-- end:system-a-resource-balance-keep-original-units -->
+
+<a id="system-a-countdown-start-expire-not-montage-reset"></a>
+### 限时任务：保真实起算、暂停与过期状态
+
+**何时选用。** 原文的系统计时任务、能力冷却或倒计时有明确起算、暂停、截止或再次可用条件，且影响事件先后。
+
+**写法。** 专业技法：先提取本次计时由哪个原文事件启动、何时才满足条件结束、能否暂停、是否跨场继续。把旁白时间描述落实为对人物有用的关键时刻：原启动事件实际发生后才出现计时；只选会改变行为的剩余区间或临界判断，避免重复念秒；跨镜跨集进入原稿确认的后续时点并保准确剩余量；已经超时不可因再显示界面回到初始。若原文允许重新开始，必须保真实重启条件与本轮是否已扣代价。可迁移实写：系统在【原启动事件】后计时；人物赶在原稿给出的最后条件前做决定；【达成或超时】后交代实际状态，对应后续行动不把两种结果混写。
+
+**验收。** 可以核对计时开始、完成／停止／超时的真实因果、是否允许重启；已过时限的状态不会下场复原，数值仅使用原作有证据的观测点。
+
+**边界。** 原文没有具体剩余秒数不补造秒数，时间跨越若不明示不用虚构精确计时；不得为追求一分钟成片让系统本身时间改写，实际剧情时间和屏幕时长独立。
+
+**原创例。** 假设原文明确必须从开库盖章时起两分钟内送到柜台，档案还未盖章前并未起算。盖章后出发，中段可省略一部分行走，后场依原文“还剩十二秒”保持时限。他按原文在末秒送达才收到完成回执；如果原文超时，则明确未通过并接后果。
+
+**反例。** 任务文字一弹出就倒计时，跨场重新从120秒算，超时后一转镜又以新起始秒数拿到完成奖励。为了把片段凑60秒擅把两分钟的系统规则改成60秒。
+
+[出处与证据边界](#source-system-a-countdown-start-expire-not-montage-reset)（核查用）
+
+<!-- end:system-a-countdown-start-expire-not-montage-reset -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -15827,6 +16167,91 @@
 ### 人不在场，他留下的做法仍在改变现时人物的决定
 
 **原始证据** 导演 Ben Wheatley 接受 Joshua Encinias 直接访谈，The Film Stage，2020-10-21，围绕缺席者仍具影响的提问及回答 https://thefilmstage.com/ben-wheatley-on-the-moral-center-of-rebecca-revamping-hitchcock-and-constructing-layers-of-memories/ ；导演同期接受 Daily Dead 直接访谈，讨论缺席人物由其他人物转述、转述可信度及贯穿全片的叙事处理 https://dailydead.com/interview-ben-wheatley-on-brining-his-vision-of-rebecca-to-life/ 。印刷工坊情境为原创虚构，并非电影剧情或访谈原例。
+
+<a id="source-system-a-first-contract-need-before-panel"></a>
+### 系统首次出现：一条规则立刻改变选择
+
+**原始证据。** 官方原始资料：Epic Games, Onboarding Players in Fortnite Creative：Using Informational Devices／Billboards／Pop-Up Dialogs，L69–89。信息应完整而不过载；地点信息与对象相互佐证，提示在适当时点出现。 https://dev.epicgames.com/documentation/en-us/fortnite/onboarding-players-in-fortnite-creative
+
+<a id="source-system-a-task-progress-count-valid-event"></a>
+### 任务进度：只记录实际符合条件的行动
+
+**原始证据。** 官方原始资料：Epic Games, Using Tracker Devices in Fortnite Creative：Device Options: Starting Value／Sharing／When Target Is Reached／Amount to Change on Event，L51–60。区分初始进度、个人或共享作用范围、目标达成后的行为、每次事件增加或减少的量。 https://dev.epicgames.com/documentation/fortnite/using-tracker-devices-in-fortnite-creative?lang=en-US
+
+<a id="source-system-a-cost-before-activation-commit"></a>
+### 系统代价：先让主人公知情，再真实支付
+
+**原始证据。** 官方原始资料：Epic Games, Using Gameplay Abilities in Unreal Engine 5.9：Basic Usage／Tags，L21–33、41–47。已赋予能力、可执行检查、实际发动、付成本和冷却、结束是不同状态，标签会改变允许条件。 https://dev.epicgames.com/documentation/en-us/unreal-engine/using-gameplay-abilities-in-unreal-engine
+
+<a id="source-system-a-reward-entitlement-claim-settlement"></a>
+### 任务奖励：达成、领取和到账不是一回事
+
+**原始证据。** 官方原始资料：Epic Games, Using Item Granter Devices in Fortnite Creative：Receiving Players／Grant Condition／Grant on Cycle／Equip Granted Item，L39–51。授予者可区分具体接收者与背包条件；已授予和已装备是不同设置。 https://dev.epicgames.com/documentation/fortnite/using-item-granter-devices-in-fortnite-creative?lang=en-US
+
+<a id="source-system-a-level-threshold-unlock-action-payoff"></a>
+### 升级兑现：把阈值、权限和新用法拍成一条因果
+
+**原始证据。** 官方原始资料：Epic Games, Using Stat Creator Devices in Fortnite Creative：Max Value／Max Level／Per Level Points Multiplier／Can Lose Level from Point Loss，L28–33。数值门槛、等级上限、各级所需点数和掉级策略彼此独立。 https://dev.epicgames.com/documentation/en-us/fortnite/using-stat-creator-devices-in-fortnite-creative；Epic Games, Stat Counter Design Examples in Fortnite Creative：Build a Crafting Level System，L203–267。累积一种技能的数值，检查等级达到门槛后才触发该级解锁；解锁不是已经完成制作。 https://dev.epicgames.com/documentation/fortnite/stat-counter-design-examples-in-fortnite-creative
+
+<a id="source-system-a-owned-ability-limited-activation"></a>
+### 已解锁仍不能用：让发动限制决定选择
+
+**原始证据。** 官方原始资料：Epic Games, Using Gameplay Abilities in Unreal Engine 5.9：Basic Usage／Tags，L21–33、41–47。已赋予能力、可执行检查、实际发动、付成本和冷却、结束是不同状态，标签会改变允许条件。 https://dev.epicgames.com/documentation/en-us/unreal-engine/using-gameplay-abilities-in-unreal-engine
+
+<a id="source-system-a-buff-expiry-base-vs-current"></a>
+### 临时加成消失：基础属性和增益分账
+
+**原始证据。** 官方原始资料：Epic Games, Gameplay Effects for the Gameplay Ability System in Unreal Engine 5.9：Gameplay Effect Duration／Attributes。效果有瞬间、定时与无预设终止时刻之别，可能影响属性；限制效果和基础属性不应混成同一变化。 https://dev.epicgames.com/documentation/unreal-engine/gameplay-effects-for-the-gameplay-ability-system-in-unreal-engine?application_version=5.9；Epic Games, Understanding the Unreal Engine Gameplay Ability System 5.9：Gameplay Attributes／Gameplay Effects。属性既可代表资源也可代表能力数据，效果可能改变属性的基础量或当前量；持续效果结束后变化可以消退。 https://dev.epicgames.com/documentation/en-us/unreal-engine/understanding-the-unreal-engine-gameplay-ability-system
+
+<a id="source-system-a-random-draw-single-confirmed-outcome"></a>
+### 系统抽奖：只承接原作一次真实结算
+
+**原始证据。** 官方原始资料：Epic Games, Using Random Number Generator Devices in Fortnite Creative：Device Options: Pick Each Number Once／Roll Time／Reset After Use／Award Score，L26–40。随机结果、允许重复规则、重新可用时点和递交后续结果是不同配置。 https://dev.epicgames.com/documentation/fortnite/using-random-number-generator-devices-in-fortnite-creative?lang=en-US；Epic Games, Using Item Granter Devices in Fortnite Creative：Receiving Players／Grant Condition／Grant on Cycle／Equip Granted Item，L39–51。授予者可区分具体接收者与背包条件；已授予和已装备是不同设置。 https://dev.epicgames.com/documentation/fortnite/using-item-granter-devices-in-fortnite-creative?lang=en-US
+
+<a id="source-system-a-explicit-selected-branch-only"></a>
+### 系统选项：只让已选分支改变世界
+
+**原始证据。** 官方原始资料：inkle, Writing with Ink（官方交互叙事语言文档）：Global variables／Conditional choices／Choices and gathers。故事状态变量可以控制某项选择是否出现；选择后的分流和重新汇合，都要保留实际分支造成的状态差异。 https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md；Epic Games, Using the Conversation Device in Unreal Editor for Fortnite：Conversation Bank／branching dialogues，L7–24。分支对话选择可触发不同世界事件、状态和后果。 https://dev.epicgames.com/documentation/en-us/fortnite/using-the-conversation-device-in-unreal-editor-for-fortnite；Epic Games, Using Pop-up Dialog Devices in Fortnite Creative：Response Type／Button Response events。交互式提示让人选择，选择结果可以绑定后续事件，而打开提示本身并不等同作出了选择。 https://dev.epicgames.com/documentation/en-us/fortnite/using-popup-dialog-devices-in-fortnite-creative
+
+<a id="source-system-a-private-hud-perception-boundary"></a>
+### 仅宿主可见的系统面板：守住知情边界
+
+**原始证据。** 官方原始资料：Epic Games, Using HUD Message Devices in Fortnite Creative：Message Recipient／Show for Duration／Show Behavior If Showing，L24–38。显示信息的接收对象、持续时间、重复触发时的显示处理分别配置。 https://dev.epicgames.com/documentation/fortnite/using-hud-message-devices-in-fortnite-creative?lang=en-US
+
+<a id="source-system-a-system-voice-not-host-or-inner-monologue"></a>
+### 系统声与心声分开：发声者、听者和实际反应
+
+**原始证据。** 官方原始资料：BBC Writersroom, Taped Drama Script Format：物理第5页（印刷页4）角色画外声／OOV、旁白／VO及在场或远端发声说明，L82–108。角色是否在场、声音来自远端或用作旁白会改变剧本的发声说明，身份相同也可出现不同声源方式。 https://downloads.bbc.co.uk/writersroom/scripts/bbctapeddrama.pdf#page=5；Microsoft, Xbox Accessibility Guideline 104：Overview／Implementation guidelines，L43–63。应让受众分辨发声者以及来源；关键听觉信息不能单靠声音效果被猜出。 https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/104
+
+<a id="source-system-a-system-message-repeat-not-event-replay"></a>
+### 通知重复出现：不把提示次数当作事件次数
+
+**原始证据。** 官方原始资料：Epic Games, Using HUD Message Devices in Fortnite Creative：Message Recipient／Show for Duration／Show Behavior If Showing，L24–38。显示信息的接收对象、持续时间、重复触发时的显示处理分别配置。 https://dev.epicgames.com/documentation/fortnite/using-hud-message-devices-in-fortnite-creative?lang=en-US；Epic Games, Using Item Granter Devices in Fortnite Creative：Receiving Players／Grant Condition／Grant on Cycle／Equip Granted Item，L39–51。授予者可区分具体接收者与背包条件；已授予和已装备是不同设置。 https://dev.epicgames.com/documentation/fortnite/using-item-granter-devices-in-fortnite-creative?lang=en-US
+
+<a id="source-system-a-episode-ledger-exact-numbers-and-state"></a>
+### 跨集系统状态：上一集真实末态接到下一次选择
+
+**原始证据。** 官方原始资料：Epic Games, Using Save Point Devices in Fortnite Creative：Auto Save／Auto-Load／Save Health and Shields／Save Resources／Save Checkpoint，L38–61。恢复时点和跨阶段保存的不同状态可以独立规定，重返某位置不必等同全部资源回满。 https://dev.epicgames.com/documentation/fortnite/using-save-point-devices-in-fortnite-creative；Epic Games, Using Tracker Devices in Fortnite Creative：Device Options: Starting Value／Sharing／When Target Is Reached／Amount to Change on Event，L51–60。区分初始进度、个人或共享作用范围、目标达成后的行为、每次事件增加或减少的量。 https://dev.epicgames.com/documentation/fortnite/using-tracker-devices-in-fortnite-creative?lang=en-US
+
+<a id="source-system-a-respawn-what-restores-what-does-not"></a>
+### 复活与重置：只恢复原设那一层状态
+
+**原始证据。** 官方原始资料：Epic Games, Using Save Point Devices in Fortnite Creative：Auto Save／Auto-Load／Save Health and Shields／Save Resources／Save Checkpoint，L38–61。恢复时点和跨阶段保存的不同状态可以独立规定，重返某位置不必等同全部资源回满。 https://dev.epicgames.com/documentation/fortnite/using-save-point-devices-in-fortnite-creative；Epic Games, Gameplay Effects for the Gameplay Ability System in Unreal Engine 5.9：Gameplay Effect Duration／Attributes。效果有瞬间、定时与无预设终止时刻之别，可能影响属性；限制效果和基础属性不应混成同一变化。 https://dev.epicgames.com/documentation/unreal-engine/gameplay-effects-for-the-gameplay-ability-system-in-unreal-engine?application_version=5.9
+
+<a id="source-system-a-requirement-is-not-resource-consumption"></a>
+### 兑换条件：持有凭证不等于扣掉凭证
+
+**原始证据。** 官方原始资料：Epic Games, Using Conditional Button Devices in Fortnite Creative：Key Items／Consume Key Items／Not Enough Items Send Event To。检查持有条件与消耗是可分别设置的；条件不够时可反馈失败，不等于成功执行。 https://dev.epicgames.com/documentation/fortnite/using-conditional-button-devices-in-fortnite-creative；Epic Games, Using Crafting Items in Fortnite Creative：Crafting items as exchangeable resources。原料用于收集和兑换；入口可确认所需数量，另一个事件提供实际所得。 https://dev.epicgames.com/documentation/en-us/fortnite/using-crafting-items-in-fortnite-creative
+
+<a id="source-system-a-resource-balance-keep-original-units"></a>
+### 原文数字：让账户变化接到可见结果
+
+**原始证据。** 官方原始资料：Epic Games, Using Stat Creator Devices in Fortnite Creative：Max Value／Max Level／Per Level Points Multiplier／Can Lose Level from Point Loss，L28–33。数值门槛、等级上限、各级所需点数和掉级策略彼此独立。 https://dev.epicgames.com/documentation/en-us/fortnite/using-stat-creator-devices-in-fortnite-creative；Epic Games, Understanding the Unreal Engine Gameplay Ability System 5.9：Gameplay Attributes／Gameplay Effects。属性既可代表资源也可代表能力数据，效果可能改变属性的基础量或当前量；持续效果结束后变化可以消退。 https://dev.epicgames.com/documentation/en-us/unreal-engine/understanding-the-unreal-engine-gameplay-ability-system；inkle, Writing with Ink（官方交互叙事语言文档）：Global variables／Conditional choices／Choices and gathers。故事状态变量可以控制某项选择是否出现；选择后的分流和重新汇合，都要保留实际分支造成的状态差异。 https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md
+
+<a id="source-system-a-countdown-start-expire-not-montage-reset"></a>
+### 限时任务：保真实起算、暂停与过期状态
+
+**原始证据。** 官方原始资料：Epic Games, Using Timed Objective Devices in Fortnite Creative：Start／Stop／Completion Behavior／On Completed Send Event To。明确何时开始计时、是否停止以及完成后的状态；只有设置了可复用逻辑才重新进入等待。 https://dev.epicgames.com/documentation/fortnite/using-timed-objective-devices-in-fortnite-creative；Epic Games, Using Gameplay Abilities in Unreal Engine 5.9：Basic Usage／Tags，L21–33、41–47。已赋予能力、可执行检查、实际发动、付成本和冷却、结束是不同状态，标签会改变允许条件。 https://dev.epicgames.com/documentation/en-us/unreal-engine/using-gameplay-abilities-in-unreal-engine
 
 ## 退库存档（不参与选用）
 

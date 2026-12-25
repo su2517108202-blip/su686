@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 495 条、场景特效 515 条、纯特效 510 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 499 条、场景特效 518 条、纯特效 519 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -375,3 +375,24 @@
 
 - fx-1519：单闭三叶光结的上下跨越：独立实读 Kauffman, Knot Theory 作者公开稿 https://homepages.math.uic.edu/~kauffman/Knots.pdf Fig.2和Fig.3附近文字，明确一条闭曲线的三叶结可不自交、不断路连续变形成等价形。另实读 Lee Stemkoski, Parameterized Knots https://home.adelphi.edu/~stemkoski/knotgallery/ Introduction Fig.1–3，作者明确空间中曲线不自交而投影可有“双点”，以管形阴影区分穿跨的前后，三叶结的最低图示交叉数为三但具体投影不必固定三处。候选在既有带形、原设厚度与柔性的条件下，用亮暗、连续轮廓、遮挡及空间高差呈现，边界明确仅在既定接触下可变形，具体受推和石台回照是原创数字效果写法并非数学证明；不改变术式身份、不误把投影接点当碰撞、不提供实际结索操作，证据与转译相符。
 - fx-1520：坠转法盘低倾角急点地收势：独立实读 Caps等 2004 Phys Rev E 69 056610 作者完整论文 https://orbi.uliege.be/bitstream/2268/18081/1/2004_caps_PRE.pdf ，§II(C) 直接以盘面两标记记录角位运动，§III(B–D)及Fig.8,9,10区分倾角、进动频率及角速度随时间变化，§V归纳前二实测量倾角与自身转动速率趋降、进动至终段加快。另实读 Collins 2023 Bristol 原作者论文 https://research-information.bris.ac.uk/ws/portalfiles/portal/358699773/PGR_submission_collins_ben.pdf 摘要与§3.1、§3.3及结论，顶面标记与侧向倾角跟踪发现落平后可能短暂续转，具体材料和承面不同；候选明确先低边实接触、低边扫动与盘纹转动区分、余转有条件、不写无限速度与无因新损伤。局部光色/接地音为原创已定法效数字转译而非实验声光结论，未提供设备制作与参数。无须修改。
+
+## B154 新增专项资料依据
+
+公开来源仅用于知识核证和原创影视技法迁移，不代表模型已使用或实拍。
+
+- fx-1521：漫画冲击线汇于真实接触点：https://www.disneyanimation.com/process/effects-animation/
+- fx-1522：实体系统面板边缘展开：https://learn.microsoft.com/en-us/windows/mixed-reality/discover/hologram；https://dev.epicgames.com/documentation/en-us/unreal-engine/widget-components-in-unreal-engine
+- fx-1523：宿主主观界面随视点显隐：https://learn.microsoft.com/en-us/windows/mixed-reality/discover/hologram；https://developer.apple.com/design/human-interface-guidelines/motion.md
+- fx-1524：观众信息层跨镜稳定：https://dev.epicgames.com/documentation/en-us/unreal-engine/widget-components-in-unreal-engine；https://developer.apple.com/design/human-interface-guidelines/motion.md
+- fx-1525：原设面板折叠与状态续开：https://developer.apple.com/design/human-interface-guidelines/motion.md；https://developer.apple.com/design/human-interface-guidelines/feedback.md
+- fx-1526：固定状态槽局部更新：https://developer.apple.com/design/human-interface-guidelines/feedback.md；https://developer.apple.com/design/human-interface-guidelines/progress-indicators.md
+- fx-1527：已到账实物奖励由虚到实：https://www.disneyanimation.com/process/animation/；https://developer.apple.com/design/human-interface-guidelines/feedback.md
+- fx-1528：升级阈值与实体余效分层：https://developer.apple.com/design/human-interface-guidelines/feedback.md；https://www.disneyanimation.com/process/effects-animation/
+- fx-1529：未知进度的持续反馈转完成：https://developer.apple.com/design/human-interface-guidelines/progress-indicators.md；https://developer.apple.com/design/human-interface-guidelines/feedback.md
+- fx-1530：群锋化为单一巨刃：独立来源、可迁移点与边界：[SideFX Point/Curve Attract](https://www.sidefx.com/docs/houdini/shelf/dynamics_popattract.html)支持离散粒子向既定点/曲线聚拢为可视运动；[Blender Geometry to Instance Node](https://docs.blender.org/manual/en/5.0/modeling/geometry_nodes/geometry/geometry_to_instance.html)区分多实例与连接后较大几何体。由此独立编写真实来源与最终一体形态区分，不教实际制造武器。
+- fx-1531：多重阵环各自闭合后形成同轴立体阵场：独立来源、可迁移点与边界：[Blender Instance on Points](https://docs.blender.org/manual/en/5.0/modeling/geometry_nodes/instances/instance_on_points.html)体现不同点的独立实例、旋转和位置；[Epic Niagara Events and Event Handlers](https://dev.epicgames.com/documentation/en-us/unreal-engine/events-and-event-handlers-in-niagara-effects-for-unreal-engine)支持效果按既定事件关系发生。编写独立层、对轴、实际完成后效果三个可拍条件，不预设特定宗教图腾、层数或全体同时点亮。
+- fx-1532：阵眼能量沿实体纹脊驱动同源法相：独立来源、可迁移点与边界：[Epic Niagara Events and Event Handlers](https://dev.epicgames.com/documentation/en-us/unreal-engine/events-and-event-handlers-in-niagara-effects-for-unreal-engine)提供不同发射效果按上游事件依次响应的公开原理；[Epic Niagara Ribbon Effect](https://dev.epicgames.com/documentation/en-us/unreal-engine/how-to-create-a-ribbon-effect-in-niagara-for-unreal-engine)说明连续光带可沿实际轨迹生成。只借可见源—传递—响应的图形表达，不能从光路发明剧情弱点。
+- fx-1533：浮空符字沿原结构织合成有透隙的护面：独立来源、可迁移点与边界：[Blender String to Curves](https://docs.blender.org/manual/en/3.6/modeling/geometry_nodes/utilities/text/string_to_curves.html)将每个字符转换为独立几何曲线实例；[Blender Fill Curve](https://docs.blender.org/manual/en/4.0/modeling/geometry_nodes/curve/operations/fill_curve.html)说明曲线边界构成面。仅支持字符轮廓与连面表现的区分，源稿既定防护才使字符承力，不生成任何额外原文、经文或字幕。
+- fx-1534：云雾下视的反日彩环围绕观察者投影：WMO International Cloud Atlas, Glory §3.2.3.4: https://cloudatlas.wmo.int/en/glory.html；WMO Photometeors associated with Clouds §2.5.1.6: https://cloudatlas.wmo.int/photometeors-associated-with-clouds.html
+- fx-1535：背日天空的反曙暮光束向反日点收拢：WMO International Cloud Atlas, Crepuscular rays §3.2.3.11.4: https://cloudatlas.wmo.int/crepuscular-rays.html；WMO 1973图册例证（云影实际上平行而观察呈放射）：https://cloudatlas.wmo.int/docs/wmo_407_en-v2.pdf#page=204
+- fx-1536：背日地平的地影和玫紫曙暮光弧：WMO International Cloud Atlas, Twilight arch §3.2.3.11.2: https://cloudatlas.wmo.int/zh-hans/twilight-arch.html；NASA Science, What's Up: April 2021: https://science.nasa.gov/resource/whats-up-april-2021-video/；NASA APOD实地影像，Earth Shadow over Damavand: https://science.nasa.gov/image-article/apod-2017-april-14-earth-shadow-over-damavand/
