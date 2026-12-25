@@ -563,6 +563,7 @@
 - **适用场景**：原著已有一项会自行继续的流程或外部变化；某角色当时确实知道结果及可用的干预条件，有机会改变却选择不介入，并留下原稿可核的决定记录或有明确含义的答复 → [结果原本会发生，留住明确选择不改变它的证据](#s145-omission-choice-evidence-distinct-from-event-cause)
 - **适用场景**：原著明确存在两个以上群体成员各自不认同某项惯例，却把其他成员在公开场合的顺从误读为真心认同，因而继续维持同一项集体做法；后续关系或事件又确实受这一误判影响 → [互相误判的群体不要写成真正共识](#s146-mutual-norm-misperception-perpetuates-public-choice)
 - **适用场景**：原著明确某人正在专注监测、分类或核对一项任务，同时可视范围内真实出现了他不曾预期的另一件事；原著确认他未经察觉便继续原任务或按旧认知决定，且漏察影响后续情节 → [眼前的意外没被察觉，保留人物正在完成的任务](#s147-visible-unexpected-event-missed-during-monitoring)
+- **适用场景**：原著已经交代两人得到同类成果（或同一人物先后得到相近成果），明示其中一人此刻在想差一点获得的更高资格，另一人想到的是差一点失去眼下所得，并因此对既成结果作出不同反应与下一步选择；二者当前真实权益未必不同 → [当前所得一样，保住人物各自想到的未发生结果](#s148-counterfactual-reference-boundary-after-same-outcome)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -12221,6 +12222,25 @@
 
 <!-- end:s147-visible-unexpected-event-missed-during-monitoring -->
 
+<a id="s148-counterfactual-reference-boundary-after-same-outcome"></a>
+### 当前所得一样，保住人物各自想到的未发生结果
+
+**何时选用。** 原著已经交代两人得到同类成果（或同一人物先后得到相近成果），明示其中一人此刻在想差一点获得的更高资格，另一人想到的是差一点失去眼下所得，并因此对既成结果作出不同反应与下一步选择；二者当前真实权益未必不同。适用于晋级、竞赛、选拔、求职、创作合作等有原定类别分界和事后比较依据的场面；不能仅凭角色名次或神情推测其心理，也不能把未发生的另一结果写成真实损失。
+
+**写法。** 专业技法：反事实比较方向与类别边界（Upward/Downward Counterfactuals）。先从整集原文及相邻前情辨明实际发生的行动链、两方最后真正取得的成果、已存在的类别分界，确认哪一步差异让另一种结果在人物的事后想象中变得具体；压掉重复报分或宣布之前，至少保住能说明分界及真实接近程度的原有凭据。结果出现之后，只在原作支持的人物知情时点交付人物真正想到的更好或更坏的未发生结果，用原来的行动、指认、必要的一句原话来连接当下情绪与其后的真实安排。不要把未发生分支插回客观过去，不要硬写一段幻想、旁白或与下一集无关的场面。可迁移实写：「虚构展览筹备故事中，协会原定评审结果是初评满九十票可获得长期展位，至少六十票才有短期展位；两个小组分别得八十九票和六十票，按原稿都获得相同的短期展位。名单上这两个既定分界和各自票数清楚。甲领到短期展位通知，按原稿盯住差一票即可长期入驻的结果，问起下一轮评审时间，并收起本就准备好的长期展示方案；乙看着自己的六十票及低一票就无法进场的分界，按原著确认已经获得的展位，拿出短期布展清单开始安排。两人都保有同类的短期展位，甲未曾取得长期展位，乙也未实际失去资格。后续承接的是他们不同的工作计划，不是假设结果真的发生。」用真实成果、原有临界条件、此刻不同比较和真实后续行动形成一条完整叙事，不因两人的情绪相反改写原有成败或新增损害。交给C的是事件与行动的意义，非固定分镜、逐秒时窗或指定表演强度。
+
+**原创例。** 两个展览小组最终获得相同短期展位，一个回想几乎达成的长期入驻，另一人想着险些无法入场，两人在原作者指定的不同参照下继续准备各自下一步。
+
+**反例。** 若甲的展品已真正损坏、乙的完好无损，那是当前实际代价不同；若两人仅仅赛前期待不同而原文未写事后想到差点跨过哪个类别，不补写近失或近成的反事实。没有证据时不以神情推定比较方向。
+
+**验收。** 原稿改编仍能分清两人真实所得、各自想到却未发生的另一结果、令另一结果显得接近的原作条件及其对后续选择的真实作用。不看原著也可理解情绪为何不一样，但不误以为有人实际得到或失去假设中的成果。若删掉分界凭据后场面只剩无端喜怒，则把原作必要前提放回；不为交代心理另添与核心矛盾无关的评审回顾。
+
+**边界。** 仅用于原著有明确事后比较的场面；也可能存在事前期望、实际损失、关系压力等其他成因，不机械规定接近较高资格者必失望或接近失去者必高兴，不据体育名次预测任何现实个人心理。1995年研究以1992年奥运转播、赛后访谈和1994年赛事运动员自评支持对结果类别相邻分界的不同反事实比较；2019年赛后报道的思想内容评分也有差异，但领奖照片的银铜情绪表达差异很小；2021年跨届照片与赛前预测分析又发现两类解释均有证据。研究不能说明个体必然呈现某种表情，更未实证此条影视写法；本条只是把原作明确已有的比较依据转换成可读的戏剧因果。
+
+[出处与证据边界](#source-s148-counterfactual-reference-boundary-after-same-outcome)（核查用）
+
+<!-- end:s148-counterfactual-reference-boundary-after-same-outcome -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -15677,6 +15697,11 @@
 ### 眼前的意外没被察觉，保留人物正在完成的任务
 
 **原始证据** Daniel J. Simons、Christopher F. Chabris，《Gorillas in our midst: sustained inattentional blindness for dynamic events》，Perception 28(9), 1059–1074 (1999)，DOI 10.1068/p281059。共同作者网站原论文全文 https://www.chabris.com/Simons1999.pdf ，原出版者及摘要 https://journals.sagepub.com/doi/10.1068/p281059 ；依据原论文第1066–1069页实验程序、表1、结果节及第1070页讨论中不透明显示和任务监测结论，仅迁移「人物实际任务所分配的注意与同时可见的非预期事实不是一回事」，不照搬原实验场面或将实验结论扩大成普适预测，展览故事为原创教学例。
+
+<a id="source-s148-counterfactual-reference-boundary-after-same-outcome"></a>
+### 当前所得一样，保住人物各自想到的未发生结果
+
+**原始证据** Victoria Husted Medvec、Scott F. Madey、Thomas Gilovich，When Less Is More: Counterfactual Thinking and Satisfaction Among Olympic Medalists，Journal of Personality and Social Psychology 69(4), 603–610 (1995)，DOI 10.1037/0022-3514.69.4.603，原论文 https://persweb.wabash.edu/facstaff/hortonr/articles%20for%20class/medvec%20and%20others%20medalists.pdf ；见603–604页结果参照区分及第605–608页三项研究、讨论。补充边界：Mark S. Allen 等，Happiness and counterfactual thinking at the 2016 Summer Olympic Games，Journal of Sports Sciences 37(15), 1762–1769 (2019)，DOI 10.1080/02640414.2019.1592803，原研究摘要 https://pubmed.ncbi.nlm.nih.gov/30907245/ ；William M. Hedgcock 等，Counterfactual thinking and facial expressions among Olympic medalists: A conceptual replication of Medvec, Madey, and Gilovich's (1995) findings，Journal of Experimental Psychology: General 150(6), e13–e21 (2021)，DOI 10.1037/xge0000992，原研究摘要 https://pubmed.ncbi.nlm.nih.gov/33166162/ 。仅迁移既成结果、原稿已经支持的不同参照类别、情绪及后续行动之间的叙事联系；展览故事完全原创。
 
 ## 退库存档（不参与选用）
 
