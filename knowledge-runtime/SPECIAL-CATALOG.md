@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 495 条、场景特效 515 条、纯特效 506 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 495 条、场景特效 515 条、纯特效 508 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -361,3 +361,10 @@
 
 - fx-1515：低空长筒滚轴云前缘凝生而后缘散薄：Roger K. Smith（1979年联合实地考察参与者）LMU研究页 https://www.meteo.physik.uni-muenchen.de/~roger/AustralianProjects/TheMorningGlory/TheMorningGlory.html，History 段核得1978年延时电影实拍前缘上升、后缘下降，Structure and origin 及 Fig.4 核得空气前缘上升冷却凝生、后缘下沉升温蒸发，外观像滚动而非同一云团刚性旋转；入较干空气可云散而波仍在。Clarke、Smith、Reid 1981 原论文摘要由 AMS 检索与原期刊 PDF 首页确认 https://journals.ametsoc.org/view/journals/mwre/109/8/1520-0493_1981_109_1726_tmgotg_2_0_co_2.pdf#page=1，确为低空波动滚云野外实验。本卡不推广特定地区云速或天气灾害。云带、地标、光与原时序联动的写法是场景原创可拍范例，不冒称影视实拍。适用反面即垂直漏斗、一般晨云及刚性旋云。
 - fx-1516：湿冷裸坡针冰托起薄土粒后随融化落回：Víctor Soto 2026 Theoretical and Applied Climatology 157:320 https://link.springer.com/article/10.1007/s00704-026-06238-3（原站检索正文原文；直开网页受限，不冒称看过图）。§1.2明确浅表湿土冻融抬散粒，针冰很细、受日照融化后粒回落；实测摘要和Fig.5、6文字真实记录针状冰、长度及密度，Fig.7文字说明岩周松散材料被抬起。仅为具体场景，不把个案5–7cm推广。Ponti/Cannone/Guglielmin 2018 CATENA 原作者机构原研究摘要 https://uninsubria.unifind.cineca.it/individual?uri=http%3A%2F%2Firises.uninsubria.it%2Fresource%2Fitem%2F90053，实地四样区摄影测量，融化时冰针倒伏及颗粒可能滑移，冻胀和净坡移非简单显著统计关系。卡以原湿冷裸坡、薄颗粒底部针束承托和有原时程才融化为条件，不设固定运动方向、不新加滑坡，复用文本条件和可拍对照完整。
+
+## B152 新增专项资料依据
+
+仅为来源核证及原创专项技法，不代表实拍或模型选用。
+
+- fx-1517：不透明圆遮挡的投影阴影中央保留衍射亮点：独立实读 University of Colorado Boulder Physics Undergraduate Labs https://physicslabs.colorado.edu/demos/optics/diffraction/diffraction-around-objects/diffraction-around-opaque-disk/ Purpose、Fig.2–4 文字说明，核实近圆实心遮挡后投影的暗影中心出现亮点，细环和清晰度可随原观察条件改变；UNSW Physclips https://www.animations.physics.unsw.edu.au/jw/light/Poisson-Arago-dot.html 实验原文明确相干光条件、圆形边界至影心相长及接收面实拍；UCSB 84.12 https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/84.12.html 原作者说明圆形物体影心亮点，进一步区分亮点属于投影而非实体发光。候选为安全数字画面表达，不搬用实际布置参数，空间锚明确，非实心漏光；横移动和收光段是条件性的CG连续性演绎，并非另声称完成实际实验。无需修改。
+- fx-1518：纹影观测中手部微弱热羽流由定向明暗梯度显现：独立实读 Prisăcariu、Roșu、Drăgan 2025 Fluids 10(9)243 https://www.mdpi.com/2311-5521/10/9/243 §2.2 Fig.9 与 Fig.11 说明。Fig.11 确实为手向空气散热所呈现的平缓上升羽流，不同手部动作有可见变化；Fig.9 对方向性灰阶观察的说明与普通彩色观察有别。另一原研究作者 Martinez-Gonzalez / Moreno Hernandez 2022 Opt. Lett. 47(14)3596–3599，doi:10.1364/OL.467453，https://www.wip.osapublishing.org/ol/abstract.cfm?uri=ol-47-14-3596 期刊公开摘要独立确认横纵方向敏感的纹影观察区别于影子图，研究确有非手部热对流样本。候选只将已设定观察模式的手部温差表现为局部灰阶差；不将灰阶视作绝对温度，不给设备设计或现实参数，不改普通视角，无烟、超能力或新增热源，原手移位后原空气流纹继续散去是条件性的CG连续性表达。无需修改。
