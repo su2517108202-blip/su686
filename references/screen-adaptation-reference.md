@@ -568,6 +568,7 @@
 - **适用场景**：原著已交代人物实际经历或观察过的事件，事后又接触与该事件相关但不正确的细节，下一次关于同一事件的复述真的采用了该错误信息，并造成原有的判断、办事或关系后果 → [事后听来的一项错误细节混进复述，保留它怎样进入人物的说法](#s150-postevent-misinformation-reported-without-replacing-event)
 - **适用场景**：原著已写明人物因某项露怯、失误、衣着异常或出格发言而高估自己在旁人眼中的显眼程度，并因此改变接下来的行动；原稿同时交代部分在场者实际关注的事、真正注意到该失误的人或之后有限的澄清 → [人物以为人人都注意到自己的窘事，让原稿中各个见证人真正注意到的事说话](#s151-overestimated-self-salience-versus-witness-attention)
 - **适用场景**：原作已经交代一个事件的结果、人物曾听到的错误原因，以及他后来确实收到并理解了更正，却仍在推断新的问题或选择下一步行动时沿用了已被否定的旧原因 → [错误因果已被撤回，人物仍据它作出下一项判断](#s152-corrected-causal-claim-still-guides-next-inference)
+- **适用场景**：原著中一位长期离开或从未在本集现身的人仍通过已留下的空间布置、物件、惯例或关系影响当下，而在场人物对这些遗留事物的处理并不相同 → [人不在场，他留下的做法仍在改变现时人物的决定](#s153-absent-character-legacy-changes-present-choice)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -12321,6 +12322,25 @@
 
 <!-- end:s152-corrected-causal-claim-still-guides-next-inference -->
 
+<a id="s153-absent-character-legacy-changes-present-choice"></a>
+### 人不在场，他留下的做法仍在改变现时人物的决定
+
+**何时选用。** 原著中一位长期离开或从未在本集现身的人仍通过已留下的空间布置、物件、惯例或关系影响当下，而在场人物对这些遗留事物的处理并不相同。适合家族、师徒、门派传承、职场继任、悬疑及爱情等题材；重点是现时关系和行为的真实改变，不只是给缺席者制造神秘感。
+
+**写法。** 专业技法：缺席人物的负空间塑造（characterization through absence）与现时行动因果。先从原文确认缺席者确实留下了什么、由谁继续维护或利用，以及这一安排现在对谁形成了怎样的阻碍或好处。选择能进入主线具体事务的一两处遗留事物，不另外安排缺席者的正面出场、回忆表演或大段往事解说；用在场人物各自维护、拒绝、重新使用或保护这些原有事物的动作，表现缺席者的影响仍在持续。依原有情节将这种不同处置推到一个当下的真实选择，让观众看见谁在做什么、为何下一动作改变，不把某人的回忆或赞贬拍成缺席者已经证实的行为。可迁移实写：「虚构的社区印刷工坊里，原先主持的人已经退休，他留下的工具架和样张仍是工作分配的依据。新负责人要按原著的订单调整工作位，老工人将刚搬开的工具接住，依原著放回旧位置，另一个工人却把当日急件铺在已准许腾出的台面上。新负责人见两种现时需求相撞，按原情节保留共同使用的工具架，将急件移往确认空出的工作台。往事未被重演，旧安排仍在约束今日的工作，却没有替退休者发表他从未说过的立场。」原作若有褒贬相反的叙述，保留各说法的归属和是否获证；不以遗留之物自动判决谁对谁错。
+
+**原创例。** 同一个旧工作位，老工人维护既有秩序，新工人要完成实际订单，负责人只能在原著已确认的空间和权限内找到可执行安排；缺席者留下的影响转化为当下三个人真正做的事，而非复盘其生平。
+
+**反例。** 原著只写某人没有来、随后他人寻找，就只保留缺席与寻找，不添遗留物或长期控制；原著明确其在此刻远程下令或亲自回到现场，则应表现真实施动者。物件仅有怀旧价值而不改变关系或任务时，可以留作美术细节，不另编一场争执。
+
+**验收。** 观众无需听完整的人物简介，就能依本集现时动作看懂缺席者留下的实际安排、在场人物为什么对它有不同处置、该差别如何改变正在推进的任务或关系。剧情在同一个现实行动中接续，没有把报告当事实，没有引入未发生的回忆、额外事件或提前揭晓的身份。
+
+**边界。** 2020年电影《Rebecca》导演 Ben Wheatley 的创作访谈说明，他们通过缺席者遗留的陈设空间、相关人物对物件的利用及既有关系来构建她的存在，同时保留不同转述的可信度问题。这是具体作品的创作实践，不是任何缺席人物都必须使用遗物、回忆或悬疑效果的一般定律。本方法只迁移确有原作依据的遗留安排如何通过现时人物行动组织故事，不借用电影人物、情节、声效或造型，不把未核实的叙述拍成客观事件，也不要求固定机位、镜头数或时长。
+
+[出处与证据边界](#source-s153-absent-character-legacy-changes-present-choice)（核查用）
+
+<!-- end:s153-absent-character-legacy-changes-present-choice -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -15802,6 +15822,11 @@
 ### 错误因果已被撤回，人物仍据它作出下一项判断
 
 **原始证据** Hollyn M. Johnson、Colleen M. Seifert，Sources of the Continued Influence Effect: When Misinformation in Memory Affects Later Inferences，Journal of Experimental Psychology: Learning, Memory, and Cognition 20(6), 1420–1436 (1994)，DOI 10.1037/0278-7393.20.6.1420；第二作者公开的原研究全文及结论 https://www.researchgate.net/publication/232501255_Sources_of_the_Continued_Influence_Effect_When_Misinformation_in_Memory_Affects_Later_Inferences 。Victor Laurent、Thierry Kosinski、Stéphane Rusinek，I know it's false, but I keep thinking as if it were true: A replication study of Johnson and Seifert’s (1994) continued influence effect，Acta Psychologica 241, 104094 (2023)，DOI 10.1016/j.actpsy.2023.104094，出版者原研究摘要 https://www.sciencedirect.com/science/article/pii/S0001691823002706 。社区演出情境为原创，非研究实验复现。
+
+<a id="source-s153-absent-character-legacy-changes-present-choice"></a>
+### 人不在场，他留下的做法仍在改变现时人物的决定
+
+**原始证据** 导演 Ben Wheatley 接受 Joshua Encinias 直接访谈，The Film Stage，2020-10-21，围绕缺席者仍具影响的提问及回答 https://thefilmstage.com/ben-wheatley-on-the-moral-center-of-rebecca-revamping-hitchcock-and-constructing-layers-of-memories/ ；导演同期接受 Daily Dead 直接访谈，讨论缺席人物由其他人物转述、转述可信度及贯穿全片的叙事处理 https://dailydead.com/interview-ben-wheatley-on-brining-his-vision-of-rebecca-to-life/ 。印刷工坊情境为原创虚构，并非电影剧情或访谈原例。
 
 ## 退库存档（不参与选用）
 
