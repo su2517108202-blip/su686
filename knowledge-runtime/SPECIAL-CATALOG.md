@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 493 条、场景特效 513 条、纯特效 506 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 495 条、场景特效 513 条、纯特效 506 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -347,3 +347,10 @@
 
 - fx-1511：相干光照粗面时散斑随相对角度改变：J. W. Goodman, JOSA 66(11):1145–1150 (1976), https://opg.optica.org/josa/abstract.cfm?uri=josa-66-11-1145 ：原始论文摘要证实相干单色光的散斑统计与对比度随空间、频率、时间及偏振多样性变化；Nicholas George, JOSA 66(11):1182–1194 (1976), https://opg.optica.org/josa/abstract.cfm?uri=josa-66-11-1182 ：摘要明确不同观察点和物面相对状态的相关性；D. Léger 等，Applied Optics 14(4):872–877 (1975), https://opg.optica.org/ao/abstract.cfm?uri=ao-14-4-872 与同组后续研究 https://opg.optica.org/josa/abstract.cfm?uri=josa-66-11-1210 ：同一粗面不同照明角的散斑相关性。Exploratorium https://www.exploratorium.edu/snacks/laser-speckle 补证随机干涉与人眼视点相关视觉，仅作物理现象参考，不把人眼特定移动规律套摄影机，不复用具体设备或测量技术。本条只描绘已在原情境中确认的数字光效，固定照明、物面、视点时相对稳定，常规背景光叠加可降低对比，未规定固定方向、闪频、尺度。原来源书目信息复核无误。
 - fx-1512：光致变色玻璃依原受照历史渐暗再渐透：Haoxiang Yang 等，Ceramics International 49(13):21645–21651 (2023)，https://www.sciencedirect.com/science/article/abs/pii/S0272884223009008 ：原研究摘要实测该系列玻璃受日照/紫外从透明到黑或深灰，离照逐渐复原。R. J. Araujo, Applied Optics 7(5):781–786 (1968), https://opg.optica.org/ao/abstract.cfm?uri=ao-7-5-781 ：摘要确认去激发源后褪色，并可受可见光影响，褪色依曾经暗化的条件，不只在黑暗中恢复。Benjamin Justice 与 F. B. Leibold Jr., Information Display 2(6):23–28 (1965), https://sid.onlinelibrary.wiley.com/doi/full/10.1002/j.2637-496X.1965.tb05175.x ：已实核全文 Storage、Fig.7 浅深程度变化和恢复速率不同，Fig.10–11 局部光致图样证明光照分布可产生局部吸收差异。Corning 产品 https://www.corning.com/worldwide/en/products/advanced-optics/product-materials/specialty-glass-and-glass-ceramics/ophthalmic-glass/photochromism.html 支持实物透明与暗化可逆并因成分影响颜色、速度，不将塑料材质响应混用。只迁移已确定材料的视觉过程，不发布制造配方、固定时长或具体照射步骤。边界充分，原来源页码及现稿来源SHA核实。
+
+## B150 新增专项资料依据
+
+仅为来源核证及原创专项技法，不代表实拍或模型选用。
+
+- fx-1513：盘状法域的同型弧格越近外缘越密：Maurice Margenstern，The finite tiling problem is undecidable in the hyperbolic plane (2007)，https://arxiv.org/pdf/cs/0703147 §2.1 与 Fig.1 独立核到正七边形内角 2π/3、沿边反射递铺以及庞加莱圆盘图。David E. Joyce 自著 https://mathcs.clarku.edu/~djoyce/poincare/poincare.html 独立核对顶点邻接数不变、双曲直线在圆盘中成为圆弧及中央看起来更大。Cornell 数学系课程 https://pi.math.cornell.edu/~mec/Winter2009/Victor/part4.htm 确认边缘同尺度形状投影缩小和圆心直径线例外。仅迁移可见布局规律；七边格、三个共点、由中向外显示为数字原创视觉范例，并未抄图或主张实际能力。边界外不新生图案，已有剧情的结果和起止优先。
+- fx-1514：多位双态法印的相邻状态只换一位：Bette Bultena、Frank Ruskey 作者学术页 https://webhome.cs.uvic.ca/~ruskey/Publications/TransGray/TransGray.html ，Electronic Journal of Combinatorics 3:R11 (1996)，直接确认相邻顶点只改变一个维度。另独立核对原始研究 Monotone Gray Codes and the Middle Levels Problem 原始技术报告 https://archive.dimacs.rutgers.edu/TechnicalReports/abstracts/1993/93-05.html 及对应期刊 https://www.sciencedirect.com/science/article/pii/0097316595900918 检索摘要，皆证实相邻二值串仅一个位置改变。实际计算原创三位 000→001→011→010→110 四次各只改一位、五态不重复；未宣称列完完整码。范例只控制纯虚构符片明暗及相邻连续性，不提供电路、密码或现实装置设计。原文不具备此类设定不套用。
