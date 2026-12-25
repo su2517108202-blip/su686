@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 495 条、场景特效 515 条、纯特效 508 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 495 条、场景特效 515 条、纯特效 510 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -368,3 +368,10 @@
 
 - fx-1517：不透明圆遮挡的投影阴影中央保留衍射亮点：独立实读 University of Colorado Boulder Physics Undergraduate Labs https://physicslabs.colorado.edu/demos/optics/diffraction/diffraction-around-objects/diffraction-around-opaque-disk/ Purpose、Fig.2–4 文字说明，核实近圆实心遮挡后投影的暗影中心出现亮点，细环和清晰度可随原观察条件改变；UNSW Physclips https://www.animations.physics.unsw.edu.au/jw/light/Poisson-Arago-dot.html 实验原文明确相干光条件、圆形边界至影心相长及接收面实拍；UCSB 84.12 https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/84.12.html 原作者说明圆形物体影心亮点，进一步区分亮点属于投影而非实体发光。候选为安全数字画面表达，不搬用实际布置参数，空间锚明确，非实心漏光；横移动和收光段是条件性的CG连续性演绎，并非另声称完成实际实验。无需修改。
 - fx-1518：纹影观测中手部微弱热羽流由定向明暗梯度显现：独立实读 Prisăcariu、Roșu、Drăgan 2025 Fluids 10(9)243 https://www.mdpi.com/2311-5521/10/9/243 §2.2 Fig.9 与 Fig.11 说明。Fig.11 确实为手向空气散热所呈现的平缓上升羽流，不同手部动作有可见变化；Fig.9 对方向性灰阶观察的说明与普通彩色观察有别。另一原研究作者 Martinez-Gonzalez / Moreno Hernandez 2022 Opt. Lett. 47(14)3596–3599，doi:10.1364/OL.467453，https://www.wip.osapublishing.org/ol/abstract.cfm?uri=ol-47-14-3596 期刊公开摘要独立确认横纵方向敏感的纹影观察区别于影子图，研究确有非手部热对流样本。候选只将已设定观察模式的手部温差表现为局部灰阶差；不将灰阶视作绝对温度，不给设备设计或现实参数，不改普通视角，无烟、超能力或新增热源，原手移位后原空气流纹继续散去是条件性的CG连续性表达。无需修改。
+
+## B153 新增专项资料依据
+
+仅为来源核证及原创专项技法，不代表实拍或模型选用。
+
+- fx-1519：单闭三叶光结的上下跨越：独立实读 Kauffman, Knot Theory 作者公开稿 https://homepages.math.uic.edu/~kauffman/Knots.pdf Fig.2和Fig.3附近文字，明确一条闭曲线的三叶结可不自交、不断路连续变形成等价形。另实读 Lee Stemkoski, Parameterized Knots https://home.adelphi.edu/~stemkoski/knotgallery/ Introduction Fig.1–3，作者明确空间中曲线不自交而投影可有“双点”，以管形阴影区分穿跨的前后，三叶结的最低图示交叉数为三但具体投影不必固定三处。候选在既有带形、原设厚度与柔性的条件下，用亮暗、连续轮廓、遮挡及空间高差呈现，边界明确仅在既定接触下可变形，具体受推和石台回照是原创数字效果写法并非数学证明；不改变术式身份、不误把投影接点当碰撞、不提供实际结索操作，证据与转译相符。
+- fx-1520：坠转法盘低倾角急点地收势：独立实读 Caps等 2004 Phys Rev E 69 056610 作者完整论文 https://orbi.uliege.be/bitstream/2268/18081/1/2004_caps_PRE.pdf ，§II(C) 直接以盘面两标记记录角位运动，§III(B–D)及Fig.8,9,10区分倾角、进动频率及角速度随时间变化，§V归纳前二实测量倾角与自身转动速率趋降、进动至终段加快。另实读 Collins 2023 Bristol 原作者论文 https://research-information.bris.ac.uk/ws/portalfiles/portal/358699773/PGR_submission_collins_ben.pdf 摘要与§3.1、§3.3及结论，顶面标记与侧向倾角跟踪发现落平后可能短暂续转，具体材料和承面不同；候选明确先低边实接触、低边扫动与盘纹转动区分、余转有条件、不写无限速度与无因新损伤。局部光色/接地音为原创已定法效数字转译而非实验声光结论，未提供设备制作与参数。无须修改。
