@@ -565,6 +565,7 @@
 - **适用场景**：原著明确某人正在专注监测、分类或核对一项任务，同时可视范围内真实出现了他不曾预期的另一件事；原著确认他未经察觉便继续原任务或按旧认知决定，且漏察影响后续情节 → [眼前的意外没被察觉，保留人物正在完成的任务](#s147-visible-unexpected-event-missed-during-monitoring)
 - **适用场景**：原著已经交代两人得到同类成果（或同一人物先后得到相近成果），明示其中一人此刻在想差一点获得的更高资格，另一人想到的是差一点失去眼下所得，并因此对既成结果作出不同反应与下一步选择；二者当前真实权益未必不同 → [当前所得一样，保住人物各自想到的未发生结果](#s148-counterfactual-reference-boundary-after-same-outcome)
 - **适用场景**：原著已经建立人物针对一项临时目标的明确行动意图及其触发条件，任务确实完成、人物已经获知该动作不再需要执行，随后在另一项正常事务中再次遇到原有提示，并且原著明确这次错误重做及其后果 → [旧任务已经结束，旧提示却让人物误做一次旧动作](#s149-finished-intention-cue-erroneously-repeats-action)
+- **适用场景**：原著已交代人物实际经历或观察过的事件，事后又接触与该事件相关但不正确的细节，下一次关于同一事件的复述真的采用了该错误信息，并造成原有的判断、办事或关系后果 → [事后听来的一项错误细节混进复述，保留它怎样进入人物的说法](#s150-postevent-misinformation-reported-without-replacing-event)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -12261,6 +12262,25 @@
 
 <!-- end:s149-finished-intention-cue-erroneously-repeats-action -->
 
+<a id="s150-postevent-misinformation-reported-without-replacing-event"></a>
+### 事后听来的一项错误细节混进复述，保留它怎样进入人物的说法
+
+**何时选用。** 原著已交代人物实际经历或观察过的事件，事后又接触与该事件相关但不正确的细节，下一次关于同一事件的复述真的采用了该错误信息，并造成原有的判断、办事或关系后果。适用于回忆不完全可靠的生活戏、职场戏或悬疑情节；不是把两个不同位置的目击者都判成记错，也不是说人物复述变了就一定说谎或丢失原记忆。
+
+**写法。** 专业技法：事后错误信息效应（Misinformation Effect）的三阶段叙事锚定。阅读整集原文，分别整理已发生的可证事实、当事人在原事件中真实获得的细节、后来听到或读到的相关错误信息；前场保留一项后面会被换错的具体物件、颜色、名称或参数及当事人当时的实际所见。中间只保留原著已有的信息接触，让其来源、先后与内容都明确可辨，不能删掉这一拍后直接让人物换口径。后场让同一个人在原定复述、核对或日常行动节点说出被混入的错误细节，保留接收者据此作出的真实选择和结果；错误细节只属于当前的陈述或未证实判断，不能把它悄悄改写成先前已经发生的客观事实。当原稿明确写出人物读错来历、主动纠正、确实亲眼记得或故意说谎时，按原稿分配该人知情的时点和表达，不统一写成智力或记忆损伤。可迁移实写：「虚构剧团故事中，道具员早晨在仓库见到装有舞台望远镜的长条蓝箱，上盖贴着该剧的交接纸条，随后去忙另一项布景。午间，同事误以为那只箱子是红色，顺口问红箱是否已经送去排练厅。入夜道具员给接班人交接时，说‘望远镜在红色长箱里’；接班人掀起红箱盖，只找到一卷幕布，排练准备因此耽搁。随后原作确有清点记录揭示蓝箱的位置，众人查到贴着交接纸条的蓝箱才把望远镜送走。道具员原本是否仍记得蓝色由原作决定，不自行补一句‘我明明亲眼看见红箱’或让前场蓝箱变成红箱。」所有事实、误报和行动之间保持因果完整；具体时间、表演及摄影由后续制作决定，不为套知识点引入新的错误信息。
+
+**原创例。** 道具员曾看见蓝箱；真实接触过同事错误提及的红箱；此后交接单或口述用了红箱，徒增寻找时间，实际先后和旧实物均保持不变。
+
+**反例。** 若原著的甲乙各自从不同地点看见两只箱子，且两份证词均真，不能改成其中一方接受了错误信息；若后来是道具确实换到了红色箱子，接班人的说法可能正确；若人物只是转述同事的说法且明确标注其来源，也不能当作他确信是自己亲眼所见。
+
+**验收。** 不看原文也能识别原事件的已知事实、错误说法从何处进入故事、谁把它用于哪一次复述或行动、哪条原有后果由此发生；误说未替换客观事实，人物的知情与诚实程度同原作一致。后续证据澄清时，依据原文写出相应修正或未修正的结果。
+
+**边界。** 只保存原文明确支持的事后信息和错误复述之间的关联，不自行设计误导他人的办法，不由实验推定某个现实人物记错或说谎。Loftus、Miller、Burns 1978年的受控视觉事件后信息实验发现，接触错误信息的参与者在随后辨认测验中准确度较差；Zaragoza、Koshmider 1989年的两个实验发现，即使参与者报告错误信息，也未必把它认作最初亲眼所见，原所见细节的来源记忆也未必因此受损。本文据此仅区分事后信息、当前说法和原事件，不把永久覆盖原记忆写成必然机制或宣称影视成效已经验证。
+
+[出处与证据边界](#source-s150-postevent-misinformation-reported-without-replacing-event)（核查用）
+
+<!-- end:s150-postevent-misinformation-reported-without-replacing-event -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -15727,6 +15747,11 @@
 ### 旧任务已经结束，旧提示却让人物误做一次旧动作
 
 **原始证据** Michael K. Scullin、Julie M. Bugg，Failing to Forget: Prospective Memory Commission Errors Can Result from Spontaneous Retrieval and Impaired Executive Control，Journal of Experimental Psychology: Learning, Memory, and Cognition 39(3), 965–971 (2013)，DOI 10.1037/a0029198；原研究摘要 https://pubmed.ncbi.nlm.nih.gov/22799284/ ，作者所属大学档案 https://profiles.wustl.edu/en/publications/failing-to-forget-prospective-memory-commission-errors-can-result/ 。机制边界：Philipp Schaper、Tobias Grundgeiger，Commission errors with forced response lag，Quarterly Journal of Experimental Psychology 72(10), 2380–2392 (2019)，DOI 10.1177/1747021819840583；原研究摘要 https://pubmed.ncbi.nlm.nih.gov/30862247/ 。印刷工坊例为原创的叙事迁移，未复制论文实验素材。
+
+<a id="source-s150-postevent-misinformation-reported-without-replacing-event"></a>
+### 事后听来的一项错误细节混进复述，保留它怎样进入人物的说法
+
+**原始证据** Elizabeth F. Loftus、David G. Miller、Helen J. Burns，Semantic integration of verbal information into a visual memory，Journal of Experimental Psychology: Human Learning and Memory 4(1), 19–31 (1978)，DOI 10.1037/0278-7393.4.1.19；研究摘要 https://pubmed.ncbi.nlm.nih.gov/621467/ ，作者所在校方论文档案 https://bpb-us-e2.wpmucdn.com/faculty.sites.uci.edu/dist/c/571/files/2024/08/LoftusMillerBurns_StopYield_JEP-HLM78.pdf 。机制边界：Maria S. Zaragoza、J. W. Koshmider III，Misled subjects may know more than their performance implies，Journal of Experimental Psychology: Learning, Memory, and Cognition 15(2), 246–255 (1989)，DOI 10.1037/0278-7393.15.2.246；原研究摘要 https://pubmed.ncbi.nlm.nih.gov/2522514/ 。剧团道具箱为原创情境，不复制实验材料。
 
 ## 退库存档（不参与选用）
 
