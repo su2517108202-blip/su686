@@ -555,6 +555,7 @@
 - **适用场景**：原作人物已经取得一项对自己重要的好结果，主动把这个消息分享给特定的人；情节真正要体现的是听者是否理解这件事对分享者的意义，以及分享者据其实际回应如何继续与对方相处 → [报喜之后的回应也是关系行动](#s139-positive-event-response-is-relational-action)
 - **适用场景**：原作中人物谈起一项自己的困难或目标，明知对方在场却不希望对方接管，或不愿将交谈变成单方接受指导 → [共享经验帮助对方自行解题](#s139-subtle-support-own-judgment-through-shared-experience)
 - **适用场景**：原作较早已经建立一个角色自己的未决目标，中间却完整展开他本人另一件具有独立目标的事，之后角色确实返回较早的目标 → [让间隔情节后的具体行动重新唤起旧目标](#s140-backgrounded-goal-reactivated-by-purposeful-action)
+- **适用场景**：原作的情境喜剧已经写明同一人物的一个行动同时踩到熟悉的社会礼仪、却依另一项真实存在的共同约定或情境规范有正当理由；它并非故意使人受伤，也并非角色误解指令 → [同一行为兼具礼仪冒犯和情境上的正当理由](#s141-comic-same-act-judged-by-two-coexisting-norms)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -12077,6 +12078,23 @@
 
 <!-- end:s140-backgrounded-goal-reactivated-by-purposeful-action -->
 
+<a id="s141-comic-same-act-judged-by-two-coexisting-norms"></a>
+### 同一行为兼具礼仪冒犯和情境上的正当理由
+
+**何时选用。** 原作的情境喜剧已经写明同一人物的一个行动同时踩到熟悉的社会礼仪、却依另一项真实存在的共同约定或情境规范有正当理由；它并非故意使人受伤，也并非角色误解指令。改编时若只留下尴尬动作，人物容易显得粗鲁；如果只交代正当理由、抹去礼仪上的违和感，原有笑点又会消失。
+
+**写法。** 专业技法：双规范冲突下的良性违例（Benign Violation by Alternative Norm）。先在原稿中识别被触犯的一般礼仪、同时适用的另一条原有规范及实际行动者知道什么；保留足以让观众识别两套规范的既有事实，确保同一动作在前者下确实违和、在后者下又有合理依据。呈现这一行为发生的具体场合，而非只让人物口述自己为什么不失礼；把两种解读都维持到真实反应发生，让守礼者的不自在、按约定行动者的认真以及原作已有的处理自然构成喜剧，不能用旁白或统一笑脸裁定谁有理。随后按原文保留有效结果和原有关系代价。可迁移实写：「小型社区颁奖与现场游戏连在一起，原稿已交代观众须等主持人说完才能发言，又约定主持人举起蓝牌时先答者得分。主持人正在郑重宣布下一项安排，同时按题意举起蓝牌；熟悉游戏的参与者立刻喊出答案，主持人说到一半停下来，短暂错愕后依原稿核对答对、记分，恢复原议程。如果原稿写另一位长辈仍觉得抢话不妥，保留他的真实反应；不新增大家集体捧腹，更不把正当抢答改成误听或故意捣乱。」压缩时留下礼仪与另一规范各自最短的可见依据、实际行动和有效结果，避免新增解释场或改变人物目的。
+
+**原创例。** 虚构社区活动的发言礼仪与快速竞答规则并行生效；主持人举蓝牌时选手抢答，原来的礼貌要求并未在所有人的感受中消失，竞答约定也未被取消。笑点不是所有人不知道正确流程，而是同一举动在两套实际语境中分别可理解。动作发生、答对结果与原有议程继续均要保留，其他笑或不笑依本段既定人物反应。若活动先明确暂停正式仪式、转为纯竞答，抢答已不构成礼仪上的违和，不适用本技法。
+
+**验收。** 不听解释也能从原有布置、前一项互动或实际规则的执行辨明两种规范为何同时与本行为有关，并看出该动作不是无端侵犯他人；保留原著的真实关系后果或尴尬，不让另一规范变成事后编造的免责借口。两条规则和人物知情关系真实成立，观众可分别理解为何有人感觉越界、为何行动者又照约定如此做。无需保证所有角色或观众发笑。
+
+**边界。** 本方法处理一项行动在两种并存评价规范下的双重可读性，而非解决两个相互排斥任务、普通规则的前后例外、角色语用误解或先犯错再补救。只在原稿确有轻喜剧或相应调性、真实并存规范和行为依据时选用；不能以“玩笑”“另一种习俗”掩盖已存在的欺凌、羞辱、损害、无同意行为，不把伤害写成当然无害，也不删原作应有责任。实验主要研究道德违例的幽默判断，此处仅作叙事迁移，不宣称喜剧法则必然有效或实拍验证。
+
+[出处与证据边界](#source-s141-comic-same-act-judged-by-two-coexisting-norms)（核查用）
+
+<!-- end:s141-comic-same-act-judged-by-two-coexisting-norms -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -15493,6 +15511,11 @@
 ### 让间隔情节后的具体行动重新唤起旧目标
 
 **原始证据** J. S. Huitema、S. Dopkins、C. M. Klin、J. L. Myers，《Connecting Goals and Actions During Reading》，Journal of Experimental Psychology: Learning, Memory, and Cognition 19(5), 1053–1060 (1993)，DOI 10.1037/0278-7393.19.5.1053，作者原始研究摘要 https://pubmed.ncbi.nlm.nih.gov/8409848/ ，实验1–3观察后来动作与早先背景化目标的一致性影响读时，实验3的间隔内容还包含另一目标；Tracy Linderholm、Morton Ann Gernsbacher、Paul van den Broek、Lana Neninde、Rachel R. W. Robertson、Brian Sundermier，《Suppression of Story Character Goals During Reading》，Discourse Processes 37(1), 67–78 (2004)，DOI 10.1207/s15326950dp3701_4，作者原刊稿 https://gernsbacherlab.org/wp-content/uploads/LabWebsiteUploads/3-Research/2-LanguageComprehension/Papers/Linderholm_Story_Character_Reading_DiscP_2004.pdf ，第69–73页的目标条件与探测词实验、第73–75页结果及讨论，旧目标的可及性会随新目标引入或原目标再提而变化。此处将文字叙事研究转为原稿已有目的与后续具体行动的改编原则，不作影视实测或固定因果保证；站务员例原创、未实拍。
+
+<a id="source-s141-comic-same-act-judged-by-two-coexisting-norms"></a>
+### 同一行为兼具礼仪冒犯和情境上的正当理由
+
+**原始证据** A. Peter McGraw、Caleb Warren，《Benign Violations: Making Immoral Behavior Funny》，Psychological Science 21(8), 1141–1149 (2010)，DOI 10.1177/0956797610376073，作者机构公开原刊 https://leeds-faculty.colorado.edu/mcgrawp/pdf/mcgraw.warren.2010.pdf ，第1143–1144页前两项研究、第1144–1145页研究3的冲突规范解释与对比实验、第1147页讨论；原研究摘要 https://pubmed.ncbi.nlm.nih.gov/20587696/ 。研究观察到行为既被视为不当、又从另一规范看可接受等条件与趣味反应相关，并非所有违反规范或负面情绪都能产生笑声。此处迁移其双重评价机制到原稿本来存在的低风险场合，不复用研究材料，不作影视实测或效果承诺；社区活动例完全原创、未实拍。
 
 ## 退库存档（不参与选用）
 
