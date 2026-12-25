@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 495 条、场景特效 513 条、纯特效 506 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 495 条、场景特效 515 条、纯特效 506 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -354,3 +354,10 @@
 
 - fx-1513：盘状法域的同型弧格越近外缘越密：Maurice Margenstern，The finite tiling problem is undecidable in the hyperbolic plane (2007)，https://arxiv.org/pdf/cs/0703147 §2.1 与 Fig.1 独立核到正七边形内角 2π/3、沿边反射递铺以及庞加莱圆盘图。David E. Joyce 自著 https://mathcs.clarku.edu/~djoyce/poincare/poincare.html 独立核对顶点邻接数不变、双曲直线在圆盘中成为圆弧及中央看起来更大。Cornell 数学系课程 https://pi.math.cornell.edu/~mec/Winter2009/Victor/part4.htm 确认边缘同尺度形状投影缩小和圆心直径线例外。仅迁移可见布局规律；七边格、三个共点、由中向外显示为数字原创视觉范例，并未抄图或主张实际能力。边界外不新生图案，已有剧情的结果和起止优先。
 - fx-1514：多位双态法印的相邻状态只换一位：Bette Bultena、Frank Ruskey 作者学术页 https://webhome.cs.uvic.ca/~ruskey/Publications/TransGray/TransGray.html ，Electronic Journal of Combinatorics 3:R11 (1996)，直接确认相邻顶点只改变一个维度。另独立核对原始研究 Monotone Gray Codes and the Middle Levels Problem 原始技术报告 https://archive.dimacs.rutgers.edu/TechnicalReports/abstracts/1993/93-05.html 及对应期刊 https://www.sciencedirect.com/science/article/pii/0097316595900918 检索摘要，皆证实相邻二值串仅一个位置改变。实际计算原创三位 000→001→011→010→110 四次各只改一位、五态不重复；未宣称列完完整码。范例只控制纯虚构符片明暗及相邻连续性，不提供电路、密码或现实装置设计。原文不具备此类设定不套用。
+
+## B151 新增专项资料依据
+
+仅为来源核证及原创专项技法，不代表实拍或模型选用。
+
+- fx-1515：低空长筒滚轴云前缘凝生而后缘散薄：Roger K. Smith（1979年联合实地考察参与者）LMU研究页 https://www.meteo.physik.uni-muenchen.de/~roger/AustralianProjects/TheMorningGlory/TheMorningGlory.html，History 段核得1978年延时电影实拍前缘上升、后缘下降，Structure and origin 及 Fig.4 核得空气前缘上升冷却凝生、后缘下沉升温蒸发，外观像滚动而非同一云团刚性旋转；入较干空气可云散而波仍在。Clarke、Smith、Reid 1981 原论文摘要由 AMS 检索与原期刊 PDF 首页确认 https://journals.ametsoc.org/view/journals/mwre/109/8/1520-0493_1981_109_1726_tmgotg_2_0_co_2.pdf#page=1，确为低空波动滚云野外实验。本卡不推广特定地区云速或天气灾害。云带、地标、光与原时序联动的写法是场景原创可拍范例，不冒称影视实拍。适用反面即垂直漏斗、一般晨云及刚性旋云。
+- fx-1516：湿冷裸坡针冰托起薄土粒后随融化落回：Víctor Soto 2026 Theoretical and Applied Climatology 157:320 https://link.springer.com/article/10.1007/s00704-026-06238-3（原站检索正文原文；直开网页受限，不冒称看过图）。§1.2明确浅表湿土冻融抬散粒，针冰很细、受日照融化后粒回落；实测摘要和Fig.5、6文字真实记录针状冰、长度及密度，Fig.7文字说明岩周松散材料被抬起。仅为具体场景，不把个案5–7cm推广。Ponti/Cannone/Guglielmin 2018 CATENA 原作者机构原研究摘要 https://uninsubria.unifind.cineca.it/individual?uri=http%3A%2F%2Firises.uninsubria.it%2Fresource%2Fitem%2F90053，实地四样区摄影测量，融化时冰针倒伏及颗粒可能滑移，冻胀和净坡移非简单显著统计关系。卡以原湿冷裸坡、薄颗粒底部针束承托和有原时程才融化为条件，不设固定运动方向、不新加滑坡，复用文本条件和可拍对照完整。
