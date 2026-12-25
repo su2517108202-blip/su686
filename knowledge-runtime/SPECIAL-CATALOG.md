@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 493 条、场景特效 513 条、纯特效 504 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 493 条、场景特效 513 条、纯特效 506 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -340,3 +340,10 @@
 
 - fx-1509：夜海乳白生物发光持续铺至地平线：Steven D. Miller（单独署名），PNAS 119(29), e2207612119 (2022), https://doi.org/10.1073/pnas.2207612119；已独立打开 NOAA 存档全文 https://repository.library.noaa.gov/view/noaa/54100/noaa_54100_DS1.pdf 。Results 第1—2页：真实船员日志与访谈支持夜海大面积稳定柔光持续至地平线，艏波局部变暗而船后尾迹亮度无显著变化；Fig.2 图像及第2—3页文字支持海面亮域对帆的向上回照与甲板栏杆暗部并存。Discussion 第3页说明不同目击者色觉有差异、微生物组成与光源深度等仍不确定。NASA原始卫星项目补证 https://science.nasa.gov/earth/earth-observatory/hunting-milky-seas-by-satellite-149017/ 。脚本将现象转为符合已有剧情条件的原创数字视觉写法，不把近海扰动瞬闪、月光、激烈波峰粒子混入，不硬规定纯白、暗船尾或生物机制。
 - fx-1510：寒河既成圆冰盘随水流缓慢自转：Dorbolo et al., Phys. Rev. E 93, 033112 (2016), https://link.aps.org/doi/10.1103/PhysRevE.93.033112；原始实验85毫米直径浮冰旋转与平移、融水负浮力羽流/伴随涡度，作者初拟机理。Schellenberg, Newton & Hunt, Environmental Fluid Mechanics 23:465–488 (2023), https://link.springer.com/article/10.1007/s10652-023-09912-6 。其Abstract、Highlights、Introduction独立核验：天然淡水河湖既成大圆冰盘旋转一周常需数分钟；实验发现静止、顺/逆转皆可能，弱残余流动为诱因，融水羽流或放大。可支持慢转的已有冰盘以岸线和原表面纹理读出同一实体缓转/可有平移的视觉技法。不是用实验尺度机理虚构自然大涡、固定方向、形成过程或人身险情。
+
+## B149 新增专项资料依据
+
+仅为来源核证及原创专项技法，不代表实拍或模型选用。
+
+- fx-1511：相干光照粗面时散斑随相对角度改变：J. W. Goodman, JOSA 66(11):1145–1150 (1976), https://opg.optica.org/josa/abstract.cfm?uri=josa-66-11-1145 ：原始论文摘要证实相干单色光的散斑统计与对比度随空间、频率、时间及偏振多样性变化；Nicholas George, JOSA 66(11):1182–1194 (1976), https://opg.optica.org/josa/abstract.cfm?uri=josa-66-11-1182 ：摘要明确不同观察点和物面相对状态的相关性；D. Léger 等，Applied Optics 14(4):872–877 (1975), https://opg.optica.org/ao/abstract.cfm?uri=ao-14-4-872 与同组后续研究 https://opg.optica.org/josa/abstract.cfm?uri=josa-66-11-1210 ：同一粗面不同照明角的散斑相关性。Exploratorium https://www.exploratorium.edu/snacks/laser-speckle 补证随机干涉与人眼视点相关视觉，仅作物理现象参考，不把人眼特定移动规律套摄影机，不复用具体设备或测量技术。本条只描绘已在原情境中确认的数字光效，固定照明、物面、视点时相对稳定，常规背景光叠加可降低对比，未规定固定方向、闪频、尺度。原来源书目信息复核无误。
+- fx-1512：光致变色玻璃依原受照历史渐暗再渐透：Haoxiang Yang 等，Ceramics International 49(13):21645–21651 (2023)，https://www.sciencedirect.com/science/article/abs/pii/S0272884223009008 ：原研究摘要实测该系列玻璃受日照/紫外从透明到黑或深灰，离照逐渐复原。R. J. Araujo, Applied Optics 7(5):781–786 (1968), https://opg.optica.org/ao/abstract.cfm?uri=ao-7-5-781 ：摘要确认去激发源后褪色，并可受可见光影响，褪色依曾经暗化的条件，不只在黑暗中恢复。Benjamin Justice 与 F. B. Leibold Jr., Information Display 2(6):23–28 (1965), https://sid.onlinelibrary.wiley.com/doi/full/10.1002/j.2637-496X.1965.tb05175.x ：已实核全文 Storage、Fig.7 浅深程度变化和恢复速率不同，Fig.10–11 局部光致图样证明光照分布可产生局部吸收差异。Corning 产品 https://www.corning.com/worldwide/en/products/advanced-optics/product-materials/specialty-glass-and-glass-ceramics/ophthalmic-glass/photochromism.html 支持实物透明与暗化可逆并因成分影响颜色、速度，不将塑料材质响应混用。只迁移已确定材料的视觉过程，不发布制造配方、固定时长或具体照射步骤。边界充分，原来源页码及现稿来源SHA核实。
