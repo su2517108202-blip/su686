@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 500 条、场景特效 525 条、纯特效 539 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 500 条、场景特效 525 条、纯特效 540 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -501,3 +501,10 @@
 公开来源用于事实核对和原创数字视觉方法迁移，不代表实拍验证。
 
 - fx-1564：含羞草受触后成对小叶沿羽轴相继合拢。- Hagihara、Mano、Miura等，2022，《Calcium-mediated rapid movements defend against herbivorous insects in Mimosa pudica》，Nature Communications 13:6412，DOI 10.1038/s41467-022-34106-x，论文 https://pmc.ncbi.nlm.nih.gov/articles/PMC9663552/ 与出版者PDF https://www.nature.com/articles/s41467-022-34106-x.pdf 。Introduction、Results首节及Fig.1a/b、Supplementary Movies 1/2记录相邻小叶沿羽轴依次动作，叶枕组织体积变化引起折叶；另有叶柄下垂的情况。论文以荧光标记辅助观察生理信号；真实电影自然画面不应将实验荧光当成植物本身可见的外部能量波。不是附加法力或新植物，视觉迁移可用已设响应构造、前后相邻小叶的不同状态及真实透光改变表达。 - Tran、Petitjean、Chebli、Geitmann、Sharif-Naeini，2021，《Mechanosensitive ion channels contribute to mechanically evoked rapid leaflet movement in Mimosa pudica》，Plant Physiology 187(3):1704–1712，DOI 10.1093/plphys/kiab333，实验论文 https://pmc.ncbi.nlm.nih.gov/articles/PMC8566232/ 或 https://academic.oup.com/plphys/article/187/3/1704/6347591 。Results首节及Fig.1显示刺激部位和强度不同，反应幅度可从不闭合到完全折合；小叶基部叶枕尤其敏感。可将无响应、微合、完全折合分别作为叙事所需的状态，而非规定一碰必闭。 - Naglich等，2024，《Plant Movement Response to Environmental Mechanical Stimulation Toward Understanding Predator Defense》，Advanced Science，DOI 10.1002/advs.202404578，全文 https://pmc.ncbi.nlm.nih.gov/articles/PMC11516152/ 或 https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202404578 。已核2.2、2.3、Fig.4/5及Discussion：机械触刺激可先出现局部小叶动作，在部分实验随后出现连续传播；传播方向随触发位置及样本不同。空气脉冲试验观察到独立局部响应而无连续波列。这是明确反例，不能由一次普通风吹或轻触默认全株，亦不固定传播方向、触发次数或时长。本文只迁移有证据的可见状态，不复制实验装置、参数或操作。 - B172 全4216条（A733 B651 C647 D622 F1563）正文、标题、线索检查：含羞草、捕蝇、叶枕、触敏、感震、植物应激、合叶、收叶、闭叶、羽状、小叶、叶轴等词检索；又用二/三字符加权重叠对全文检索前20条并检查。最接近fx-765是受外部风压的联排绒羽同轴合叶；fx-656是机械百叶遮光；fx-711是叶缘薄厚透光；fx-1491是林冠缝随风微合；fx-1053为光翼收合；fx-1539为偏食下树叶隙孔投影；B plant-growth-source-nodes-tip 是生长节点的新叶展开；C contact-before-visible-spread 是通用时序原则。均未给出生物叶枕局部响应、成对真实小叶相继折合及响应范围随接触情境改变的可迁移机制。与上一篇液体薄膜类别不同。本条将动作与叶孔光影对应以保留观众的可辨形态，不规定固定镜头、密度与秒数。 - 候选排除：水下超疏水薄气层消退与既有fx-1321入水衣料薄气膜反光、缩泡、恢复湿布纹相近，本轮不另立近似条。咖啡滴蒸发环形沉积已有候选可查，但与本轮植物类别无关且与近期液体薄膜、fx-1381湿印和fx-1364干边析晶需进一步论证差异，本轮不凑数。F未发现需有新证据同ID纠错的条目，零纠错。
+
+## B174 专项资料与同义纠错
+
+公开来源用于事实核对和原创数字视觉方法迁移，不代表实拍验证。
+
+- fx-1291：同一方法原位修订，保留名称、分类及历史。
+- fx-1565：反扣弹性半球壳触面换位后突翻复形。- Oxford Mathematical Institute，Michael Gomez等研究团队对日常弹跳玩具的研究介绍与演示（2019），https://www.maths.ox.ac.uk/node/32503 ，正文第1–7行明确：弹性曲壳可以在约束解除后经历缓慢恢复，再突然翻回自然形状；某些玩具可起跳，迟滞程度与动作历史有关并且不稳定，不是每次一放便跳。借用可见的姿态、延迟和突变节奏，而非教学实验参数。 - Abe、Hashiguchi、Nakahara、Kobayashi、Tarumi、Takahashi、Ishigami、Sano 2025，原始论文《Snap and Jump: How Elastic Shells Pop Out》，Advanced Robotics Research，DOI 10.1002/adrr.202500041，https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/adrr.202500041 。图1及§2.2（正文218–237行）记录反曲壳原来是边缘环状触地，恢复原弧的过程中边缘接触收缩、中心抵及承面，接触由环状换至中部面接触、骤然恢复及离地；§2.5（267–271行）直接对照“起跳／翻弹不离地／不能翻弹”三种实验结果。原实验是约束竖直运动的实验壳体，视觉例只把这一类接触过程用于同类已设小玩具或等效数字曲壳，不推导所有玩具固定这一过程或可跳距离，不复制设备构造、尺寸、压力、数值、实验程序。 - B173全4221条（A734 B652 C648 D623 F1564）标题及正文查重：弹跳玩具、反扣弹跳壳、翻弹、翻扣、内外翻转、曲率变号、盘形接触、环形接触、挠曲突跳、弹性球壳、双稳态、屈曲、橡胶半球、snap-through等同义词；再用二/三字符加权重叠对全文比对前25条。最接近fx-1557是润湿薄片被液滴卷成封套，非弹性壳面反扣后失稳复形；fx-1064是巨型亮壳整体内塌，非同一弹性曲面接触换位恢复外凸；hollow-ring-edge-only-contact为空心环缘作用区域，非连续半球壳的触面转换；fx-1051为外膜受内脉冲显波凸；s65-cut-inherits-partial-deformation是换视角继承形变阶段的通用剪辑；fx-1520是法盘倾斜急点地，非弹性形态突变；s141-sheet-buckling-discrete-crackle-in-continuous-motion是薄片揉压声的离散脆响，非可见弹跳壳接地形变。另检fx-716、fx-799、fx-810空间或液体/焰层翻转，均非相同材料、接触和结果机制。无同机制条目。可迁移例只在原场确具响应材质、接地状态且确认为成功离地时呈现，不把弹性壳都赋予新能力。 - 同轮磁响应液面调查命中旧fx-1291，不再另立相似新条。原位纠错保留其同一名称、类型、别名及连液尖峰与实际撤场恢复倒影的原动作，修正场移动和减弱必然同步收峰的暗示；三份来源及实际 before/after 在 F-corrections.json，静态峰列、滞后及分域转变均为独立原始实验结果。
