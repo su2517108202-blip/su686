@@ -605,6 +605,7 @@
 - **适用场景**：原著已有两人迫切想谈的私人问题，同时一个无意介入私事的在场人物正在办自己真正需要办的事；第三人到场、发问或继续正常工作，使前两人不能照原打算直接交换话语、必须在实际场合回应外部事务。适合亲友、职场、家族、旧友及伪装身份等交谈戏，特别是删减时原有第三人容易被当作不必要配角。 → [私事被第三人的独立日常事务打断，两段交涉在同一场里共同推进](#s175-private-confrontation-through-third-person-ordinary-business)
 - **适用场景**：原著明确人物亲自参与制作并完成了一个具体成果，随后面对功能、规格或实际售价可比较的他人成品，原稿写明其更在意自己完成的那一件，或作出偏向自制品的保留、交换和购买选择；若压缩掉此前实际完成的证据，这项选择容易被误写成成品客观更好或仅仅固执。适合日常生活、职业成长、手工艺、经营、亲子及虚构工坊等题材。 → [同等成品之间，自己完成的那件更舍不得换](#s176-self-completed-object-increases-subjective-valuation)
 - **适用场景**：原著中同一人物亲历两段有明确起止、目的相近且可真实比较的经历，后来评价较长或累积代价未必更小的那一段反而较好，并以原稿已有的突出感受、结束体验或回忆线索解释其偏好，作出一次真实的再次参与或选择。适合训练、排演、探访、工作交接、虚构试炼等有明确事件边界的情节；不是将所有生活体验简化成两次情绪。 → [较长的经历反而更愿意重来：把当时感受与事后评价分开](#s177-retrospective-episode-affect-distinct-from-duration)
+- **适用场景**：原著已有同一人物或团队对新任务作出偏乐观的完成时间预测，却掌握过往同类任务反复延期的经历；本次预测将这些延误条件排除于执行构想之外，导致原有调度、承诺或资源选择面临冲突。适用于职业、经营、修建、排练、虚构任务等具有可比完成标准与实际耗时的叙事。 → [工期预测的计划谬误：顺畅路径与历史延误并置](#s179-planning-fallacy-specific-plan-versus-comparable-delays)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -13235,6 +13236,25 @@
 
 <!-- end:s177-retrospective-episode-affect-distinct-from-duration -->
 
+<a id="s179-planning-fallacy-specific-plan-versus-comparable-delays"></a>
+### 工期预测的计划谬误：顺畅路径与历史延误并置
+
+**何时选用。** 原著已有同一人物或团队对新任务作出偏乐观的完成时间预测，却掌握过往同类任务反复延期的经历；本次预测将这些延误条件排除于执行构想之外，导致原有调度、承诺或资源选择面临冲突。适用于职业、经营、修建、排练、虚构任务等具有可比完成标准与实际耗时的叙事。
+
+**写法。** 专业技法：计划谬误的内外视角对照（Planning Fallacy；Inside/Outside View）。分别锁定原稿中本次任务的工作范围、可识别的完成标准、预测时间及过往同类工作真实耗时、延期原因；辨认角色是在沿本次顺利路径推算，还是已把相关历史耗时与仍存在的等待、返工或交接条件纳入。通过原稿已有的进度表、交接记录、同伴回忆或实际承诺，把角色知悉的历史延误与本次计划并置，使观众能定位被忽略的耗时环节，而非仅凭后来延期倒推角色心理。可迁移实写：「[角色]依[本次可见的执行路径]标定[原预测完成点]，旧记录载有[可比任务真实完成点与延误原因]。[角色]按原著理由将[旧延误]视为本次不会重演的例外；[同伴或实际进程]呈现[本次仍存在或已明确消除的同类条件]。后续[原著中实际的等待/改变承诺/维持预测/重新分配]兑现各人的原有判断和选择。」原有历史事实、计划、实际完成、外部截止与人物是否修订估计须分开呈现；不另增失败来证明预测错误。
+
+**边界。** 必须有与当前工作范围、完成标准和外部条件具有可比性的既往耗时，且原著支持人物知悉历史、预测偏乐观及其与当前预想的冲突；新流程或资源已实际解除旧瓶颈时，应按本次差异推算，不能套用旧耗时。单次意外导致延迟、故意虚报进度、原本只是希望日期、责任人换了目标或工作量实际变化，不是同一机制。相关实证为特定样本的预测方向偏差，参考过往可能纠正平均乐观倾向但不保证每一次预测更准确；不设固定延期比例，不强制每次预案都失效。
+
+**原创例。** 原创展览筹备戏：临展负责人将本次布展结束标在周二下午，他逐间确认挂轨和展板安装顺序；前两次同规模展览的移交记录却都显示，货梯预约与前场撤展冲突，使展柜搬运推迟到第二天。他认得两张旧记录，仍认为这次安装人员熟练就能连续搬入。协作者把本周货梯预约表与当前搬运计划叠在桌上，撤展使用时段仍横跨展柜进场时段；两人等待该时段负责人确认后，才按原有方案重新安排验收交接。旧延误、当前预计和未发生的最终完成时间各自保持独立。
+
+**反例。** 若本次已获得另一部独立货梯的独占预约，过往同一等待环节不再成立，按更短时间计划可能有依据；若布展因原稿突发断电才延期，角色此前已经合理计算共用货梯，则保留实际事故，不写成他忽略过往延误。
+
+**验收。** 可从既有场景读出可比较的历史真实耗时与本次预测的差异、人物当时掌握并用于估计的条件，以及后续真实的行动或结果；计划不是承诺或实际交付的替身，不将原著未发生的失期或未证实的心理动机写成事实。
+
+[出处与证据边界](#source-s179-planning-fallacy-specific-plan-versus-comparable-delays)（核查用）
+
+<!-- end:s179-planning-fallacy-specific-plan-versus-comparable-delays -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -16926,6 +16946,11 @@
 ### 较长的经历反而更愿意重来：把当时感受与事后评价分开
 
 **原始证据。** 一级研究：Fredrickson & Kahneman (1993), Duration neglect in retrospective evaluations of affective episodes, Journal of Personality and Social Psychology 65(1):45–55，https://pubmed.ncbi.nlm.nih.gov/8355141/ ，DOI 10.1037/0022-3514.65.1.45；研究1的32位参与者观看时长及情感强度不同的片段，实时评价与事后整体评价分开，研究2的96位参与者比较此前经历的片段；所测片段中时长对后顾评价的独立作用较小。Kahneman、Fredrickson、Schreiber、Redelmeier (1993), When more pain is preferred to less: Adding a better end, Psychological Science 4(6):401–405，期刊原始论文 https://www.psychologicalscience.org/journals/psychological-science/j.1467-9280.1993.tb00589.x/ 及可查原论文 https://mf.media.mit.edu/courses/2004/mas961/readings/03/DE03_More%20Pain%20Preferred%20to%20Less.pdf#page=1 ，同一参与者经历较短和具有较缓和末段的较长不适任务，多数选择重复较长任务；不推出全部场景的必然选择。适用边界一级研究：Miron-Shatz (2009), Evaluating multiepisode events: boundary conditions for the peak-end rule, Emotion 9(2):206–213，DOI 10.1037/a0015295，https://pubmed.ncbi.nlm.nih.gov/19348533/ ，https://marketing.wharton.upenn.edu/wp-content/uploads/2016/10/evaluating_multi_episode_events_manuscript_emotion.pdf#page=3 ，美国、法国、丹麦样本中多段日常活动的时长加权情感平均值更能预测整日回顾评价，末段未显示相同预测作用。另一级实证 Strijbosch et al. (2019), Frontiers in Psychology 10:1705，https://doi.org/10.3389/fpsyg.2019.01705 ，丰富异质经历的平均感受预测优于仅用峰末指标，故写法限定实际文本已有回顾评价和选择，根据角色依据而非普遍电影规律。全库去重：B176 A737/B655/C648/D626/F1567 共4233条，逐条关键词查峰终、峰末、峰值结束、duration neglect、总体体验、回顾评价，及二三字TF-IDF全文近邻前20，核读近邻；s163-outcome-bias-same-decision-different-competence-judgment 是按结果评价此前的决策能力，本方法是人物回顾自身已亲历的感受与实际时间、成本区分；s150-postevent-misinformation-reported-without-replacing-event 是后来错误事实混进复述，本方法无需事实或复述失真；s130-present-role-reframes-known-memory 是现在的职责重释过去，本方法不以新职责为条件；s148-counterfactual-reference-boundary-after-same-outcome 是未发生结果与实际成果对照，本方法依据已经实际发生的两段历程；s176-self-completed-object-increases-subjective-valuation 是自制成品估值；rework-retain-different-losses 是返工损失区分与累积，不是回顾偏好。未发现同机制。剧团例为原创剧情示意，并非研究任务或成片。
+
+<a id="source-s179-planning-fallacy-specific-plan-versus-comparable-delays"></a>
+### 工期预测的计划谬误：顺畅路径与历史延误并置
+
+**原始证据。** 一级研究：Buehler, Griffin & Ross (1994), Exploring the “Planning Fallacy”: Why People Underestimate Their Task Completion Times, Journal of Personality and Social Psychology 67(3):366–381, https://web.mit.edu/curhan/www/docs/Articles/biases/67_J_Personality_and_Social_Psychology_366%2C_1994.pdf#page=1 ，另有大学存档 https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf#page=2 。第366–368页摘要及理论区分当前具体执行情景和既往同类任务耗时；被试估计自己的学业和非学业任务总体偏乐观；思考报告显示更多聚焦未来计划、较少把过往纳入预测；关于先前预测偏差的归因可减低历史相关性。Study 4将相关过去经历接入预测的指示消除了所测试样本的平均乐观方向偏差。原研究讨论第379页 https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf#page=15 明确降低方向偏差的操控未提升绝对准确度，亦未证明单纯回忆旧耗时能普遍提高预测准确度，因此限制历史可比性及不保证单次预测。全库B178去重覆盖A738/B656/C649/D627/F1568共4238：检索计划谬误、planning fallacy、工期、预测完成时间、低估时长、历史延误、外部视角等，全文二三字TF-IDF近邻及逐条核读：A promised-help-versus-delivered-permission 区别承诺与批准授权，本条是工期估计与历史耗时；A s56-delay-is-a-choice-not-new-power 角色主动以行动争取时间，不是预测偏差；A handoff-deadline-has-expired 交接时限真实过期，不解释初始工期预测；A show-contingency-when-first-used 已存在备选计划的首次启用，并非对过去延期经验的舍弃；A s148-counterfactual-reference-boundary-after-same-outcome 是事后未发生结果的参照；A s130-present-role-reframes-known-memory 是角色当前经历赋予旧事不同意义；A s142-explanation-attempt-reveals-own-mechanism-gap 研究解释性理解的自评与说明中的缺口，不涉及预测完成时间；C s85-spoken-prediction-observable-trial-result 把既有预测接到实际实践试验，非反复延误与估计偏差剧作；C s86-repetitive-work-visible-count-progress 和 s64-return-frame-with-work-accumulation-proves-wait 是镜头可见进展/等待，非人物作出时间估计的依据冲突。未发现同机制。布展例为原创迁移场景，非研究实验、实际工程记录或成片。
 
 ## 退库存档（不参与选用）
 
