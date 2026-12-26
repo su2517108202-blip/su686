@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 500 条、场景特效 525 条、纯特效 535 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 500 条、场景特效 525 条、纯特效 536 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -475,3 +475,10 @@
 - fx-1109：接地前已存在的光可以照地，新增接触回光依实际触发。
 - fx-1349：接触环是局部接面效果，不限定全部招式和场域尺度。
 - fx-1521：有真实接触及兼容造型时，三维国漫亦可采用短暂图形冲击帧并恢复主画风。
+
+## B170 专项资料与同义纠错
+
+公开来源用于事实核对和原创数字视觉方法迁移，不代表实拍验证。
+
+- fx-674：同一方法原位修订，保留名称、分类及历史。
+- fx-1561：水下片状空穴间歇脱成白泡团并在压力恢复处消散。- Ahn, Jeong, Park & Kim实验原文：*An Experimental Investigation of Coherent Structures and Induced Noise Characteristics of the Partial Cavitating Flow on a Two-Dimensional Hydrofoil*, Fluids 2020 5(4), 198，https://www.mdpi.com/2311-5521/5/4/198 。可访问正文 §3.3 图9为片状空穴周期生长、脱离后卷入下游与新片状生长；§3.2 图7–8为低压泡体发展和压力恢复后缩小、崩塌的高速实测。其图示速度很快且不同流态并非都一样，故只在原有高速记录/慢放时展现单次细节，普通镜表现宏观闪动。 - Hutli, Nedeljkovic & Bonyár, *Dynamic behaviour of cavitation clouds: visualization and statistical analysis*, J. Braz. Soc. Mech. Sci. Eng. 41:281 (2019), https://link.springer.com/article/10.1007/s40430-019-1777-9 。实际高速影像中泡团的崩塌和退散随局部工作条件改变，轨迹中可出现不同阶段；不普推新的破坏或统一固定时窗。 - 可迁移方法为数字视觉创作，非设备操作：现有水下装置同一构件、贴面相变区、脱落泡团随流下游消散。原设条件不符时改用其他水泡/凝雾的原有方法。 - 全语义查重：B169 A/B/C/D/F 4202条全文查关键词“空化、穴蚀、气蚀、片状空穴、汽泡云、压力恢复、低压区”无同义命中；逐读 fx-394/722/799/1209/1215/1350/1442/1475/1543/1290，与气泡在原泥沟撑破、气腔穿槽/液滴冲击、加热沸腾、发光浮泡、凝胶已有气腔变形、水下圆口排气的泡环、冰中封存气泡、热面蒸汽膜及湿空气凝雾锥均有机制差异。这里不是已有气体注入或气腔受外力变形，而是明确的既有流态相变与脱落泡云；无重复。 - 主动研究时另核实滚动快门文献 Basler https://docs.baslerweb.com/electronic-shutter-types 及 Oxford Instruments https://andor.oxinst.com/learning/view/article/focus-on-cb1 ，但跨库已有 D s106-rolling-shutter-recording-not-world-deformation、s148-light-flicker-banding-recorded-frame-not-room-light 等两条详尽专业技巧，因此不造同义 F 新项。
