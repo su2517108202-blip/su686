@@ -596,6 +596,8 @@
 - **适用场景**：原著明确人物正在执行谈话、报告、展示、相见等既有任务，他非常清楚自己尚未明说的内在感受，并认定旁人已经辨认出那种感受或其强烈程度，因而提前回避、误解对方对正事的询问、改变这次发言或行动；原作能够在对应时点交代至少一位真实对手、同伴或听者当时实际所知与辨认程度 → [自己感到强烈的情绪，不等于对方也看得同样清楚](#s163-illusion-transparency-felt-state-versus-observer-reading)
 - **适用场景**：原稿已有一句貌似只核对时间、结果或行为变化的问话，却将另一项事件或状态当作理所当然的前提；听者对这项前提有疑问、异议或反证，其追问或拒绝按原问法作答会改变交谈目标、人物选择或下一项实际调查 → [被问者不先答是非：把问句暗含的前提转成争议](#s165-presupposed-premise-challenged-before-answer)
 - **适用场景**：原著有明确的吹嘘、保证、预言、共同期望或对一个做法的自信评价，后来的真实事件显出该期望在当前场合不合实际；另一位确有条件知道这项说法或共享期望的人以相似措辞表达怀疑、无奈或嘲弄，或原稿已有这类反讽态度而改编需要一句有根的锋利对白 → [回声式反讽：用当下落空的事实回应先前的夸口](#s165-echoic-irony-rejected-expectation-with-present-evidence)
+- **适用场景**：原著的会商、群像抉择或合谋推理包含两类已掌握的真实信息：多人会前已经知道、足以使当前选项显得合理的共同信息；以及各自独有、单独不足以改判，但放到一起会改变对备选方案或局势评价的不同信息 → [议事重复共有理由，独有条件尚未拼全](#s167-shared-discussion-misses-distributed-decision-information)
+- **适用场景**：原著有两项同时可用或可真实相互比较的原有候选，一个在人物单独就容易评价的方面较有优势，另一项在该人物缺乏评价尺度、但与同一目标有关的陌生属性上占优；前后评价发生变化来自评价条件改变，而非候选本身突然升级、目标已换或人物被迫接纳其中之一 → [陌生属性缺少参照，比较使价值可读](#s167-separate-joint-evaluation-reveals-comparable-attribute)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -12961,6 +12963,44 @@
 
 <!-- end:s165-echoic-irony-rejected-expectation-with-present-evidence -->
 
+<a id="s167-shared-discussion-misses-distributed-decision-information"></a>
+### 议事重复共有理由，独有条件尚未拼全
+
+**何时选用。** 原著的会商、群像抉择或合谋推理包含两类已掌握的真实信息：多人会前已经知道、足以使当前选项显得合理的共同信息；以及各自独有、单独不足以改判，但放到一起会改变对备选方案或局势评价的不同信息。原文已有意见迟迟不能统一或一致选择偏离现有证据的后果；后续会揭开这个遗漏，或要表现遗漏为什么持续到下一场。并非人物没勇气反对已知的群体规范，也不是所有人靠听前一人的选择来判断。
+
+**写法。** 专业技法：隐性信息配置（Hidden Profile / Biased Sampling of Shared and Unshared Information）。先梳理原文在会商前分配给每人的事实、证据来源、知情时点与同一个决策目标；把多方早已共享的事实和仍只在不同人手里的关键信息分开，不因人人赞同就给同一依据增加权重。原稿有一段热烈但低效的讨论时，可将同类重复压成一次提议和可信的附和，留下一个有实质作用却尚未被问到或未被纳入判断的个别信息及持有者；原稿允许转折的节点，再让确有理由的角色分别说出相关但不重复的信息、必要时由实际有权者核对原有证据，让这些贡献真正相接，比较原来仍未解决的条件怎样变化，然后兑现原作选定的行动。可迁移实写：「[会商主持者]以[众人已知事实]提出[暂定选项]；[另外人物]各自知道[其已有且不同的事实之一]，初看那一项并不能推翻[原有取舍]。在[原文规定可交换资讯的节点]，[角色]问的是[尚未解决的具体条件]而非又问一遍是否赞成；相关持有人逐项补上[此前未互通的事实]，真正的[证据或确认结果]显示原本看似不合适的另一方案已有不同的实际条件。原选还是改选，由原著的取舍及[真实决策者]完成。」若原作就是持续错判，让遗漏的独有信息留在对应人物手里，之后再看它是否随原有事件被发现，不替他们提前得知。让每份追加信息相对已共享信息有新的作用，不增造独立见证、不补编会商结果，不把集体掌握的信息自动视为个个知情。
+
+**原创例。** 虚构的民间艺术节筹办戏：众人必须在旧礼堂和有空地的院落之间选定皮影展地。会前大家只共享礼堂有长椅、用电无需另租设备、观众不用经过露天院子的优势，都倾向礼堂；院落看起来须解决座位、供电和避雨通行三件事。分别负责借物、修灯和接待的三人早在各自原场获知：院落相连仓里有获准调用的折凳；院落固定电源已经实际验收可供展演；侧门那条有顶廊道已获准作观众入口。每个人只知其中一项，单独来看仍有另外两个问题，第一次议事便只附和了礼堂的共同优点。原稿预定的选址单要确认院落的三项缺口时，接待者先说明廊道，借物者出示已签的借用单，修灯者交出验收回执。三项由不同人早已掌握的条件现在才合起来，院落仍保持原外观，实际不再需要为这三个问题额外安排；负责人依据原剧情更看重其可展开的大幕面积改签院落，三人照决定各自去准备，不让主持者事后宣布他起初早知所有信息。
+
+**反例。** 原著中三位调查者都已看过同一份报告，只因官阶不敢公开反对，不属于信息配置的偏差，应保留权力关系；若三位负责人的意见全来自同一处未验证传闻，不能让三句话变成三个独立证据。还有一种情形是某角色一早就拥有足以决定结果的唯一真相，揭晓后自然改判；那是单一事实的披露，不能冒充独有信息需要组合。不要为制造会议反转而删除原稿中各人实际早已互通的事实，或者把法定限制、风险等硬条件处理为票数问题。
+
+**验收。** 观众可以指出会商前哪些依据为众人共有、哪几项只由哪些人提前实际得知；第一次偏好的理由在各自信息范围内可理解，合在一起后新结论的条件可追溯，不靠临时天降证据。若同一结果在充分披露后仍合理，能看懂原有代价权衡；若原作要让群体失误，遗漏与后果仍明确。删同质附和时不能误删不同证据或把一个承担者写成全体。
+
+**边界。** Stasser 与 Titus 1985年研究的是实验性学生选举会商，初始个体收到的材料不完整且有偏，研究观察到小组常未通过交换信息抵消该偏差，并非所有现实会议都会选择错误方案；其“最佳选项”只指现有信息整体支持的选项，不保证事实完备或客观正确。Stasser、Vaughan 与 Stewart 2000年研究中公开说明组员相对擅长哪组材料，可减少特定集体回忆任务对共享信息的偏重，不能由此保证任何团队分工能找到最优解。本条是剧情信息分配与人物决策的影视化组织，不是主持会议的制度性处方，也不以新增对白机械规定人数、发言顺序、场数或时长。
+
+[出处与证据边界](#source-s167-shared-discussion-misses-distributed-decision-information)（核查用）
+
+<!-- end:s167-shared-discussion-misses-distributed-decision-information -->
+
+<a id="s167-separate-joint-evaluation-reveals-comparable-attribute"></a>
+### 陌生属性缺少参照，比较使价值可读
+
+**何时选用。** 原著有两项同时可用或可真实相互比较的原有候选，一个在人物单独就容易评价的方面较有优势，另一项在该人物缺乏评价尺度、但与同一目标有关的陌生属性上占优；前后评价发生变化来自评价条件改变，而非候选本身突然升级、目标已换或人物被迫接纳其中之一。适用于挑选工具、参选作品、合作伙伴的专业能力、非传统物品的价值判断，特别是角色先看孤立结果、后获得可比信息才改变决策的原稿。
+
+**写法。** 专业技法：可评估性假说中的分开评价与联合评价（Evaluability Hypothesis / Separate vs Joint Evaluation）。辨明评价者实际要达成的同一个目标，以及两个真实候选各在哪一项占优；分开评价阶段给人物所能见的直观好坏和陌生属性的原值，即使他知道高低方向也可能缺乏其相对或实际价值尺度，不能让他事前据未知的行业标准评判。此时原稿若确写人物偏重容易解释的属性，只需保住一项与之相应的实际评分、暂择或言行，不另编不合理的蠢决定。后场不改两物的原有条件和任务，让原文已有的同目标、同单位和测试条件下的两个候选值进入对照，或给到可靠的既有范围，使原来难评价的属性变得可比较；让角色据真正看懂的差别作权衡，仍保留之前容易评价的优点和缺点，是否改变偏好以及是否真正入选，都由剧情事实决定。可迁移实写：「[角色]初评[候选甲]，可以直接辨认[易评价优势]；他看到[甲的陌生指标原值]也只知其含义/方向而不知道它在本次选择中的相对分量，遂[暂定选择或评价]。[候选乙]保留自身原有易评劣势，并将两候选在同样[原条件与单位]取得的陌生属性结果放在一起；角色辨认[真实差别]，以[原目标及取舍]重新比较两项。甲乙都没被升级或篡改，他依据原剧情[维持或改变偏好/实际选择]。」必要时只改原本可挪动的消息获得顺序和可读证据，保住此前原有知识；评价变化不是把较好数值当作自动合格，不证明绝对阈值，也不替专业角色虚构不知道的常识。
+
+**原创例。** 虚构的民俗图册管理员要选两只可用的旧绘图照明装置之一用于展出的手稿颜色比对：一只外壳清洁、漆面完整，另一只边框旧但组件没有损坏。原著记录两只装置经过同一校色流程，仪器的色差读数分别是8和2（数字是这篇虚构作品的统一量值，不指代任何实际仪器的合格标准）。管理员已知读数越小越好；初次接收第一只时，另一只的材料仍未送到他手中，单看这一读数没有可比较的范围，便主要按完整外壳给出较高的使用评语。第二只在另一次接收时，他单看读数也无法给出相对价值，于是先暂留第一只。后来按原剧情把两份原有同条件读数单和先前各自归档的同一测试样本的观测记录并在一起，并非对两只进行不同的修理或改变原测试情境。他看到第二只的偏差相对更小，同时承认第一只外壳更好。由于原故事早交代装置安装后外壳不影响观展、颜色比对才是任务重点，管理员实际改选第二只，旧漆面依然保留；如果原作的实际要求是两项皆达某合格限，则需等原有绝对门槛核清再入选，不能只凭8和2宣布任一个达到未知标准。
+
+**反例。** 原著角色已是熟练操作员且掌握指标的真实行业范围，初次便能正确解释数值，不能为制造反转强行写成只有并排看才会理解；两候选先在不同条件测得的数字亦不能直接比较。如果候选乙是在后面修复、取得新增能力、降价或原目标被明确调整后才变得有吸引力，那是选项和条件的真实变化；如果只知道选择已经成功后才赞同原先决策，则是结果评价机制，不属于本条。纵然并置有真实差异，也可能不抵另一属性的损失，不保证反转或必选一方。
+
+**验收。** 改编前后两候选的实际属性、原测试条件与任务目标一致；观众能辨认第一次偏好依赖什么、哪项陌生属性原来缺什么比较尺度、后场实际获得何种可比结果以及它为何改变取舍。没有原本的可比较性或人物原来就能评价时不硬造认知变化；原文若允许继续选择，应看见旧优势仍存在及人物实际作出的有据选择。
+
+**边界。** Hsee 1996年实验用真实研究的被试对假设性消费选择作不同评价，分开或联合呈现所改变的是各属性的相对作用，并非所有个体面对两个候选都必然翻转偏好；实验组间结果不能直接保证同一个真实人物一定这样反转。一般价值范围或专门知识也可使陌生属性在单独呈现时具有较高可评估性，合并比较非唯一途径。这里只提供原故事已有信息获得方式与取舍关系的表达，不提供实际测评、设备规格、说服操控或美术选型标准，不用故事反转替代客观达标。
+
+[出处与证据边界](#source-s167-separate-joint-evaluation-reveals-comparable-attribute)（核查用）
+
+<!-- end:s167-separate-joint-evaluation-reveals-comparable-attribute -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -16602,6 +16642,16 @@
 ### 回声式反讽：用当下落空的事实回应先前的夸口
 
 **原始证据** s165-echoic-irony-rejected-expectation-with-present-evidence — Deirdre Wilson、Dan Sperber 合著《Meaning and Relevance》2012年第6章《Explaining irony》，作者公开章稿 https://www.dan.sperber.fr/wp-content/uploads/2012_wilson_explaining-irony.pdf#page=4 L53–81、L102–107及L330–348；第10页 https://www.dan.sperber.fr/wp-content/uploads/2012_wilson_explaining-irony.pdf#page=10 L172–186、L309–313（独审另一版P2 L82–92、P6–P7 L243–274、P8 L293–305、P18 L672–691），说明被回指的预期及态度并非单纯传达文字相反命题，也不是一切讽刺都采用回声。Roger J. Kreuz、Sam Glucksberg，《How to Be Sarcastic: The Echoic Reminder Theory of Verbal Irony》Journal of Experimental Psychology: General 118(4), 374–386 (1989), DOI 10.1037/0096-3445.118.4.374，作者所在机构登记原研究摘要 https://digitalcommons.memphis.edu/facpubs/8020/ L21–31；Thomas R. Keenan、Kathleen Quigley，《Do young children use echoic information in their comprehension of sarcastic speech? A test of echoic mention theory》British Journal of Developmental Psychology 17(1), 83–96 (1999), DOI 10.1348/026151099165168，出版商原作者摘要 https://bpspsychub.onlinelibrary.wiley.com/doi/abs/10.1348/026151099165168 L86–98（独审L86–89、L94–98）。两项研究采用特定实验情境或参与者，原例为原创故事写法，不复用研究例句、不声称成片或观众实测。
+
+<a id="source-s167-shared-discussion-misses-distributed-decision-information"></a>
+### 议事重复共有理由，独有条件尚未拼全
+
+**原始证据** Garold Stasser、William Titus，《Pooling of Unshared Information in Group Decision Making: Biased Information Sampling During Discussion》，Journal of Personality and Social Psychology 48(6), 1467–1478 (1985)，DOI 10.1037/0022-3514.48.6.1467，大学公开原论文 https://www.uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/stasser_titus_unsharedinfogroupdisc_jpsp1985.pdf#page=1 第1467–1470页（P0–P3的概念、信息配置及Table 1案例）；第1474–1476页讨论结果与信息回忆 https://www.uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/stasser_titus_unsharedinfogroupdisc_jpsp1985.pdf#page=8 。Garold Stasser、Sandra I. Vaughan、Dennis D. Stewart 2000，《Pooling Unshared Information: The Benefits of Knowing How Access to Information Is Distributed among Group Members》原文出版社摘要 https://www.sciencedirect.com/science/article/abs/pii/S0749597800928905 DOI 10.1006/obhd.2000.2890。所述艺术节场景均为原创迁移，未复刻实验题材，不是实测成片。稳定ID：s167-shared-discussion-misses-distributed-decision-information
+
+<a id="source-s167-separate-joint-evaluation-reveals-comparable-attribute"></a>
+### 陌生属性缺少参照，比较使价值可读
+
+**原始证据** Christopher K. Hsee 1996《The Evaluability Hypothesis: An Explanation for Preference Reversals between Joint and Separate Evaluations of Alternatives》，Organizational Behavior and Human Decision Processes 67(3), 247–257，DOI 10.1006/obhd.1996.0077，UC San Diego 教学公开原论文 https://pages.ucsd.edu/~cmckenzie/Hsee1996OBHDP.pdf#page=3 第249–250页论属性相对可评价性与联合/分开模式，第253–255页Study 4实际给一部分被试提供陌生指标的现有范围、降低模式转换带来的差异 https://pages.ucsd.edu/~cmckenzie/Hsee1996OBHDP.pdf#page=7 ；出版社摘要与原作者研究说明 https://www.sciencedirect.com/science/article/abs/pii/S0749597896900771 。本条原创图册故事是写作迁移，未复用研究中的消费品与具体题项，不是实测成片。稳定ID：s167-separate-joint-evaluation-reveals-comparable-attribute
 
 ## 退库存档（不参与选用）
 
