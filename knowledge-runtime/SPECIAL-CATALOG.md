@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 500 条、场景特效 527 条、纯特效 541 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 500 条、场景特效 527 条、纯特效 542 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -548,3 +548,10 @@
 - fx-1548：同一方法原位修订，保留名称、分类及历史。
 - fx-1549：同一方法原位修订，保留名称、分类及历史。
 - fx-1566：同一方法原位修订，保留名称、分类及历史。
+
+## B179 专项资料与同义纠错
+
+公开来源用于事实核对和原创数字视觉方法迁移，不代表实拍验证。
+
+- fx-1291：同一方法原位修订，保留名称、分类及历史。
+- fx-1569：温盐分层交界的盐指以相邻下沉与上升细流交换。- Barry Ruddick、Dave Hebert，Dalhousie University 实验教学档案 *Salt Fingers Lab Demo*，https://www.phys.ocean.dal.ca/programs/doubdiff/demos/Saltfingers.html 。已打开本实验说明全文（第8–13行）：实验使用含荧光素盐的暖水、稳定温度分层，侧面观察并以竖直光切面照明，绿色细指下沉于透明水中；原演示为十倍延时，不能当实际速度。热扩散快于盐等溶质，使下行指流快速失热、密度增加；相邻上行流因得热而继续上行。本文新例以已有暖咸水、透明下层及既有示踪条件构建数字化场景，不照录实验、参数或声称实拍，色彩是原设示踪而非盐自发光。 - Till Moritz，University of Hamburg 海洋学实验 *Creating saltfingers in the Lab*（2025-08-16），https://www.ifm.uni-hamburg.de/en/blog/saltfingers.html 。已打开作者报告（第109–122行）；另一独立教学实验在较暖盐水位于较冷淡水上方时，通过一层染色、光片和摄录观察细指的输运。说明可视化必须依赖这类示踪／观测，不将透明海洋中本来细微的现象当肉眼大尺度彩色柱。 - J. S. Turner (1967), *Salt fingers across a density interface*, Deep Sea Research and Oceanographic Abstracts 14(5):599–611, DOI https://doi.org/10.1016/0011-7471(67)90066-6（出版者检索摘要确认暖咸水覆盖冷淡较重水，实际实验测量温盐通量与界面两侧对流；PDF页面当前无法打开，未引其未见全文细节）。Dadonau, M.; Partridge, J. L.; Linden, P. F. (2020), *The effect of double diffusion on the dynamics of horizontal turbulent thermohaline jets*, https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/effect-of-double-diffusion-on-the-dynamics-of-horizontal-turbulent-thermohaline-jets/FF9D141D5564A670C65E0529E80D1901 。该研究在有湍流的热盐射流中实测指流并出现局部再卷入，故不把每个梯度、剪切或射流场都解释成细长稳定盐指，也不套用整层瞬时翻滚。 - B178 全库4238条（A738/B656/C649/D627/F1568）标题及全部运行正文检索：盐指、salt finger、双扩散／双重扩散、温盐梯度，并以二三字TF-IDF排序前22近邻。fx-1267 是上升气流托悬珠；fx-377 是河灯双沉；fx-1231 是透明流道内荧光墨丝绕流涡卷；fx-1036 是暖冷辉屑被旋涡分流；fx-1503 是内波改变海面粗糙度亮带；fx-1541 是双层浊流贴坡；fx-1465 是上下蓄水物倾注流动；fx-1555 是悬浮片随流取向显亮暗。均非总体静力稳定的温盐分层中两种扩散速率不同，交界处下沉与上升细指相间的机制。没有同机制完整条目。
