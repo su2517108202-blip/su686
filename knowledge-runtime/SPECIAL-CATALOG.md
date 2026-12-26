@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 500 条、场景特效 525 条、纯特效 536 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 500 条、场景特效 525 条、纯特效 537 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -482,3 +482,10 @@
 
 - fx-674：同一方法原位修订，保留名称、分类及历史。
 - fx-1561：水下片状空穴间歇脱成白泡团并在压力恢复处消散。- Ahn, Jeong, Park & Kim实验原文：*An Experimental Investigation of Coherent Structures and Induced Noise Characteristics of the Partial Cavitating Flow on a Two-Dimensional Hydrofoil*, Fluids 2020 5(4), 198，https://www.mdpi.com/2311-5521/5/4/198 。可访问正文 §3.3 图9为片状空穴周期生长、脱离后卷入下游与新片状生长；§3.2 图7–8为低压泡体发展和压力恢复后缩小、崩塌的高速实测。其图示速度很快且不同流态并非都一样，故只在原有高速记录/慢放时展现单次细节，普通镜表现宏观闪动。 - Hutli, Nedeljkovic & Bonyár, *Dynamic behaviour of cavitation clouds: visualization and statistical analysis*, J. Braz. Soc. Mech. Sci. Eng. 41:281 (2019), https://link.springer.com/article/10.1007/s40430-019-1777-9 。实际高速影像中泡团的崩塌和退散随局部工作条件改变，轨迹中可出现不同阶段；不普推新的破坏或统一固定时窗。 - 可迁移方法为数字视觉创作，非设备操作：现有水下装置同一构件、贴面相变区、脱落泡团随流下游消散。原设条件不符时改用其他水泡/凝雾的原有方法。 - 全语义查重：B169 A/B/C/D/F 4202条全文查关键词“空化、穴蚀、气蚀、片状空穴、汽泡云、压力恢复、低压区”无同义命中；逐读 fx-394/722/799/1209/1215/1350/1442/1475/1543/1290，与气泡在原泥沟撑破、气腔穿槽/液滴冲击、加热沸腾、发光浮泡、凝胶已有气腔变形、水下圆口排气的泡环、冰中封存气泡、热面蒸汽膜及湿空气凝雾锥均有机制差异。这里不是已有气体注入或气腔受外力变形，而是明确的既有流态相变与脱落泡云；无重复。 - 主动研究时另核实滚动快门文献 Basler https://docs.baslerweb.com/electronic-shutter-types 及 Oxford Instruments https://andor.oxinst.com/learning/view/article/focus-on-cb1 ，但跨库已有 D s106-rolling-shutter-recording-not-world-deformation、s148-light-flicker-banding-recorded-frame-not-room-light 等两条详尽专业技巧，因此不造同义 F 新项。
+
+## B171 专项资料与同义纠错
+
+公开来源用于事实核对和原创数字视觉方法迁移，不代表实拍验证。
+
+- fx-946：同一方法原位修订，保留名称、分类及历史。
+- fx-1562：日照雷云云冠附近的冠闪亮羽短促摆移。- Graves、Gall、Vonnegut 1971，《Meteorological Phenomenon called Crown Flash》，Nature 231,258，https://www.nature.com/articles/231258a0 ，作者公开摘要（全文需订阅）记载活动积雨云顶部邻域发生突然增亮，与云团中的一次闪电同步开始并迅速向上、向外变化。这证明该次云冠事件的现场报告，不能推论每一场雷闪都会引发冠闪，也不据此延长常规时窗。此前Gall、Graves 1971原始现场记录 DOI https://doi.org/10.1038/229184b0 ，本次只核正式书目与检索存留摘要，全文未读，不作为额外独立定律。 - Tufaile等2020《Jumping Sundogs, Cat’s Eye and Ferrofluids》原文 https://www.mdpi.com/2410-3896/5/3/45 ，§1及Fig.1(c)展示记录者2015视频中三幅不同状态的云冠附近亮羽及其位置、角度变化。实看图 https://mdpi-res.com/condensedmatter/condensedmatter-05-00045/article_deploy/html/images/condensedmatter-05-00045-g001-550.jpg ，现场图在左下(c)，从倾斜细亮羽到较弱亮斑再到另一倾斜位置，暗积云和大体日照背景仍可辨；(b)/(d)为类比实验，不可当大气真实成片。该文把阳光与变化电场中的云冠冰晶相互作用表述为可能解释，不能据声画唯一判定电场或认定特定闪电因果。 - Foster、Hallett 2002《The alignment of ice crystals in changing electric fields》原论文公开摘要及引言 https://www.sciencedirect.com/science/article/pii/S016980950200008X ，实际实验验证冰晶取向对变化电场的响应，并论及与散射和反射观测的关系；该实验不是证明单次冠闪成因。仅迁移视觉因果，不复制试验或放电操作，不输出参数。 - 场景应用是大远景天幕异常光，不替人物增加能力或实际地面作用。亮羽、入射日光、云峰的尺度与相对位置对应参考现象；光纹变化和真实云体运动分离，既有云闪可同时演示但不要把雷闪当普遍触发。颜色及形态因现场与成像不同，原观察时间按真实状态表现。 - 全B170 A/B/C/D/F 共4206条初筛：冠闪、冠闪光、跳动或跃动幻日、电场/冰晶共现、云顶亮羽或摆移及日光雷闪组合等零明确同义。扩大光柱、光晕、幻日、高空云与雷暴等词91条，二、三字符TF-IDF全文前24结合内容核查。fx-423雷云凹边背光扩环依云遮；fx-1305同高幻日围绕太阳、fx-1447冷夜灯源竖光柱；fx-1334云隙光依云遮、fx-1558薄云虹彩来自颗粒散射；fx-1468/1551高层红色精灵或ELVES自发光、fx-1142雷云内透光；fx-401云雾冰晶随真实风路旋流、fx-1555器皿内反光微片随流态取向均不同。新增是原有日照条件下天象冠闪的快速方向性光纹变化和云体相对缓变的同场景观感，不是再造术式、局部手光或水下空化。 - 同时筛查效果卡边界中的远景/全景约束和场域规模。fx-119、167、352、382、414等原局部真实作用域限制关系有效，不是镜头尺度禁令；保留。实际H3单次画面不足以归因知识卡；本轮只原位纠错有明确科学证据的fx-946，不删除其他条目。
