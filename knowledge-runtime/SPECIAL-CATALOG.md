@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 500 条、场景特效 526 条、纯特效 540 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 500 条、场景特效 527 条、纯特效 540 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -514,3 +514,9 @@
 公开来源用于事实核对和原创数字视觉方法迁移，不代表实拍验证。
 
 - fx-1566：成熟马勃雨击后由顶孔吐出短促孢云。- Gregory, P. H.（1949）原始高速纹影摄影研究《The operation of the puff-ball mechanism of Lycoperdon perlatum by raindrops shown by ultra-high-speed Schlieren cinematography》, Transactions of the British Mycological Society 32(1), 11–15，DOI 10.1016/S0007-1536(49)80030-1，https://www.sciencedirect.com/science/article/pii/S0007153649800301 。出版社公开检索摘要确认落滴撞到成熟马勃纸质上部后，孢子由菌体顶部原孔快速向外释放；全文未能通过网络工具打开，因此不援引全文中的未核实细节、不复制实际测量参数。 - Australian National Botanic Gardens 澳大利亚国家植物园与 Australian National Herbarium（2013）真菌科普“Passive spore release”段，https://www.cpbr.gov.au/fungi/dispersal.html 。可公开读回，说明此类成熟菌体为柔性、顶部开孔，接触所致瞬时空气压缩使孢尘先离开顶部孔，之后由空气输运，其他真菌可用不同机制。用于核实结构及两阶段因果，不以此提供实际操作建议。 - Imre Potyó 的现场摄影及 Natural History Museum, Wildlife Photographer of the Year 2022 作品展资料，https://www.nhm.ac.uk/wpy/gallery/2022-the-spore-spell 。展签报告实拍成熟普通马勃，背光显影其孢尘在空气中形成短暂变化的轨迹，并明确成熟菌顶原孔和雨后释放关系。此摄影作品是不同接触条件的视觉记录，不能替代前述雨滴研究，不复制照片构图或画像；只将背光出层、局部物质显形与散失的专业观察融入独立虚构苔地案例。暗绿、暖色侧逆光和壳上留湿痕是此原创数字视觉例的可选美术描述，不是全部真实马勃的固定颜色，不宣称实拍。 - B174 全4225条（A735 B653 C648 D624 F1565）逐条标题及正文同义词查重：马勃、孢子、真菌、菌盖、菌伞、菌丝、菌囊、地星、雨击、雨滴、菌体顶孔、喷粉、粒云、尘云、小孔、孔口等，并对全部文本二/三字符加权重叠比前25条。最接近 fx-341 林隙落帜是菌冠整体松屑的高处垂落孢帘，因果、来源、方向和时间结构不同；fx-354 为虚构菌褶沿纹传光而非物质释放；s64-mist-bell-shell-vs-emission-volume 是陶质铃状资产的孔位与暂时外溢雾帘分开表达，不是柔性成熟菌体雨击后由既有顶孔瞬态释放并交由空气扩散；相邻命中 fx-1486（液态熔岩局部伸出枕叶）、fx-1547（水中气膜开口退缩）、fx-1412（衣边雨水脱落），媒介及机制均非本条。fx-341的适用是既设幻想整体落幕，并非对马勃真菌事实作普适判断，故不错误地纠正或覆写其ID。无同机制记录，不把同一种孢云换场景当新增。
+
+## B176 专项资料与同义纠错
+
+公开来源用于事实核对和原创数字视觉方法迁移，不代表实拍验证。
+
+- fx-1567：游动栉水母的栉板错相摆动令彩亮沿体表栉列流转。- Welch, V., Vigneron, J. P., Lousse, V., Parker, A.（2006）《Optical properties of the iridescent organ of the comb-jellyfish Beroë cucumis (Ctenophora)》, Physical Review E 73, 041916, DOI 10.1103/PhysRevE.73.041916，https://pubmed.ncbi.nlm.nih.gov/16711845/ 。已实际打开作者原始研究公开摘要（233–235行），其电子显微、解析及数值工作说明拟描述的栉列在摆动时，由于纤毛规则排列构成微弱折射率反差，形成选择性窄带反射；受光方向变化可改反射颜色。这是体表结构对外光的光学响应，不意味着生物发光；仅依据已打开摘要，不外推微尺度数值、绝对颜色顺序或其他种类相同性。 - Lionetti, S., Lou, Z., Herrera-Amaya, A., Byron, M.L., Li, C.（2023）《A new propulsion enhancement mechanism in metachronal rowing at intermediate Reynolds numbers》, Journal of Fluid Mechanics 974, A45, DOI 10.1017/jfm.2023.739，https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/new-propulsion-enhancement-mechanism-in-metachronal-rowing-at-intermediate-reynolds-numbers/BB99234ED1393696F93020B849FAF99D 。已打开开放全文 §1 与 §2.1–2.2、图3（520–524、546–577行）。实录游动栉水母、逐片栉板形变和错相行进波重建支持同一栉列的相邻板先后活动，板片保持自身体壁位置，而非一组实体沿生物纵向平移。不以该实验的数值、选取的一条泳姿或流体推力分析泛化全部栉水母。 - Monterey Bay Aquarium（公开在展动物资料及照片）https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/comb-jelly ，已打开360–383行，确认游动栉列、透明胶质体及外光显彩的可观察外观。University of Washington 栉水母研究者 Claudia E. Mills 公开笔记 https://faculty.washington.edu/cemills/Ctenophores.html （27–29行）独立辨明彩虹状栉列光学色变与部分栉水母自发光不同。两项作为实际观察与边界的交叉依据，不复制照片构图或逐字转述。候选原创斜视深水、现有宽谱灯光、暗水背景、蓝绿或金红窄亮节和胶质体透视均为专业数字视觉示例选择，非所有栉水母的固定色序或实拍证明。 - B175 实际全库4229条（A736/B654/C648/D625/F1566）标题和正文同义词检索：栉水母、栉板、栉毛、栉鳞、栉状、梳状纤毛、梳板、八排、纤毛与彩光组合、ctenophore、comb jelly、透明水母、相位差、体表行进色、衍射及取向；全部二/三字符加权重叠前25亦检查。最高 fx-1441 为稳定实体细密衍射纹随观察视角改变的谱带，非活体栉板自身错相摆动并选择外光产生的附体行进彩节。fx-1555 为悬浮反光微片随流体取向、位置独立漂移，非固定基点成排活体栉板；fx-1477 为色素暗纹沿皮肤分区生理变化，非外照方向选择性结构色；fx-1166 为已有自光伞状水母群绕沉桅而分层脉亮，非栉水母和反光机制。fx-1448 是不同周期独立悬摆的行波错觉，fx-1537、fx-1488、fx-1548均是静态光学材料的特征，不能替代运动生物体局部光学表现。现无同机制完整案例，以上旧条本意可独立成立，未改写旧ID。
