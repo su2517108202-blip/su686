@@ -14,7 +14,7 @@
 
 ## 当前分类统计
 
-招式 500 条、场景特效 527 条、纯特效 542 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
+招式 500 条、场景特效 527 条、纯特效 543 条。场景以自然地貌、建筑城市和异空间为主，纯特效从光学、材质与动态形态分别解决镜头问题。各按作用和可见证据取用，不按名字选热闹画面，也不要将分类规模当成效果质量的保证。
 
 ## B90 新增专项资料依据
 
@@ -555,3 +555,9 @@
 
 - fx-1291：同一方法原位修订，保留名称、分类及历史。
 - fx-1569：温盐分层交界的盐指以相邻下沉与上升细流交换。- Barry Ruddick、Dave Hebert，Dalhousie University 实验教学档案 *Salt Fingers Lab Demo*，https://www.phys.ocean.dal.ca/programs/doubdiff/demos/Saltfingers.html 。已打开本实验说明全文（第8–13行）：实验使用含荧光素盐的暖水、稳定温度分层，侧面观察并以竖直光切面照明，绿色细指下沉于透明水中；原演示为十倍延时，不能当实际速度。热扩散快于盐等溶质，使下行指流快速失热、密度增加；相邻上行流因得热而继续上行。本文新例以已有暖咸水、透明下层及既有示踪条件构建数字化场景，不照录实验、参数或声称实拍，色彩是原设示踪而非盐自发光。 - Till Moritz，University of Hamburg 海洋学实验 *Creating saltfingers in the Lab*（2025-08-16），https://www.ifm.uni-hamburg.de/en/blog/saltfingers.html 。已打开作者报告（第109–122行）；另一独立教学实验在较暖盐水位于较冷淡水上方时，通过一层染色、光片和摄录观察细指的输运。说明可视化必须依赖这类示踪／观测，不将透明海洋中本来细微的现象当肉眼大尺度彩色柱。 - J. S. Turner (1967), *Salt fingers across a density interface*, Deep Sea Research and Oceanographic Abstracts 14(5):599–611, DOI https://doi.org/10.1016/0011-7471(67)90066-6（出版者检索摘要确认暖咸水覆盖冷淡较重水，实际实验测量温盐通量与界面两侧对流；PDF页面当前无法打开，未引其未见全文细节）。Dadonau, M.; Partridge, J. L.; Linden, P. F. (2020), *The effect of double diffusion on the dynamics of horizontal turbulent thermohaline jets*, https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/effect-of-double-diffusion-on-the-dynamics-of-horizontal-turbulent-thermohaline-jets/FF9D141D5564A670C65E0529E80D1901 。该研究在有湍流的热盐射流中实测指流并出现局部再卷入，故不把每个梯度、剪切或射流场都解释成细长稳定盐指，也不套用整层瞬时翻滚。 - B178 全库4238条（A738/B656/C649/D627/F1568）标题及全部运行正文检索：盐指、salt finger、双扩散／双重扩散、温盐梯度，并以二三字TF-IDF排序前22近邻。fx-1267 是上升气流托悬珠；fx-377 是河灯双沉；fx-1231 是透明流道内荧光墨丝绕流涡卷；fx-1036 是暖冷辉屑被旋涡分流；fx-1503 是内波改变海面粗糙度亮带；fx-1541 是双层浊流贴坡；fx-1465 是上下蓄水物倾注流动；fx-1555 是悬浮片随流取向显亮暗。均非总体静力稳定的温盐分层中两种扩散速率不同，交界处下沉与上升细指相间的机制。没有同机制完整条目。
+
+## B180 专项资料与同义纠错
+
+公开来源用于事实核对和原创数字视觉方法迁移，不代表实拍验证。
+
+- fx-1570：声悬浮扁液滴的径向瓣叶交替伸缩。- W. Ran, S. Fredericks, J. R. Saylor (2013), *Shape oscillation of a levitated drop in an acoustic field*, Clemson University，作者实验报告全文： https://arxiv.org/pdf/1310.2967 （v2，Background、Method，正文7–23及36–42行）。声辐射使悬持液滴展扁，合适的周期扰动可使径向轮廓出现伸出的椭圆瓣；模态与滴的半径、液性和激发条件有关。条目取液体的连续轮廓形变而非新增装备、发光实体或旋转标记；没有照录装置操作参数。 - C. L. Shen, W. J. Xie, B. Wei (2010), *Internal flow of acoustically levitated drops undergoing sectorial oscillations*, Physics Letters A 374:4045–4048，https://doi.org/10.1016/j.physleta.2010.07.071 。已读出版者可见摘要及实验观察段，https://www.sciencedirect.com/science/article/abs/pii/S0375960110009588 （21–23行），底面图显示二、三瓣模态轮缘有交替伸缩，非整个液滴旋转的效果；内部流体在相对伸出与收缩的部分之间交换，不等于六根彼此分离的触手。其同行实验 *Parametrically excited sectorial oscillation of liquid drops floating in ultrasound*, Phys. Rev. E 81, 046305，https://pubmed.ncbi.nlm.nih.gov/20481825/ （34–36行），确认非轴对称模态依赖初始展扁形态及参数激发。 - Z. L. Yan, W. J. Xie, D. L. Geng, B. B. Wei (2011), *The ninth-mode sectorial oscillation of acoustically levitated drops*, Chinese Science Bulletin 56:3284–3288，https://link.springer.com/content/pdf/10.1007/s11434-011-4698-2.pdf#page=3 。已读全文 Fig 1/2（53–89，94–113行）和 Fig 4（137–156行），端面实验与理论轮廓在相反相位交替，短暂趋圆后原凹区形成凸瓣；调制取消但托浮持续时实测扇区振荡的自由衰减。所示三瓣例取前述2010论文形态，衰退规律以此2011论文九瓣实验作机制佐证，不移植该实验具体频率、时长、数值，不声称固定振幅与多瓣数量。染色、光照、可见尺度和是否升格均属原创数字画面方案。 - B179 全库4243条进行字段全文关键字检索（声悬浮、声场悬浮、声学悬浮、超声悬浮、超声波悬浮、声场托、扇区振荡、星形液滴、星形滴、星滴、star-drop、sectorial oscillation、液滴振动/振荡、悬珠等）及二三字TF-IDF 全库排序。另核对近邻 fx-1450「既定驻声场的多个固定高度悬住细小液滴」只写多滴静态悬停高度与原场撤去下落，未教单滴径向形变、相间凹凸互换的周期模态及稳定托浮下的自由衰减；fx-1546「原有受振液面的驻波峰谷组成活态方格纹」为盘中受振的广延液面方格驻波；fx-1543 为热面薄蒸汽层隔离滴珠近面滑动；fx-1557 是柔性片包卷滴珠；fx-1554 是界面径向指进，不是同一自由液滴的恢复性扇区振荡；fx-1291 是磁响应液面成峰，非悬持单滴外缘的相间瓣叶。fx-1267 为上升气流抬高多个悬珠、fx-1216 为连接串珠脉冲传播。与 fx-1450 可共同选读但观察对象、形变机制与可见结果实质不同。已用正式 fantasy_moves.published_video 和 move_index 对 B179 全量接入候选并验证 1570 条结构，无修改正式仓库。
