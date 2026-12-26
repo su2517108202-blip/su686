@@ -607,6 +607,7 @@
 - **适用场景**：原著中同一人物亲历两段有明确起止、目的相近且可真实比较的经历，后来评价较长或累积代价未必更小的那一段反而较好，并以原稿已有的突出感受、结束体验或回忆线索解释其偏好，作出一次真实的再次参与或选择。适合训练、排演、探访、工作交接、虚构试炼等有明确事件边界的情节；不是将所有生活体验简化成两次情绪。 → [较长的经历反而更愿意重来：把当时感受与事后评价分开](#s177-retrospective-episode-affect-distinct-from-duration)
 - **适用场景**：原著已有同一人物或团队对新任务作出偏乐观的完成时间预测，却掌握过往同类任务反复延期的经历；本次预测将这些延误条件排除于执行构想之外，导致原有调度、承诺或资源选择面临冲突。适用于职业、经营、修建、排练、虚构任务等具有可比完成标准与实际耗时的叙事。 → [工期预测的计划谬误：顺畅路径与历史延误并置](#s179-planning-fallacy-specific-plan-versus-comparable-delays)
 - **适用场景**：原著中角色对同一项和解、合作或资源分配方案的评价，随其得知提案来自对立方而改变；已有客观条款、履约条件未变，却出现接纳意愿降低、解释转向或后续决定延宕。适用于对立组织、家族、同业、亲密关系的既有协商冲突。 → [同一协商条款因被归到对方名下而贬值](#s180-reactive-devaluation-identical-proposal-source)
+- **适用场景**：原著中人物在客观结果已经独立确定、信息尚待揭晓的情境中，先判断自己不需要提前知道，随后因好奇心实际支付费用、时间或其他原有资源来提前获得答案。适用于人物主动改意、原有轻喜剧反差、探索欲或人物弱点构成叙事动机的段落。 → [低估自己的好奇心：预先选择与临场提前获知的代价](#s181-curiosity-underprediction-noninstrumental-information)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -13275,6 +13276,25 @@
 
 <!-- end:s180-reactive-devaluation-identical-proposal-source -->
 
+<a id="s181-curiosity-underprediction-noninstrumental-information"></a>
+### 低估自己的好奇心：预先选择与临场提前获知的代价
+
+**何时选用。** 原著中人物在客观结果已经独立确定、信息尚待揭晓的情境中，先判断自己不需要提前知道，随后因好奇心实际支付费用、时间或其他原有资源来提前获得答案。适用于人物主动改意、原有轻喜剧反差、探索欲或人物弱点构成叙事动机的段落。
+
+**写法。** 专业技法：非工具性信息寻求的动机预测偏差（Metamotivation of Curiosity）。从原稿核对同一待揭晓事项、人物预先所知的规则及代价、其明确的预期选择或预测、临场寻求答案的行为，以及实际支付的原有资源。先用原著中可观察的选择、留存原资源的行动或明确措辞建立其事前判断；临场保留使其关注那个未知项的原有线索及真实的再次决断，确认提前获得答案只改变其获知时点或知情范围，并不改变已经确定的结果，也没有直接的实际收益。用真实支付行为承接人物改意，保留未兑现的原先用途，不凭一句“忍不住”代替选择。可迁移实写：「[人物]已知[同一事项的正常揭晓方式及提前知情代价]，在原稿中先[预计无需早知/保留原资源]；当[原有待揭晓线索]实际呈现，他重新面对[同一已知代价]，转而[原著确实发生的提前获取行为]，使[资源归属或原定用途]随之改变；[客观结果]仍按原稿独立成立。」如原著仅提供事前预测而非明确承诺，不将预测改写成违约；如结果仍未公开，按原著保留悬念。
+
+**边界。** 必须存在可比较的事前判断与临场选择，且信息本身不改变客观结果、不直接增加实际收益。若新线索能改变胜负、解除威胁、提高收益或推进必要查证，则优先保留工具性信息的真实价值；若规则、资源价格、揭晓期限或处境已变，须明确相关变化，不能把合理的重新判断解释为低估好奇。相关实验只证明特定信息任务中群体平均存在低估倾向，不推断每个角色都会改意、必然付费、越昂贵越想知道、未知答案一定吸引观众，也不虚构原作没有的前诺、代价、冲动或心理疾病。
+
+**原创例。** 原创工艺馆人物戏：自动拼接的机关展品按早已确定的纹样在展厅内组装，闭馆前公开完整成品，提前查看工作模型需交回门票附送的一次纪念品兑换凭证，提前查看不改变成品，也没有排名或奖赏。入馆时学徒把凭证收入随身本夹，表示等闭馆前公开再看，准备兑换纪念品。参观过程中他看见半完成纹样留下的不完整接口，仍明知闭馆前公开时可以免费查看，最终主动把凭证交给馆员，亲眼查看尚未公开的完整样式；同伴保留凭证，学徒失去兑换机会，展品仍按预定时间完成并公开。兴趣改变的是他本人为知情所付的代价，而不是机关成品的结局。
+
+**反例。** 若学徒需要从提前看到的纹样判断机关安全并防止展品损坏，提前知情具有现实用途，应写必要查证；若此前对是否提前查看从未表达意见，也未作相关安排，只见他在展厅买了一次查看资格，不能声称其低估了自己的好奇心。
+
+**验收。** 观众能辨认同一问题、事前预测或预留资源、临场选择与实际支付，且提前知情不会偷偷改变客观结果或附带新的直接收益；人物改意具有原著依据，未承诺的不写作失信，未揭晓的不提前揭晓。
+
+[出处与证据边界](#source-s181-curiosity-underprediction-noninstrumental-information)（核查用）
+
+<!-- end:s181-curiosity-underprediction-noninstrumental-information -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -16976,6 +16996,11 @@
 ### 同一协商条款因被归到对方名下而贬值
 
 **原始证据。** 一级研究：Maoz, Ward, Katz & Ross (2002), Reactive Devaluation of an “Israeli” vs. “Palestinian” Peace Proposal, Journal of Conflict Resolution 46(4):515–546, DOI 10.1177/0022002702046004003，作者所属大学机构库公开原始摘要 https://works.swarthmore.edu/fac-psychology/110/ 与期刊原始摘要 https://journals.sagepub.com/doi/abs/10.1177/0022002702046004003 。研究1保持实际以色列方提出的方案内容，以不同提出方归属呈现，受访者对所归属为对立方的方案评价更低；研究2在另一实际方案上也观察到评价随归属的变化，且不同立场子群结果有区别。公开摘要并非全文，本文不推断未核实的效应值或实验程序。另一一级实验全文：Curhan, Neale & Ross (2004), Dynamic valuation: Preference changes in the context of face-to-face negotiation, Journal of Experimental Social Psychology 40:142–151, https://web.mit.edu/curhan/www/docs/Publications/Curhan_Dynamic_Valuation.pdf#page=1 ，摘要与第149–151页讨论表明模拟助学贷款协商中收受对方提案后的贬值效应在贷款负责人角色出现、学生角色未出现，后续轮次未见同样贬值；具体作用机制与真实协商迁移仍有限制。两项实验并不能推断某现实人物的拒绝动机，也不能把真实履约主体差异造成的风险归为偏差。全库B179共4243条（A739/B657/C650/D628/F1569）查反应性贬值、reactive devaluation、提案/提议来源、同一方案、让步及身份归属评价类相关词；全文二三字TF-IDF相似项逐核：A s163-outcome-bias-same-decision-different-competence-judgment是结果揭晓后评价决策能力，本条并无新结果；A s167-separate-joint-evaluation-reveals-comparable-attribute为有无可比属性的评价变化，本条属性和比较框架不变；A s176-self-completed-object-increases-subjective-valuation是实际制作贡献与自制品估值；A s161-eliminated-option-prior-freedom-revaluation为可选机会受限后重新评价，本条方案未退出可选范围；A s167-shared-discussion-misses-distributed-decision-information为成员信息分散而未拼全；A double-reading-of-one-condition为两人已有不同隐秘动机对同条件的解释，非同人因提议来源改评；A s77-suggestion-draft-final-decision区分拟议稿修改与决定权；A s82-exception-dependent-concession保存实际生效条件；A s174-longing-drives-self-defeating-choice为同一情感欲望驱动的自我挫败。未发现同机制。剧团场景为原创迁移例，非实际成片或实验证据。
+
+<a id="source-s181-curiosity-underprediction-noninstrumental-information"></a>
+### 低估自己的好奇心：预先选择与临场提前获知的代价
+
+**原始证据。** 一级研究：Kim, Sakaki & Murayama, Metacognition of curiosity: People underestimate the seductive lure of non-instrumental information, Psychonomic Bulletin & Review 31:1–12 (2024；2023网络先行), DOI 10.3758/s13423-023-02404-0，出版者开放全文 https://link.springer.com/article/10.3758/s13423-023-02404-0 与 PMC https://pmc.ncbi.nlm.nih.gov/articles/PMC11192831/ 。六项实验共579名参与者：在结果预先随机决定的翻牌任务中，提前翻牌不改变卡片身份、等待试次的总长度及原有中奖结果，部分情境要付积分。1A–1D为预测自己的行为，1E为预测与自己相似者的行为；各实验方向总体一致，1C单独的预测主效应未显著；实验2事前预测组实际翻牌频率仍高于其预测，未事前预测组实际翻牌频率更高。部分实验无需提前查看也会在试次末揭晓，另有只在付出代价时揭晓细节的变式。作者未观察到成本、中奖概率、奖赏大小与预测差异之间稳定一致的关系，明确外推到日常自然行为尚待验证。作者讨论积分换算为奖金的比例未预告、实验非预注册，最终奖金实际相同等限制，因此不宣称已实验证明任何现实中的实际金钱损失或每个人均有偏差。补充原始实验稿：Loewenstein, Prelec & Shatto (1998), Hot/cold intrapersonal empathy gaps and the under-prediction of curiosity, Carnegie Mellon University 未出版研究稿 https://www.andrew.cmu.edu/user/gl20/GeorgeLoewenstein/Papers_files/pdf/Hot%3AColdIntraEmpathyGap.pdf ，第9–14页分别检验未答题/答题后对答案的选择及即时与延迟获知，现代研究重检且指出该稿可能受先前好奇满足及预测组未见相同问题等条件影响；不作同等强度同行评议依据。全库B180 4247条（A740/B658/C651/D628/F1570），检索好奇、低估、非工具性知情、冷热状态、主动拒绝答案、提前知情代价等词，并对全文二三字TF-IDF前28项进行复核：A s61-answer-within-reach-voluntarily-unseen是获知权限成立后主动不知，本条为同一人物事前预估随后实际自愿付出资源以知情；A s48-predeclared-cost-not-new-rule-at-climax及system-a-cost-before-activation-commit是已知规则与真实代价的戏剧证据，本条新增事前动机预测与实际非工具性信息欲的差异；A skip-search-repetition-keep-access-cost是必要查找过程删节，本条非工具性；A give-up-reachable-benefit是角色让渡已有好处表达动机，没有本条的事前预估、同一事项及提前知情对照；A repeat-choice-after-known-cost是人物知晓新代价后重作选择，本条代价没有改变；A s155-sunk-cost-distinct-from-next-price是过去代价与新投入，不涉同一未知项；A adapt-known-future-cost-returns-to-current-choice为已知未来后果服务当前可选行动，本条提前知情不能改变结果；A s177-retrospective-episode-affect-distinct-from-duration是经历时与事后评价分离，本条对照事前预测与实际信息寻求。未见实质同机制。工艺馆情景为原创教学迁移例，非原实验或已拍摄成片。
 
 ## 退库存档（不参与选用）
 
