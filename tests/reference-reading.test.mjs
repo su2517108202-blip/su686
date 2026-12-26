@@ -20,7 +20,7 @@ test('short lists return only titles and applicability conditions, in handbook o
  assert.ok(out.entries.length>2);
  assert.ok(out.entries.every(x=>Object.keys(x).sort().join(',')==='id,title,when'));
  const id='darken-distractor-keep-evidence'; assert.ok(out.entries.some(x=>x.id===id));
- const body=cli('read','c4',id);assert.ok(body.includes('铜销'));assert.ok(body.includes('不能压到认不出'));assert.ok(body.endsWith('<!-- end:'+id+' -->\n'));assert.ok(!body.includes('<a id="route-'));
+ const body=cli('read','c4',id);assert.ok(body.includes('铜销'));assert.ok(body.includes('仍见箱形'));assert.ok(body.includes('不吞贴箱边的铜销'));assert.ok(body.includes('下拍必要物仍须可认'));assert.ok(body.endsWith('<!-- end:'+id+' -->\n'));assert.ok(!body.includes('<a id="route-'));
 });
 test('same reader produces identical routing and card bodies for public and frozen old labels',()=>{
  const root=mkdtempSync(join(tmpdir(),'su686-reference-label-'));
@@ -83,15 +83,15 @@ test('production adaptation entries do not include the research appendix or reti
 });
 test('production reference for orbit, facial state, settled effect and ordinary emotion is actionable before source research',()=>{
  const fixtures=[
-  ['b2','face-surface-state-on-stable-identity','右侧看不见左鬓'],
-  ['c1','settled-effect-before-character-reentry','闸柄'],
-  ['c4','slow-orbit-reveal-one-new-side','见扣即停'],
-  ['d5','seedance25-emotion-not-glow','Seedance-2.5']
+  ['b2','face-surface-state-on-stable-identity',['同一脸部身份母图','露回仍在同一身体侧','不搬迁或扩散污痕']],
+  ['c1','settled-effect-before-character-reentry',['同一柱脚和地面关系','由原位主动顶开','剩余堆积']],
+  ['c4','slow-orbit-reveal-one-new-side',['机位自正前沿右小弧','原半月锁扣','停在能读锁扣的位置']],
+  ['d5','seedance25-emotion-not-glow',['Seedance-2.5','自然微小反光']]
  ];
  const appendix=readFileSync('references/design-reference-library.md','utf8').split('## 出处与证据边界（核查附录，不在制作目录）')[1];
- for(const [g,id,key] of fixtures){
+ for(const [g,id,keys] of fixtures){
   const body=cli('read',g,id);
-  assert.ok(body.includes(key),id);
+  for(const key of keys)assert.ok(body.includes(key),id+': '+key);
   assert.ok(!/https?:\/\//u.test(body),id);
   assert.ok(appendix.includes('<a id="source-'+id+'"></a>'),id);
  }
