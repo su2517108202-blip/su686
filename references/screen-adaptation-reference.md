@@ -594,6 +594,8 @@
 - **适用场景**：原文有家族、师徒、修习、比赛、职业等已有情境，某人物原本真正拥有可行的选择权，对其中一条路只感普通或原明确没有将它列为首选；后来该项可选路径确因外界变动而退出其可选范围，原稿又显示人物对这条路径的看法或重视程度发生变化 → [原可选的机会被撤后更在意：用原有选择权铺垫评价变化](#s161-eliminated-option-prior-freedom-revaluation)
 - **适用场景**：原著写到人物对自己或他人的选择作事后评价，评价者当时已获得决策者用于选择的全部相关事实、不同选项已知的得失条件，原本有不确定结果；现实利害揭晓后，评价者因结果好坏而改变对那次选择本身的优劣、人物判断力或能力的看法，并影响原定信任、分工、委托或关系 → [同样的决策前提，胜败却改变了人物对判断力的评价](#s163-outcome-bias-same-decision-different-competence-judgment)
 - **适用场景**：原著明确人物正在执行谈话、报告、展示、相见等既有任务，他非常清楚自己尚未明说的内在感受，并认定旁人已经辨认出那种感受或其强烈程度，因而提前回避、误解对方对正事的询问、改变这次发言或行动；原作能够在对应时点交代至少一位真实对手、同伴或听者当时实际所知与辨认程度 → [自己感到强烈的情绪，不等于对方也看得同样清楚](#s163-illusion-transparency-felt-state-versus-observer-reading)
+- **适用场景**：原稿已有一句貌似只核对时间、结果或行为变化的问话，却将另一项事件或状态当作理所当然的前提；听者对这项前提有疑问、异议或反证，其追问或拒绝按原问法作答会改变交谈目标、人物选择或下一项实际调查 → [被问者不先答是非：把问句暗含的前提转成争议](#s165-presupposed-premise-challenged-before-answer)
+- **适用场景**：原著有明确的吹嘘、保证、预言、共同期望或对一个做法的自信评价，后来的真实事件显出该期望在当前场合不合实际；另一位确有条件知道这项说法或共享期望的人以相似措辞表达怀疑、无奈或嘲弄，或原稿已有这类反讽态度而改编需要一句有根的锋利对白 → [回声式反讽：用当下落空的事实回应先前的夸口](#s165-echoic-irony-rejected-expectation-with-present-evidence)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -12921,6 +12923,44 @@
 
 <!-- end:s163-illusion-transparency-felt-state-versus-observer-reading -->
 
+<a id="s165-presupposed-premise-challenged-before-answer"></a>
+### 被问者不先答是非：把问句暗含的前提转成争议
+
+**何时选用。** 原稿已有一句貌似只核对时间、结果或行为变化的问话，却将另一项事件或状态当作理所当然的前提；听者对这项前提有疑问、异议或反证，其追问或拒绝按原问法作答会改变交谈目标、人物选择或下一项实际调查。适用于悬疑、家庭争执、职场、门派问责及群像喜剧中一句话改变事态的场面。前提是否实际为真、说话者是否有意误导、听者是否相信或反对，均按原稿现有事实及人物立场处理；尚未确认时不由问句替作者建立事实。
+
+**写法。** 专业技法：预设前提的挑战与话题改向（Presupposition Challenge; Common Ground / Question Under Discussion）。从原话分出本来要求回答的事项与问句当作既有事实的那项内容，例如“又”“还”“不再”结合语境可能分别关联此前重复发生或原状态已经存在；不能脱离语境机械按单词判定。核对这项前提对相关在场者是已共享、首次听到、尚未确认还是明确反对。若原著的冲突恰来自前提未成立或未经双方接受，不把被问者的回应改成对字面问项简单答是或否；保留直接指明自己争的是哪一事实的最短发言，并组织原稿已有的证据、让步、要求核实或实际拒绝。可迁移实写：「[发问者]在[已有事务]中问‘[把前项事实当作既定、询问后项变化的原话或合宜压缩发言]’。[被问者]不接后项的是非，转而明确指出‘[前项从未发生/此刻还无法认定/谁证实这一项]’，随即[原有查验、改正、拒绝或暂缓相关行动]；若[原稿已有证据]此时可核实，就让[实际查验者]据此[原后续安排]；若尚无证据，保留前提争议，不给出客观结论。」语义前提和当前实际讨论的问题不同；当后者恰是对该前提的核实，当事人也可直接提出反证而无需固定一句开场打断。已锁定的原对白、责任与知情时点不变；不为教学给普通提问者添恶意，不把沉默、犹豫、顺着讨论或拒答一概写成认罪、承诺或确认。A只把语用作用落实为清楚的戏剧行为和下一步，不在此锁死镜头或表演时长。
+
+**原创例。** 虚构的社区展馆故事：收藏室两天前停电，组长当场准备让值守员交回钥匙，问：“你以后不会再拔掉收藏室的备用电源了吧？”这个问题所问的是未来还会不会做，未明说的背景前提却是值守员此前拔过电源。值守员依剧情没有接受这一前提，将当日原有录像调出来：“我那天没拔过。看这里。”连着看当日交班前后直至停电的完整记录，带有识别标记的线一直连着台座，停电发生时值守员仍在门边；这段录像覆盖组长所指的时段。组长看见这项反证，不收走钥匙，改按原定安排调取电路异常记录，下一场由实际有权限的人继续检查原因。改编把原先几段关于被冤枉的解释压进这场对答，真实停电并未被抹掉，也不据录像额外断言究竟哪个部件故障或组长故意栽赃。
+
+**反例。** 两人都明确知道昨天确由此人主动拔线，今天只是约好不再重复，却为了造戏把词“再”硬改成暗藏的诬陷；或被问者只说“不用了”并转身，原著尚未交代其是否接受前提，编写者却把这一反应当作承认之前做过。若原稿只是指代对象遗漏、通话没有听全或一句本来直接的归因待查，而不存在被当作既定的另一项内容，不强加预设的戏剧冲突。
+
+**验收。** 观众能区分问句要求答的事项与它默认的另一项前提，明确原稿中谁知道或反对什么、其异议如何改变当前话题和下一项行动；原见证证据只证明实际可证明的范围。未核实的前提仍未核实，未答问题不自动成为认可；真实事件、原责任和后续查因需要彼此连贯，而不是添加一场解释预设概念的对白。
+
+**边界。** 此为自有或授权虚构作品的编剧技法，不是现实问讯或施压策略。von Fintel 讨论语用预设与会话共同背景、听者可能接纳原未共享的内容，也有条件使这种接纳不成立；Moldovan 的问句分析区分实际真假、会话中是否接受和论辩上的问题，并不认为所有带新预设的问题都不当。Lorson、Cummins、Rohde 2019英语角色对话实验中，参与者被安排辨认虚构嫌疑人的错误信息：预设包装的错误较少被提出异议，但大多数仍受到异议；在实际提出异议时，发言长度和言语迟疑未见显著条件差异。由此不推断固定语境、权力关系、语言或每个角色必有同样反应，不援引精确概率预测观众，不将一句话的语言前提当事实证明。
+
+[出处与证据边界](#source-s165-presupposed-premise-challenged-before-answer)（核查用）
+
+<!-- end:s165-presupposed-premise-challenged-before-answer -->
+
+<a id="s165-echoic-irony-rejected-expectation-with-present-evidence"></a>
+### 回声式反讽：用当下落空的事实回应先前的夸口
+
+**何时选用。** 原著有明确的吹嘘、保证、预言、共同期望或对一个做法的自信评价，后来的真实事件显出该期望在当前场合不合实际；另一位确有条件知道这项说法或共享期望的人以相似措辞表达怀疑、无奈或嘲弄，或原稿已有这类反讽态度而改编需要一句有根的锋利对白。适用于玄幻爽感、轻喜剧、职场群戏、搭档拌嘴和冷幽默。重点是角色对先前想法的态度以及实在的事件结果，不是任何话语都说成相反意思，也不是强迫严肃冲突插入笑点。
+
+**写法。** 专业技法：回声式反讽的语用态度与反证动作（Echoic Irony; Attributed Thought and Dissociative Attitude）。先找出原作真实存在的期望具体是什么、可归属于谁、实际采用它的角色及反讽者为何确有条件认出它；压缩先前夸口时至少留一个符合角色语言的可辨识关键词或已建立的共同规范。后场先兑现原有落差：某物没有如期发挥效果、承诺的轻松反而伴随实际负担、或所预测的结果与已发生的事实相反。让反讽者在真正看见或获知这项落差时以与原期望有可识联系的短句表达不认可，同时继续其原有行动，使这句既回应已有说法，又不另做一次反面陈述的说明戏。不要求逐字复述；必要时保持原稿里的措辞，保住实际说话者、对象和可听范围。可迁移实写：「[此前发话者]在[原有场合]把[方案/能力]说成[原具体期望]；[实际知情的反讽者]随后因[原稿可见事件]必须[原行动或承担的代价]，以本人原有口吻说‘[能唤起此前判断的短句]’，继续[完成原有事项或作出原定关系选择]。[对方]按原情节[短回应、无回应或调整原做法]。」其态度针对原期望在此刻的不合宜，而不是凭一句反话就否定人物的全部能力；若此前的期望本是负面，要让原稿确有相反的真实兑现和可归属的先前负面判断才形成相应的反讽。严肃戏里可以很冷，不要求夸张笑脸、停下来解释、模仿另一人的声纹或观众同步发笑。
+
+**原创例。** 虚构的仙门迎宾轻喜剧：管事前场自豪地告诉师妹，来宾乘的云舟在石阶旁会自行停稳，“不劳一人牵引。”师妹听见，也按剧情将原备好的缆绳留在阶旁。到迎客时，云舟确实到岸前却停在浅水外，原文写它无法自己越过风口。师妹拾起阶旁的缆绳，提起裙摆涉水，将一端系在舟身原有的系缆环上，带着绳的另一端退回石阶。她转头看向同样瞧见停舟的管事：“不劳一人牵引。”她把绳递给管事，后者按原稿接下，两人共同拉绳把舟引到石阶边让客人上岸。无需两人重讲这套法器的缺陷；笑点来自管事此前豪言与当前两人亲手拉舟的落差，反讽没有把师妹写成在旁专门说笑的人，也没有额外把云舟改成从此无法使用。
+
+**反例。** 原著没有此前的夸口、期待或确立的共同规范，一件东西无故坏掉便令主角反复称赞它“真完美”，使观众不知道是人物真的不懂故障、故意骗人还是在否定什么。或原稿中的承诺后来确实兑现，人物重复此前同一句而真心赞成，却为逗笑加成反话。仅有一句普通批评、字面玩笑被误当任务、同一祝词因关系变化被真心重说，均不属于本条特指的回声式反讽机制。
+
+**验收。** 删除多余解释后，观众能指出先前哪一项期望可被回想、此场哪一个真实事实和它不符、谁实际知道两边情况并用什么短句表达态度；看原场动作仍能明白事件结果及人物下一步。反讽台词与已知事实不冲突，因为它是在回指并疏离那项看法，而不是编写者替世界作出新事实陈述。若反讽去掉也不影响剧情，不因本技法机械增加对白；若它承接原有情感或关系转折，保住原有作用。
+
+**边界。** Sperber、Wilson 的语用理论将典型一类言语反讽解释为指向可归属的他人或自身过往想法并表达疏离态度，允许明确语句及语境可归属的规范期望，不主张所有文学反讽或讽刺表演只有这一机制。Kreuz、Glucksberg 1989情境实验支持讽刺理解与先前可唤起的期望有关；Keenan、Quigley 1999研究的是6–10岁儿童对故事中讽刺的理解，在无讽刺语调条件下，显式回声的理解表现优于特定的隐式回声条件，并非所有观众、任何语调都如此。此处迁移为编剧结构与对白语用，不规定固定音调、重复次数或喜剧表演公式，不承诺对真实观众的笑点效果或厂商成片效果。
+
+[出处与证据边界](#source-s165-echoic-irony-rejected-expectation-with-present-evidence)（核查用）
+
+<!-- end:s165-echoic-irony-rejected-expectation-with-present-evidence -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -16552,6 +16592,16 @@
 ### 自己感到强烈的情绪，不等于对方也看得同样清楚
 
 **原始证据** s163-illusion-transparency-felt-state-versus-observer-reading — Thomas Gilovich、Kenneth Savitsky、Victoria Husted Medvec《The Illusion of Transparency: Biased Assessments of Others’ Ability to Read One’s Emotional States》Journal of Personality and Social Psychology 75(2) (1998), 332–346，DOI 10.1037/0022-3514.75.2.332，原作者摘要 https://pubmed.ncbi.nlm.nih.gov/9731312/ L239–242，作者机构刊载页 https://www.kellogg.northwestern.edu/academics-research/research/detail/1998/the-illusion-of-transparency-biased-assessments-of-others-ability/ L251–267；原作者论文全文存档 https://www.researchgate.net/profile/Thomas-Gilovich/publication/13555041_The_Illusion_of_Transparency_Biased_Assessments_of_Others%27_Ability_to_Read_One%27s_Emotional_States/links/5436805f0cf2dc341db35307/The-Illusion-of-Transparency-Biased-Assessments-of-Others-Ability-to-Read-Ones-Emotional-States.pdf?origin=publication_detail#page=1 ，实读 L15–17、L25–44（印刷332–333页，作者区别外表行为显著性与内在体验可读程度）、L181–193、L217–222（Study 2a/2b 参与者估计及观察者实际辨认对照）。作者公开资料页 https://gilovich.socialpsychology.org/files L217 亦指向可打开的原论文15页PDF https://www.communicationcache.com/uploads/1/0/8/8/10887248/the_illusion_of_transparency-_biased_assessments_of_others_ability_to_read_ones_emotional_states.pdf ，其P0 L11–19与P1 L85–120支持同一原理。Kenneth Savitsky、Thomas Gilovich《The illusion of transparency and the alleviation of speech anxiety》Journal of Experimental Social Psychology 39(6) (2003), 618–625，DOI 10.1016/S0022-1031(03)00056-8，出版社公开摘要及Study 1、General discussion片段 https://www.sciencedirect.com/science/article/abs/pii/S0022103103000568 L11–24，作者所在Williams College 2004研究成果原作者摘要 https://hub.williams.edu/science/wp-content/blogs.dir/72/files/RS04html/RepSci2004-FACULTY.html L890–895。2003研究为配对演说者对自己和同伴紧张可见程度的评分以及后续干预研究；只引用其原已公开的摘要与方法片段，不声称掌握受试者每人内心或完整统计。例为原创港城故事，不复用研究场景。
+
+<a id="source-s165-presupposed-premise-challenged-before-answer"></a>
+### 被问者不先答是非：把问句暗含的前提转成争议
+
+**原始证据** s165-presupposed-premise-challenged-before-answer — Kai von Fintel，《What is Presupposition Accommodation, Again?》Philosophical Perspectives 22(1), 137–170 (2008), DOI 10.1111/j.1520-8583.2008.00144.x，MIT作者公开稿 https://mit.edu/fintel/fintel-2008-accommodation-again.pdf#page=1 网页抽取L38–78 与 L877–896（独审另一版P1 L30–64、P10–11 L355–370）；Andrei Moldovan，《Questions, Presuppositions and Fallacies》Argumentation 36, 287–303 (2022), DOI 10.1007/s10503-022-09566-6，开放原论文 https://link.springer.com/content/pdf/10.1007/s10503-022-09566-6.pdf#page=3 L51–75及L122–126（独审另一版P1 L39–61、P2–P3 L71–110）；第11页 https://link.springer.com/content/pdf/10.1007/s10503-022-09566-6.pdf#page=11 L159–176、L188–207，可直接匿名回读出版社开放全文。Alexandra Lorson、Chris Cummins、Hannah Rohde，《When objecting to presupposed content comes easily》SemDial 2019原实验论文，作者机构公开PDF https://pragmatics.ppls.ed.ac.uk/~hannah/papers/LorsonCumminsRohde.semdial.2019.pdf#page=1 L5–9、L20–51、L68–91、L104、L134–159（独审另一版P0 L2–19、P1 L141–174、P3 L307–368、P4 L375–408、L418–461、P5 L484–508、L529–543）；材料的当前议题保持相同，作者测量错误是否获异议及异议时用词长度和迟疑，不等于所有真实交谈中同样的反应；原故事和影视写法均为本条原创。
+
+<a id="source-s165-echoic-irony-rejected-expectation-with-present-evidence"></a>
+### 回声式反讽：用当下落空的事实回应先前的夸口
+
+**原始证据** s165-echoic-irony-rejected-expectation-with-present-evidence — Deirdre Wilson、Dan Sperber 合著《Meaning and Relevance》2012年第6章《Explaining irony》，作者公开章稿 https://www.dan.sperber.fr/wp-content/uploads/2012_wilson_explaining-irony.pdf#page=4 L53–81、L102–107及L330–348；第10页 https://www.dan.sperber.fr/wp-content/uploads/2012_wilson_explaining-irony.pdf#page=10 L172–186、L309–313（独审另一版P2 L82–92、P6–P7 L243–274、P8 L293–305、P18 L672–691），说明被回指的预期及态度并非单纯传达文字相反命题，也不是一切讽刺都采用回声。Roger J. Kreuz、Sam Glucksberg，《How to Be Sarcastic: The Echoic Reminder Theory of Verbal Irony》Journal of Experimental Psychology: General 118(4), 374–386 (1989), DOI 10.1037/0096-3445.118.4.374，作者所在机构登记原研究摘要 https://digitalcommons.memphis.edu/facpubs/8020/ L21–31；Thomas R. Keenan、Kathleen Quigley，《Do young children use echoic information in their comprehension of sarcastic speech? A test of echoic mention theory》British Journal of Developmental Psychology 17(1), 83–96 (1999), DOI 10.1348/026151099165168，出版商原作者摘要 https://bpspsychub.onlinelibrary.wiley.com/doi/abs/10.1348/026151099165168 L86–98（独审L86–89、L94–98）。两项研究采用特定实验情境或参与者，原例为原创故事写法，不复用研究例句、不声称成片或观众实测。
 
 ## 退库存档（不参与选用）
 
