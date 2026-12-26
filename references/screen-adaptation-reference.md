@@ -606,6 +606,7 @@
 - **适用场景**：原著明确人物亲自参与制作并完成了一个具体成果，随后面对功能、规格或实际售价可比较的他人成品，原稿写明其更在意自己完成的那一件，或作出偏向自制品的保留、交换和购买选择；若压缩掉此前实际完成的证据，这项选择容易被误写成成品客观更好或仅仅固执。适合日常生活、职业成长、手工艺、经营、亲子及虚构工坊等题材。 → [同等成品之间，自己完成的那件更舍不得换](#s176-self-completed-object-increases-subjective-valuation)
 - **适用场景**：原著中同一人物亲历两段有明确起止、目的相近且可真实比较的经历，后来评价较长或累积代价未必更小的那一段反而较好，并以原稿已有的突出感受、结束体验或回忆线索解释其偏好，作出一次真实的再次参与或选择。适合训练、排演、探访、工作交接、虚构试炼等有明确事件边界的情节；不是将所有生活体验简化成两次情绪。 → [较长的经历反而更愿意重来：把当时感受与事后评价分开](#s177-retrospective-episode-affect-distinct-from-duration)
 - **适用场景**：原著已有同一人物或团队对新任务作出偏乐观的完成时间预测，却掌握过往同类任务反复延期的经历；本次预测将这些延误条件排除于执行构想之外，导致原有调度、承诺或资源选择面临冲突。适用于职业、经营、修建、排练、虚构任务等具有可比完成标准与实际耗时的叙事。 → [工期预测的计划谬误：顺畅路径与历史延误并置](#s179-planning-fallacy-specific-plan-versus-comparable-delays)
+- **适用场景**：原著中角色对同一项和解、合作或资源分配方案的评价，随其得知提案来自对立方而改变；已有客观条款、履约条件未变，却出现接纳意愿降低、解释转向或后续决定延宕。适用于对立组织、家族、同业、亲密关系的既有协商冲突。 → [同一协商条款因被归到对方名下而贬值](#s180-reactive-devaluation-identical-proposal-source)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -13255,6 +13256,25 @@
 
 <!-- end:s179-planning-fallacy-specific-plan-versus-comparable-delays -->
 
+<a id="s180-reactive-devaluation-identical-proposal-source"></a>
+### 同一协商条款因被归到对方名下而贬值
+
+**何时选用。** 原著中角色对同一项和解、合作或资源分配方案的评价，随其得知提案来自对立方而改变；已有客观条款、履约条件未变，却出现接纳意愿降低、解释转向或后续决定延宕。适用于对立组织、家族、同业、亲密关系的既有协商冲突。
+
+**写法。** 专业技法：反应性贬值（Reactive Devaluation）的等条款对照。将原稿中可核的利益分配、执行条件、负担及履约保障整理为方案的恒定内容，另列角色起初所知的提议来源、起初评价、获知对立方提出此方案的时点、此后具体评价及实际应答。先用原著已有的草案批注、认可措辞或实际筹备行为呈现前一次评价；再调用同一份原有条款，保留来源信息的变化及角色据其产生的新解释，重点写他如何重新界定条款的得失、动机或风险、改变应答，避免添加无根据的客观陷阱。可迁移实写：「[角色]先把[原方案的分配与履约条件]判为可接受，依原稿已作出[批注/初步选择]；随后获知[实际提议者为旧有对立方]，此前未变的[同一条款/保障]被其重新解释为[原著明确的新疑虑或贬低理由]，他遂[原著中的再议/拒绝/保留选择]；其余参与者依各自知情范围作出真实回应。」若叙事中另有后续独立核验或实际让步，作为后续新信息处理，不伪装成先前已知。
+
+**边界。** 原著必须支持前后可比的评价及来源信息变化，不将拒绝本身等同于反应性贬值。提议者不同若确实改变诚实程度、履约主体、权限、承诺可信度、实际代价或风险，保留这些合理差异，不替人物断定为偏见；不得自行构造假提议者或隐瞒真实条件。作者的政治冲突实验只表明部分情境中对立来源可改变方案评价，面对面模拟协商中的贬值亦非两角色均出现；不据此断言所有敌对方会贬值提案、某现实人物必有特定心理，或改动原著协商结局。
+
+**原创例。** 原创剧团协商戏：两家旧有竞争剧团共用一座排练厅，场馆统一保管钥匙并负责值班。甲团负责人翻看一页无署名草案，认同每团交替使用三个晚间时段及统一的器材移交规则，在本团排练表暂圈三个日期。正式会议中他得知这份草案系乙团先拟、由场馆统一发给双方，时间、费用、钥匙和移交条件均未修改。他重新把交替时段解读为乙团争取掌握节奏的布局，擦掉暂圈日期，要求再研究；乙团负责人按原定请求说明交替时段怎样分配，场馆人员保留原案，待甲回覆，不替双方追加协议。
+
+**反例。** 如果所谈的排练时段仍相同但乙团在正式方案中取得独立掌控钥匙的权力，容易造成实际进入风险，则属于履约条件变化，不能用反应性贬值解释；若只见甲团从未认可过排练方案、一见乙团即拒绝，缺少前后评价证据，也不强加本方法。
+
+**验收。** 前后可核对的是同一条款与执行条件；观众清楚角色原评价、所获知的实际来源、后续评价及已发生的应答变化，且知道哪些是人物对动机的推断、哪些是真实风险；不借未发生的协议、履约或败局证明其判断正误。
+
+[出处与证据边界](#source-s180-reactive-devaluation-identical-proposal-source)（核查用）
+
+<!-- end:s180-reactive-devaluation-identical-proposal-source -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -16951,6 +16971,11 @@
 ### 工期预测的计划谬误：顺畅路径与历史延误并置
 
 **原始证据。** 一级研究：Buehler, Griffin & Ross (1994), Exploring the “Planning Fallacy”: Why People Underestimate Their Task Completion Times, Journal of Personality and Social Psychology 67(3):366–381, https://web.mit.edu/curhan/www/docs/Articles/biases/67_J_Personality_and_Social_Psychology_366%2C_1994.pdf#page=1 ，另有大学存档 https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf#page=2 。第366–368页摘要及理论区分当前具体执行情景和既往同类任务耗时；被试估计自己的学业和非学业任务总体偏乐观；思考报告显示更多聚焦未来计划、较少把过往纳入预测；关于先前预测偏差的归因可减低历史相关性。Study 4将相关过去经历接入预测的指示消除了所测试样本的平均乐观方向偏差。原研究讨论第379页 https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf#page=15 明确降低方向偏差的操控未提升绝对准确度，亦未证明单纯回忆旧耗时能普遍提高预测准确度，因此限制历史可比性及不保证单次预测。全库B178去重覆盖A738/B656/C649/D627/F1568共4238：检索计划谬误、planning fallacy、工期、预测完成时间、低估时长、历史延误、外部视角等，全文二三字TF-IDF近邻及逐条核读：A promised-help-versus-delivered-permission 区别承诺与批准授权，本条是工期估计与历史耗时；A s56-delay-is-a-choice-not-new-power 角色主动以行动争取时间，不是预测偏差；A handoff-deadline-has-expired 交接时限真实过期，不解释初始工期预测；A show-contingency-when-first-used 已存在备选计划的首次启用，并非对过去延期经验的舍弃；A s148-counterfactual-reference-boundary-after-same-outcome 是事后未发生结果的参照；A s130-present-role-reframes-known-memory 是角色当前经历赋予旧事不同意义；A s142-explanation-attempt-reveals-own-mechanism-gap 研究解释性理解的自评与说明中的缺口，不涉及预测完成时间；C s85-spoken-prediction-observable-trial-result 把既有预测接到实际实践试验，非反复延误与估计偏差剧作；C s86-repetitive-work-visible-count-progress 和 s64-return-frame-with-work-accumulation-proves-wait 是镜头可见进展/等待，非人物作出时间估计的依据冲突。未发现同机制。布展例为原创迁移场景，非研究实验、实际工程记录或成片。
+
+<a id="source-s180-reactive-devaluation-identical-proposal-source"></a>
+### 同一协商条款因被归到对方名下而贬值
+
+**原始证据。** 一级研究：Maoz, Ward, Katz & Ross (2002), Reactive Devaluation of an “Israeli” vs. “Palestinian” Peace Proposal, Journal of Conflict Resolution 46(4):515–546, DOI 10.1177/0022002702046004003，作者所属大学机构库公开原始摘要 https://works.swarthmore.edu/fac-psychology/110/ 与期刊原始摘要 https://journals.sagepub.com/doi/abs/10.1177/0022002702046004003 。研究1保持实际以色列方提出的方案内容，以不同提出方归属呈现，受访者对所归属为对立方的方案评价更低；研究2在另一实际方案上也观察到评价随归属的变化，且不同立场子群结果有区别。公开摘要并非全文，本文不推断未核实的效应值或实验程序。另一一级实验全文：Curhan, Neale & Ross (2004), Dynamic valuation: Preference changes in the context of face-to-face negotiation, Journal of Experimental Social Psychology 40:142–151, https://web.mit.edu/curhan/www/docs/Publications/Curhan_Dynamic_Valuation.pdf#page=1 ，摘要与第149–151页讨论表明模拟助学贷款协商中收受对方提案后的贬值效应在贷款负责人角色出现、学生角色未出现，后续轮次未见同样贬值；具体作用机制与真实协商迁移仍有限制。两项实验并不能推断某现实人物的拒绝动机，也不能把真实履约主体差异造成的风险归为偏差。全库B179共4243条（A739/B657/C650/D628/F1569）查反应性贬值、reactive devaluation、提案/提议来源、同一方案、让步及身份归属评价类相关词；全文二三字TF-IDF相似项逐核：A s163-outcome-bias-same-decision-different-competence-judgment是结果揭晓后评价决策能力，本条并无新结果；A s167-separate-joint-evaluation-reveals-comparable-attribute为有无可比属性的评价变化，本条属性和比较框架不变；A s176-self-completed-object-increases-subjective-valuation是实际制作贡献与自制品估值；A s161-eliminated-option-prior-freedom-revaluation为可选机会受限后重新评价，本条方案未退出可选范围；A s167-shared-discussion-misses-distributed-decision-information为成员信息分散而未拼全；A double-reading-of-one-condition为两人已有不同隐秘动机对同条件的解释，非同人因提议来源改评；A s77-suggestion-draft-final-decision区分拟议稿修改与决定权；A s82-exception-dependent-concession保存实际生效条件；A s174-longing-drives-self-defeating-choice为同一情感欲望驱动的自我挫败。未发现同机制。剧团场景为原创迁移例，非实际成片或实验证据。
 
 ## 退库存档（不参与选用）
 
