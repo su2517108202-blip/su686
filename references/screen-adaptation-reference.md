@@ -604,6 +604,7 @@
 - **适用场景**：原著明确某人物反复追求对方的真诚认可、亲近、信任或自愿接纳，同时在一次真实受挫后，实际采取的下一步行为恰使得到该种回应的条件进一步丧失；若改编只剩发怒、突然翻脸或一段自白，无法看见原欲求怎样导向自我挫败。 → [越想得到对方的认可，越用同一欲求毁掉认可的前提](#s174-longing-drives-self-defeating-choice)
 - **适用场景**：原著已有两人迫切想谈的私人问题，同时一个无意介入私事的在场人物正在办自己真正需要办的事；第三人到场、发问或继续正常工作，使前两人不能照原打算直接交换话语、必须在实际场合回应外部事务。适合亲友、职场、家族、旧友及伪装身份等交谈戏，特别是删减时原有第三人容易被当作不必要配角。 → [私事被第三人的独立日常事务打断，两段交涉在同一场里共同推进](#s175-private-confrontation-through-third-person-ordinary-business)
 - **适用场景**：原著明确人物亲自参与制作并完成了一个具体成果，随后面对功能、规格或实际售价可比较的他人成品，原稿写明其更在意自己完成的那一件，或作出偏向自制品的保留、交换和购买选择；若压缩掉此前实际完成的证据，这项选择容易被误写成成品客观更好或仅仅固执。适合日常生活、职业成长、手工艺、经营、亲子及虚构工坊等题材。 → [同等成品之间，自己完成的那件更舍不得换](#s176-self-completed-object-increases-subjective-valuation)
+- **适用场景**：原著中同一人物亲历两段有明确起止、目的相近且可真实比较的经历，后来评价较长或累积代价未必更小的那一段反而较好，并以原稿已有的突出感受、结束体验或回忆线索解释其偏好，作出一次真实的再次参与或选择。适合训练、排演、探访、工作交接、虚构试炼等有明确事件边界的情节；不是将所有生活体验简化成两次情绪。 → [较长的经历反而更愿意重来：把当时感受与事后评价分开](#s177-retrospective-episode-affect-distinct-from-duration)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -13215,6 +13216,25 @@
 
 <!-- end:s176-self-completed-object-increases-subjective-valuation -->
 
+<a id="s177-retrospective-episode-affect-distinct-from-duration"></a>
+### 较长的经历反而更愿意重来：把当时感受与事后评价分开
+
+**何时选用。** 原著中同一人物亲历两段有明确起止、目的相近且可真实比较的经历，后来评价较长或累积代价未必更小的那一段反而较好，并以原稿已有的突出感受、结束体验或回忆线索解释其偏好，作出一次真实的再次参与或选择。适合训练、排演、探访、工作交接、虚构试炼等有明确事件边界的情节；不是将所有生活体验简化成两次情绪。
+
+**写法。** 专业技法：经历中的情感历程与事后整体评价分层（Retrospective Affect Evaluation；Peak–End pattern）。先从原作辨认两次经历的目的、实际持续时间、付出或得到的真实结果，以及人物当时对各阶段具体感受的原有叙述；篇幅有限时，在压缩重复过程前分别保留能说明真实耗费的事件和能说明主观感受转折的具体经历，尤其是原稿已经交代、后来被人物重提的强烈感受与结束状态。后场明确人物正在回顾已经结束的经历，而不是在汇总时长或评判实际工作效率；把原文中的回顾依据接到其真实的下一次选择。可迁移实写：「两次[同性质任务]均完成[原定目标]；第一次[原时长或耗费及结束状态]，第二次[不同的原时长及实际经历]，在[原稿已有感受转折]之后结束于[真实结束状态]。后来[本来已有选择机会]出现，[角色]回想到[原著真有的突出感受或结束体验]，提出[原稿偏向的选择]；任务记录、真实耗时和客观成果均不随其评价改写。必要时保留[对方对实际代价的有效顾虑]，人物仍各自作出原稿中的选择。」突出的是角色的事后感受与真实历程可以不一致，不是让角色机械忘记所有中段事件；也不需要重演完整经历或新增一场高潮证明心理理论。
+
+**边界。** 适用于已有回顾与选择依据的有限完整经历；实验中所见峰末权重和时长影响减弱是特定情境下的群体规律，不是每个人都依靠最强或最后一刻判断，也不是更长、更痛苦必然更令人满意。跨多个不相连活动的日常综合评价、明确计算成本效率、以客观成绩为主要选择依据等情形不能套用。若原稿显示的是后来的新事实、重新解释早年记忆或不同的现实报酬，应按真实变化编写，不把这些另当峰末效应。仅A类创作参考，不规定电影必须在结尾制造刺激，不为增加好感而牺牲真实损失、剧情因果或人物主体性。
+
+**原创例。** 原创剧团生活戏：新人同一周参加两次同规格的台词排演，两次均按要求完成全部台词，第一次依提前确定的排练表准点结束，临近结束时他一次忘词，补说完整后仍感到拘谨；第二次多排了一个加练段落，过程中也错过数次提示，末段终于与搭档合上节奏，搭档把最后一句接完整，他放下台本、自然笑出来。两次签到和结束记录如实存在。下次排练开放选择时，有人按时间打算选较短的场次；新人却主动申请再排较长的版本，并想起上一次末尾合作顺畅的感受。管理者照常核算长场的额外占用，不跟着宣称长场更省时间、新人从未忘词或所有演员都喜欢长场。这里下一次的个人偏好可以与计时记录分开成立，不用重放两次全部台词。
+
+**反例。** 若第二次加练才真正达到进入正式彩排的资格，第一次没有通过，选第二次已有明确成果差异，应保留真正的资格原因，不能将其改为纯粹回忆偏差；若故事中演员回顾的是从晨练、交通、家庭争执到夜间演出的整天，不可仅凭最后一个微笑推定他一定觉得整天更好。
+
+**验收。** 可追溯两段真实经历的边界及实际耗费、人物在经历中的关键感受和后场回顾、真实的后续选择。没有把较好的回顾评价冒充客观代价减少、证明人物记忆丢失，或从一个好结尾自动推出后续偏好；原稿真实行动与结果完整。
+
+[出处与证据边界](#source-s177-retrospective-episode-affect-distinct-from-duration)（核查用）
+
+<!-- end:s177-retrospective-episode-affect-distinct-from-duration -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -16901,6 +16921,11 @@
 ### 同等成品之间，自己完成的那件更舍不得换
 
 **原始证据。** 一级来源：Norton、Mochon、Ariely (2012), The IKEA effect: When labor leads to love, Journal of Consumer Psychology 22(3), 453–460，https://doi.org/10.1016/j.jcps.2011.08.002 ；研究者2011年Harvard Business School Working Paper 11-091 本人实验报告 https://www.hbs.edu/ris/Publication%20Files/11-091.pdf#page=1 （实验1A同款已组装和自行组装物，实验2完成／再拆解及单纯持有比较，实验3完整或半途组装；以成品竞价或喜好评估为指标）。已读全文实验摘要及结果，完成组中估值差异出现，拆解组与单纯持有的对应价差未达显著，完整组出价高于未完成组；这是实验内差异，不是现实爱惜物品的必要条件或个体预测。独立一级研究 Marsh、Kanngiesser、Hood (2018), When and how does labour lead to love? The ontogeny and mechanisms of the IKEA effect, Cognition 170, 245–253，https://doi.org/10.1016/j.cognition.2017.10.012 ，5–6岁儿童研究中投入努力量并未调节该效应，所有权不能单独解释全部差异；不强行给人物添加心理诊断或规定付出量。全库去重：当前B175 A736/B654/C648/D625/F1566共4229条稳定ID逐条检索自制、亲手、亲自完成、劳动估值、所有权及对照等，同步二三字TF-IDF全文近邻前20查核。s155-sunk-cost-distinct-from-next-price 研究过去不可回收成本怎样影响本次新投入，本条不要求追加资源或证明已付成本合理；s167-separate-joint-evaluation-reveals-comparable-attribute 是比较条件改变陌生属性可评估性，本条可在客观可比条件已明时产生对自身成品的偏好；s130-present-role-reframes-known-memory 是现时角色重释旧记忆；s163-outcome-bias-same-decision-different-competence-judgment 是胜败改变对原决定能力的评价，而非估值自制物；B handmade-vehicle-maker-signature 为独立资产设计痕迹；A s96-peer-observed-action-enables-own-choice 是同伴示范带来解决办法。未发现同机制正式条目。社区剧场例为原创剧情示意，并非实验情节或成片。
+
+<a id="source-s177-retrospective-episode-affect-distinct-from-duration"></a>
+### 较长的经历反而更愿意重来：把当时感受与事后评价分开
+
+**原始证据。** 一级研究：Fredrickson & Kahneman (1993), Duration neglect in retrospective evaluations of affective episodes, Journal of Personality and Social Psychology 65(1):45–55，https://pubmed.ncbi.nlm.nih.gov/8355141/ ，DOI 10.1037/0022-3514.65.1.45；研究1的32位参与者观看时长及情感强度不同的片段，实时评价与事后整体评价分开，研究2的96位参与者比较此前经历的片段；所测片段中时长对后顾评价的独立作用较小。Kahneman、Fredrickson、Schreiber、Redelmeier (1993), When more pain is preferred to less: Adding a better end, Psychological Science 4(6):401–405，期刊原始论文 https://www.psychologicalscience.org/journals/psychological-science/j.1467-9280.1993.tb00589.x/ 及可查原论文 https://mf.media.mit.edu/courses/2004/mas961/readings/03/DE03_More%20Pain%20Preferred%20to%20Less.pdf#page=1 ，同一参与者经历较短和具有较缓和末段的较长不适任务，多数选择重复较长任务；不推出全部场景的必然选择。适用边界一级研究：Miron-Shatz (2009), Evaluating multiepisode events: boundary conditions for the peak-end rule, Emotion 9(2):206–213，DOI 10.1037/a0015295，https://pubmed.ncbi.nlm.nih.gov/19348533/ ，https://marketing.wharton.upenn.edu/wp-content/uploads/2016/10/evaluating_multi_episode_events_manuscript_emotion.pdf#page=3 ，美国、法国、丹麦样本中多段日常活动的时长加权情感平均值更能预测整日回顾评价，末段未显示相同预测作用。另一级实证 Strijbosch et al. (2019), Frontiers in Psychology 10:1705，https://doi.org/10.3389/fpsyg.2019.01705 ，丰富异质经历的平均感受预测优于仅用峰末指标，故写法限定实际文本已有回顾评价和选择，根据角色依据而非普遍电影规律。全库去重：B176 A737/B655/C648/D626/F1567 共4233条，逐条关键词查峰终、峰末、峰值结束、duration neglect、总体体验、回顾评价，及二三字TF-IDF全文近邻前20，核读近邻；s163-outcome-bias-same-decision-different-competence-judgment 是按结果评价此前的决策能力，本方法是人物回顾自身已亲历的感受与实际时间、成本区分；s150-postevent-misinformation-reported-without-replacing-event 是后来错误事实混进复述，本方法无需事实或复述失真；s130-present-role-reframes-known-memory 是现在的职责重释过去，本方法不以新职责为条件；s148-counterfactual-reference-boundary-after-same-outcome 是未发生结果与实际成果对照，本方法依据已经实际发生的两段历程；s176-self-completed-object-increases-subjective-valuation 是自制成品估值；rework-retain-different-losses 是返工损失区分与累积，不是回顾偏好。未发现同机制。剧团例为原创剧情示意，并非研究任务或成片。
 
 ## 退库存档（不参与选用）
 

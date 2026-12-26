@@ -708,6 +708,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：原创近世街巷、殿厅、学舍、精致商铺、旧公共建筑或有可信灰浆饰面工艺的架空城市，需要把有身份的饰纹与真实建筑立面结合起来，让远景有设计秩序、近图能看出手工浅层构造，而非再加通用彩绘壁纸或堆满金色浮雕 → [剔刻彩灰墙面用浅层色差嵌入窗间和檐下建筑秩序](#s168-sgraffito-architectural-plaster-incision)
 - **适用场景**：场景已有或获准原创高品质结绒地毯，需要以绒面材质、完整纹样与真实织底区分印花贴面、平织布或其他铺地 → [结绒地毯由绒头色纹与经纬承底共同成立](#s171-knotted-pile-carpet-face-ground)
 - **适用场景**：干热地区的院落、驿站、宅邸或获准原创的气候适应型建筑明确采用捕风塔，需要统一屋顶通风构造、内部端口、房间通路及实际风向 → [捕风塔以屋顶风口、分隔竖道和房间通风路径组织整体造型](#s174-windcatcher-tower-shaft-room-air-route)
+- **适用场景**：原设采用飞扶壁建筑，或尚可原创适合以实体外侧支承来组织高厅、开窗和建筑外部剪影的古典哥特、近代复兴式公共建筑与架空建筑；希望内景高阔而有真实结构层次，外景同时能辨认同一建筑的支承节奏，不把尖拱装饰或所有高耸石塔都等同飞扶壁。 → [飞扶壁以外侧实体墩和跨隙拱连接高厅肋架与开窗节奏](#s177-flying-buttress-outer-pier-vault-bay)
 
 <a id="route-b5"></a>
 ### B5｜特效资产和状态图
@@ -1028,6 +1029,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：剧本已确定人物持续走过高低、方向或可落脚位置有明显差别的真实地面，例如旧石板巷、庭院残砖、步行展区、乡间小径，路线选择和边走边观察是这一段真实行动的一部分 → [不平地面的落足之前先安排视线预读](#s157-anticipatory-gaze-future-footholds-continuous-gait)
 - **适用场景**：原文确立两人正在完成同一件具体工作（节庆布置、展品交接、修整文书、工作台协作或奇幻器物的原定非战斗操作），交出的人此前已经知道或看得到接收者下一步要做什么；原道具具有明确的握持部位、方向性或下一次到位朝向，可以通过递出时的自然调整让接收后的行动顺接 → [递物朝向为接收者的下一动作预置可用握姿](#s163-joint-handover-orient-for-partner-next-use)
 - **适用场景**：剧情已交代人物对一个可单手提取的小物件有合理的重量预期（例如以前拿过同一盒、外观相似而误认内装、虚构法器已有减重或增重事实），而本次实际负荷确实与预期不同，人物会在尝试拿起时才发现变化 → [预估重量与真实重量失配时，拍出初始发力和修正](#s165-lift-expectation-mismatch-visible-correction)
+- **适用场景**：既定连续动作中某一真实情绪、接触或环境变化值得观众更清楚地感知，前后仍需维持原有动作进程及叙事张力；本次视频入口或已经确认的后期能够表达或实施镜头内的观看速度变化。 → [同镜内变速突出真实戏剧节点，不把整个段落拖成慢动作](#s177-motivated-inshot-temporal-speed-ramp)
 
 <a id="route-c3"></a>
 ### C3｜发现、揭晓与视觉线索
@@ -1834,6 +1836,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：分镜已确定人物移动或收停含有液体的开放容器，画内可看清自由液面，且前一动作确实激起晃动；用局部惯性余荡表现真实表演，不改变原定持物动作、液量及是否溢出 → [杯身已经停稳，杯中自由液面仍可按余荡收静](#s174-held-cup-stops-before-liquid-settles)
 - **适用场景**：原剧本和确认分镜中同一封闭厅堂在两次已定事件间确有显著占座变化，座面和人体衣着造成的吸声差异有具体依据，且场内原已有可辨的短促声或对白可承担空间听感；不是因观众安静便把空间变空，也不是随意给人群戏加声效 → [同一厅堂由空席变为实座时，按真实占座条件改变余响而非换声场](#s175-audience-occupancy-absorbs-room-reverb-conditionally)
 - **适用场景**：原稿、已确认分镜已有相隔较远的室外固定声源及可对照的听点，故事明确建立两个不同时段的近地空气温度分层或其他可靠天气证据，且远声可闻度变化有剧情作用；不凭夜色、雾或冷天自行判定逆温 → [远处固定声源的可闻度随真正的大气逆温变化不等于声源靠近](#s176-outdoor-temperature-inversion-distant-source-audibility)
+- **适用场景**：原A/C已确认对话与实际有强弱波动的环境噪声同时发生，例如船岸浪拍、间歇机器撞击、风阵和碰击余响；原句必须让观众明白，且已确定的发声与动作时间窗允许在原句自然意群内安排重音，噪声的真实弱段足以提供可闻条件。 不把本来稳定的噪声强改成周期声，也不把本来听漏的剧情擅改成可听。关键句没有时窗余地时不按本法硬挪动作或声源。 → [利用现场周期噪声的自然低谷呈现关键对白而不停止行动](#s177-temporal-dips-natural-noise-dialogue-intelligibility)
 
 <a id="route-d2"></a>
 ### D2｜图/视频参考怎么分工：身份、外观、动作与机位
@@ -12493,6 +12496,25 @@ B 只须传原珠槽辨识点、木偶的醒前静止姿态、盆与能够贴合
 [出处与证据边界](#source-s176-hollow-dry-lacquer-textile-shell-sculpture)（核查用）
 
 <!-- end:s176-hollow-dry-lacquer-textile-shell-sculpture -->
+
+<a id="s177-flying-buttress-outer-pier-vault-bay"></a>
+### 飞扶壁以外侧实体墩和跨隙拱连接高厅肋架与开窗节奏
+
+**适用。** 原设采用飞扶壁建筑，或尚可原创适合以实体外侧支承来组织高厅、开窗和建筑外部剪影的古典哥特、近代复兴式公共建筑与架空建筑；希望内景高阔而有真实结构层次，外景同时能辨认同一建筑的支承节奏，不把尖拱装饰或所有高耸石塔都等同飞扶壁。
+
+**写法。** 专业技法：先给同一建筑确定主要厅堂与侧廊（若存在）的实际高差、沿长轴布置的开间、屋面及大厅拱顶的支承区域。典型飞扶壁由主体墙之外的实体石墩和跨越间隙的拱形支承组成，拱的内端与较高的主体墙在相应拱顶受力区域连接、外端落到实体墩上，承担拱顶向外的侧向推力；不把它画成两端不接物的空中装饰、横向贯穿室内的梁或供人通过的高架道路。按所选具体构造对齐厅内肋架、墙柱或支承开间和外侧飞拱的接点，在外景区分实际承托实体、拱下空隙和后方低屋面，主厅开窗设于实体支承之间；高处外墙、窗列、檐口及低侧屋顶纵深在室内外视图中互相对应。近处石材接槎和构件曲率属于实际曲面，按已定光向让拱下产生真实投影、开口露出后方天光或屋面，形成由远处节奏到近处石工的层次。尖塔、透雕、双层拱等只在核定的形式与背景条件下选配，未定则无需追加。可迁移实写：〔获准原创的高廊档案馆〕长轴大厅高于两侧低廊，青灰石质肋架从内侧墙柱之间向上跨合，沿轴的高窗嵌在相邻支承之间，窗端窄石框与檐部高程确定。外部同一排开间各自以实体外墩承接跨过低廊屋面的飞拱，内端贴住主体上部相应支承墙面，拱腹让出一段可见的真实天空或远处石壁；台基、石墩的阴面与拱面斜照形成深浅层叠，连续窗列在空隙间若隐若现。厅内的光随已定日向从上述高窗入射，能看到相应肋架和墙柱，并不把外侧飞拱复制为大厅横梁；两侧低廊实际门口、路径、层高及窗位在换视角时仍属原建筑。建筑可以庄严华丽，但由结构节奏和深浅层次显出尺度，并非不断增添尖塔。
+
+**原创例。** 一座架空古城藏书总馆，正厅高、侧廊低，外侧飞扶壁采用浅青灰石体和宽厚立墩，拱下空隙可见远侧林梢及侧廊屋面。室内同一高窗列的下方通往原侧廊，细肋拱向上汇聚，靠窗位置保留实际石壁与光影。斜阳只在朝阳石面洒入淡金，暗部仍读到厚石轮廓；远景可见层叠石拱和高墙而不是每根拱都变成连接两座塔体的通天桥。
+
+**验收。** 外景可区分主体高墙、外侧实体墩和连接两者的跨隙拱；至少从所需视角能追踪拱端的实际归属及拱下空隙。室内外必要的窗列、开间、整体高差、入口、侧廊和肋架等关系互相一致，画面能读出真实承托关系及光线来自何处，而非悬浮、不合逻辑的装饰。
+
+**边界。** 飞扶壁是特定支承方式，普通贴墙扶壁、尖拱门、帆拱、独立木构斗栱、现代框架或普通装饰高桥不属于同一机制；仅凭哥特式装饰不能判断有飞扶壁。不同历史原型或架空设定可有不同外墩、拱数、相接高程、窗和侧廊布局，不能把此原创例强制套到所有建筑。遵循已有剧情的出入口、逃生路线、可达性和空间关系，拱本身不默认为行人可通行。本条仅供数字场景美术的结构可读性设计，不提供建筑荷载、石材强度或真实施工安全计算。
+
+**反例。** 把大小相同的尖拱架随意悬挂在高窗玻璃或屋脊，拱下填满遮挡所有采光；外景主体长轴五个开间，室内却多出无对应来源的窗列；把外侧实体墩换成漂浮尖塔，飞拱画成供人通行的天桥；或为贴近另一宗教建筑原型擅自更改已定世界文化、出入口与厅堂层数。
+
+[出处与证据边界](#source-s177-flying-buttress-outer-pier-vault-bay)（核查用）
+
+<!-- end:s177-flying-buttress-outer-pier-vault-bay -->
 
 ## C｜打斗、特效、运镜、转场和表演
 
@@ -23302,6 +23324,25 @@ B 只须传原珠槽辨识点、木偶的醒前静止姿态、盆与能够贴合
 
 <!-- end:s173-thought-boundary-blink-editorial-timing -->
 
+<a id="s177-motivated-inshot-temporal-speed-ramp"></a>
+### 同镜内变速突出真实戏剧节点，不把整个段落拖成慢动作
+
+**何时选用。** 既定连续动作中某一真实情绪、接触或环境变化值得观众更清楚地感知，前后仍需维持原有动作进程及叙事张力；本次视频入口或已经确认的后期能够表达或实施镜头内的观看速度变化。
+
+**写法。** 专业技法：以剧情节拍定镜内时间速度编排（motivated in-shot speed ramp，镜内观看速度由常速过渡至较慢或较快，再按需要回归）。C先保留已定动作的完整发生顺序、接点、结果和场内同时发生的关系，从中选择一个真正改变观众理解或感受的节点，决定该节点应被延展还是相邻过程宜适度压缩；确定可读的进入、变化和接出状态，而不是按若干秒硬分镜或规定每个动作都变速。同一观察过程中保持原运动轨迹、形体、环境地标和真实动作终态，表现的是电影观看时间的变化，不是场内人物获得了时间操控能力；摄影机和场内其他运动也应服从同一观看时间，除非原作或已确认的影像方案另外指定多时间层。必要时选能读清节点与整体余势的关系景或进行有叙事用途的切换，景别不由变速这一手法预设。把延展和压缩后的实际成片预计时长计入C的段落总时长，确认原对白、声音归属和必要表演仍能完整承载；原同期对白必须自然同步且无法另行妥善处理时，不在其上机械变速。可迁移实写：原稿中两道虚构灵光在远处云海相接，接合面首次形成完整可辨的光环，随即原有余浪掠过云层。常速保留两道光的来向与云海共同尺度；在首次真正接合和光环显形的过程中适度延展观看时间，使观众读清接点和新形态，再按已定进程回到正常速度看余浪横扫远山。整个接合只发生一次，人物、云层与闪光共享这一观看时间，画面外的行动也沿同一原时间线继续。若实际剧情没有接合或没有余浪就不补造。C只交代变速动机、作用区间、原动作各节点、成片时长与可用方式；具体光效、运镜细节、声音表现留D。
+
+**验收。** 连续看起幅、变速关键节点和落幅，能辨原动作只发生一次、时间变化服务于真实关键事件而非延长无关停留；事件因果、实际物理关系、人物知情、声音对应与后续真实状态均未被改写。预估成片时长仍满足当前模型及整段编排；只有实际生成或经授权后期完成并观看时才据成片核实变速质量，不以文字中的术语代替实测。
+
+**边界。** 变速是可择用的电影时间表现，不是玄幻必须慢镜、固定速度比例、固定帧率、固定镜头次数，也不等于动作自身的快慢变化、人物真实暂停时间、独立片内录音变速或静帧比例变化。不把每一发力、每个反应都设计为慢动作；原本自然节奏已经表现充分则保持原方案。普通文本入口不能可靠精确变速且无明确后期方案时，保原运动节奏，改用有目的的观察角度或信息取舍呈现该节点，不承诺精确时间重映射、不声称已有高帧率素材或自动增加帧数。
+
+**原创例。** 虚构奇幻云海，正常推进使两个灵光方向清楚，在实际接合形成光环的一刻的观看过程短暂延展，再恢复正常速度表现原有余波和环境反馈；只改变同一事件的银幕观看节奏，不改变剧情世界的运动原因或另造第二次冲击。原创教学例，未生成或实拍。
+
+**反例。** 无论本场看点是什么，所有演员每起手都先慢动作、每次切镜都重来一次；对话未结束就整体减速使发音拖长，并把未经历该动作的角色提前改变站位。此类处理不是有动机的电影变速设计。
+
+**原始记录与出处（仅溯源）。** 一手来源一：American Cinematographer 摄影指导鲍德熹（Peter Pau）在《Crouching Tiger, Hidden Dragon: Making an Epic Soar》访谈，明确介绍了动作场面在同一镜内部调整拍摄速度，以突出特定动作的情绪性质，并讨论变速和后期运动连续性；不是每镜必须变速。https://theasc.com/article/crouching-tiger-hidden-dragon-cinematography/ 。一手来源二：American Cinematographer《Challengers: An Intense Courtship》摄影指导 Sayombhu Mukdeeprom 与导演 Luca Guadagnino 访谈，说明有一场情绪关系改变的戏曾尝试极慢速度但不满足所需感觉，后以不同拍摄速度及后期试验找到节点表现，导演说明其慢下来的具体动机是让观众观察那一刻人物关系变化。https://theasc.com/article/challengers-intense-courtship/ 。一手来源三：American Cinematographer《The Cinematography of Inception: Pfister, Nolan Capture Dreams》导演 Christopher Nolan 说明高帧率与速度渐变在该片服务梦境/清醒的特殊时间叙事关系，而不是仅作审美效果；这里不把该片的剧情内流速差、器材条件或具体数值移为通用规则。https://theasc.com/article/inception-cinematography-pfister-nolan/ 。三页均用匿名HTTP实际获取200并核对受访者原段；本文是归纳与原创教学，不复制影片或访谈原句。全库4233条（包括专项）搜索升格、降格、变速、抽帧、帧率、慢动作、时间重映射、时间延展、速度曲线、time remap、speed ramp等并检查受关联的记录；C stepped-character-smooth-camera-contact 是动画姿态更新节律与相机层区别，s133-camera-performance-sync-varies-with-control 是摄影跟随相位依人物控制感改变，s140-in-shot-temporal-ellipsis-empty-space-return 是镜内省略实际未演时段，rolling-object-stop-direction-read 是实体接触后真实速度改变，mank-shorten-listener-not-line 是剪掉不必要的听者空等；D s91-motion-blur-not-action-speed 区分运动模糊与实体速度，s106-playback-speed-pitch-versus-original-utterance 只论片内录音播放速率，F fx-008/554/817讨论剧情的时间效果或局部作用边界，fx-857强调景深上的不同光梭表观速度，均没有电影同一连续事件按特定戏剧节点安排镜内时间变速而不改变故事因果的专业选择，因此非同义。
+
+<!-- end:s177-motivated-inshot-temporal-speed-ramp -->
+
 ## D｜视频提示词与模型参考绑定
 
 <a id="h3-ref2va-audio-roles"></a>
@@ -32916,6 +32957,23 @@ B 只须传原珠槽辨识点、木偶的醒前静止姿态、盆与能够贴合
 
 <!-- end:s176-outdoor-temperature-inversion-distant-source-audibility -->
 
+<a id="s177-temporal-dips-natural-noise-dialogue-intelligibility"></a>
+### 利用现场周期噪声的自然低谷呈现关键对白而不停止行动
+
+**何时选用。** 原A/C已确认对话与实际有强弱波动的环境噪声同时发生，例如船岸浪拍、间歇机器撞击、风阵和碰击余响；原句必须让观众明白，且已确定的发声与动作时间窗允许在原句自然意群内安排重音，噪声的真实弱段足以提供可闻条件。 不把本来稳定的噪声强改成周期声，也不把本来听漏的剧情擅改成可听。关键句没有时窗余地时不按本法硬挪动作或声源。
+
+**写法。** 专业技法：时域低谷听取（temporal dip listening）与波动掩蔽中的语音辨听。依已定镜头列出真实声源随动作产生的峰值、自然衰退与背景仍在的部分，明确说话者@、原词、听者、开口时窗和同步行动。若本段声画能够灵活安排语气和重读，让原句的关键信息落在实际干扰较弱的片刻，保留真实的连续发声和动作，让较强的瞬态声在原本已有语气间隔或非关键信息上出现而不封死必须听懂的部分；不把每个音节按噪声逐一切断，不修改真实声源的发生或停止状态，不使压低全场声音成为默认。画面可以按C在人物的行动、听者反应和相关场景之间切换，语音仍归原说话人，不需要等干扰声全部停止才继续。可迁移实写：原C为码头搬运镜，@{领班} 与@{搬运员} 并肩推车前行，岸边既有浪拍一阵强、一阵回落，车轮连续压过木板的声响和岸上的风声一直存在。领班以原声喊出已安排的原句“最后一箱，送去西仓。”前一意群在岸边余浪中仍可辨，下一次浪拍的短响恰落在原有逗顿处，随水沫自然回落时，后半句和目的地“西仓”清晰可辨；镜头移向搬运员扶稳车把、依原稿将车转往仓廊的动作，领班余下的声息与同一个空间的余浪保留。两人不必停止推车或转身正对镜头，浪声也不因说话而人为完全静音。若原稿固定发声时点与浪拍重叠无法自然调整，按原C保留真实时序，以实际可控的混音目标确保观众听懂，不能凭提示词声称已经实现独立声轨。
+
+**原创例。** 已经存在的港岸噪声随浪拍和回落变化。顺路搬运的人说完原有目的地指令，环境强弱仍与浪的动作相符，关键目的地在较弱的环境声中听得清，车也在继续移动。
+
+**反例。** 为每句台词让整片海水、车轮和风的声音突然消失；或为避开浪声把一句话逐字分成几个长停顿，角色必须停下手中的行动；又或原来需要观众听懂目的地却把关键词盖住后再让角色原样念第二遍。只有持续而无明显弱段的机械底声时，不应凭空制造物理停机来套用本方法。
+
+**验收。** 对白实际归属、原词、原出声时窗和规定的剧情信息不变，关键语音确能辨听；噪声峰谷跟随已存在的现场声源和动作，原本持续的其他声音仍在，受音响影响的表演及因果与C一致。以实际试听检验，不用动作或口型看似合理代替对白的可懂度。
+
+**边界。** 噪声弱段的辨听收益受声源强度与频谱、波动时程、混响、听者及播放条件影响，不能保证任何风浪间隙都足够，还要守住原有信息知情范围；不固定频率、分贝、时长或台词位置，不推导所有听者均可获得同样好处。此为借助真实声源强弱窗口安排已定对白的创作建议，不是规定音频混音参数，也不是跨片段时序修改、更不是证明生成入口具有独立声轨功能。仅原创写法，未实拍、未付费验证。
+
+<!-- end:s177-temporal-dips-natural-noise-dialogue-intelligibility -->
+
 ## D｜提示词实写对照
 
 先有可见镜头事实，再选当前模式的表达。下面是官方请求/结果和原创改写的对照，不能拿示范片参数替代本项目合同。
@@ -36336,3 +36394,18 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 远处固定声源的可闻度随真正的大气逆温变化不等于声源靠近
 
 **原始证据。** Najah Ishac 与 Robert Bullen（2006），Experimental Outdoor Sound Propagation，Proceedings of ACOUSTICS 2006，pp.241–244，https://acoustics.asn.au/conference_proceedings/AASNZ2006/papers/p3.pdf，方法、图4–7和总结：固定扬声器信号在长时监测中近源能量相对稳定而远点接收声级明显波动，初步逆温数据与增强接收声有部分相关，不能把因果或幅度写成普适结论。Davyd H Betchkal 与 Andrew W Hug（2024），Influence of atmospheric state on variability of long-term residual ambient sound level measurements in a subalpine valley，JASA 156(4):2877–2888，DOI 10.1121/10.0030300，https://pubmed.ncbi.nlm.nih.gov/39445771/，原始研究摘要给出实际山谷近地逆温与小时尺度残余环境声级变化的相关证据；不是对钟声单源的测量，不移植该研究中的分贝值。美国 NOAA 气象教学原资料 The Sound of Thunder，https://www.noaa.gov/jetstream/lightning/sound-of-thunder，温度增加随高度正梯度时声波可弯回地面，并对高空声源与低层传播条件作了区分；用其气象机制，不把雷声特性搬到钟。反例：Timothy Van Renterghem 与 Dick Botteldooren（2010），Meteorological influence on sound propagation between adjacent city canyons: a real-life experiment，JASA 127(6):3335–3346，DOI 10.1121/1.3425731，https://pubmed.ncbi.nlm.nih.gov/20550234/，摘要确认其短距城市实验中垂直温度梯度未产生可测效应。全B175共4229条全文检索温度反转/逆温/声折射/地表/气温/风向/传播/远声/可闻/响度等词与组合，近邻C c-bell-same-place-louder-by-opening-window通过改变开窗传输路径而非气象，D s95-diffracted-sound-clears-around-barrier处理屏障绕射与接收位置，D s69-acoustic-perspective-through-existing-wall为墙体阻隔介质，D s70-distant-light-before-arrival-of-sound为远距离声光传播时差，D s151-local-mic-wind-noise-not-world-ambience为拾音器遇风噪音，D s175-audience-occupancy-absorbs-room-reverb-conditionally为室内观众占座吸声。此新卡区分未移动的远端固定声音和随既定空气温度分层变化的远场可闻度，机制独立。原创例只迁移原理、不复述研究场景或声称成片验证。
+
+<a id="source-s177-flying-buttress-outer-pier-vault-bay"></a>
+### 飞扶壁以外侧实体墩和跨隙拱连接高厅肋架与开窗节奏
+
+**原始证据。** Washington National Cathedral，Gothic Architecture 101，建筑机构自述 https://cathedral.org/discover/art-architecture/gothic-architecture-101/ ，飞扶壁段明确展示外部垂直石墩和跨隙连接主体墙的拱，及抵抗侧向推力并传地的结构作用；该站的本馆拱顶、石柱与采光说明是原型建筑的直接介绍。Historic England，Looking east through the archways of the flying buttresses on the south side of Winchester Cathedral，馆藏历史照片记录 TUP01/01/0015，https://historicengland.org.uk/images-books/photos/item/TUP01/01/0015 ，外侧飞扶壁连续空隙和真实建筑更新的案例，不将其固定为任一时代的形式。Metropolitan Museum of Art，Julien Chapuis，Gothic Art，2002，https://www.metmuseum.org/essays/gothic-art ，第123–129行相关段区分肋架传力到柱墩和外部飞扶壁抗侧向作用，解释开间支承与高窗关系，以及不同建筑有不同的结构安排。B176全4233条按飞扶壁、飞券、飞拱、扶壁、侧推力、飞梁、支拱、外置拱、哥特、Gothic、flying buttress、rib vault、拱肋、尖拱、支承与高窗等索引与正文检索，并查相关B条目的正文：s143-square-bay-pendentive-to-round-dome-ring是四角帆拱方圆转换；s167-laminated-thin-tile-vault-curved-soffit是薄砖拱腹层壳；s165-dougong-column-interval-corner-bracket-depth是斗栱交搭；s93-daylight-redirecting-upper-window是导光高窗；s163-hollow-lattice-shaft-through-floor-plates是多层空间格构筒。新条独立机制是外侧石墩、跨隙拱与主体高墙的连贯承托，以及与室内空间及外部开窗节奏同一构造对应，不属于上述方法换名。例为原创数字场景设计，不复制历史宗教建筑布局、纹样或地理背景，不声称实拍或真实建筑结构验算。
+
+<a id="source-s177-motivated-inshot-temporal-speed-ramp"></a>
+### 同镜内变速突出真实戏剧节点，不把整个段落拖成慢动作
+
+**原始证据。** 一手来源一：American Cinematographer 摄影指导鲍德熹（Peter Pau）在《Crouching Tiger, Hidden Dragon: Making an Epic Soar》访谈，明确介绍了动作场面在同一镜内部调整拍摄速度，以突出特定动作的情绪性质，并讨论变速和后期运动连续性；不是每镜必须变速。https://theasc.com/article/crouching-tiger-hidden-dragon-cinematography/ 。一手来源二：American Cinematographer《Challengers: An Intense Courtship》摄影指导 Sayombhu Mukdeeprom 与导演 Luca Guadagnino 访谈，说明有一场情绪关系改变的戏曾尝试极慢速度但不满足所需感觉，后以不同拍摄速度及后期试验找到节点表现，导演说明其慢下来的具体动机是让观众观察那一刻人物关系变化。https://theasc.com/article/challengers-intense-courtship/ 。一手来源三：American Cinematographer《The Cinematography of Inception: Pfister, Nolan Capture Dreams》导演 Christopher Nolan 说明高帧率与速度渐变在该片服务梦境/清醒的特殊时间叙事关系，而不是仅作审美效果；这里不把该片的剧情内流速差、器材条件或具体数值移为通用规则。https://theasc.com/article/inception-cinematography-pfister-nolan/ 。三页均用匿名HTTP实际获取200并核对受访者原段；本文是归纳与原创教学，不复制影片或访谈原句。全库4233条（包括专项）搜索升格、降格、变速、抽帧、帧率、慢动作、时间重映射、时间延展、速度曲线、time remap、speed ramp等并检查受关联的记录；C stepped-character-smooth-camera-contact 是动画姿态更新节律与相机层区别，s133-camera-performance-sync-varies-with-control 是摄影跟随相位依人物控制感改变，s140-in-shot-temporal-ellipsis-empty-space-return 是镜内省略实际未演时段，rolling-object-stop-direction-read 是实体接触后真实速度改变，mank-shorten-listener-not-line 是剪掉不必要的听者空等；D s91-motion-blur-not-action-speed 区分运动模糊与实体速度，s106-playback-speed-pitch-versus-original-utterance 只论片内录音播放速率，F fx-008/554/817讨论剧情的时间效果或局部作用边界，fx-857强调景深上的不同光梭表观速度，均没有电影同一连续事件按特定戏剧节点安排镜内时间变速而不改变故事因果的专业选择，因此非同义。
+
+<a id="source-s177-temporal-dips-natural-noise-dialogue-intelligibility"></a>
+### 利用现场周期噪声的自然低谷呈现关键对白而不停止行动
+
+**原始证据。** J M Festen、R Plomp（1990），Effects of fluctuating noise and interfering speech on the speech-reception threshold for impaired and normal hearing，JASA 88(4):1725–1736，DOI 10.1121/1.400247，https://pubmed.ncbi.nlm.nih.gov/2262629/；原始比较实验发现正常听力组在波动噪声条件下语句识别阈值较稳定噪声低，而中度感音性听力损失组在该实验中没有明显波动收益。Yi Shen、Nicole K Manzano、Virginia M Richards（2015），Psychometric functions for sentence recognition in sinusoidally amplitude-modulated noises，JASA 138(6):3613–3624，DOI 10.1121/1.4937613，https://pmc.ncbi.nlm.nih.gov/articles/PMC4684568/；实验1在不同调制条件下直接测试句中关键词识别，收益随条件非单调变化，论文明确不能仅由听觉时间分辨率解释，不移植其实验参数为生成规则。B176 4233条全文检索低谷/峰谷/掩蔽/遮蔽/环境声/间歇/间隙/对白及英文 masking/dip-listening；最接近D s70-original-speech-local-diegetic-mask描述剧情真实听漏、D s104-noise-adaptive-communication-voice-and-gesture描述说话者在噪声中增清晰发声及手势、D s170-spatial-release-competing-dialogue依靠声源空间差异、D s156-noisy-gap-auditory-continuity-not-actual-state描述原声真实中断而被感知补全、D s152-diegetic-agc-background-pumping-not-source-switch是设备增益改变，C quiet-clue-duck-one-bed是有意减弱掩蔽细响的一层持续声；新增方法不改变现场声源增益或状态、不改剧情为听漏，重点是实际存在的噪声时间弱段和原句意群自然对应，机制及用途独立。
