@@ -608,6 +608,7 @@
 - **适用场景**：原著已有同一人物或团队对新任务作出偏乐观的完成时间预测，却掌握过往同类任务反复延期的经历；本次预测将这些延误条件排除于执行构想之外，导致原有调度、承诺或资源选择面临冲突。适用于职业、经营、修建、排练、虚构任务等具有可比完成标准与实际耗时的叙事。 → [工期预测的计划谬误：顺畅路径与历史延误并置](#s179-planning-fallacy-specific-plan-versus-comparable-delays)
 - **适用场景**：原著中角色对同一项和解、合作或资源分配方案的评价，随其得知提案来自对立方而改变；已有客观条款、履约条件未变，却出现接纳意愿降低、解释转向或后续决定延宕。适用于对立组织、家族、同业、亲密关系的既有协商冲突。 → [同一协商条款因被归到对方名下而贬值](#s180-reactive-devaluation-identical-proposal-source)
 - **适用场景**：原著中人物在客观结果已经独立确定、信息尚待揭晓的情境中，先判断自己不需要提前知道，随后因好奇心实际支付费用、时间或其他原有资源来提前获得答案。适用于人物主动改意、原有轻喜剧反差、探索欲或人物弱点构成叙事动机的段落。 → [低估自己的好奇心：预先选择与临场提前获知的代价](#s181-curiosity-underprediction-noninstrumental-information)
+- **适用场景**：原著中存在完成离散任务后领取奖励的规则，角色获得无需本人先行劳动的初始进度；原文明确其因任务已经记有一部分进度而产生参与、持续或完成的意愿。适合宗门试炼、系统任务、竞赛资格、商业或集体活动等可核对进度的剧情，避免把初始记录误写成已经做过的实绩或实际减少的工作量。 → [赠予的初始进度与实际剩余工作量分账](#s182-endowed-progress-relative-completion-versus-remaining-effort)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -13295,6 +13296,25 @@
 
 <!-- end:s181-curiosity-underprediction-noninstrumental-information -->
 
+<a id="s182-endowed-progress-relative-completion-versus-remaining-effort"></a>
+### 赠予的初始进度与实际剩余工作量分账
+
+**何时选用。** 原著中存在完成离散任务后领取奖励的规则，角色获得无需本人先行劳动的初始进度；原文明确其因任务已经记有一部分进度而产生参与、持续或完成的意愿。适合宗门试炼、系统任务、竞赛资格、商业或集体活动等可核对进度的剧情，避免把初始记录误写成已经做过的实绩或实际减少的工作量。
+
+**写法。** 专业技法：赠予进度效应（Endowed Progress Effect）的可见决策外化。核对原设总阈值、实际赠予值、当前进度、剩余有效事件、达成奖励及角色知情条件。通过既有令牌、任务榜、凭证或原稿中的记账行为呈现赠予的起点；若存在对照条件，须明确它们在赠予后所需的实际剩余工作量及奖励仍相同，差异是已计入的相对完成比例，而不是少做某次活动、已支付的不可回收代价或新增能力。将篇幅放在人物真正承接任务、为其再次行动和最终原设允许的兑现上；重复过程可删节，仅保留足以建立持续选择的有效行为与之后实际更新的进度。可迁移实写：「[原有发放者]将[明确赠予的进度]记入[原有任务载体]；[角色]查明[目标阈值、尚需合格事件数和奖励]，尚没有完成这些事件。面对[原著确立的下一项选择]，人物依据已有起点去落实[其原有参与或持续行为]；实际有效事件发生后，才依原规则从[当前值]更新到[新值]，达到阈值时兑现[原著奖励]，未达到则保留真实未完成状态。」若赠予只发生于一人且无对照方案，不擅造另一方案；若原稿没有说明心理动机，只保赠予、选择和计数事实，不为角色代填心理原因。
+
+**边界。** 赠予值是合法计入的初始权益，不等于人物完成了同等数量的工作；只有剩余难度、代价、门槛和奖赏可比较时，才可分析这种相对进度差异。若赠予确实减少剩余工作量、解除限制、赋予真正有用技能或附带不同奖励，优先呈现客观利益变化；不能强把相应选择当成心理偏差。已有实际沉没成本、承诺、外部压力和人物关系可独立影响决定，不能套用单一因果。原研究检验特定离散消费奖励任务及参与倾向，不能据此预言个人行为、学习或战斗能力，也不能宣称反复发放初始值必然提升坚持程度。后续任务事件和结局不得凭此擅自增删。
+
+**原创例。** 原创工坊剧情：活动同样在完成剩余四次验收后颁发一枚纪念章，无预记的登记簿目标为四项；馆方另有经活动规则认可的登记方式，目标六项且入场时预记两格。学徒发现自己按第二种方式登记；负责人说明两格只是入场纪念标记，不是他已取得的验收成绩。学徒原本将活动列在待选事项里，看过已经登记的两格后，在原定开放时间内领取工作台。他随后亲自完成实物并交验，记分人员只在合格后添记一格，登记簿成为三格／六格，仍需完成三次。此时他没有额外权限，未取得纪念章；本集按已有剧情停在继续制作下一件的选择上。另一种登记方式的参与者仍需完成相同数量的合格任务才领章，初始分账不制造实际能力差距。
+
+**反例。** 若入场前赠予的两格使原来需要六次的工作实际减少为四次，而另一方案仍须做六次，角色选该方案是对真实工作量差异的回应，不能表述为工作量不变的赠予进度效应；若他已实做两项并通过验收，则这是实际完成进度而非赠予。不能只见他接受任务就归因为预记，也不能直接把预记两格拍成过去两次制作的回忆。
+
+**验收。** 初始权益、目标阈值、已做实绩、实际剩余有效事件及兑现条件彼此区分；程序或道具显示的进度有原设依据，角色延续行动的依据与真实行为可辨；相对进度差异不改写任务实际门槛、工作难度、奖赏或原定结局。
+
+[出处与证据边界](#source-s182-endowed-progress-relative-completion-versus-remaining-effort)（核查用）
+
+<!-- end:s182-endowed-progress-relative-completion-versus-remaining-effort -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -17001,6 +17021,11 @@
 ### 低估自己的好奇心：预先选择与临场提前获知的代价
 
 **原始证据。** 一级研究：Kim, Sakaki & Murayama, Metacognition of curiosity: People underestimate the seductive lure of non-instrumental information, Psychonomic Bulletin & Review 31:1–12 (2024；2023网络先行), DOI 10.3758/s13423-023-02404-0，出版者开放全文 https://link.springer.com/article/10.3758/s13423-023-02404-0 与 PMC https://pmc.ncbi.nlm.nih.gov/articles/PMC11192831/ 。六项实验共579名参与者：在结果预先随机决定的翻牌任务中，提前翻牌不改变卡片身份、等待试次的总长度及原有中奖结果，部分情境要付积分。1A–1D为预测自己的行为，1E为预测与自己相似者的行为；各实验方向总体一致，1C单独的预测主效应未显著；实验2事前预测组实际翻牌频率仍高于其预测，未事前预测组实际翻牌频率更高。部分实验无需提前查看也会在试次末揭晓，另有只在付出代价时揭晓细节的变式。作者未观察到成本、中奖概率、奖赏大小与预测差异之间稳定一致的关系，明确外推到日常自然行为尚待验证。作者讨论积分换算为奖金的比例未预告、实验非预注册，最终奖金实际相同等限制，因此不宣称已实验证明任何现实中的实际金钱损失或每个人均有偏差。补充原始实验稿：Loewenstein, Prelec & Shatto (1998), Hot/cold intrapersonal empathy gaps and the under-prediction of curiosity, Carnegie Mellon University 未出版研究稿 https://www.andrew.cmu.edu/user/gl20/GeorgeLoewenstein/Papers_files/pdf/Hot%3AColdIntraEmpathyGap.pdf ，第9–14页分别检验未答题/答题后对答案的选择及即时与延迟获知，现代研究重检且指出该稿可能受先前好奇满足及预测组未见相同问题等条件影响；不作同等强度同行评议依据。全库B180 4247条（A740/B658/C651/D628/F1570），检索好奇、低估、非工具性知情、冷热状态、主动拒绝答案、提前知情代价等词，并对全文二三字TF-IDF前28项进行复核：A s61-answer-within-reach-voluntarily-unseen是获知权限成立后主动不知，本条为同一人物事前预估随后实际自愿付出资源以知情；A s48-predeclared-cost-not-new-rule-at-climax及system-a-cost-before-activation-commit是已知规则与真实代价的戏剧证据，本条新增事前动机预测与实际非工具性信息欲的差异；A skip-search-repetition-keep-access-cost是必要查找过程删节，本条非工具性；A give-up-reachable-benefit是角色让渡已有好处表达动机，没有本条的事前预估、同一事项及提前知情对照；A repeat-choice-after-known-cost是人物知晓新代价后重作选择，本条代价没有改变；A s155-sunk-cost-distinct-from-next-price是过去代价与新投入，不涉同一未知项；A adapt-known-future-cost-returns-to-current-choice为已知未来后果服务当前可选行动，本条提前知情不能改变结果；A s177-retrospective-episode-affect-distinct-from-duration是经历时与事后评价分离，本条对照事前预测与实际信息寻求。未见实质同机制。工艺馆情景为原创教学迁移例，非原实验或已拍摄成片。
+
+<a id="source-s182-endowed-progress-relative-completion-versus-remaining-effort"></a>
+### 赠予的初始进度与实际剩余工作量分账
+
+**原始证据。** 一级研究：Nunes, Joseph C. & Drèze, Xavier (2006), The Endowed Progress Effect: How Artificial Advancement Increases Effort, Journal of Consumer Research 32(4):504–512, DOI 10.1086/500480，出版者 https://academic.oup.com/jcr/article-abstract/32/4/504/1787425 ，作者所在 USC 原文 https://msbfile03.usc.edu/digitalmeasures/jnunes/intellcont/Endowed%20Progress%20Effect-1.pdf#page=3 。Study 1真实田野随机发放300张卡（各150），两组均需实际购买8次洗车才能获一次免费洗车；其中一组目标10，起始获两枚赠印，对照组目标8、起始0。兑换率34%与19%（p<.01），实际兑换者数据的访问间隔平均短2.9天；访问间隔随购买数下降，条件与次数交互未显著。Study 2为146名商科本科生的纸笔假设情景，以相对进度和赠予价值交叉操纵，在同样尚需10次购买的赠予条件下高相对进度评价更正面（p=.05）；赠予美元价值之差未显著（p=.27）。作者明确研究2主要检验意向与预测，未检验真实坚持，研究1间隔分析仅观察完成8次购买者，且仅研究单次赠予，未检验反复赠予、长期衰退或学习表现目标。交叉核查：Kivetz, Urminsky & Zheng (2006), The Goal-Gradient Hypothesis Resurrected: Purchase Acceleration, Illusionary Goal Progress, and Customer Retention, Journal of Marketing Research 43(1):39–58, 原研究全文 https://s3.amazonaws.com/fieldexperiments-papers2/papers/00658.pdf#page=10 ，咖啡频次奖励中同样剩余10次购买，12格含预赠两格组比10格空白组更快完成；其与Nunes/Drèze均为消费或相近离散任务语境，不把结论当人物普遍规律。原始研究并非影视实拍依据。本次查B181 A741条ID/标题/全文中进度、赠予、赠送、预置进度、相对进度、目标梯度、既得进度、剩余工作量等，无此同机制条目；近邻s155-sunk-cost-distinct-from-next-price强调过去已花掉的不可回收成本与新投入，本文强调尚无真实支出的合法初始进度；system-a-task-progress-count-valid-event聚焦有效事件计数，本文聚焦同一实际剩余任务的相对起点与参与决策，二者可配合但不同；s176-self-completed-object-increases-subjective-valuation以亲自实际完成劳动及已有成果为条件，本文恰区分尚未完成劳动的初始权益；new-lead-inherits-open-task涉及实际未完成任务责任的移交，并不涉及同等剩余距离的初始赋予；system-a-first-contract-need-before-panel是系统规则与首次选择，不专门讨论赠予分账；原创工坊例仅为虚构迁移示范。
 
 ## 退库存档（不参与选用）
 
