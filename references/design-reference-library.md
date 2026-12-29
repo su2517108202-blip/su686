@@ -1416,6 +1416,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：原稿中已有正在播放影像的电视、显示设备或有明确工作方式的发光影像面，其内容变化会实质影响邻近角色、陈设的受光，且该变化承担气氛、人物表演或信息阅读；现场显示的亮度可能不足，制作另需交互照明。尤其适用于暗处值守、观察报告或家中看影像的文戏。 → [片内显示影像与人物受光共用播放进程，不让屏光独立闪动](#s238-diegetic-screen-playback-phase-drives-interactive-light)
 - **适用场景**：原稿中的人物行动目标、相互关系及关键接触点明确，但生活化对话或细腻表演的具体步幅、停顿位置、转身时刻可以在既定空间范围内调整；若传统固定站位会使表演机械，摄影需要在不改叙事行动的前提下跟进真实表演。尤其适用于小型室内、近距离双人文戏或允许适度自由走位的连续演出。 → [让表演先行：摄影与可移动补光跟进实际走位，焦点由场地参照支持](#s239-performer-led-mobile-key-and-focus-reference-field)
 - **适用场景**：原稿明确以一人的观察与判断承载交谈，但双方仍实际同处一室、能相互看见及回应；需要让观众长期贴近该观察者，而不把每次发言都剪成完全对称的双方过肩反打。 → [单侧过肩与近轴净景分工：对话不必互换同等观看位置](#s241-asymmetric-shoulder-coverage-anchors-one-character-perception)
+- **适用场景**：原稿有一人边走边持续讲话、多名听众同处现场且有应对关系；说话者绕行家具或沿多站位行进，相机无法由单一可行位置持续取得所需表演，需用有叙事价值的听者切出镜跨过局部取景空档，同时保留完整表演和原有空间进度。 → [移动独白的分区覆盖接力：用已听见内容的无声反应跨过真实取景空档](#s243-moving-speaker-coverage-relay-with-timed-listener-reactions)
 
 <a id="route-c5"></a>
 ### C5｜转场、镜头交接与跨镜连续
@@ -35259,6 +35260,25 @@ B 只须传原珠槽辨识点、木偶的醒前静止姿态、盆与能够贴合
 
 <!-- end:omni-frame-reference-tail-flash -->
 
+<a id="s243-moving-speaker-coverage-relay-with-timed-listener-reactions"></a>
+### 移动独白的分区覆盖接力：用已听见内容的无声反应跨过真实取景空档
+
+**何时选用。** 原稿有一人边走边持续讲话、多名听众同处现场且有应对关系；说话者绕行家具或沿多站位行进，相机无法由单一可行位置持续取得所需表演，需用有叙事价值的听者切出镜跨过局部取景空档，同时保留完整表演和原有空间进度。
+
+**写法。** 专业影视编排：分区摄影覆盖接力与同事件反应桥（coverage relay with motivated reaction cutaway）。先把主说话者一次完整原词、真正发声位置、路线、停位、手物关系和各人的接收时序排在同一事件进度上。以可达站位和既有遮挡划分能清楚覆盖主说话者的区间；当主视角过渡确实不能持续取得有用画面时，预先指出切出前最后可认的行为和切回时应已成立的下一位置。核对缺口中的重要故事事实：若此处发生必须看见的接触、交付、身份揭示或物件改变，另择确能拍到它的机位，不让反应镜盖掉该证据。若缺口只是讲话者正常继续移动和尚未结束的原话，可选择在同场能够听见这段内容的既定听者，取当下真实表演；明确他已听到哪些内容、是保持沉默、迟疑还是依原文做出下一动作。反应不是空镜填时长，也不是新增对白，原说话人声源及词句继续一次，不让听者口型替原人发声。切回由下一可达视角接共同路线进度，保持主讲者朝向、行进方向、未完成动作、手物和实际地标，不能回前一站重说或借听者反应推定画外未证之事。C设计主要覆盖区域、可选反应桥、不可遮蔽的关键事实及续回点，D落实具体景别、演员反应、发声归属及前后状态。可迁移实写：原创陶艺工坊开工前，师傅沿长工作台行走，一次念完原定操作安排，徒弟各在已定工位听。先在台端关系景见师傅从泥架走到第一盆泥旁，原词继续；两排高晾架令该观察位不能一直见其脸、主讲又没有重要手物操作时，切到已听见自己分工的徒弟。徒弟未开口，视线随师傅实际离开方向转移，手中正扶原有陶坯，原讲声不中断。下一观察位从另一可达通路见师傅已过晾架到第二盆泥边，接尚未结束的原话及真实脚步，不重回泥架。若原稿此时要求师傅递工具，则交接发生时选独立可见关系景，不能以徒弟表情代替实际交付。
+
+**验收。** 听者反应属于此人此刻能听到的真实内容，跨镜原说话声不重启、不变归属、不凭空插入说话；按共同时间线核主讲者切前最后位置、切回已达位置与手物状态，确认没有再次绕同一排架或不可解释跳位。所有必须看见的事实逐项标至可见镜头，若关键接触只落在反应覆盖空档，方案不成立。静音亦能依据已建位置、目光和场地地标辨认走向、听者在场；不以任一静帧证明剪辑词句归属或完整相接。
+
+**边界。** 与 s208-simultaneous-cross-coverage-preserves-reciprocal-performance 不同，后者解决相互交谈的双向同期表演可选性，本条是一位持续发话者及多个无声听者，遇主观察区无法连续取景时按原事件安排有意义的切出接回，不要求机位同时拍摄。与 s102-uninterrupted-ensemble-action-coverage-on-one-timeline 不同，后者强调群体共同动作时间线，本条重点是在哪个真实取景空档采用听众反应桥、原发话者画外继续又不能遮关键事实。与 s234-real-scale-previsualized-cut-allocates-feasible-specialty-coverage 不同，本条不要求测绘预演或专用机位，而以真实可取得的即时听者反应跨过未能持续取得表演的区间；反应不能替代必须的主动作证据。与 s241-asymmetric-shoulder-coverage-anchors-one-character-perception 不同，不要求单人叙事视点限制；听众作为同一事件参与者，其已有反应才是桥。与 choose-line-coverage-for-turning-word 不同，普通转折词应拍谁是视点重心选择，本条还须依真实可拍区间决定桥的进出及主讲持续路线。另与 s81-long-utterance-semantic-beats-across-shots 区别：后者按长句不同语义节点确定听者何时知情，而本条以主讲话者实际可拍区间的缺口决定是否采用反应桥；即使信息没有两个转折节点亦可选。与 reverse-frame-listener-while-speaker-continues 区别：后者保证反应镜中画外原声归属，本条另规定主讲者实际观察位缺口进入及下一可达视角接回，原声音归属是必要条件而非独立差异。与 s106-mini-masters-cover-changing-action-zones 区别：后者为多个真实任务区域建立连续小主镜链，确保群体接触与进展可读；本条不以全部任务区逐段作主镜，在主讲连续取景确实不可行的空档才选同场反应作桥，关键行为仍须实际可见。与 landmark-twice-around-occluder 区别：该条靠遮挡前后同一固定参照证明绕行的方向，本条可在非障碍的可拍区交接间安排听者反应桥，真实共同地标与已推进路线只是切回证据，不把遮挡自身当剪辑动机。只按需要选用；主讲表演须完整可见、听众无法实际听见、反应无原事件依据或已有连贯可拍视角时，直接留主镜或另择可见覆盖。不能将多机实拍等同生成模型能同期多机，不强制机位数、长段环行、画风或全程反应剪辑；不得删原词、添情节或人为安排其他人沉默。
+
+**原创例。** 陶艺工坊讲解者绕过原有晾架，沿同一讲话声切到已听见自己分工的徒弟短暂转目，下一镜见讲解者已进新观察区，未重说；工具交接仍实见。
+
+**反例。** 讲解者绕架时插入不在现场的人发呆，切回又从架前重走并重复原句；或只拍徒弟反应，漏掉原文在此刻发生的工具交付。
+
+**来源。** [出处与证据边界](#source-s243-moving-speaker-coverage-relay-with-timed-listener-reactions)（核查用）。
+
+<!-- end:s243-moving-speaker-coverage-relay-with-timed-listener-reactions -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-omni-frame-reference-tail-flash"></a>
@@ -39442,3 +39462,8 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 强短声前后的弱声并未时间重叠，也可能难以辨出：保留实际接点与听感的区分
 
 **原始证据。** Bidelman、Jennings、Strickland（2015），PsyAcoustX: A flexible MATLAB package for psychoacoustics research，Frontiers in Psychology 6:1498，https://doi.org/10.3389/fpsyg.2015.01498 ，原作者公开全文 https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.01498/full ，Results and Discussion 段 Temporal Masking: Forward and Backward Masking 和 Fig.8。原研究的代表性正常听力听者、10 ms 1 kHz 短音和50 ms宽带噪声条件，以变动前后间隔测探测阈提高；Fig.8A是后向、8B是前向，红实线为本文代表数据、虚线为较早研究比较，邻接条件阈值升高，前向掩蔽在研究讨论中可持续更久。原图 https://www.frontiersin.org/files/Articles/163303/xml-images/fpsyg-06-01498-g008.webp 实际取得并亲视，SHA256 0998470135227638f6bc59e7fc0650d9b994d368a11029886ee1903d25180680。另一项原始人类研究 Waltzman & Levitt（1978），Backward and forward masking with reproducible noise bursts，J Aud Res 18(4):251–264，作者原摘要 https://pubmed.ncbi.nlm.nih.gov/756866/ ，四位正常听力参与者辨测12 ms、250 Hz短音，分别在50 ms窄带噪声前、同期、后，报告短间隔下后向掩蔽可强于前向，同时条件更强，具体包络与相位有影响。只核原摘要非论文全文/原刺激音档。二者支持不重叠的近邻事件也可影响弱声检出及前后不必恒定大小，不证明任何具体电影/混音参数，原创例文与验收为创作迁移。全4544条（D687/A800/C710/B717/F1630）检索非同时掩蔽、前/后掩蔽、中英文同义、声响遮盖与短声时间近邻，共55记录（D32/A2/C13/B8/F0），重点语义复核前述7近邻及s236，未找到该独立听觉机制或两原声不重叠的对照排查。
+
+<a id="source-s243-moving-speaker-coverage-relay-with-timed-listener-reactions"></a>
+### 移动独白的分区覆盖接力：用已听见内容的无声反应跨过真实取景空档
+
+**原始证据。** 【主创第一手制作采访】Stephen Pizzello，《Erik Messerschmidt, ASC and David Fincher discuss MANK / A Writer in Exile》，American Cinematographer，2021年2月刊，Leitz Cine官方转载：https://www.leitz-cine.com/interview/erik-messerschmidt-asc-and-david-fincher-discuss-mank 。摄影指导Messerschmidt明确叙述长餐叙独白在排练后安排三台摄影机及操作员互相接替，本场不能取得持续摄影覆盖，而剪至同场听众面对事件的反应提供了可用画面；Fincher补充排演对白及环行方向、布置停点，并解释无对白宾客必须真实投入、节奏不宜凭空留出不当插话。两位主创陈述直接支持分区覆盖和有戏剧依据的同场反应切出，非所有独白都用多机。亲视官方转载同文成片公开图：长桌高位关系景 https://www.leitz-cine.com/fileadmin/upload_media/news/2021/Mank-Summilux-C/AC_Feb_2021_MANK_SUMMILUX-C__page_7.png ，长桌两侧多人、杯盘、吊灯及桌周空隙可见；听者反应近景 https://www.leitz-cine.com/fileadmin/upload_media/news/2021/Mank-Summilux-C/AC_Feb_2021_MANK_SUMMILUX-C__page_8-3.png ，座中女宾的脸与朝画外的观察方向清楚，近左人物头肩失焦遮挡，后方另有座客，桌边物件可见。两图只证各画幅空间关系和反应表情的可见性，不证明连续剪接、完整原声、确切切点或相机接力；接力为主创访谈直接证据。陶艺工坊示例独立原创，不复述原片或复制原作用图和采访。
