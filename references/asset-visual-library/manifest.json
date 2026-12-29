@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "purpose": "独立原创资产写作参考，文字审校不是成图验收",
+  "entries": 900,
+  "counts": {
+    "person": 300,
+    "scene": 300,
+    "prop": 300
+  },
+  "newGeneratedImages": 0,
+  "externalSourcedCountAdded": 0,
+  "guidesReviewSha256": "0f1563f793e38d8a99140fbd0c1f2bb88738a9cfd905f37a65496972640d1fdb",
+  "independentTextReviews": [
+    {
+      "range": "person-001–150",
+      "candidateSha256": "498f39e9c6601354281f4b51c1a9b4079c9864a14745693477099c7828478a19",
+      "independentReviewSha256": "06da32278ea4a013c34aab3cd37692d4ab3be9a1aad6de90bf2302c06fc76dda",
+      "retainedTextDirections": 150
+    },
+    {
+      "range": "person-151–300",
+      "candidateSha256": "a0bf11084238fb1ec731d98430215000475a2af7f94b372ec182eba55eb4b599",
+      "independentReviewSha256": "3f64bb0b987b64da1837c25a31083ee6479eebb3aa214531ba136fc2c55410b5",
+      "retainedTextDirections": 150
+    },
+    {
+      "range": "scene-001–150",
+      "candidateSha256": "86a3ea63aca4aec07cfcca46cdb5018674d6bf4922ec1e232de1b3d2caf48cdd",
+      "independentReviewSha256": "fa3ec11d170a3ce43e57af9eb48b499aff3669b8d466307f8b1dc184446ab1bc",
+      "retainedTextDirections": 150
+    },
+    {
+      "range": "scene-151–300",
+      "candidateSha256": "251ea5713cc67ac1b339ef1e8015deff7be6d7cb8a29bd0663ae09ed47eb47f2",
+      "independentReviewSha256": "a615d7c34aecb1d6e17bb8e35c0487daf2932db8e0af8364d23494a4df1d7353",
+      "retainedTextDirections": 150
+    },
+    {
+      "range": "prop-001–150",
+      "candidateSha256": "89dd056197efa9f6ba0e1eae50fd5b89edf7a550a6cb2f7c4aa045e3fa8852e7",
+      "independentReviewSha256": "b8ed70389cb270accf31a3888f318bf81d5dd6cc604590d2ebf68da35db2a24d",
+      "retainedTextDirections": 150
+    },
+    {
+      "range": "prop-151–300",
+      "candidateSha256": "aa2c661e8aab74777849a13632cb5a2cc3febe95e34e2711a22674a60b83c6c4",
+      "independentReviewSha256": "32b72f5e155d459ee240a434a15c6e78f48a03bf19e863c47dbc5c1c0b3b41a6",
+      "retainedTextDirections": 150
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "311a62d4609cb31931eb3aa83eff32cf9bafcc5b1622ba6de602849948eb25ce",
+      "bytes": 967
+    },
+    {
+      "path": "asset-mother-prompt-reference.md",
+      "sha256": "5517f83e584431b172839045c978e219488717ad76d2d047c28e4e5f651fbf9e",
+      "bytes": 6209
+    },
+    {
+      "path": "asset-writing-guide.md",
+      "sha256": "c6a1ff06abe6c070aca3cf4bea93d4fcb962a2844f0c9d62cac189cc6d9feeba",
+      "bytes": 10240
+    },
+    {
+      "path": "person/INDEX.md",
+      "sha256": "265243797db981305601ed08e53f9e427d4b19d1b87289915e26d4f6c0e53597",
+      "bytes": 40467
+    },
+    {
+      "path": "person/catalogue.json",
+      "sha256": "0afd2109fe880d870bba3968031c03ef98c8ad9d39d08b10ed13b06dc6cb5aa4",
+      "bytes": 386723
+    },
+    {
+      "path": "person/prompts/person-001-050.md",
+      "sha256": "6f485202b64832b8e29f65afebead6465ed92d881aecfa8674545cd4f688919e",
+      "bytes": 50483
+    },
+    {
+      "path": "person/prompts/person-051-100.md",
+      "sha256": "9fc981330339a370bbe94fba5281df7a40b0a7434bc0eb7e2bf1466370d78048",
+      "bytes": 50484
+    },
+    {
+      "path": "person/prompts/person-101-150.md",
+      "sha256": "af87e10d297c69e1da77721942eb1561ba95534296de8166f751576631312ee8",
+      "bytes": 51031
+    },
+    {
+      "path": "person/prompts/person-151-200.md",
+      "sha256": "91f78d77947340af15747c5fddd5647a7492b5f5eb67cecc6aea1b41ff9f8400",
+      "bytes": 62727
+    },
+    {
+      "path": "person/prompts/person-201-250.md",
+      "sha256": "aaaf9480cabd48a58f8d8f78ab573509d792d1dbf06a876984757e3fa2721913",
+      "bytes": 62564
+    },
+    {
+      "path": "person/prompts/person-251-300.md",
+      "sha256": "8c3d8cf20eff4309239117786fd9e4fb6851a397ea7853b4d3f356d7ecbcbb0b",
+      "bytes": 59470
+    },
+    {
+      "path": "prop/INDEX.md",
+      "sha256": "d6715c10232bdf65b15198e70ba018ac64ac0ee7f3193b383263d0b2b491c049",
+      "bytes": 36045
+    },
+    {
+      "path": "prop/catalogue.json",
+      "sha256": "9c27007a1763ac39f1dc923fab0723e25943e6bd1be6a43c9bf3110dfebd947b",
+      "bytes": 362853
+    },
+    {
+      "path": "prop/prompts/prop-001-050.md",
+      "sha256": "9710cb0ebb1898362f8df55f6fb5a6f1fda32004a53c3a86f31a50d6c1cccd0c",
+      "bytes": 50157
+    },
+    {
+      "path": "prop/prompts/prop-051-100.md",
+      "sha256": "fa3dcdc95ea4fc18f55dd4e06caddeb09cf7efdf211094a9ae5b59aacc546baf",
+      "bytes": 49457
+    },
+    {
+      "path": "prop/prompts/prop-101-150.md",
+      "sha256": "e09cc93a37a9f4ef9e8eb31df3b6ac26d5c9e06b970a9931612dd81f3d728356",
+      "bytes": 49043
+    },
+    {
+      "path": "prop/prompts/prop-151-200.md",
+      "sha256": "420c0313ebdd1197ed0bfd51a13ce1ffff5d2bc286780def35654b7393d2cacc",
+      "bytes": 56830
+    },
+    {
+      "path": "prop/prompts/prop-201-250.md",
+      "sha256": "478d87773c07491903c3da2a25b946d7cbb39b3872ece4a56db1d883b252e534",
+      "bytes": 55651
+    },
+    {
+      "path": "prop/prompts/prop-251-300.md",
+      "sha256": "452ad6a7ca9d46733c6edb35d9f0ae9d5e0ec2c8db65536dc6e437aa53bbfb3f",
+      "bytes": 55419
+    },
+    {
+      "path": "scene/INDEX.md",
+      "sha256": "48da4545c5bdacd551caef51629b896933659139db711ef284faf5c800494bd1",
+      "bytes": 39031
+    },
+    {
+      "path": "scene/catalogue.json",
+      "sha256": "8cb1595d52ce9ddf945f3b2c942cb36dfda485b0483236ccd8be4d915c52cc5f",
+      "bytes": 360474
+    },
+    {
+      "path": "scene/prompts/scene-001-050.md",
+      "sha256": "2ffbae52ced04bf99c7aa080d0470f081917b6a7453ae78b7ca80ab2b12666a6",
+      "bytes": 52773
+    },
+    {
+      "path": "scene/prompts/scene-051-100.md",
+      "sha256": "8ef961f03ec5d4323d41ec2c3c5604b34c5ac133128135451e19a730c124a779",
+      "bytes": 52007
+    },
+    {
+      "path": "scene/prompts/scene-101-150.md",
+      "sha256": "3f547ee1d5654647dbaaf9b164db2007942ae36f03e0ec679e2603246a9357fa",
+      "bytes": 51841
+    },
+    {
+      "path": "scene/prompts/scene-151-200.md",
+      "sha256": "88b5b5852579756b8ac34702fd6e0985fcf35e8e54f42de624d3ccaad917db79",
+      "bytes": 54583
+    },
+    {
+      "path": "scene/prompts/scene-201-250.md",
+      "sha256": "f532c0e9515aecd24caae727b08fb3ed2409c046aa820a770542f297f98be19d",
+      "bytes": 52130
+    },
+    {
+      "path": "scene/prompts/scene-251-300.md",
+      "sha256": "be95045978e541e035a85d4d7a9ce65b476c1f2b143b4f415f3b1a9909151275",
+      "bytes": 53438
+    }
+  ]
+}
