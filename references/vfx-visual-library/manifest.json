@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "directory": "references/vfx-visual-library",
+  "entries": 300,
+  "calibratedDirections": 16,
+  "calibrationImageFiles": 19,
+  "reviewedUnrenderedDirections": 284,
+  "newGeneratedImages": 0,
+  "externalSourcedCountAdded": 0,
+  "files": [
+    {
+      "path": "INDEX.md",
+      "sha256": "1639b057c299aba5f81494808d3284a55932af4728cee028356b747c0f99b778",
+      "bytes": 28457
+    },
+    {
+      "path": "README.md",
+      "sha256": "e92f880c07e0ce5018c091e416ce5252b643196e5e8d64ff9599f7d75f95473f",
+      "bytes": 6784
+    },
+    {
+      "path": "calibration-images/original-001-cg.png",
+      "sha256": "75b9aae168d1cb66cab1de25e6bea32aa32791cd7e36ad37fcaf205a36aab172",
+      "bytes": 3014930
+    },
+    {
+      "path": "calibration-images/original-001.png",
+      "sha256": "c31949d948c9a51ab13d05e9ad41a292f5b3b8179e5bb7a41d0ad458bc936d1d",
+      "bytes": 2830121
+    },
+    {
+      "path": "calibration-images/original-002.png",
+      "sha256": "2593c6a0fc9aa28d070fd16400c03645cc180102b77ae1b946ca28cb172fa51d",
+      "bytes": 2364370
+    },
+    {
+      "path": "calibration-images/original-003.png",
+      "sha256": "37c6eccb9f59bbcd2ca0f625b40befbe74db0857832d3b17fd9ea032b9bf27ee",
+      "bytes": 2390150
+    },
+    {
+      "path": "calibration-images/original-004.png",
+      "sha256": "28cbe1fd5d6b39dcb38fe91ecd7e47a213fca64d7c453057f7ac6cf4f9f2a007",
+      "bytes": 2626967
+    },
+    {
+      "path": "calibration-images/original-005.png",
+      "sha256": "71ad5d0fc659480c1048d1b3d96c31bdf969fe24ff89119fb4500323423e2864",
+      "bytes": 1958638
+    },
+    {
+      "path": "calibration-images/original-006.png",
+      "sha256": "fdd6d9d5f88edfd83ee27b60c3c44fcb9e709f3bf6f062fc746aa97a0b9d85c9",
+      "bytes": 2485830
+    },
+    {
+      "path": "calibration-images/original-007.png",
+      "sha256": "d1adc174eb7a72d59d993d2ea17687c754a93c4c59a5d78557df5fbe86e94156",
+      "bytes": 2503571
+    },
+    {
+      "path": "calibration-images/original-008.png",
+      "sha256": "4d8d889336bb2d100fa34c88129fc5b6f2d74358a43417ed5c4f3cee6ff2bc2a",
+      "bytes": 2618709
+    },
+    {
+      "path": "calibration-images/original-009.png",
+      "sha256": "1d771071dfeb4ce98a5f8dbdc2830e15fd61ade86232ff2f7ba1ade285b5f94d",
+      "bytes": 3092437
+    },
+    {
+      "path": "calibration-images/original-010.png",
+      "sha256": "305b6fbfdfdedb817227dda90693ef11edb99c83fa74880671131c5bbb690568",
+      "bytes": 2684867
+    },
+    {
+      "path": "calibration-images/original-011.png",
+      "sha256": "ac7871cc9bc53efab87b56029ef7fb56a42211c2d302d9bd57391c64341da9d9",
+      "bytes": 1978453
+    },
+    {
+      "path": "calibration-images/original-012.png",
+      "sha256": "b1df2c0dc14d1f64ce5c0e6e1720277e8b3c3c723e16fc6a1104703b4af051c3",
+      "bytes": 3015613
+    },
+    {
+      "path": "calibration-images/original-013.png",
+      "sha256": "44b3d9929249e75dba075b1b45ef9bff408ad7446d2c50693388963ac95b3435",
+      "bytes": 2802666
+    },
+    {
+      "path": "calibration-images/original-014.png",
+      "sha256": "4e08b730230c1ff0f32f85707372b6553408411358f03299d069a50d08d30729",
+      "bytes": 2403665
+    },
+    {
+      "path": "calibration-images/original-015-4x3.png",
+      "sha256": "512d45f902a0ab4719bb7685dc81df1dfef84f42d1c5cbf36984fcf7b8137d93",
+      "bytes": 2330475
+    },
+    {
+      "path": "calibration-images/original-015.png",
+      "sha256": "6e6958e6989ee804f09c2140a96021a6b6ce06bef1d995cec494754f64ab3ee5",
+      "bytes": 2335647
+    },
+    {
+      "path": "calibration-images/original-016-4x3.png",
+      "sha256": "873698ed164060d893cde870ddd208247cdcb574f946579c26cde58b88760746",
+      "bytes": 2613359
+    },
+    {
+      "path": "calibration-images/original-016.png",
+      "sha256": "b21777c82575382ce58f5fad9683d175bfc046ec5f99e613e2e77419d44380a0",
+      "bytes": 2936687
+    },
+    {
+      "path": "calibration-reference.json",
+      "sha256": "cbaff04a13bbd1b9e66177c7ebff9a8ab30b033a40e047a91326b9f67756b0f6",
+      "bytes": 25110
+    },
+    {
+      "path": "catalogue.json",
+      "sha256": "4a4ad48c6dd3728df9296b4b75131bf5ce37b5c56b6d1dd827ef9197f8796a7e",
+      "bytes": 443498
+    },
+    {
+      "path": "reference-transfer-boundary.md",
+      "sha256": "c097c6ac525076662ee1150e1b4f1c788380dd68ba7018d73768e8edc6c1b3e7",
+      "bytes": 1606
+    }
+  ]
+}
