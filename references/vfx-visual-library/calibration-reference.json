@@ -1,0 +1,442 @@
+{
+  "schemaVersion": 1,
+  "edition": "original-vfx-calibration-v1",
+  "purpose": "原创编写参考及实际视觉校准，与外部作者来源样本单独统计。",
+  "scope": "独立静态特效的专业设计参考，不是固定写作命令；不纳入应用运行时，不默认为实际发送素材。",
+  "entries": [
+    {
+      "id": "original-001",
+      "title": "祥厄对向能量场",
+      "mechanism": "空间汇聚/排斥",
+      "recommendedAspectRatio": "4:3",
+      "renderMedium": "二维厚涂与写实CG独立对照（非混用）",
+      "prompt": "黑色灾厄以连续墨带从中心向外翻卷，金白能量沿多层弧形通道向中心聚拢；核心、大片能量面、中型流束、微细发光纤维依密度和明度递进；内外黑金分区清楚，近层墨带有强遮挡，中层回旋清晰，远层细粒衰减，底部金橙火冠仅沿边缘少量红青紫。浅灰中性光学雾，不出现人物和地形。",
+      "applicability": "黑/金两股反向流动不是同一旋涡的颜色更换，适合吸纳与排斥同时存在；依据剧情决定所占真实范围。",
+      "observation": "黑金对向能量场的改版体现空间层次改善；不代表各项正式验收。",
+      "images": [
+        {
+          "path": "calibration-images/original-001.png",
+          "sha256": "c31949d948c9a51ab13d05e9ad41a292f5b3b8179e5bb7a41d0ad458bc936d1d",
+          "width": 1672,
+          "height": 941,
+          "actualRatio": 1.77683,
+          "requestedRatio": "16:9",
+          "model": "ChatGPT 内置 ImageGen；具体底层模型名称未披露",
+          "source": "本次原创实绘，非外部作者图"
+        },
+        {
+          "path": "calibration-images/original-001-cg.png",
+          "sha256": "75b9aae168d1cb66cab1de25e6bea32aa32791cd7e36ad37fcaf205a36aab172",
+          "width": 1672,
+          "height": 941,
+          "actualRatio": 1.77683,
+          "requestedRatio": "16:9",
+          "model": "ChatGPT 内置 ImageGen；具体底层模型名称未披露",
+          "source": "本次原创实绘，非外部作者图"
+        }
+      ],
+      "reviewState": "reference-example-not-sourced",
+      "countsToward1200": false,
+      "approvalScope": "仅实验校准，不是逐图正式通过的生产素材。"
+    },
+    {
+      "id": "original-002",
+      "title": "金紫高速流束",
+      "mechanism": "方向性长尾",
+      "recommendedAspectRatio": "21:9",
+      "renderMedium": "二维厚涂/2.5D",
+      "prompt": "长轴方向明确：白金尖端收束，金橙内流束加速，外缘蓝紫薄膜层卷动；后向分支细丝、断裂火星、尾迹涡环随距离逐步变小变暗，层间透光和局部折射，主体保持细长。深中性灰，不画地面、足或道路。",
+      "applicability": "适用于身法、疾驰与方向性能量；静态参考不是实际攻击弹道，长度显著而高度无需加高。",
+      "observation": "已亲视、试验图；整体规模尚不足，未逐图认可。",
+      "images": [
+        {
+          "path": "calibration-images/original-002.png",
+          "sha256": "2593c6a0fc9aa28d070fd16400c03645cc180102b77ae1b946ca28cb172fa51d",
+          "width": 1672,
+          "height": 941,
+          "actualRatio": 1.77683,
+          "requestedRatio": "16:9",
+          "model": "ChatGPT 内置 ImageGen；具体底层模型名称未披露",
+          "source": "本次原创实绘，非外部作者图"
+        }
+      ],
+      "reviewState": "reference-example-not-sourced",
+      "countsToward1200": false,
+      "approvalScope": "仅实验校准，不是逐图正式通过的生产素材。"
+    },
+    {
+      "id": "original-003",
+      "title": "冷白位移折射场",
+      "mechanism": "透明倾斜环面",
+      "recommendedAspectRatio": "4:3",
+      "renderMedium": "二维厚涂/2.5D",
+      "prompt": "冷白中心聚拢，多片错位、倾斜、不等宽的薄环折射面形成清楚的立体交叠，细丝和白点沿同一收束方向分布，透明内阴影以冰青呈现，避免成为等亮平面同心圆。暗灰蓝光学背景仅承载能量。",
+      "applicability": "适用于牵引、挪移与位移，清楚表现环面穿插；不先画被移动的物品。",
+      "observation": "已亲视、试验图，实际尺度需由场景决定。 原图透明环面局部被画框截断；仅作折射材质与方向参考，未通过完整外缘门。",
+      "images": [
+        {
+          "path": "calibration-images/original-003.png",
+          "sha256": "37c6eccb9f59bbcd2ca0f625b40befbe74db0857832d3b17fd9ea032b9bf27ee",
+          "width": 1672,
+          "height": 941,
+          "actualRatio": 1.77683,
+          "requestedRatio": "16:9",
+          "model": "ChatGPT 内置 ImageGen；具体底层模型名称未披露",
+          "source": "本次原创实绘，非外部作者图"
+        }
+      ],
+      "reviewState": "calibration-reference-caution-not-sourced",
+      "countsToward1200": false,
+      "approvalScope": "仅实验校准，不是逐图正式通过的生产素材。"
+    },
+    {
+      "id": "original-004",
+      "title": "冷白灵蟒",
+      "mechanism": "有形态能量实体",
+      "recommendedAspectRatio": "4:3",
+      "renderMedium": "二维厚涂/2.5D",
+      "prompt": "完整可辨蛇形，长身盘折横跨空间，巨蛇头保持冷白透明鳞片与清晰受光面；口内暗蓝旋流把外围细碎亮粒向内收拢，体内纤维与鳞片半透叠置，喉下能量核集中明度，远端尾迹裂成细雾。无被吞噬对象，无实景，无血肉。",
+      "applicability": "适用能量构造实体，不把光鳞直接当物理蛇皮；若完整螺旋需要更大留白，优先4:3。",
+      "observation": "已亲视、试验图，非正式生产资产。 原图蛇尾部分出框；只记录能量实体鳞层及吸引光丝，不作为完整灵蟒形体合格认定。",
+      "images": [
+        {
+          "path": "calibration-images/original-004.png",
+          "sha256": "28cbe1fd5d6b39dcb38fe91ecd7e47a213fca64d7c453057f7ac6cf4f9f2a007",
+          "width": 1672,
+          "height": 941,
+          "actualRatio": 1.77683,
+          "requestedRatio": "16:9",
+          "model": "ChatGPT 内置 ImageGen；具体底层模型名称未披露",
+          "source": "本次原创实绘，非外部作者图"
+        }
+      ],
+      "reviewState": "calibration-reference-caution-not-sourced",
+      "countsToward1200": false,
+      "approvalScope": "仅实验校准，不是逐图正式通过的生产素材。"
+    },
+    {
+      "id": "original-005",
+      "title": "暗红缠丝",
+      "mechanism": "细丝精密控制",
+      "recommendedAspectRatio": "4:3",
+      "renderMedium": "二维厚涂/2.5D",
+      "prompt": "一根明确主导红白细丝沿空间弯曲延伸，周围非实体绸状半透细纤维随流向张弛，近层纤维较粗并遮挡中层，中层清晰主丝，远层细线疏散微暗。保留暗灰红的空隙和少量红点；不使用火焰爆炸。",
+      "applicability": "适用隐蔽束缚、牵引与精密控制；视觉复杂不等于招式范围或破坏力增加。",
+      "observation": "已亲视、试验图，非正式生产资产。",
+      "images": [
+        {
+          "path": "calibration-images/original-005.png",
+          "sha256": "71ad5d0fc659480c1048d1b3d96c31bdf969fe24ff89119fb4500323423e2864",
+          "width": 1672,
+          "height": 941,
+          "actualRatio": 1.77683,
+          "requestedRatio": "16:9",
+          "model": "ChatGPT 内置 ImageGen；具体底层模型名称未披露",
+          "source": "本次原创实绘，非外部作者图"
+        }
+      ],
+      "reviewState": "reference-example-not-sourced",
+      "countsToward1200": false,
+      "approvalScope": "仅实验校准，不是逐图正式通过的生产素材。"
+    },
+    {
+      "id": "original-006",
+      "title": "吞光暗影",
+      "mechanism": "吸光与暗流",
+      "recommendedAspectRatio": "4:3",
+      "renderMedium": "写实CG/暗墨",
+      "prompt": "大片深黑粘滞带向暗核弯折，厚实体出现自遮挡，周边更浅的灰雾形成透光通道；由粗黑带、中型暗涡及细小墨纤维三层构成，留出灰色负形识别内部距离。浅灰中性光学体积而非黑底；禁止人为霓虹轮廓。",
+      "applicability": "适用非发光暗影、黑液或吸光场；光学遮蔽和边缘层级优先于发光强度。",
+      "observation": "已亲视、试验图，整体规模尚不足。",
+      "images": [
+        {
+          "path": "calibration-images/original-006.png",
+          "sha256": "fdd6d9d5f88edfd83ee27b60c3c44fcb9e709f3bf6f062fc746aa97a0b9d85c9",
+          "width": 1672,
+          "height": 941,
+          "actualRatio": 1.77683,
+          "requestedRatio": "16:9",
+          "model": "ChatGPT 内置 ImageGen；具体底层模型名称未披露",
+          "source": "本次原创实绘，非外部作者图"
+        }
+      ],
+      "reviewState": "reference-example-not-sourced",
+      "countsToward1200": false,
+      "approvalScope": "仅实验校准，不是逐图正式通过的生产素材。"
+    },
+    {
+      "id": "original-007",
+      "title": "泼墨气劲",
+      "mechanism": "水墨干湿浓淡",
+      "recommendedAspectRatio": "4:3",
+      "renderMedium": "水墨绘画",
+      "prompt": "大笔势连续旋起，浓墨主形厚重，湿墨过渡晕化与飞白干刷边缘明确，灰墨层错叠由近到远衰减；细墨滴沿笔势飞散，白色留白体现方向和场的呼吸。宣纸色中性底，不套写实CG光效或含实体场景。",
+      "applicability": "适用水墨、书法、黑白动画；不强行用PBR折射或电光，也不强制满屏。",
+      "observation": "已亲视、试验图，整体规模尚不足。",
+      "images": [
+        {
+          "path": "calibration-images/original-007.png",
+          "sha256": "d1adc174eb7a72d59d993d2ea17687c754a93c4c59a5d78557df5fbe86e94156",
+          "width": 1672,
+          "height": 941,
+          "actualRatio": 1.77683,
+          "requestedRatio": "16:9",
+          "model": "ChatGPT 内置 ImageGen；具体底层模型名称未披露",
+          "source": "本次原创实绘，非外部作者图"
+        }
+      ],
+      "reviewState": "reference-example-not-sourced",
+      "countsToward1200": false,
+      "approvalScope": "仅实验校准，不是逐图正式通过的生产素材。"
+    },
+    {
+      "id": "original-008",
+      "title": "紫电风暴",
+      "mechanism": "放电分支及局部电离",
+      "recommendedAspectRatio": "4:3",
+      "renderMedium": "写实CG",
+      "prompt": "用少数主放电支脉贯穿大范围，主干分叉出中型弯折支路和密集细小枝杈；局部放电核近白，边缘紫蓝，细颗粒只在高能区与衰减尾段出现，透光电离雾受主脉照亮。保留暗区分清通道，非均匀发亮。",
+      "applicability": "适用雷电/高能电弧；电离视觉与爆炸烟雾分开，不能只做星芒。",
+      "observation": "已亲视、试验图，整体尺度尚待场景核证。",
+      "images": [
+        {
+          "path": "calibration-images/original-008.png",
+          "sha256": "4d8d889336bb2d100fa34c88129fc5b6f2d74358a43417ed5c4f3cee6ff2bc2a",
+          "width": 1672,
+          "height": 941,
+          "actualRatio": 1.77683,
+          "requestedRatio": "16:9",
+          "model": "ChatGPT 内置 ImageGen；具体底层模型名称未披露",
+          "source": "本次原创实绘，非外部作者图"
+        }
+      ],
+      "reviewState": "reference-example-not-sourced",
+      "countsToward1200": false,
+      "approvalScope": "仅实验校准，不是逐图正式通过的生产素材。"
+    },
+    {
+      "id": "original-009",
+      "title": "万棱冰晶",
+      "mechanism": "冰晶枝晶生长",
+      "recommendedAspectRatio": "4:3",
+      "renderMedium": "写实CG",
+      "prompt": "大尺寸棱柱晶枝整体指向同一生长方向，分段晶面与中型晶枝交联，微型霜纹、应力裂纹、微气泡位于晶面和缝隙；清晰冰透阴影、反射与折射，亮度不替代材质，外缘细屑与冷雾渐淡。中性冷灰底。",
+      "applicability": "适用凝冰、冻结扩散；不能把每个冰片统一改成发光粒子。大范围需完整轮廓及场景尺度。",
+      "observation": "已亲视、试验图；近景偏重晶体纹理，不能证明真实规模。",
+      "images": [
+        {
+          "path": "calibration-images/original-009.png",
+          "sha256": "1d771071dfeb4ce98a5f8dbdc2830e15fd61ade86232ff2f7ba1ade285b5f94d",
+          "width": 1672,
+          "height": 941,
+          "actualRatio": 1.77683,
+          "requestedRatio": "16:9",
+          "model": "ChatGPT 内置 ImageGen；具体底层模型名称未披露",
+          "source": "本次原创实绘，非外部作者图"
+        }
+      ],
+      "reviewState": "reference-example-not-sourced",
+      "countsToward1200": false,
+      "approvalScope": "仅实验校准，不是逐图正式通过的生产素材。"
+    },
+    {
+      "id": "original-010",
+      "title": "天幕巨浪",
+      "mechanism": "流体卷浪和液滴",
+      "recommendedAspectRatio": "21:9",
+      "renderMedium": "写实CG",
+      "prompt": "横向巨幅连续水墙，主卷浪的厚水体内部形成深青透光，波峰卷曲水膜与中型分裂水线，接近破碎处产生白沫、细小水滴和薄雾。利用折射、内层焦散观感与转折处轮廓，不把泡沫均匀涂白。无海面、海岸或地形。",
+      "applicability": "适用横向水攻、潮涌；物理回照和冲击落点在实际场景设计，垫图不附带水岸。",
+      "observation": "已亲视、试验图；不得引用为生成的真实水体模拟。",
+      "images": [
+        {
+          "path": "calibration-images/original-010.png",
+          "sha256": "305b6fbfdfdedb817227dda90693ef11edb99c83fa74880671131c5bbb690568",
+          "width": 1672,
+          "height": 941,
+          "actualRatio": 1.77683,
+          "requestedRatio": "16:9",
+          "model": "ChatGPT 内置 ImageGen；具体底层模型名称未披露",
+          "source": "本次原创实绘，非外部作者图"
+        }
+      ],
+      "reviewState": "reference-example-not-sourced",
+      "countsToward1200": false,
+      "approvalScope": "仅实验校准，不是逐图正式通过的生产素材。"
+    },
+    {
+      "id": "original-011",
+      "title": "虚空裂界",
+      "mechanism": "断层光学变形",
+      "recommendedAspectRatio": "21:9",
+      "renderMedium": "写实CG",
+      "prompt": "以清楚横向不规则断面为主，错位半透空间薄片有多种倾角，裂口内部保持深暗空腔，边缘局部银紫色折射与极细色散，近层大折面遮挡远层细断线，缝隙扩散方向明确。无真实玻璃实体或地形。",
+      "applicability": "适用空间裂隙或断层，区分视觉折射与物理玻璃粉碎，不强制旋涡。",
+      "observation": "已亲视、试验图；无物理场景时实际尺寸不可知。",
+      "images": [
+        {
+          "path": "calibration-images/original-011.png",
+          "sha256": "ac7871cc9bc53efab87b56029ef7fb56a42211c2d302d9bd57391c64341da9d9",
+          "width": 1672,
+          "height": 941,
+          "actualRatio": 1.77683,
+          "requestedRatio": "16:9",
+          "model": "ChatGPT 内置 ImageGen；具体底层模型名称未披露",
+          "source": "本次原创实绘，非外部作者图"
+        }
+      ],
+      "reviewState": "reference-example-not-sourced",
+      "countsToward1200": false,
+      "approvalScope": "仅实验校准，不是逐图正式通过的生产素材。"
+    },
+    {
+      "id": "original-012",
+      "title": "重岩凝阵",
+      "mechanism": "悬浮矿物结构与尘屑",
+      "recommendedAspectRatio": "4:3",
+      "renderMedium": "写实CG",
+      "prompt": "独立悬浮岩片成组向上聚结，厚岩层与断面连接清晰，较小碎石沿聚合方向转动，微尘与颗粒疏密随质量层次变化。矿物深灰褐、粗糙面和断裂边缘高低明暗，局部遮挡强化重量，无发光纹路。中性灰褐尘雾，不出现地面。",
+      "applicability": "适用土石凝聚与防御；岩片前景过大时会被误读为实际山体，应保留可见空隙、无地形外缘。",
+      "observation": "已亲视、试验图；场景误读风险，需后续优先检验。 原图前景岩片容易读成山体地形，属于场景误读反例，不能直接作为独立垫图送拍。",
+      "images": [
+        {
+          "path": "calibration-images/original-012.png",
+          "sha256": "b1df2c0dc14d1f64ce5c0e6e1720277e8b3c3c723e16fc6a1104703b4af051c3",
+          "width": 1672,
+          "height": 941,
+          "actualRatio": 1.77683,
+          "requestedRatio": "16:9",
+          "model": "ChatGPT 内置 ImageGen；具体底层模型名称未披露",
+          "source": "本次原创实绘，非外部作者图"
+        }
+      ],
+      "reviewState": "calibration-reference-caution-not-sourced",
+      "countsToward1200": false,
+      "approvalScope": "仅实验校准，不是逐图正式通过的生产素材。"
+    },
+    {
+      "id": "original-013",
+      "title": "多重封印阵",
+      "mechanism": "立体分层节点阵列",
+      "recommendedAspectRatio": "4:3",
+      "renderMedium": "写实CG",
+      "prompt": "大、中、小阵盘在不同高度与距离底部错位，原创非文字细线纹样与放射分区构成各自控制节点，细金线连接对应节点，少量垂直光柱跨层串联，重点节点峰值较亮，其他细纹次亮，远层弱化。背景仅暗灰光学雾，无真实物或空间场景。",
+      "applicability": "适用封印、法阵、多层结界；不把符号当可读文字，不用任意线条堆满。",
+      "observation": "已亲视、试验图，需核对结构而非泛奢饰纹样。 原图前景阵盘和外缘有截断，仅观察分层连接结构，不能判定为完整法阵资产。",
+      "images": [
+        {
+          "path": "calibration-images/original-013.png",
+          "sha256": "44b3d9929249e75dba075b1b45ef9bff408ad7446d2c50693388963ac95b3435",
+          "width": 1672,
+          "height": 941,
+          "actualRatio": 1.77683,
+          "requestedRatio": "16:9",
+          "model": "ChatGPT 内置 ImageGen；具体底层模型名称未披露",
+          "source": "本次原创实绘，非外部作者图"
+        }
+      ],
+      "reviewState": "calibration-reference-caution-not-sourced",
+      "countsToward1200": false,
+      "approvalScope": "仅实验校准，不是逐图正式通过的生产素材。"
+    },
+    {
+      "id": "original-014",
+      "title": "星瀑万剑阵",
+      "mechanism": "大阵轮廓与密集重复子单元",
+      "recommendedAspectRatio": "21:9",
+      "renderMedium": "写实CG",
+      "prompt": "大范围主阵与向内收束的多重扇形子阵纵深排列，中心以金白主核和层层环面定位，千百同向小型能量剑影与分散颗粒形成尺度参照，明确集束方向与空间层级；近层稀疏粗光路，中层排列清晰，远层小剑影因深度而暗淡。保留总体轮廓，暗灰雾背景，无实体地形。",
+      "applicability": "适用于超大范围横向铺展后统一汇聚；静态图不证明万剑落点，应另在分镜和当前场景确定。",
+      "observation": "已亲视、试验图，整体尺度较早期强，但实际像素比例约2.14:1。 原图多为剑样光梭与细线，未逐个辨认完整剑体，部分外围出框；请求21:9不等于实际2.14:1，无真实尺度对照。",
+      "images": [
+        {
+          "path": "calibration-images/original-014.png",
+          "sha256": "4e08b730230c1ff0f32f85707372b6553408411358f03299d069a50d08d30729",
+          "width": 1834,
+          "height": 858,
+          "actualRatio": 2.13753,
+          "requestedRatio": "21:9",
+          "model": "ChatGPT 内置 ImageGen；具体底层模型名称未披露",
+          "source": "本次原创实绘，非外部作者图"
+        }
+      ],
+      "reviewState": "calibration-reference-caution-not-sourced",
+      "countsToward1200": false,
+      "approvalScope": "仅实验校准，不是逐图正式通过的生产素材。"
+    },
+    {
+      "id": "original-015",
+      "title": "焚天火莲",
+      "mechanism": "完整层瓣与外环冲击",
+      "recommendedAspectRatio": "4:3",
+      "renderMedium": "写实CG",
+      "prompt": "完整悬浮多层焰瓣，中心为小面积极亮白金能量核，内外多层橙红火焰薄幕与大小火流分层递进，纹理内有卷动涡团、细丝和火星；外围放射状冲击薄膜与离散余辉保持层瓣轮廓清晰，近中远层有遮挡，体积光从局部火焰自行散射。留外缘、不画场景或实体花朵。",
+      "applicability": "适用大型凝聚或释放前的中心形态；以4:3预留上下及径向轮廓，真正范围由视频场景指定。",
+      "observation": "已亲视、试验图，实际像素1914×822；后续4:3对照待并入。 4:3实际1448×1086；上下多层焰瓣较宽版更完整，原始中心未被压扁，整体轮廓和外环可辨；无人物、无具体场景。",
+      "images": [
+        {
+          "path": "calibration-images/original-015.png",
+          "sha256": "6e6958e6989ee804f09c2140a96021a6b6ce06bef1d995cec494754f64ab3ee5",
+          "width": 1914,
+          "height": 822,
+          "actualRatio": 2.32847,
+          "requestedRatio": "21:9",
+          "model": "ChatGPT 内置 ImageGen；具体底层模型名称未披露",
+          "source": "本次原创实绘，非外部作者图"
+        },
+        {
+          "path": "calibration-images/original-015-4x3.png",
+          "sha256": "512d45f902a0ab4719bb7685dc81df1dfef84f42d1c5cbf36984fcf7b8137d93",
+          "width": 1448,
+          "height": 1086,
+          "actualRatio": 1.3333333333333333,
+          "requestedRatio": "4:3",
+          "model": "ChatGPT 内置 ImageGen；具体底层模型名称未披露",
+          "source": "本次原创实绘，非外部作者图"
+        }
+      ],
+      "reviewState": "reference-example-not-sourced",
+      "countsToward1200": false,
+      "comparisonBoundary": "两次生成非固定种子、提示词略有变动，表明4:3可以容纳形体，不等同于只改变比例的严格因果对照。",
+      "approvalScope": "仅实验校准，不是逐图正式通过的生产素材。"
+    },
+    {
+      "id": "original-016",
+      "title": "玄冰天牢",
+      "mechanism": "完整多环冰壳",
+      "recommendedAspectRatio": "4:3",
+      "renderMedium": "写实CG",
+      "prompt": "近球形冰壳在完整外缘中由巨型交错冰棱构成，巨型弧棱压住中型空间网格，细晶枝在棱的边缘与交点生长，裂纹、冰雾、晶屑保持微观层级。冰棱厚度产生真实半透折射和深蓝阴影，中心空腔清晰，光不等亮。中性灰蓝，元素相互遮挡，禁止实际建筑、地面。",
+      "applicability": "适用牢笼、束缚、冰系防御；4:3优先展示高度和完整壳体，内部细节可另做观察，不把近景裁切当巨大。",
+      "observation": "已亲视、试验图，21:9实际裁掉部分外缘；后续4:3对照待并入。 4:3实际1448×1086；近球形笼外缘与中心空腔比宽版更清楚，但顶部尖棱仍近边缘，需保留少量安全边界；无人物、无具体场景。 两版均不能认证完整外缘：4:3版球壳形体较宽版清楚，但正上尖棱实际碰到画面边缘且疑被裁切，底尖亦近边。需下一轮预留安全边界，不直接作为完整壳体合格图。",
+      "images": [
+        {
+          "path": "calibration-images/original-016.png",
+          "sha256": "b21777c82575382ce58f5fad9683d175bfc046ec5f99e613e2e77419d44380a0",
+          "width": 1914,
+          "height": 822,
+          "actualRatio": 2.32847,
+          "requestedRatio": "21:9",
+          "model": "ChatGPT 内置 ImageGen；具体底层模型名称未披露",
+          "source": "本次原创实绘，非外部作者图"
+        },
+        {
+          "path": "calibration-images/original-016-4x3.png",
+          "sha256": "873698ed164060d893cde870ddd208247cdcb574f946579c26cde58b88760746",
+          "width": 1448,
+          "height": 1086,
+          "actualRatio": 1.3333333333333333,
+          "requestedRatio": "4:3",
+          "model": "ChatGPT 内置 ImageGen；具体底层模型名称未披露",
+          "source": "本次原创实绘，非外部作者图"
+        }
+      ],
+      "reviewState": "calibration-reference-caution-not-sourced",
+      "countsToward1200": false,
+      "comparisonBoundary": "两次生成非固定种子、提示词略有变动，表明4:3可以容纳形体，不等同于只改变比例的严格因果对照。",
+      "approvalScope": "仅实验校准，不是逐图正式通过的生产素材。"
+    }
+  ],
+  "countsToward1200": false,
+  "sourcedCasesAdded": 0
+}
