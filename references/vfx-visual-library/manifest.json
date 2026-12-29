@@ -10,13 +10,13 @@
   "files": [
     {
       "path": "INDEX.md",
-      "sha256": "1639b057c299aba5f81494808d3284a55932af4728cee028356b747c0f99b778",
-      "bytes": 28457
+      "sha256": "a142353b9fda620ec591e431321f59c89af037137840f0b155c7c1599c9a0981",
+      "bytes": 39303
     },
     {
       "path": "README.md",
-      "sha256": "e92f880c07e0ce5018c091e416ce5252b643196e5e8d64ff9599f7d75f95473f",
-      "bytes": 6784
+      "sha256": "c99261ea7042a115291b325e29c567d2eda9353321d40dca89a8a9849eae2253",
+      "bytes": 6835
     },
     {
       "path": "calibration-images/original-001-cg.png",
@@ -122,6 +122,31 @@
       "path": "catalogue.json",
       "sha256": "4a4ad48c6dd3728df9296b4b75131bf5ce37b5c56b6d1dd827ef9197f8796a7e",
       "bytes": 443498
+    },
+    {
+      "path": "prompts/abstract.md",
+      "sha256": "0f829f332f971f1786f85d043e3e6183430aa1caa7443df5a066e12b86bd9a4f",
+      "bytes": 97572
+    },
+    {
+      "path": "prompts/calibration.md",
+      "sha256": "9bb7a7d0a1e32007ca288cbbf31e41ea319ccd4b78e60643ca6d8085b7050876",
+      "bytes": 19418
+    },
+    {
+      "path": "prompts/constructs.md",
+      "sha256": "3f69e7f5829f417deb57929f0738e5f51d397838e5295d05634267373c659e48",
+      "bytes": 79652
+    },
+    {
+      "path": "prompts/elements.md",
+      "sha256": "90e3bd009829cb615f670628b43061fd19ab8c7412eb3f1daaca5b4fa97bb0a6",
+      "bytes": 85641
+    },
+    {
+      "path": "prompts/mixed.md",
+      "sha256": "42ee96dc138a21948e308c0b12846d4930f0ce196b582c01fdb333ac112b191f",
+      "bytes": 99294
     },
     {
       "path": "reference-transfer-boundary.md",
