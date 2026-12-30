@@ -2043,6 +2043,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：原分镜已有角色将反复皱折的薄聚酯膜团压在恒定承载物下，随后手已离开、宏观位置大体不动，需表现仍在松弛的材质与独立细脆声头。只用于原定材料、受载及可闻情形，不推广为所有纸、衣物、包装或静止实物。 → [已停手的受压皱膜仍可能间歇发出细脆响：真承压状态与声音事件分开](#s255-crumpled-polyester-under-fixed-load-delayed-discrete-crackle)
 - **适用场景**：原分镜已确定普通成人先静站双脚接地、随后自行朝前起步，并希望近写实表演连续呈现首步，而不是人物腿先动、身体随后瞬移。尤其适用于等人后开始走、决定离开、平静行进与跨镜首步。已在行走、原有侧行转身、特殊体态或借支撑行动按其原有动作，不套用普通正向起步。 → [静站起步的预备支承不同于已开始走路：首步离地前可见支撑侧膝踝调整](#s257-gait-initiation-stance-knee-preparation-before-first-swing)
 - **适用场景**：原分镜已明确人物接受某项请求或任务，却对其麻烦程度有所保留，且原文允许用非词语的反应承接请求。适用于熟人互相托办、受命后的接受及轻微调侃；保留原有明确台词、真实决定和接受者之后的行动。 → [独立叹息可以承接请求而仍显得不情愿：让对方的下一动作确认这次应允](#s259-standalone-sigh-as-reluctant-acquiescence-with-next-uptake)
+- **适用场景**：剧本已明确是热水或冷水的实际倾倒，容器、动作和液量关系可读，声音能够补足水温尚未完全可见的感受；尤其适合茶室、厨房、旅店、诊务外的日常准备动作及近景物质声音。不要求为原本无水温差的段落附加冷热对照。 → [倒入热水与冷水的声纹可不同：保真实液温与流入声音，不靠固定音高宣告温度](#s260-temperature-congruent-pouring-sound-without-thermometry)
 
 <a id="route-d2"></a>
 ### D2｜图/视频参考怎么分工：身份、外观、动作与机位
@@ -35725,6 +35726,25 @@ B 只须传原珠槽辨识点、木偶的醒前静止姿态、盆与能够贴合
 
 <!-- end:s261-sakiori-rag-weft-integral-rewoven-textile -->
 
+<a id="s260-temperature-congruent-pouring-sound-without-thermometry"></a>
+### 倒入热水与冷水的声纹可不同：保真实液温与流入声音，不靠固定音高宣告温度
+
+**适用。** 剧本已明确是热水或冷水的实际倾倒，容器、动作和液量关系可读，声音能够补足水温尚未完全可见的感受；尤其适合茶室、厨房、旅店、诊务外的日常准备动作及近景物质声音。不要求为原本无水温差的段落附加冷热对照。
+
+**写法。** 专业技法：温度相容的倾注拟音（temperature-congruent pouring sound）。先读取原稿已定的水温状态、倒水源器、承液器材质、倾角/流势、初末液位与听点，保持水注入原承液面的连续声纹、杯壁和水面可辨的真实响应。若原文要求热冷水对照，可优先选择与实际温度状态相符、承液器及注入进度可比的真实录音拟音参照；允许实际录音中热水较闷润、较多低声部细溅，冷水相较清脆而连续的听感差异，但条件不同应按实声，不把整轨移调、背景温色或固定高低音当作水温编码。只让所倒之水与原器皿发声，切换画面不重触水面、不新增沸腾声/冰块/尖哨；原液位增长引起的气柱声变化仍按其实际进度另写。可迁移实写：原稿已安排旅店伙计在相同陶杯中先为客人倒一杯热水、另一次为同伴倒凉水。壶嘴倾下时第一股水流与杯壁、积水接触的近声连续成立，底声较圆润、细溅较柔；第二次冷水按原稿的倾角和液位推进，选同类陶杯冷水实声的较清亮、连绵水音，不能用第一声加电子升调冒充；两次都在原动作抬壶断流时收主水声，若既有余滴只落其真实一次。热水实际有可见薄汽时按原设保留，凉水不凭空添冰；人物继续原定递杯或交谈，无需加反应说明每杯多少度。若故事必须证明精确冷热或饮用安全，留既有可靠温度证据，不仅靠音响。
+
+**验收。** 可听出与真实倾注过程同源、在真实接入处开始与结束的水声；热冷对照时原器材、流势与液位进度可比，声纹选择不制造额外动作、物件、温度状态或第二声源。剪接连贯且背景声未随水温无故变调；只有原稿确证的水温可作明确叙事事实。
+
+**边界。** Wenger等（2024，Frontiers in Psychology 15:1353490）原研究在线冷热二选一，53招募、排12、41纳入，固定同一室温杯、同一倒水者、控制起点及流势，5/10℃与85/90℃听录音的热水判定率分别26/31/71/72%，均偏离机会水平；同温组内差异不显著。该研究未发现谱质心、过零率和MFCC显著差异，仅检出chroma差异，不能把单一音高、频谱均衡或某人辨别能力定为普适温标。Bi等2024预印本实验观察热水较富低频、较少高频，并提出卷入气泡大小的解释假说，非定论。Agrawal与Schachner（2023）报告成人可辨、儿童能力存在年龄差异，亦非人人必辨。不同器皿、流量、落水位置、听点、遮挡与环境可能改变结果；不推断精确温度、特殊液体或安全可饮，也不把热水等同沸腾或冷水等同冰水。区别s137灌注液位引起气柱升调、s183持续加热的水下汽泡与沸腾、s186单口进气出液交替、s193敲击含气液柱共鸣变化、s176大气分层传播；此条仅原已定冷热水倾注的自然声纹匹配与感知边界，非制造通用热声效。
+
+**原创例。** 原创未实拍：同一茶房柜台、两只同类陶杯。前一记热水由壶口落入杯内连续响起，较圆润的水纹声随真实流势开始、收住；下一原定凉水入另一杯，选同等液位段的较清脆水注实声。既有杯影和手势不因声纹而改，杯中的实际状态由原稿已有证据维持。
+
+**反例。** 在透明杯两次同温倒水时，后期给其中一次全环境升调并添冰裂声，写成角色立即确认冷水；或者只凭热水声低就写成沸腾、擅加蒸汽与喷溅。
+
+[出处与证据边界](#source-s260-temperature-congruent-pouring-sound-without-thermometry)（核查用）
+
+<!-- end:s260-temperature-congruent-pouring-sound-without-thermometry -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-omni-frame-reference-tail-flash"></a>
@@ -40023,3 +40043,8 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 裂织以窄幅旧布条充当纬材，与细经织成单幅面料，不把再利用做成拼补或抽圈
 
 **原始证据。** Seattle Art Museum, Farmer’s jacket (noragi), 2001.576, https://art.seattleartmuseum.org/objects/18305/farmers-jacket-noragi ；Los Angeles County Museum of Art, Work Coat (shigoto-gi), M.2017.297.25, https://collections.lacma.org/object/218801 ； Saccora Japan, What is Sakiori, https://saccora-japan.com/en/sakiori-en
+
+<a id="source-s260-temperature-congruent-pouring-sound-without-thermometry"></a>
+### 倒入热水与冷水的声纹可不同：保真实液温与流入声音，不靠固定音高宣告温度
+
+**原始证据。** Wenger, M., Maimon, A., Yizhar, O., Snir, A., Sasson, Y., Amedi, A. (2024), Hearing temperatures: employing machine learning for elucidating the cross-modal perception of thermal properties through audition, Frontiers in Psychology 15:1353490, DOI 10.3389/fpsyg.2024.1353490，原文 Methods、Results、Fig.3 及 Discussion；实际原研究支持冷热倾注声可作辅助线索而非温标。Bi, X., Su, D., Zhou, Q. (2024), Why do hot and cold water sound different when poured?, arXiv:2403.14740，作者预印本只支持特定实验频谱和听感观察，气泡成因属待核假说。Agrawal & Schachner (2023), Hearing water temperature, Developmental Science 26:e13321, DOI 10.1111/desc.13321，作者公开摘要成人合计384与年龄差异边界。
