@@ -775,6 +775,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：原设允许手工软陈设、乡居、现代艺术空间、工坊或带旧衣再利用文化的室内使用手工抽圈布条绒毯（traditional rug hooking），希望有可辨的小环起伏、真实软厚表面、粗细色域及边缘组织，而不是平印布垫、逐结织毯或密排独立短毛。 → [抽圈布条绒毯以预织网底和连续布带圈列形成精工纹面](#s246-hooked-rug-continuous-strip-loops-through-woven-ground)
 - **适用场景**：原设允许古典室内软质墙饰、精工围屏或适合皮革饰面的陈设，需表现带暖金金属反光的独立皮质饰面、节制的彩绘与真实拼接支承，而非实金属浮雕墙或印刷仿金壁纸。 → [金革墙饰以皮底、银箔暖色透漆与后置彩绘的反光分区组织精工饰面](#s248-gilt-leather-silver-reflectance-yellow-varnish-selective-painted-fields)
 - **适用场景**：原设允许陶制壶杯、盏碗、瓶罐或现代陶艺陈设，需为真实器壁设计疏密不等、近似天然枝脉却并非矿石、笔绘叶片或裂纹的装饰；可用有限主色域形成高级细节和可辨器形，不把整件器物做成生长中的特效。 → [摩卡扩散陶饰以湿化妆土中的枝状色纹和环带留区组织器壁精工细节](#s250-mocha-diffusion-dendritic-slip-decoration-on-ceramic)
+- **适用场景**：原设允许精工软质床罩、壁挂、礼服外片或其他绗缝织物，要求低色差的图形由实体高低、织面和掠射反光辨读，而不是均匀保暖填充、贴立体饰件或压花。 → [同色填绣织物以局部增填的宽浮纹与夹层细绳线分级，不把整幅织面等厚绗缝](#s254-stuffed-whitework-selective-raised-motifs-and-corded-lines)
 
 <a id="route-b5"></a>
 ### B5｜特效资产和状态图
@@ -1217,6 +1218,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：原作中确有隔着可兼顾反射与透射的玻璃介面而并行活动的两组人物，双方实际动作和反应的同刻关系值得被观察；可从同一侧的合理机位利用玻璃反射近侧人物的面部或动作，同时透见另一侧人物的实演，在同一画面建立反射层与透射层的叙事联系。两层主体与已有介质及光照条件须真实相容；不需要两边反应同刻可见或介面不可透视时不强套；若原稿并无可用沟通途径，则只呈现各自实际行为，不借画面同现制造跨隔面的交流。 → [透反同框的双侧表演：以同一观察位同时读出行动与反应](#s220-reflected-and-transmitted-reciprocal-performance)
 - **适用场景**：原稿中人物持有已生成的某处静态影像，能够从原场实际可到达的观位看见同处现景；剧情需要借两者的具体状态差展开识别、查验或情感判断，而非在回忆中重演拍照。原稿已确立真实记录内容和当前差异，并有可比较的固定地标。 → [旧记录的可见介面退出后显出同处现景：用取景对应支撑时间差](#s222-record-view-withdrawal-matched-live-observation)
 - **适用场景**：原场景有大量持续运动的背景或半围绕目标的动纹，而剧情必须让观众辨认其中一件位置、形状或状态本来固定的小物或标记；目标不应真的消失，也没有运动造成的实际遮挡。 → [持续动势中的固定小线索需要第二个可读构图：区分画面真实可见与暂时未被知觉](#s251-motion-induced-perceptual-disappearance-static-clue-stable-view)
+- **适用场景**：原剧情安排由局部物件景切至较广环境景、或从广景回到局部，而观众必须厘清某物此前未曾入画、已确见为空还是发生真实状态变化。适用于物证、信息披露、回看原画面和空间揭晓；一般换景不涉及这一叙事判断时无需增加比对镜头。 → [局部取景与广景的画边回忆可偏向不同方向：用实际可见范围证明物件何时入画](#s254-scene-memory-boundary-transform-distinguishes-framing-from-absence)
 
 <a id="route-c4"></a>
 ### C4｜机位、空间站位和竖版取舍
@@ -35522,6 +35524,45 @@ B 只须传原珠槽辨识点、木偶的醒前静止姿态、盆与能够贴合
 
 <!-- end:s252-japanned-pasteboard-shell-and-wood-support-distinct-substrates -->
 
+<a id="s254-stuffed-whitework-selective-raised-motifs-and-corded-lines"></a>
+### 同色填绣织物以局部增填的宽浮纹与夹层细绳线分级，不把整幅织面等厚绗缝
+
+**何时选用。** 原设允许精工软质床罩、壁挂、礼服外片或其他绗缝织物，要求低色差的图形由实体高低、织面和掠射反光辨读，而不是均匀保暖填充、贴立体饰件或压花。
+
+**写法。** 专业技法：局部填绣（stuffed work，常称 trapunto）与夹层绳绗。先决定真实织物的用途及承托、垂坠和原许可材料。对选择同色白地填绣的作品，将整片连续表布上的原创图纹分为宽面的局部增填、独立细长夹层绳线，以及未额外增填的低伏底地；宽纹以内部额外衬料鼓起柔圆截面，细纹依实际夹层绳形成延续的窄脊，图纹边界随真实缝道收止。若有整体薄衬，仍须保持其与额外填衬的高低差；未增填区不是无条件无衬。先规划主形、宽窄尺度及足量留地，避免以同一宽度勾遍全幅，避免重复方格均匀厚度。低伏处保留原织物细纹、真实折皱和适度密缝压伏；凸纹与低地属于同一表布，图纹随该衣片或软饰的曲率和接触重力变化。掠射光给宽隆纹柔和的明暗过渡，给细绳短窄的脊光，边缝可见且与深度吻合，不使用金属高光或发光描边。背层只在原剧情确实展示时写入已定结构；不可把馆藏某件背面真实填入痕迹当作所有作品必有外露孔洞。可迁移实写：「〔原设同色连续布面及真实边框、垂坠〕以〔原创宽形〕局部夹层增填形成圆缓实体高差，〔较细主走向〕以真实夹层细绳成窄脊，两类凸纹在缝线处降回低伏地；无额外填入的大片布区保存折皱和织纹，在〔实有侧向光〕下宽形渐变而窄线收束，整体仍是可搭覆的软质布面，不增贴独立绣片。」
+
+**原创例。** 虚构旅舍的婚礼纪念床罩以乳白棉布轻搭在床足，原床宽及垂边不变。主面原创一组分开的长叶状宽浮纹，叶脉不另绘颜色，仅在相邻的曲线布区用较细绳脊建立疏密关系；图纹集中中央偏上与下方一条窄带，大片低伏地留浅折皱。床边布料顺重力垂落，临窗处宽叶的弧形微阴影和绳脊的狭光不同，接缝压伏而花纹连续随折弯。不是复刻馆藏葡萄花瓶图，也不决定必须使用此题材。
+
+**反例。** 常规保暖绗缝用规律格缝分隔整体填充层，不因有缝道就属于局部增填装饰；差缩双层起泡依织层收缩差产生形态，不需同一原理的额外填塞；独立高浮雕绣片有自身承托、收边，甚至悬离地布，不能把其画成此处连续表布。彩色贴花是另一种实际表层结构，可与本工艺并存但不得混淆；普通同色压纹、针孔和投影均不能单独证明内部填料。
+
+**验收。** 缩图可区分主宽形、少量细绳与大块低伏留地，近处缝止、宽窄不同的截面明暗和连续织面彼此相符。各视角图案、边缘、布褶及原材质稳定；无普遍外露填料、假穿孔、全布等厚泡沫或独立挂饰。只在实际材料方案允许时用，不为材质知识擅增资产。
+
+**证据边界。** The Met 馆藏2022.462.3（约1835年，棉质，280.7×254厘米）明确为白地填绣与绳绗，馆方说明内部填料及绳组织浮雕。实际两幅公开馆图所见为同色连续织面、低对比纹形和折皱，不据照片判断隐藏材料或精确高度。Colonial Williamsburg 馆藏2006.609.7（1830–1850年）记录整体棉絮与局部追加衬料和绳的共存；2024-372（约1850年）明确区分有色贴花及白地增填纹，并记录此件背部可见局部填入痕迹。历史命名、地域、针密及材料做法并非所有填绣一致，原创例仅给数字资产写作的迁移，不宣称复刻原物或实际制造规范。
+
+[出处与证据边界](#source-s254-stuffed-whitework-selective-raised-motifs-and-corded-lines)（核查用）
+
+
+<!-- end:s254-stuffed-whitework-selective-raised-motifs-and-corded-lines -->
+
+<a id="s254-scene-memory-boundary-transform-distinguishes-framing-from-absence"></a>
+### 局部取景与广景的画边回忆可偏向不同方向：用实际可见范围证明物件何时入画
+
+**适用。** 原剧情安排由局部物件景切至较广环境景、或从广景回到局部，而观众必须厘清某物此前未曾入画、已确见为空还是发生真实状态变化。适用于物证、信息披露、回看原画面和空间揭晓；一般换景不涉及这一叙事判断时无需增加比对镜头。
+
+**写法。** 专业分镜技法：画面边界的非精确记忆与取景范围核对（scene-memory boundary extension and contraction）。人可能在记忆中把同一个画面的所见范围想得更广或更窄，方向与构图性质有关；不能只靠曾给过局部近景或宽景，推定观众一定记得当时哪一点恰在画框外。先在同一场面标记真实事件时间、物件的既定世界位置、初次取景中物件属于已可见/被真实物体遮挡/超出实际取景边界中的哪一种，并标明剧本明确了什么；未知入场时间不得由未入画反推。依据主线披露时点和实际可用机位决定观察位，局部取景保留至少一处和后续空间相关的真实局部地标，例如货架端、门框、柜台直边；此前应不公开的物件仍按原稿退出画幅或被真实遮挡，不因观众可能扩展场景记忆而提前露答案。若后续关键事实只是看见原视域之外的物件，选择相容的镜内移机/拉开或紧邻宽景，保留原地标与新区域的相对方位，使新物件从可解释的既定方向进入视域，而不是突现、穿物或凭背景改造表现它刚被放在那里。如果剧情必须证明同一位置真正由空变有，则先让该位置确实在可辨画幅内且空，后续能对应核对这处世界位置；若初见时只是没有拍到，不能作空位证据。可迁移实写：原稿确定店员拍局部账册，旁侧一只包裹位置早已固定但尚不披露。首段斜侧近景给账册与桌角一小段黄铜包边为实际地标，画框止在其内侧，包裹全在桌角外延的画外区域；店员只做原检查动作。后续原稿允许揭晓时沿同一相容观察位拉出，铜包边连续留在前中层，视域扩展同时露出包裹所在桌端，保持桌板、门向、照明与包裹既定状态。不补放置动作，不暗示前一段包裹已被观众看见或突然出现；若剧情另要求证实包裹是新到而非画外已有，则不能用上一局部账册镜作为未有包裹的证明，必须利用已有可信空位画面或实际放置证据，再拍原任务需要的变化。
+
+**验收。** 核对同场地示意、首末取景、物件与真实地标、露出/遮挡时段及角色所知。对剧情依赖的证据，在正常速度实际连看片中由未看原稿的人复述：此前究竟看见物件、看见空位还是只未拍到；后续新信息是取景范围更广、解除遮挡还是原世界状态确变。若解读偏离，在原故事许可下调整共用地标、可见界面与先后披露，不擅加全知镜、事后口述、剪接标记或令角色多知道事实。单凭两镜同框或同尺寸不能替代真实世界位置与状态，若没有实际分镜/成片只能审文字，不能宣称观众辨识已验证。
+
+**边界。** Bainbridge与Baker（Current Biology 30:537–543.e3，2020）原作者两项快速再认实验合计2000人、1000幅图，每次第一次与第二次为同一图，500以物件为主图中按图平均93.2%偏向边界扩展；500以场景为主图中49.0%扩展、49.8%收缩，并非93.2%观众或某镜头必然误认。Park等（J Vis 24(1):9，2024）以3D虚拟房间生成近物至宽室的静态取景，观察到从扩展向收缩的连续转变；转折位置随富物/少物环境变化，接近偏好视角而非固定可达距离，未单独操纵纯视距与画角。依据来自静态图像和受控任务，不等同实际电影剪辑行为，不宣称观众一定遗忘、补全具体包裹、自动看见画外事实，不定固定镜头或通用焦距；此条仅作为取景证据设计建议。区别C s61同一已见空位实际占位变化、s209画外真实空间重组、s77不同人物回忆有限视点、s251动势导致固定小线索暂时未被知觉：另区别first-proof-needs-usable-eyeline角色真实视线许可与return-without-expected-object实际空手及缺交证明；本条特别区分实际视域之外、真实遮挡、已见为空与观者边界记忆偏差，场景本身可从头至尾不变。
+
+**原创例。** 原稿某包裹从头在柜台端；首局部镜只拍账册和桌端铜边内侧，后面拉开露出包裹和同一桌角。视域扩大而物件没有移动，不补放包动作，也不把此前未入画说成当时空无。若剧情必须证明包裹刚出现，先拍能够辨认的真实空位或保既定真实新到证据。
+
+**反例。** 首近景只拍账册，包裹所在端完全在画外，后宽景包裹可见，就据此写包裹被偷偷放过去；或者认为早先广景观众一定能准确记得每一画边，省掉剧情关键的实际可见状态证据。利用观者记忆偏差制造模糊后，再将不确定画外状态写作客观事实。
+
+[出处与证据边界](#source-s254-scene-memory-boundary-transform-distinguishes-framing-from-absence)（核查用）
+
+<!-- end:s254-scene-memory-boundary-transform-distinguishes-framing-from-absence -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-omni-frame-reference-tail-flash"></a>
@@ -39770,3 +39811,13 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 漆饰层压纸胎家具以独立曲壳、木质承托与连续罩面区分真实构造
 
 **原始证据。** Dianne van der Reyden, Donald C. Williams (1986), The Technology and Conservation Treatment of a Nineteenth Century English “Papier-Mache” Chair，Smithsonian Conservation Analytical Laboratory原保护报告，AIC Wood Artifacts Group公开原PDF https://wag-aic.org/1986/vanderreyden86.pdf；原PDF SHA256 7c65c42dd7338b324e43bd3ed08815ca07d1c212bb7ec108407e2c7feb07fd03。实际核PDF第1页INTRODUCTION及TECHNOLOGY、第2页Fig.1、第5页Fig.2/3和第6页TREATMENT：纸板上体、木腿与坐框为不同基体，裂纹方向差异及原层压纸芯、旧填料/复涂区别。第五页实图亲视，Fig.2可见缺口局部纸层界，Fig.3为处理中纸层填补，不当同一原面。V&A官方馆方文章 The influence of East Asian lacquer on European furniture https://www.vam.ac.uk/articles/east-asian-lacquer-influence 核纸浆或贴叠多层纸、曲面、纸胎家具额外支承和木质椅腿的历史范围。Met馆藏Tray 1999.50.10 https://www.metmuseum.org/art/collection/search/209318 明确黑色漆饰、彩绘和描金纸胎托盘（材料记录），用于区别不同纸胎对象的造型和构造，非该椅具体材料证据。
+
+<a id="source-s254-stuffed-whitework-selective-raised-motifs-and-corded-lines"></a>
+### 同色填绣织物以局部增填的宽浮纹与夹层细绳线分级，不把整幅织面等厚绗缝
+
+**原始证据。** The Metropolitan Museum of Art, Stuffed and corded quilt, 2022.462.3, https://www.metmuseum.org/art/collection/search/864830 ；Colonial Williamsburg Foundation, Quilt, White Stuffed Work, 2006.609.7, https://emuseum.colonialwilliamsburg.org/objects/80184/quilt-white-stuffed-work ；Quilt, Applique and Stuffed Work Quilting, 2024-372, https://emuseum.colonialwilliamsburg.org/objects/113493/quilt-applique-and-stuffed-work-quilting
+
+<a id="source-s254-scene-memory-boundary-transform-distinguishes-framing-from-absence"></a>
+### 局部取景与广景的画边回忆可偏向不同方向：用实际可见范围证明物件何时入画
+
+**原始证据。** Wilma A. Bainbridge, Chris I. Baker (2020), Boundaries Extend and Contract in Scene Memory Depending on Image Properties, Current Biology 30(3):537–543.e3, https://doi.org/10.1016/j.cub.2019.12.004；作者公开PDF https://wilmabainbridge.com/sharepapers/currentbio-2020.pdf（原PDF SHA256 d72ba6704ee31fe5233db4b497bdccc67cb5846398ffc90adb6e2a6ab3a76bba），实际核PDF页2–4，Fig.1B同图重复中间遮罩、Fig.2A/B/C两类各500图、两任务合计2000名参与者、按图平均方向统计，亲视Fig.2并核正文；场景导向图并无统一收缩方向。Jeongho Park, Emilie Josephs, Talia Konkle (2024), Systematic transition from boundary extension to contraction along an object-to-scene continuum, Journal of Vision 24(1):9，https://doi.org/10.1167/jov.24.1.9，原作者论文 https://pmc.ncbi.nlm.nih.gov/articles/PMC10810016/，公开索引原刊完整摘要、Low-object environments段、Fig.4/5说明、Discussion：采用虚拟三维环境产生近至远静态画面，富物/少物调整同范围内转折点，偏好视角关联而非固定可达性；讨论明确同时调整视场角与距离，对真实连续自然观看不直接泛化。不是电影观众实验或具体画外物体推断能力证明。
