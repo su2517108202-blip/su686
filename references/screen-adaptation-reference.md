@@ -676,6 +676,7 @@
 - **适用场景**：原著中人物曾是某次给他人造成后果的主动者或承受者，后来两个角色又进入新的关系和事件；新情节已有可核行动责任或受益受损事实，但场内旁人仍依据旧关系评价人物。适用于公议、家庭、职场、门派、邻里与人物成长，不用于为原稿增加惩罚或翻案。 → [曾经造成或承受后果，不等于此后只能扮演同一角色：分别写新的责任与受损事实](#s258-prior-moral-role-distinct-from-new-action-accountability-and-harm)
 - **适用场景**：原稿已有角色先作独立数量、时点或资源估计，再接收他人意见并形成最终判断；人物对接近原见的建议和远离原见的建议有不同接纳幅度，而外部证据未必支持坚持原见。适用于考察、谈判准备、生产安排、核账或知识型人物交涉；不把意见差别写成人格诊断。 → [建议偏离人物原判断时，把实际修正幅度和建议正确性分开](#s260-advice-distance-relative-adjustment-distinct-from-advice-accuracy)
 - **适用场景**：原稿有角色在实际目标不变、原方案仍具同样已知功能的情况下，得知或亲历该手段还有其他用途，随后对它满足当前某个具体目标的信心或选用偏好发生变化；适合工坊核验、任务分派、求学与工具选择等情节。若真实资源干扰、品质损失或多项目标同时重要，照实际写，不套固定的专用优先结论。 → [同一种手段被赋予额外用途后，保留人物对单项目标的评价变化与实际性能差别](#s261-multifinal-means-perceived-instrumentality-distinct-from-performance)
+- **适用场景**：原作中人物先前未采取一个确实较有利的机会，该机会现已失效，后来同类事务又出现一个较不诱人但仍有真实正面价值、且人物有权与有条件采用的机会；原作确写角色因旧机会比较而拒绝、迟疑或继续不行动。适合排练场、工坊、入职、求学、交通与任务安排等。若第二项本就无用、资源不足、受制于权限，照事实写，不套心理解释。 → [错过更有利的机会后仍不接住当前机会：把已经失效的比较项与现实可用收益分开](#s262-missed-superior-opportunity-inertia-distinct-from-current-value)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -14676,6 +14677,26 @@
 
 <!-- end:s261-multifinal-means-perceived-instrumentality-distinct-from-performance -->
 
+<a id="s262-missed-superior-opportunity-inertia-distinct-from-current-value"></a>
+### 错过更有利的机会后仍不接住当前机会：把已经失效的比较项与现实可用收益分开
+
+**何时选用。** 原作中人物先前未采取一个确实较有利的机会，该机会现已失效，后来同类事务又出现一个较不诱人但仍有真实正面价值、且人物有权与有条件采用的机会；原作确写角色因旧机会比较而拒绝、迟疑或继续不行动。适合排练场、工坊、入职、求学、交通与任务安排等。若第二项本就无用、资源不足、受制于权限，照事实写，不套心理解释。
+
+**写法。** 专业技法：未行动惯性（inaction inertia）中的已失旧机会与在手新机会分账。先按原稿分别确认第一机会实际内容、能采取的时限、角色为什么没有实际采取、此机会后来是否真的关闭；再确认第二机会的内容、当前真实可得收益、执行条件与新的决定权限。第一段不把角色未采取写成已经支付、承诺或得到，第二段不把旧的较优方案当成现在仍可选择的选项。若原稿明确角色把现在的机会和旧的已失机会作比较，在新方案仍能满足某项真实目标的前提下，保留其原有比较言语或动作，以及尚未签、没有领取、放回申请物等实际未行动；同时让真实可用的新收益及不行动的原有后果仍可辨。过期的旧机会可经原有公告、空位取消或对话证明，不额外创作一场详细旧戏；已经失效和仍可选择必须在观众能辨的两个节点交接。可迁移实写：原创剧例中，戏班排练主管曾有整夜空场可完成群舞总排，但没有按原稿时限申请，场地随后被其他团队实际占用。隔天还有一小时空场，按本来已列好的任务顺序，足够核验第一段站位；这一小时不是原先整夜总排的等价替代。主管拿到可登记的时段，照原作指着昨天划销的整夜排档说“那一晚都没约上，现在这一小时又算什么”，把仍能签的预约单交还；直到原文已有的结局，第一段站位仍没有核验。若其他成员有权改约并完成第一段，接上原稿真实结果，不凭心理机制强制所有人一起错过。把旧机会失效、新机会的实际剩余用途、此人的明确比较和真正不行动分别写清；若后来事情解决只按原稿，不硬加悔悟或惩罚。该方法仅用于理解、编排既有虚构叙事，不是现实交易劝服方法。
+
+**原创例。** 旧整夜排场已被占用，主管未曾登记；后来可合法申请的一小时足够第一段站位核验，却不能完成原整夜总排。主管因已失的整夜档比较而退回仍可用的预约单，原戏中的第一段核验仍未完成。其他人若实际取得时段则照原有因果，不替他们增加相同心理。虚构例非实验复刻。
+
+**反例。** 第一机会仍有效时，同场比较两个优选方案属于可行选项冲突；若第二机会缺必要人员、无法核验任何站位或成本超出资源，则有真实客观理由不采用，不应称错过惯性。过去已实际付出不可退资源而继续投入属沉没成本，不因此称未行动惯性。原著仅写拒绝、不写先前机会与比较理由时，不能凭角色沉默、焦虑或未行动诊断其心理。
+
+**验收。** 真实原文能区分首机会的内容/时限及实际未采取、首机会失效、次机会真实内容和可行收益，角色比较或判断依据、第二次的实际行动或未行动，以及已经发生的后果。旧方案不再是实际选项；没有替角色虚构沉没成本、原本可用的资源、情绪、结果或责任。收益与比较评价分离，观众能看清当前条件而非只能听到失望；不因心理词给定人物普遍反应或强制后续悔悟。
+
+**证据边界。** Tykocinski、Pittman、Tuttle（1995）原研究的作者机构摘要报告六实验：先失去较优机会，随后在同域较少吸引力但仍正面价值时，大差距组较低于小差距或无初机会控制组；包括情境测量与实际实验情境。原文完整统计未核，故不声称所有单项结论。Chen 等（2020）作者预印本对原实验1和2四个情境做三项预注册复验，共四样本N=1555；0–10为假想后续行动意愿而非真实购买。预印本表3实验2美国MTurk样本309人，购车三组当前折扣均500美元，差距大的旧优惠2500、差距小750、控制无旧机会，三组意愿均值2.52、4.50、4.25；表5大差距对小差距和控制的差异均p<.001。摘要跨样本综合对购车支持较强，滑雪次之，健身的大—小比较支持但控制组合反向，飞行里程效应很弱或没有，情境显著限定其适用范围。因原论文也讨论后悔/损失框架和其他可能解释，不能把效应等同唯一心理原因，不将模型中的比较自动视为人物已明确动机，不将假想意愿当真实交易或普遍行为预测。
+
+[出处与证据边界](#source-s262-missed-superior-opportunity-inertia-distinct-from-current-value)（核查用）
+
+
+<!-- end:s262-missed-superior-opportunity-inertia-distinct-from-current-value -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -18771,3 +18792,8 @@
 ### 同一种手段被赋予额外用途后，保留人物对单项目标的评价变化与实际性能差别
 
 **原始证据。** Zhang, Y., Fishbach, A., & Kruglanski, A. W. (2007). The dilution model: How additional goals undermine the perceived instrumentality of a shared path. Journal of Personality and Social Psychology, 92(3), 389–401. DOI 10.1037/0022-3514.92.3.389; 作者北京大学主页原PDF：https://zhang.gsm.pku.edu.cn/__local/1/9C/F9/E06DDA90D85FEDF9D9E73D4214F_DC86EC77_3EFBA.pdf?e=.pdf ; PubMed PMID 17352599 https://pubmed.ncbi.nlm.nih.gov/17352599/
+
+<a id="source-s262-missed-superior-opportunity-inertia-distinct-from-current-value"></a>
+### 错过更有利的机会后仍不接住当前机会：把已经失效的比较项与现实可用收益分开
+
+**原始证据。** Tykocinski, O. E., Pittman, T. S., & Tuttle, E. E. (1995). Inaction inertia: Foregoing future benefits as a result of an initial failure to act. JPSP 68(5), 793–803. DOI 10.1037/0022-3514.68.5.793，作者机构公开摘要 https://cris.bgu.ac.il/en/publications/inaction-inertia-foregoing-future-benefits-as-a-result-of-an-init/ 。Chen, J., Hui, L. S., Yu, T., Feldman, G., et al. (2020). Foregone Opportunities and Choosing Not to Act: Replications of Inaction Inertia Effect. Social Psychological and Personality Science. Online 2020-07-14, DOI 10.1177/1948550619900570; https://journals.sagepub.com/doi/10.1177/1948550619900570；作者预印本 https://mgto.org/wp-content/uploads/2021/04/Chen-et-al-2020-SPPS-inaction-inertia-replication-extension-preprint-final.pdf ，pp. 1,10,12–14, discussion。
