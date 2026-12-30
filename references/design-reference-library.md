@@ -777,6 +777,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：原设允许古典室内软质墙饰、精工围屏或适合皮革饰面的陈设，需表现带暖金金属反光的独立皮质饰面、节制的彩绘与真实拼接支承，而非实金属浮雕墙或印刷仿金壁纸。 → [金革墙饰以皮底、银箔暖色透漆与后置彩绘的反光分区组织精工饰面](#s248-gilt-leather-silver-reflectance-yellow-varnish-selective-painted-fields)
 - **适用场景**：原设允许陶制壶杯、盏碗、瓶罐或现代陶艺陈设，需为真实器壁设计疏密不等、近似天然枝脉却并非矿石、笔绘叶片或裂纹的装饰；可用有限主色域形成高级细节和可辨器形，不把整件器物做成生长中的特效。 → [摩卡扩散陶饰以湿化妆土中的枝状色纹和环带留区组织器壁精工细节](#s250-mocha-diffusion-dendritic-slip-decoration-on-ceramic)
 - **适用场景**：原设允许精工软质床罩、壁挂、礼服外片或其他绗缝织物，要求低色差的图形由实体高低、织面和掠射反光辨读，而不是均匀保暖填充、贴立体饰件或压花。 → [同色填绣织物以局部增填的宽浮纹与夹层细绳线分级，不把整幅织面等厚绗缝](#s254-stuffed-whitework-selective-raised-motifs-and-corded-lines)
+- **适用场景**：原设允许装饰柜门、壁板、匣盖或桌面采用彩填式石膏嵌画（scagliola intarsiata），需要在一个矿物样细腻平面中完成可独立设计的图像及边饰，又不把它冒充天然硬石拼镶、玻璃釉或浮雕。已指定实石、釉饰或不可改变的母图时不替换工法。 → [彩填石膏嵌画以凹刻色域与连续磨光面组织精工饰板](#s259-intarsiata-scagliola-incised-coloured-gypsum-single-polished-face)
 
 <a id="route-b5"></a>
 ### B5｜特效资产和状态图
@@ -2039,6 +2040,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：原分镜需要完整、自然且可听清的原定对白，而句中存在自然连读、弱读短词或容易被吞掉的语音材料；特别适合跨镜保留一句连续台词、从不同已授权表演取得音频片段或在确需时试调语速的场景。已经清晰的原声无需修，真实口音及有意含混不得一律抹掉。 → [短弱语音的词界取决于邻近语速关系：剪接对白时不要只独听关键词](#s251-relative-context-speech-rate-lexical-segmentation)
 - **适用场景**：原分镜已有角色将反复皱折的薄聚酯膜团压在恒定承载物下，随后手已离开、宏观位置大体不动，需表现仍在松弛的材质与独立细脆声头。只用于原定材料、受载及可闻情形，不推广为所有纸、衣物、包装或静止实物。 → [已停手的受压皱膜仍可能间歇发出细脆响：真承压状态与声音事件分开](#s255-crumpled-polyester-under-fixed-load-delayed-discrete-crackle)
 - **适用场景**：原分镜已确定普通成人先静站双脚接地、随后自行朝前起步，并希望近写实表演连续呈现首步，而不是人物腿先动、身体随后瞬移。尤其适用于等人后开始走、决定离开、平静行进与跨镜首步。已在行走、原有侧行转身、特殊体态或借支撑行动按其原有动作，不套用普通正向起步。 → [静站起步的预备支承不同于已开始走路：首步离地前可见支撑侧膝踝调整](#s257-gait-initiation-stance-knee-preparation-before-first-swing)
+- **适用场景**：原分镜已明确人物接受某项请求或任务，却对其麻烦程度有所保留，且原文允许用非词语的反应承接请求。适用于熟人互相托办、受命后的接受及轻微调侃；保留原有明确台词、真实决定和接受者之后的行动。 → [独立叹息可以承接请求而仍显得不情愿：让对方的下一动作确认这次应允](#s259-standalone-sigh-as-reluctant-acquiescence-with-next-uptake)
 
 <a id="route-d2"></a>
 ### D2｜图/视频参考怎么分工：身份、外观、动作与机位
@@ -35643,6 +35645,45 @@ B 只须传原珠槽辨识点、木偶的醒前静止姿态、盆与能够贴合
 
 <!-- end:s257-gait-initiation-stance-knee-preparation-before-first-swing -->
 
+<a id="s259-intarsiata-scagliola-incised-coloured-gypsum-single-polished-face"></a>
+### 彩填石膏嵌画以凹刻色域与连续磨光面组织精工饰板
+
+**何时选用。** 原设允许装饰柜门、壁板、匣盖或桌面采用彩填式石膏嵌画（scagliola intarsiata），需要在一个矿物样细腻平面中完成可独立设计的图像及边饰，又不把它冒充天然硬石拼镶、玻璃釉或浮雕。已指定实石、釉饰或不可改变的母图时不替换工法。
+
+**写法。** 专业技法：彩填石膏嵌画是以色石膏填在预定凹纹区域的平面精工技法。先定器物芯体、可安置饰板的框边和装饰板实际厚边；板面有独立基底色和嵌画层，图案来自预绘轮廓的内填彩石膏色域，磨平整饰后同一表面跨过底地和图像色界。与天然硬石镶画不同，图案可由人调制的颜料色阶、同色系相邻区、渐变样混色和小尺度细线共同构成，非依赖每块天然石片内部的矿物纹路、拼片边或金属隔筋。根据原设划分若干清晰的整体留地和主图形，先构造中大色域，再给靠近视点的局部细色界与刻填细纹。不要将每个色界写成凸出的浮雕、刻痕持续深凹、发光边、玻璃宝石或厚透明树脂；统一连续磨光的面内反照，允许克制的不均色和真实饰板边界，图面纹色不无故延展至框、未装饰的反面或木芯。可迁移实写：一件室内古法典籍案，暗胡桃木框中嵌入一块青灰色磨光石膏画板，桌面中区以暖赭船帆、苍青山层和乳白浅雾构成远近的原创图案，山层与水湾用相邻的几段深浅色泥状石膏填区明确轮廓，主图外围连续深青底地留出呼吸区，窄线边饰采用平面细色带而非另压金丝。侧前机位露出案沿、框内板边和支撑构件，板面柔亮反射跨过多个色域而不让每色获得独立塑胶高光；已有磨损只依剧情及材质状态表现，不凭外观仿造实际古物身份。若原设需要侧面或背面参照，颜色、图案位置和饰板实际厚边连续，背后仍是原定结构。不要求所有石膏嵌画使用同样色调、图案、配方或施工法。
+
+**原创例。** 一张胡桃木典籍案的彩填石膏饰板，与木框和承脚各自明确，近处见磨光面内的青灰底地、几段相接暖赭和乳白色域，图像完整而色边无厚浮雕。它参考平面色域实际填刻的物理关系，不借用馆藏图样。本例未经生成。
+
+**反例。** 把相邻色块做成独立突起宝石、每处边线都加金丝、图像越过木框延续到木脚，或在正面写彩填石膏而侧面变成有烧成釉层的实体陶板；若原稿真要求硬石嵌画，也不应因为两者远看相似就偷换为石膏。
+
+**验收。** 正面能辨主图与连续留地，近景可读色料填区、细纹与连续单一磨光面，侧面真实板厚边、框口与支撑相容。没有独立凸珠、假金属网和色纹穿出板界；整器尺度符合原用途。仅凭图不声称能够鉴定真实工艺、矿物组成、硬度、防水能力或历史来源，不为指证材质凭空制造破损。按真实用途另核结构和承重。
+
+**证据边界。** 佛罗伦萨Opificio delle Pietre Dure馆方实际公开scagliola馆藏与工艺说明：干燥细石膏板依图案刻入数毫米深的凹域，注入有色石膏、整饰至矿物样光泽；馆藏M.OPD 001和002公开小图分别呈岩峰河景与港景，说明该平面工艺可承载具象画，不只模仿天然石脉。小图不证明磨光微尺度物理特征。V&A与当代Bianco Bianchi工作坊合作复制Warwick Castle藏桌片段，公开文字确认石膏粉、颜料、天然胶和刻填磨光技艺；此次只核公开文章，不冒称观看视频完整过程。Zuena等（2022）Hadrian's Villa研究的公开摘要、引言及结果片段实际分析6件出土地点藏库彩饰件并对照18世纪Casino Fede原位饰面，观测各层石膏基质及颜料并支持采用此法，但不足以确证同一原建筑；引言描述传统较厚支承层及薄饰层、刻填和整饰，并非所有实物的统一测量厚度。这里仅限彩填式工艺的虚构视觉参考，不排除其他scagliola制法；不提供历史有毒颜料或配方做法，不假定与真石同等坚固、防水或户外耐久。区别s131仿石面/芯区别、s137实切硬石天然石纹参与画面、s233陶泥印模填泥及釉层、s234金属錾胎填釉、s225绞胎色泥贯穿泥体。本条以人工调色凹域填石膏、同一抛光图面与独立承托构造设计精工嵌画。
+
+[出处与证据边界](#source-s259-intarsiata-scagliola-incised-coloured-gypsum-single-polished-face)（核查用）
+
+
+<!-- end:s259-intarsiata-scagliola-incised-coloured-gypsum-single-polished-face -->
+
+<a id="s259-standalone-sigh-as-reluctant-acquiescence-with-next-uptake"></a>
+### 独立叹息可以承接请求而仍显得不情愿：让对方的下一动作确认这次应允
+
+**适用。** 原分镜已明确人物接受某项请求或任务，却对其麻烦程度有所保留，且原文允许用非词语的反应承接请求。适用于熟人互相托办、受命后的接受及轻微调侃；保留原有明确台词、真实决定和接受者之后的行动。
+
+**写法。** 先让原有请求及其指向可辨；收到请求的人在应答位置作一次自然吐息式叹气，让声音、胸肩轻微起落和真实口部归属于同一人。原稿有叹前吸气才保留，不另加一声带词的答复，也不强令低头、皱眉或大幅耸肩。若其接受已有事实根据，让请求方随后的原有话语或动作转入如何完成这件事，或呈现应允者已定的准备行动，使观众从互相承接的行为看出这声没有词的答复，同时保留不情愿的表演色彩。需要切到请求方时，叹气仍属于应允者且只出现一次；不要把尾息贴到切后人物口上。
+
+**验收。** 无需额外说明词，观众能读清谁提出请求、谁叹气，以及后续既有言行是否把它作为接受来处理；叹气是决定的表现，不是任务已完成的凭证。原有不情愿与后续履行可共存，嘴肩动作与气息实际对应。
+
+**边界。** Hoey（2014）基于54个自然美式英语会话叹息实例的会话分析，例6、7展示叹息可兼有接受任务与负面评价的作用；例1、2的叹息本身难以单靠声学区分，但所处活动和后续发言有别。例7只证转写中对方将叹息当作接受，不能证明实际代取物品已完成。不是所有叹息必然为同意、拒绝或疲惫，普通呼吸与真正沉默不自动赋予应答意义；不跨文化规定统一声调或时长，原著未确定同意时不得替人物作决定。含明确答复的原稿不得删词。本方法不替代已有的无声欲言或气息被打断写法。
+
+**原创例。** 甲在门边把已收好的空布袋递向乙，说原定词“顺路替我拿一下书。”乙原本准备出门，接住袋带，抬眼后短促呼出一声不带字的叹息；甲见到原定应允，紧接原词“柜子第二层。”乙没有添说一句“好”，只照原稿把袋子整理到腕边。叹声只在乙的反应中出现一次，两人仍处在既定站位；尚未取书，不拍成完成。
+
+**反例。** 原稿只说乙听见请求后叹气、未表态且人未动，却让甲在新加台词中宣称乙已答应、下一镜直接拿回物品。或原稿乙已明说拒绝，却用同一叹声改成默许。
+
+[出处与证据边界](#source-s259-standalone-sigh-as-reluctant-acquiescence-with-next-uptake)（核查用）
+
+<!-- end:s259-standalone-sigh-as-reluctant-acquiescence-with-next-uptake -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-omni-frame-reference-tail-flash"></a>
@@ -39921,3 +39962,13 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 静站起步的预备支承不同于已开始走路：首步离地前可见支撑侧膝踝调整
 
 **原始证据。** Jean-Louis Honeine, Marco Schieppati, Oscar Crisafulli, Manh-Cuong Do (2016), The Neuro-Mechanical Processes That Underlie Goal-Directed Medio-Lateral APA during Gait Initiation, Frontiers in Human Neuroscience 10:445, https://doi.org/10.3389/fnhum.2016.00445 ，原刊全文 https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2016.00445/full 。核Methods/Results/Discussion及原刊Fig.3、Fig.5实际图亲视：3A为一名受试者的平均左右方向CoP/CoM曲线（实线/虚线、HO与FC）；5A为一中等站距试次的关节位置示意，不冒称人体实拍；5B–I的膝位置、屈曲及相关关系，3B/C与5F/G则组均值。14人自行选择步速并测试不同初始站距。Chiahao Lu, Sommer L. Amundsen Huffmaster, Jack C. Harvey, Colum D. MacKinnon (2017), Anticipatory postural adjustment patterns during gait initiation across the adult lifespan, Gait & Posture 57:182–187, https://doi.org/10.1016/j.gaitpost.2017.06.010 ，原刊摘要 https://pubmed.ncbi.nlm.nih.gov/28651215/ ，作者所在机构摘要 https://experts.umn.edu/en/publications/anticipatory-postural-adjustment-patterns-during-gait-initiation-/ 。实际原作者摘要157人20–79岁各5次、24%试次至少缺一项、1%试次全缺；受控动作数据不是所有人物动作硬约束。
+
+<a id="source-s259-intarsiata-scagliola-incised-coloured-gypsum-single-polished-face"></a>
+### 彩填石膏嵌画以凹刻色域与连续磨光面组织精工饰板
+
+**原始证据。** Opificio delle Pietre Dure, Scagliola, https://opificiodellepietredure.cultura.gov.it/en/opere/scagliola/ ; V&A, 18 July 2025, https://www.vam.ac.uk/articles/the-lost-art-revealed-ancient-scagliola-marble-technique-asmr ; Zuena et al., 2022, doi:10.1016/j.vibspec.2022.103465
+
+<a id="source-s259-standalone-sigh-as-reluctant-acquiescence-with-next-uptake"></a>
+### 独立叹息可以承接请求而仍显得不情愿：让对方的下一动作确认这次应允
+
+**原始证据。** Elliott M. Hoey（2014），Sighing in Interaction: Somatic, Semiotic, and Social，Research on Language and Social Interaction 47(2):175–200，DOI 10.1080/08351813.2014.900229。第177–178页54自然会话实例方法、叹气阶段及录音不可闻边界；第180–182页例1–3，相近声学形态因会话位置与活动不同而不同；第187–188页例6、7，独立叹气被当作接受任务并负面评价，例7随后请求方转入取物注意事项，不能证明实际任务已完成。会话证据不等于表演实验、同意检测或普适心理因果。
