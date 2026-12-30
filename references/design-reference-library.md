@@ -1513,6 +1513,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：原故事明示同一地点的先后时段，片中需要观众在一次连续运镜中感到时间经过，且有必要短暂并置两个时段的景象，而不能误认为两个时段的事件真实同时发生；具有可对齐、不必在该段改变的建筑或地形地标。适用于非实时过渡、记忆与现时的视觉交接及时间蒙太奇。 → [同地异时叠化保持唯一空间：以复现摄影路径交接两个真实时段](#s206-repeated-camera-path-temporal-overlap-with-fixed-geography)
 - **适用场景**：同一作品已经使用故事内摄录画面，同时还需要独立的主观心理观察；原稿有真实发生的事件及指定人物的情绪转折，导演希望用短促的异质成像区别观众的心理观察与故事内人物能查阅的影像。 → [同一场内的非常规主观插幅：把成像系统异质感与片内记录画面分开](#s235-distinct-subjective-accent-imaging-from-diegetic-record-feed)
 - **适用场景**：原稿中的等待、检查、重复办理或一次连续操作必须保留真实动作时长与结果，同时导演希望调整观众观看中的时间流逝感。适用于内容及实际时长已经能成立、又有不同观察位可覆盖的连续动作；不用于靠省略情节或改变表演速度解决超时。 → [同一动作等长剪接的两种时间感：流逝更快并不等于被估计更短](#s257-edit-density-passage-speed-versus-duration-estimate)
+- **适用场景**：原稿已有多件相近的独立物品被细绳、导线、桥接条等真实连接，观众需要辨认单件总数、是否有一件缺失，或者角色从远处先作暂时数量判断。连接本身有剧情或实物依据，不为制造错觉新增结构。 → [物件由细线相连时，先分开视觉组数与实际件数](#s261-connected-object-number-estimation-versus-actual-inventory)
 
 <a id="route-c6"></a>
 ### C6｜表演、对白、群像、画内字和声音
@@ -35745,6 +35746,26 @@ B 只须传原珠槽辨识点、木偶的醒前静止姿态、盆与能够贴合
 
 <!-- end:s260-temperature-congruent-pouring-sound-without-thermometry -->
 
+<a id="s261-connected-object-number-estimation-versus-actual-inventory"></a>
+### 物件由细线相连时，先分开视觉组数与实际件数
+
+**何时选用。** 原稿已有多件相近的独立物品被细绳、导线、桥接条等真实连接，观众需要辨认单件总数、是否有一件缺失，或者角色从远处先作暂时数量判断。连接本身有剧情或实物依据，不为制造错觉新增结构。
+
+**写法。** 专业技法：连通知觉分组与实际数目证据分离。先锁现场物件总数、每件可辨边缘及原有连接端点，区分需要观众辨认的是几组还是几件，不能把两件相接读作一个单位。若原稿只要求暂时估计，可从原角色实际观察位保留重复的连接外形，使其先形成总体印象；不靠删物、重影、隐藏关键件或增添连接来制造错觉。随后要证明确切件数时，选实际另一观察位、合适景别或合理停视，保留各件自身的轮廓、端点及与同组其他物件的关系，让观众能够逐件核清，必要时借剧本已有的查验动作，连接仍真实存在。可迁移实写：旧仪器间，原稿明确台上十二个灯片底座现有十一枚形状相近的独立检验灯片，相邻现存灯片中五对以细导线接合，最后一枚旁有空底座、原线端留在接线处。保管员先从门口扫过，随后走近核对领用件数。前镜在他的实际观察位见到同色灯片和横向细线成对分布，保留所有原件；跟他绕至台面斜上方，灯片各自边缘、底座和出线端清楚可分，导线走向从背后侧面继续，原有编号逐件可查。他按原稿指出那一枚缺失的灯片对应空底座，不把成组视觉印象当成东西已消失；其他灯片及原有配线不变。精确核对需要多少覆盖，以实际件数和原来布局决定，不机械增设机位、插镜或固定秒数。
+
+**原创例。** 同一桌面、相同灯片、相同组间间隔和接合方式，远看成组单元，近看独立轮廓和空底座；观众有机会区分初估与客观盘点。该例仅为原创分镜文字，未实拍及试映。
+
+**反例。** 前镜切出一组灯片，后镜为了让少件结论成立把一根导线删掉、补画新灯片，或者仅以人物说少了几枚就宣布原稿应缺失；这会改变真实库存。另一种错法是只重复低辨识角度、宣称观众一定能准确数件。
+
+**验收。** 按原设定逐件核查相邻连接、实体自身边缘、缺失项和固定地标，在前后镜中位置/数量不因切换而变。若实际试映，分别问无提示观众第一眼估计、核对后确认的件数及缺失证据；有误读就调整可见轮廓与停视，不偷换真实物料数。只有文字不能宣称该角度必然产生数量错觉或试映有效。
+
+**证据边界。** Franconeri、Bemis和Alvarez（2009）在受控短时屏幕比较中，实验1招18名本科生，剔除3人后分析15人；两屏各450毫秒，连线对象比例0%、25%、50%、75%、100%，指示只比较方块数。非零连接条件中，连接屏实际数量较少时总体正确率80%，较多时59%，而随连接比例增高，这两类正确率差增加。实验3数量匹配所得完全连接相对不连接平均低估约19%；实验4细线圆对的最大连接条件约低估18.7%，小角度分离线段会减弱该效应。上述只说明快速数目估算受视觉分组影响，不是数量变化本身，更不能直接套百分比于真实灯片、服装、群体或镜头；研究使用简化图形、短时任务，并讨论了任务难度和其他密度线索。区别已有C s167共同命运用运动方向认群组、C s55计数插镜保持进度、C s86以真实数变化表示时间进展、C s260相交视域核对地点；本条连接关系不改变实体数，专门解决初始分组印象与逐件数量证据的区分。非必用规则。
+
+[出处与证据边界](#source-s261-connected-object-number-estimation-versus-actual-inventory)（核查用）
+
+
+<!-- end:s261-connected-object-number-estimation-versus-actual-inventory -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-omni-frame-reference-tail-flash"></a>
@@ -40048,3 +40069,8 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 倒入热水与冷水的声纹可不同：保真实液温与流入声音，不靠固定音高宣告温度
 
 **原始证据。** Wenger, M., Maimon, A., Yizhar, O., Snir, A., Sasson, Y., Amedi, A. (2024), Hearing temperatures: employing machine learning for elucidating the cross-modal perception of thermal properties through audition, Frontiers in Psychology 15:1353490, DOI 10.3389/fpsyg.2024.1353490，原文 Methods、Results、Fig.3 及 Discussion；实际原研究支持冷热倾注声可作辅助线索而非温标。Bi, X., Su, D., Zhou, Q. (2024), Why do hot and cold water sound different when poured?, arXiv:2403.14740，作者预印本只支持特定实验频谱和听感观察，气泡成因属待核假说。Agrawal & Schachner (2023), Hearing water temperature, Developmental Science 26:e13321, DOI 10.1111/desc.13321，作者公开摘要成人合计384与年龄差异边界。
+
+<a id="source-s261-connected-object-number-estimation-versus-actual-inventory"></a>
+### 物件由细线相连时，先分开视觉组数与实际件数
+
+**原始证据。** Franconeri, Bemis & Alvarez, Number estimation relies on a set of segmented objects, Cognition 113 (2009) 1–13, doi:10.1016/j.cognition.2009.07.002, https://visualthinking.psych.northwestern.edu/publications/Franconeri_NumberSegmentation.pdf
