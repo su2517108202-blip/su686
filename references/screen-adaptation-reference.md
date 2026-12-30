@@ -673,6 +673,7 @@
 - **适用场景**：原作已有一次真正有效的帮助，受助人后来接触能够改变他对施援者意图的理解的新事实，故事既要保留帮助造成的现实益处，也要写清受助人与施援者之后的情感和回报取舍。 → [受助者重新理解施援动机后：把感谢之情、亏欠感和实际回报行为分开呈现](#s249-perceived-helper-intention-distinct-from-gratitude-and-indebtedness)
 - **适用场景**：原作有两支非血缘、非身份歧视性的队伍或合作组，决策者有权从已存在且确实可行的不同分配方案中择一，某方案令本队及两队合计实际所得更少、却让本队相对领先更多；原著明确这项相对差距影响其取舍，需将团体对抗的代价落实为可见叙事结果。 → [人物为扩大本队对另一队的领先而舍弃本队实得：把绝对收益和相对差距分账](#s253-intergroup-relative-advantage-at-cost-of-own-absolute-gain)
 - **适用场景**：原作中人物因估计他人不愿帮忙而绕行、迟迟未发出请求，且随后原本就有明确的小型求助及实际回应；需表现其原有判断如何影响行动、真实回应如何更新认知，同时保住受请求者的自主选择与既有职责。 → [人物预期求助会遭拒，不等于对方已经拒绝：分开答应的工作代价与拒绝的社交顾虑](#s256-anticipated-refusal-distinct-from-actual-request-and-help-compliance)
+- **适用场景**：原著中人物曾是某次给他人造成后果的主动者或承受者，后来两个角色又进入新的关系和事件；新情节已有可核行动责任或受益受损事实，但场内旁人仍依据旧关系评价人物。适用于公议、家庭、职场、门派、邻里与人物成长，不用于为原稿增加惩罚或翻案。 → [曾经造成或承受后果，不等于此后只能扮演同一角色：分别写新的责任与受损事实](#s258-prior-moral-role-distinct-from-new-action-accountability-and-harm)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -14613,6 +14614,26 @@
 
 <!-- end:s256-anticipated-refusal-distinct-from-actual-request-and-help-compliance -->
 
+<a id="s258-prior-moral-role-distinct-from-new-action-accountability-and-harm"></a>
+### 曾经造成或承受后果，不等于此后只能扮演同一角色：分别写新的责任与受损事实
+
+**何时选用。** 原著中人物曾是某次给他人造成后果的主动者或承受者，后来两个角色又进入新的关系和事件；新情节已有可核行动责任或受益受损事实，但场内旁人仍依据旧关系评价人物。适用于公议、家庭、职场、门派、邻里与人物成长，不用于为原稿增加惩罚或翻案。
+
+**写法。** 专业技法：旧有道德角色归类与新事件责任的错位（moral typecasting）。先按原稿的各次具体事件分别记录谁实行什么行为、是否自愿、影响谁、被影响者实际遭遇什么及各旁观者知道哪些事实。不能把一次受益、被损或给他人造成后果凝固为人物永恒身份；普通业务中的掌控程度也不自动等同道德责任。若原作已有旁人沿旧角色理解后事，应让他真正作出原稿所给差别判断，而非让作者旁白认证旧标签。新事件有明确责任或真实被损时，保留它自己可见的行动、选择余地、原因和后果；两个人在新事件中若确实有相同相关条件，先给观众足够相同比照事实，再呈现旁人不同问责或体察。如果新事本来不相同，保留实质差异，不强造同案。可迁移实写：原作里组长甲以前挪用了同事乙独立完成的设计成果，乙明确受损。后来两人分别负责归还同样的借用样品，记录都表明两人明知同一归还日期、均有归还条件而自行延迟，给新借用者造成同样的借不到样品的后果。旁人沿旧印象只认为甲该向新借用者道歉、对乙则轻描淡写。先让观众知道两次真实独立的迟还及新受影响者的损失，再保留这句差别评议；原稿中的核对人把各自借用登记并排，只按当前行为继续追问。若后文另有甲的样品在第三方保管时意外损坏，照实保留甲因此失去原本能交付的成果以及原稿明确给他的受损反应，不因旧过就删掉新损失；也不因此撤销他旧事的责任。若原作没有这些后事，不另补对称事件或和解。让责任、实际感受和旁观者的推断由各自事实推进，不把因果错归为人格绝对好坏。
+
+**原创例。** 旧事中乙是实际被辜负者；新事中两人各自明知条件而晚还物品，新借用者实际受阻；依旧角色偏向的旁人对两次新事不同评价，另一人物只依原记录核问。该有的受损者自主选择、旧过的持续责任与后事实际条件均不被改写。本例只作原创影视迁移示范，未经生成。
+
+**反例。** 因乙旧时受损便写成他必定无能力自主决定或当前迟还不需要解释；因甲旧时有过便把原稿的新损失删去或强行写成无感，或者把甲当前受损视为旧案免责证明。若两人当前的行动意图、权限和可选手段本来不同，也不能用形式相同的动作证明承担相同责任。
+
+**验收。** 逐段核对新、旧事件因果与每人的实际知情、选择和损失，旁人偏向有明确归属而非作者事实。仅凭新旧身份标签不能推出实际能力、痛感、法律责任或应受处置；当原稿已有不同评议时，观者能指出差别是出自已确证条件还是旧角色印象。保留原设定及不确定信息，不强求故事必须重审旧案、改变结论或给双方对称遭遇。
+
+**证据边界。** Gray与Wegner（2009，JPSP 96:505–520）原研究4a分析103人：两种虚构事件中同一角色都是较主动促成者，但只有道德事件条件下，相对的疼痛感受评价较低（交互F(1,101)=4.45，p<.05；相对主动性评分无显著组间差异），并非一般主导能力天然令人物不痛。研究5排除4人后101人，同一旧事件两名角色先被分别描述为道德行为发起者与承受者，后来问两人做同样少付款行为谁较该被责备，以及两人同样跌倒擦伤后谁被认为更痛；此前承受者相对被责备较少（t(100)=2.85，p<.01），此前发起者相对被认为较不敏感于疼痛（t(100)=2.16，p<.05）。这些是虚构情境比较中的旁人判断，不是实际行为、痛觉或客观责任测量；研究5不是独立随机交换旧角色的试验，不能排除原故事所致其他印象。不可据此给真实受损者判能力、为真实伤害减责或合理化差别待遇，不用于心理诊断，不保证影视观者必有同样判断。与s222旧功改变新过定性或谴责、s208预期经互动诱发实际行为、s202附带结果意图判断分别不同：本方法保留当前行为本身和实际受影响事实不变，分辨旧有发起者／承受者的相对归类如何跨事件进入他人评价。
+
+[出处与证据边界](#source-s258-prior-moral-role-distinct-from-new-action-accountability-and-harm)（核查用）
+
+
+<!-- end:s258-prior-moral-role-distinct-from-new-action-accountability-and-harm -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -18693,3 +18714,8 @@
 ### 人物预期求助会遭拒，不等于对方已经拒绝：分开答应的工作代价与拒绝的社交顾虑
 
 **原始证据。** Francis J. Flynn; Vanessa K. B. Lake, If You Need Help, Just Ask: Underestimating Compliance With Direct Requests for Help, Journal of Personality and Social Psychology 95(1):128–143 (2008), DOI https://doi.org/10.1037/0022-3514.95.1.128 ; Cornell University institutional full manuscript https://ecommons.cornell.edu/entities/publication/9c0adbfb-985c-4f7d-aae3-96959822bc4c ; https://ecommons.cornell.edu/bitstream/handle/1813/75652/Bohns14_If_You_Need_Help_Just_Ask.pdf?sequence=1 ; Stanford GSB author publication https://www.gsb.stanford.edu/faculty-research/publications/if-you-need-help-just-ask-underestimating-compliance-direct-requests
+
+<a id="source-s258-prior-moral-role-distinct-from-new-action-accountability-and-harm"></a>
+### 曾经造成或承受后果，不等于此后只能扮演同一角色：分别写新的责任与受损事实
+
+**原始证据。** Gray & Wegner (2009), Moral Typecasting: Divergent Perceptions of Moral Agents and Moral Patients. Journal of Personality and Social Psychology 96(3), 505–520. DOI 10.1037/a0013748. Original author-hosted Harvard PDF: https://dtg.sites.fas.harvard.edu/DANWEGNER/pub/Gray%20%26%20Wegner%20%282009%29%20Moral%20Typecasting.pdf
