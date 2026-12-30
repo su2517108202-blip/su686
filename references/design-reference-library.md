@@ -2035,6 +2035,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：原稿已确认一位正常成人从有实际承面的椅、凳或长座起立，并要求视频中能读出由坐到站的连续动作，尤其是起身中途切镜、既定台词触发起立或慢速表演。适用于普通未借额外支撑起立的写法；不把所有实际起立方式规定为同一个动作模板。 → [坐着起身的真实承重交接：先脱离座面，再把身体伸展到站稳](#s246-seat-off-support-transfer-before-upright-stabilization)
 - **适用场景**：原分镜已确认人物沿既定地面正常步行，鞋底接触、节拍或跨镜动作是需要听清的叙事信息；或已采用画面而重拟脚步声时，要区分一只脚同一步中的接触声细节和左右脚真正轮换的次数。特别适合近脚步、安静室内、门口切镜和 Foley 核对，不规定每一步都有两个声头。 → [同一步的鞋跟与前掌触地可各有声头：不要把两声写成多走一步](#s249-footfall-heel-sole-subimpacts-distinct-from-step-count)
 - **适用场景**：原分镜需要完整、自然且可听清的原定对白，而句中存在自然连读、弱读短词或容易被吞掉的语音材料；特别适合跨镜保留一句连续台词、从不同已授权表演取得音频片段或在确需时试调语速的场景。已经清晰的原声无需修，真实口音及有意含混不得一律抹掉。 → [短弱语音的词界取决于邻近语速关系：剪接对白时不要只独听关键词](#s251-relative-context-speech-rate-lexical-segmentation)
+- **适用场景**：原分镜已有角色将反复皱折的薄聚酯膜团压在恒定承载物下，随后手已离开、宏观位置大体不动，需表现仍在松弛的材质与独立细脆声头。只用于原定材料、受载及可闻情形，不推广为所有纸、衣物、包装或静止实物。 → [已停手的受压皱膜仍可能间歇发出细脆响：真承压状态与声音事件分开](#s255-crumpled-polyester-under-fixed-load-delayed-discrete-crackle)
 
 <a id="route-d2"></a>
 ### D2｜图/视频参考怎么分工：身份、外观、动作与机位
@@ -35563,6 +35564,24 @@ B 只须传原珠槽辨识点、木偶的醒前静止姿态、盆与能够贴合
 
 <!-- end:s254-scene-memory-boundary-transform-distinguishes-framing-from-absence -->
 
+<a id="s255-crumpled-polyester-under-fixed-load-delayed-discrete-crackle"></a>
+### 已停手的受压皱膜仍可能间歇发出细脆响：真承压状态与声音事件分开
+
+**适用。** 原分镜已有角色将反复皱折的薄聚酯膜团压在恒定承载物下，随后手已离开、宏观位置大体不动，需表现仍在松弛的材质与独立细脆声头。只用于原定材料、受载及可闻情形，不推广为所有纸、衣物、包装或静止实物。
+
+**写法。** 专业声画技法：受恒定负荷的皱折薄膜缓慢机械松弛与离散可闻脉冲（slow relaxation of crumpled thin sheets）。先把原有外力是否持续、角色手何时离开、膜团及上方承载物的实际位置、薄膜的宏观受压状态与拾音点分开锁定。反复皱折的极薄聚酯膜在停止主动揉压后若仍受持续载荷，内部折皱和承载关系可能继续以小尺度离散变化释放应力；宏观变位不明显并不要求声音瞬时归零。将有根据的残续声呈现为离散短脆、间隙不均的材质瞬态，随实际保持时间的增长，声头总体可趋疏但并非每两次间距必然单调增长，少量短促邻聚亦可存在。保持原场所方向、听点、余响和其他声音；既有画外近听位置不随事件强度任意迁移。不要因每个脆响强行增加手指压动、物体级跳跃、肉眼新裂口、发光或独立撞击；不要用持续同音低鸣、按等间隔循环的揉膜声或一声余响拉长来替代实际多事件。若原分镜已锁定材料状态、声音结尾或实际轨中无可闻余声，不增事件。可迁移实写：原场@档案员已将反复皱折的薄聚酯保护膜团留在平稳压重下，并按既定动作抽离双手。画面继续原有观察姿态，膜团外轮廓及压重仍占原处；真实近听范围内，保留现有轨中的细脆聚落，后面由不匀的平静间隔和稀疏短响接续，响动来自已受压的同一膜团，不是画外另有人揉纸。切离时不为了对齐每声给压重弹跳或让演员再伸手；若材料及拾音结果未证响动，则保持实际安静。
+
+**反例。** 正在主动拉揭的压敏胶带在黏滑剥离阶段发声，是另一种伴随前沿推进的机制。物件自由反弹时声音对应各次真实触地，不是静载下皱膜内部离散松弛；杯停后自由液面的余荡也不是此类结构变化。平滑未皱折的薄片、无持续负荷或原有声音仅为一次手部揉捏时，不强加长时间迟发响动；不可将声音视作材料正在断裂、存在危险或外部有人操作的证明。
+
+**验收。** 逐项核对主动揉压、手离开、持续载荷及原定声音时间线；区分实际膜团余响的多声头与一次声头的房间混响，不对每个声头臆造可见宏观运动。可听见的短声及间隔自然不均，随同一来源/听点跨镜；原轨实有静止后脆响才保留，调整须有声轨授权且不覆盖原对白。没有实际录音或成片，只评估设定适用性及因果连贯，不能宣称某一普通材料一定发出规定频率、次数、响度或精确时距。
+
+**证据边界。** Lahini、Rubinstein、Amir，Physical Review Letters 130 (2023) 258201，原论文第1–2页及图1实际实验：500×500毫米、12微米Mylar薄片反复揉皱超过50次，在200克恒定荷载下测系统高度和声信号超过六小时；隔音环境经放大、1kHz高通及22kHz采样。典型可闻脉冲约2毫秒，中心频率约2kHz，典型实验检出超过2000起事件；初始数秒的典型间隔约10毫秒，末段约500秒，偶有密集事件伴整体高度曲线阶变。单次事件的高度变化低于实验测高分辨能力，同一薄片15次实验平均尺度约5.5±0.8微米/事件，并非每个实际声头对应这个固定幅度。以上为该条件的证据，不是普通道具响度、其他材质或戏剧长度的数值模板。
+
+[出处与证据边界](#source-s255-crumpled-polyester-under-fixed-load-delayed-discrete-crackle)（核查用）
+
+
+<!-- end:s255-crumpled-polyester-under-fixed-load-delayed-discrete-crackle -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-omni-frame-reference-tail-flash"></a>
@@ -39821,3 +39840,8 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 局部取景与广景的画边回忆可偏向不同方向：用实际可见范围证明物件何时入画
 
 **原始证据。** Wilma A. Bainbridge, Chris I. Baker (2020), Boundaries Extend and Contract in Scene Memory Depending on Image Properties, Current Biology 30(3):537–543.e3, https://doi.org/10.1016/j.cub.2019.12.004；作者公开PDF https://wilmabainbridge.com/sharepapers/currentbio-2020.pdf（原PDF SHA256 d72ba6704ee31fe5233db4b497bdccc67cb5846398ffc90adb6e2a6ab3a76bba），实际核PDF页2–4，Fig.1B同图重复中间遮罩、Fig.2A/B/C两类各500图、两任务合计2000名参与者、按图平均方向统计，亲视Fig.2并核正文；场景导向图并无统一收缩方向。Jeongho Park, Emilie Josephs, Talia Konkle (2024), Systematic transition from boundary extension to contraction along an object-to-scene continuum, Journal of Vision 24(1):9，https://doi.org/10.1167/jov.24.1.9，原作者论文 https://pmc.ncbi.nlm.nih.gov/articles/PMC10810016/，公开索引原刊完整摘要、Low-object environments段、Fig.4/5说明、Discussion：采用虚拟三维环境产生近至远静态画面，富物/少物调整同范围内转折点，偏好视角关联而非固定可达性；讨论明确同时调整视场角与距离，对真实连续自然观看不直接泛化。不是电影观众实验或具体画外物体推断能力证明。
+
+<a id="source-s255-crumpled-polyester-under-fixed-load-delayed-discrete-crackle"></a>
+### 已停手的受压皱膜仍可能间歇发出细脆响：真承压状态与声音事件分开
+
+**原始证据。** Yoav Lahini; Shmuel M. Rubinstein; Ariel Amir, Crackling Noise during Slow Relaxations in Crumpled Sheets, Physical Review Letters 130, 258201 (2023), DOI: https://doi.org/10.1103/PhysRevLett.130.258201 ；作者机构公开全文 https://smrlab.huji.ac.il/publications/crackling-noise-during-slow-relaxations-crumpled-sheets ，原PDF https://smrlab.huji.ac.il/sites/default/files/shmuel.rubinstein/files/amir_prl2023_crackling_noise_during_slow_relaxations_in_crumpled_sheets.pdf
