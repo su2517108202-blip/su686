@@ -672,6 +672,7 @@
 - **适用场景**：原稿已经写明角色有分配资源或权益的权限，在作出有利于自己的分配之前，确实存在可查清他人实际得失的信息入口，角色可以自主查或不查；但可查的不确定事实本身不改变各选项真实的利益后果。 → [人物在利己分配前选择不核清他人损益：把知情选择与实际分配分成两个决定](#s247-information-choice-before-self-benefiting-distribution)
 - **适用场景**：原作已有一次真正有效的帮助，受助人后来接触能够改变他对施援者意图的理解的新事实，故事既要保留帮助造成的现实益处，也要写清受助人与施援者之后的情感和回报取舍。 → [受助者重新理解施援动机后：把感谢之情、亏欠感和实际回报行为分开呈现](#s249-perceived-helper-intention-distinct-from-gratitude-and-indebtedness)
 - **适用场景**：原作有两支非血缘、非身份歧视性的队伍或合作组，决策者有权从已存在且确实可行的不同分配方案中择一，某方案令本队及两队合计实际所得更少、却让本队相对领先更多；原著明确这项相对差距影响其取舍，需将团体对抗的代价落实为可见叙事结果。 → [人物为扩大本队对另一队的领先而舍弃本队实得：把绝对收益和相对差距分账](#s253-intergroup-relative-advantage-at-cost-of-own-absolute-gain)
+- **适用场景**：原作中人物因估计他人不愿帮忙而绕行、迟迟未发出请求，且随后原本就有明确的小型求助及实际回应；需表现其原有判断如何影响行动、真实回应如何更新认知，同时保住受请求者的自主选择与既有职责。 → [人物预期求助会遭拒，不等于对方已经拒绝：分开答应的工作代价与拒绝的社交顾虑](#s256-anticipated-refusal-distinct-from-actual-request-and-help-compliance)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -14592,6 +14593,26 @@
 
 <!-- end:s253-intergroup-relative-advantage-at-cost-of-own-absolute-gain -->
 
+<a id="s256-anticipated-refusal-distinct-from-actual-request-and-help-compliance"></a>
+### 人物预期求助会遭拒，不等于对方已经拒绝：分开答应的工作代价与拒绝的社交顾虑
+
+**何时选用。** 原作中人物因估计他人不愿帮忙而绕行、迟迟未发出请求，且随后原本就有明确的小型求助及实际回应；需表现其原有判断如何影响行动、真实回应如何更新认知，同时保住受请求者的自主选择与既有职责。
+
+**写法。** 专业技法：直接求助时对实际应允机会的低估（underestimation of compliance with direct requests for help）。将原作中的四项事实明确分开：期待拒绝的角色及其所依据的实际信息；还未提出或已经提出的具体请求；被请求者此刻确有的时间、体力、职责、关系顾虑与选择权；对方真实回答及之后实际做到了什么。若原作有角色把对方正在做的事、帮助所需的精力等视为其拒绝的充分理由，保持这些客观条件不变，让预期拒绝落实为先选择较费力的自办路径、未发出的便条或转向其他既有目标，而非提前让对方说狠话、演出一次未发生的拒交。实际请求出现时按原设明确对象、具体范围、可回绝与缘由；若原作确有对方衡量，保留其回应前原定的工作、负担与关系考虑，包括拒绝的社交顾虑，但不凭一次点头断定真实动机。按其实际答应、拒绝、设限或另提供途径的决定推进，不能从口头应允自动跳到任务完成，不把帮助者在意面子等同自愿亲近或长期承诺。不以制造尴尬促成答应，不建议强化压力或降低他人拒绝权。可迁移实写：〔原求助者〕见〔原被请求者〕仍忙于〔已发生事务〕，依据既有关系或工作负担预计会被回绝，于是先按原作执行〔耗时但实际可行的自办行动〕；后来原剧情真的允许他提出〔范围明确的小请求〕时，对方仍有原任务，没有换成闲暇状态，依据原著作〔真实答应、拒绝或有限应允〕，再呈现〔实际交接/未执行/完成的后果〕。人物只根据这次获得的真实新信息修正对该次请求的判断，不能从一件事推定任何请求都会成功。
+
+**原创例。** 虚构剧本已写明资料馆临近闭馆，甲要确认一道老照片索引，误以为忙着编目的乙必然不肯暂停，先独自翻找两架柜。乙此前没有被问过，手中目录仍未做完。到原有接触节点，甲才在不阻断乙事务的前提下询问是否方便指一处索引号，并表示不便就按原路径查。乙按已写定的情节同意只指出索引，选择不代为调档，甲自行找到照片。若原作另有乙私下觉得此时直接谢绝会显唐突，才保留这项心理依据；没有就停在乙实际给了有限帮助，不宣告他暗中喜欢甲。这是不同认知与一项真正发生的协作，不是让甲靠逼迫对方解决问题。
+
+**反例。** 对方已经收到同一具体请求并明确拒绝，就不是仅存在预期拒绝；不能借这一机制反复请求或改写他的拒绝。没有真实请求就没有已知该次应允结果，沉默和旁观不是明确拒绝；高风险、高代价、权力不对等的要求不能由陌生人小求助研究外推。同一善意两次被受助人拒绝的条件变化、已履行帮助后新增一次承诺、施助者迟迟不响应的真实机会差，都是不同的叙事机制。
+
+**验收。** 观众能按既有信息指出谁先预期遭拒、请求何时实际到达、对方答应的具体范围与实际是否完成；两人的事务负担和原定关系没有被擅改用于制造转折。结尾区分有限实际帮助与未获帮助、口头回答与实做、一次新证据和是否改变长期人物判断。对方拒绝或保留条件均按原文有效，不用旁白将社会顾虑武断定成唯一动机。
+
+**证据边界。** Flynn 与 Lake（2008），Journal of Personality and Social Psychology 95(1):128–143，六项研究。研究1实际完成的42位哥伦比亚大学学生向陌生人请填问卷；随机指定的一部分先预测取得五份问卷所需接触人数，预测者平均20.5人而实际10.5人，配对 t(22)=3.99、p=.001；非预测组实际接触数差异不显著。研究6分析79位完成者，比较当面请求和赠送印刷问卷后离开、需将填完问卷送回收集箱的途径，并比较1页与10页；以一份问卷为统一报告尺度，当面条件预计5.22人、实需2.28人，传单条件预计7.58人、实际约15.3人；交互 F(1,75)=26.4、p<.001，传单无人归还者按25份处理。作者提出对拒绝的社交代价关注不足是部分解释，预测和实际反向变化并非材料大小导致的统一结果；现场条件也包含答复与归还路径差异，不能断言实际差距全由尴尬引起。角色动机只能由原作证实，研究未测任何特定接受者的私人善意、长期可靠性或适用所有情境的概率。
+
+[出处与证据边界](#source-s256-anticipated-refusal-distinct-from-actual-request-and-help-compliance)（核查用）
+
+
+<!-- end:s256-anticipated-refusal-distinct-from-actual-request-and-help-compliance -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -18667,3 +18688,8 @@
 ### 人物为扩大本队对另一队的领先而舍弃本队实得：把绝对收益和相对差距分账
 
 **原始证据。** Henri Tajfel, Experiments in Intergroup Discrimination, Scientific American, vol. 223, no. 5 (November 1970), 96–102，作者原刊由University of California, Merced教学网站公开链接 https://faculty.ucmerced.edu/jvevea/classes/Spark/readings/tajfel-1970-experiments-in-intergroup-discrimination.pdf ，印刷99–102页；本人报道的两实验设计和结果，三种收益维度明确。Henri Tajfel, M. G. Billig, R. P. Bundy, Claude Flament, Social categorization and intergroup behaviour, European Journal of Social Psychology (1971), DOI 10.1002/ejsp.2420010202，期刊正式公开摘要 https://onlinelibrary.wiley.com/doi/abs/10.1002/ejsp.2420010202 。未转载原表图、实验矩阵或文字。
+
+<a id="source-s256-anticipated-refusal-distinct-from-actual-request-and-help-compliance"></a>
+### 人物预期求助会遭拒，不等于对方已经拒绝：分开答应的工作代价与拒绝的社交顾虑
+
+**原始证据。** Francis J. Flynn; Vanessa K. B. Lake, If You Need Help, Just Ask: Underestimating Compliance With Direct Requests for Help, Journal of Personality and Social Psychology 95(1):128–143 (2008), DOI https://doi.org/10.1037/0022-3514.95.1.128 ; Cornell University institutional full manuscript https://ecommons.cornell.edu/entities/publication/9c0adbfb-985c-4f7d-aae3-96959822bc4c ; https://ecommons.cornell.edu/bitstream/handle/1813/75652/Bohns14_If_You_Need_Help_Just_Ask.pdf?sequence=1 ; Stanford GSB author publication https://www.gsb.stanford.edu/faculty-research/publications/if-you-need-help-just-ask-underestimating-compliance-direct-requests

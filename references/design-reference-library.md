@@ -609,6 +609,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：原设允许箱根寄木细工或借鉴其几何木作方法的匣盒、器具及局部家具饰面，需要读清细密重复几何纹样由真实异色木材组成，并在开启、换角度时区分表面贴饰与本体拼木；不要求所有木器使用此工艺。 → [箱根寄木细工以同一组木材拼合种板区分薄片贴饰与无垢本体的纹样截面](#s239-yosegi-composite-wood-block-veneer-versus-solid)
 - **适用场景**：原设允许手工灯具、机械时代室内、复古现代陈设或架空灯具选用有细屑纹理的半透复合云母饰片，需要在熄灯、受外光与点亮状态保持同一器物设计和细密质感；不把灯罩仅画成发光金色塑料、透明玻璃罩或彩玻铅格。 → [复合云母灯罩以连续薄片矿物色域和真实框边组织透光质感](#s244-laminated-mica-flake-shade-transmitted-fields)
 - **适用场景**：原文许可设计历史室内的精工椅具、轻质曲面家具或装饰物，需明确层压纸胎或其他成形纸质基体与木质承托的真实材料关系；要求完整家具比例、精致曲面与硬质漆饰，不因外观光滑便断言实体是木、金属或瓷。尤其适合已有磨损旧物的近景资产统一，不自动做旧。 → [漆饰层压纸胎家具以独立曲壳、木质承托与连续罩面区分真实构造](#s252-japanned-pasteboard-shell-and-wood-support-distinct-substrates)
+- **适用场景**：原著需要外形完整、能开启取放的轻便木质收纳匣、文具盒、饰品盒或成组套盒，造型尚可设计且与年代/题材相容；希望用围壁转曲、真实接缝与精细紧固件形成简朴但高级的工艺感，而不是用浮雕宝石覆盖普通实心木盒。原物结构已锁定为铰链、旋扣或其他材质者不替换。 → [椭圆弯木围带的燕尾状搭指与独立套盖：用真实接缝及小钉组织精工盒](#s256-shaker-oval-box-finger-lap-band-and-independent-lid-rim)
 
 <a id="route-b4"></a>
 ### B4｜场景空间、内外景和材质
@@ -35582,6 +35583,25 @@ B 只须传原珠槽辨识点、木偶的醒前静止姿态、盆与能够贴合
 
 <!-- end:s255-crumpled-polyester-under-fixed-load-delayed-discrete-crackle -->
 
+<a id="s256-shaker-oval-box-finger-lap-band-and-independent-lid-rim"></a>
+### 椭圆弯木围带的燕尾状搭指与独立套盖：用真实接缝及小钉组织精工盒
+
+**适用。** 原著需要外形完整、能开启取放的轻便木质收纳匣、文具盒、饰品盒或成组套盒，造型尚可设计且与年代/题材相容；希望用围壁转曲、真实接缝与精细紧固件形成简朴但高级的工艺感，而不是用浮雕宝石覆盖普通实心木盒。原物结构已锁定为铰链、旋扣或其他材质者不替换。
+
+**写法。** 专业道具设计：椭圆弯木围带的指形搭接（Shaker oval box; finger lap），以及固定盒身与独立盖圈的两套边界。先锁原定容纳物、盒体外尺度、打开方式、取放净空和演员握持位置。盒壁由一条可弯薄实木带绕成连续椭圆侧面，木理大体随实际围带转向而非在每象限突然重起；围带两端只在指定侧壁交界处重叠，外端形成若干顺着侧壁延伸的渐窄燕尾状搭指，指间由向内收的弧谷分开，边缘可作细斜削，仍是同一外带端部而非几块独立燕尾榫或开窗。小铜钉或原设铁钉只在有重叠承接的接缝内出现，实际固定尺寸与薄壁相适应，分清搭指斜面、底带连续木理和钉帽微反光。平实木底板封合围带下方，不把边壁贴画成漏底的闭环。独立套盖由自身较浅围圈与完整盖板构成，盖圈套于盒身上端，自己的搭接口和小钉归盖而不是盒身；开态整只盖沿原盖口退出，盒身及其端部搭指保持原位，实际容纳腔、上缘和盖内面可接用。若设计一套可套叠的盒，按同一真实形制的分级大小和各自盖、底、壁厚确认套合净空，不能从闭合盖面直接穿进下层；用途未定不额外生出一套。可迁移实写：@〔原许可设计的小型绘图样片盒〕以低扁椭圆形保持可半掌托住的尺寸，深蜂蜜棕色细木理沿侧壁转弯，主体留下大块清洁素木。靠右端的一处围带接缝可见三枚前宽后窄的圆尖搭指，每个斜削端覆盖同一连续内侧围带，几枚小暗铜钉在重叠区点出收合，不绕盒身全部边缘铺铆钉。低浅独立盖圈在另一同向曲面位置形成独立短搭指，平缓椭圆盖面与盒身顶沿吻合；拿开盖时上缘露出自然较浅的内壁木色和真实壁厚，盖仍有自身侧圈、顶面、钉和盖内空腔，底盒纹样、搭指及内装样片不动。若原设有历史涂颜料版本并确认盖合状态涂饰方式，盖下被遮住的窄素木带可作为真实可读细节；完整新木盒不强行加磨损、补钉或画成裂口。
+
+**验收。** 正侧斜视及盖开状态为同一椭圆盒，确认围带转曲、单处搭指端部重叠、底板与盒壁的真实交接、盖圈独立木带、顶板与盒口配合。外端的渐窄搭指在侧面形成薄的斜削重叠边，不是贯穿空孔或两列互锁齿。钉帽只在实际固定位置，盖脱离时盖钉与盒身钉分别留在各自零件；盒口不因开盖换尺寸，内装物能经实际开口取出。若需系列套合，核真实内外尺寸和可拆状态，不让实体相穿。无实物或成图只审设计，不声称真实木作强度、寿命或配合公差已经验证。
+
+**边界。** Liberty Hall Historic Site馆藏研究作者Tommy Hines（South Union Shaker Village主任，2021）原公开文章及约1870年枫木盒馆藏配图明确单薄木带侧壁、整底、两端直搭或指形搭接、铜/铁钉。馆藏实图与近接细节可见盖圈和身壁各自搭片及实际小钉、圆弧谷与薄削缘；该文章依对比实物与Sprigg/Johnson工艺文献指出弧形指间、斜削搭指和整齐钉列为常见Shaker细节，非所有椭圆盒都具此构造。Enfield Shaker Museum木匠Eric Pintar公开工作坊的部件说明证明圈带由铜钉收合、上/下板另以木钉固定；Huntington馆藏L2015.41.27六指大盒及55355套装尺寸记录支持真实带端及系列用途。不是Shaker发明所有椭圆盒，不要求固定指数、颜色或套数；贴画装饰不冒充真实搭接。区别s216弯曲实木杆件的通体木理、s160连续圈椅、s140柔性条板滑门、s67嵌套杯抓缘及threaded-lid-change-seam-only旋盖固定肩线；本条是盒壁薄围带闭合端搭指和独立盖圈真实紧固，不以套合或旋动本身作为新机制。仅数字造型与开合关系参考，不复制馆藏或作为加工规程。
+
+**原创例。** 低扁椭圆样片盒，薄木围带沿周壁转曲，指定右侧三片渐窄弧指搭在同一内围带上，由小暗铜钉固定。较浅的独立盖圈有自身搭指与盖板。提盖露出盒口和内壁，盖自身搭接/钉留盖，盒身搭接/钉留身，不新生断缝。
+
+**反例。** 把围壁燕尾搭指画成两列互锁齿、贯穿漏光孔、重复贴在每一面的大装饰金属片，或开盖时连同盒身接缝和底板一起脱离。把整盒画成无壁厚的实心木块或一体不能开启，却强写从中取样。
+
+[出处与证据边界](#source-s256-shaker-oval-box-finger-lap-band-and-independent-lid-rim)（核查用）
+
+<!-- end:s256-shaker-oval-box-finger-lap-band-and-independent-lid-rim -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-omni-frame-reference-tail-flash"></a>
@@ -39845,3 +39865,8 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 已停手的受压皱膜仍可能间歇发出细脆响：真承压状态与声音事件分开
 
 **原始证据。** Yoav Lahini; Shmuel M. Rubinstein; Ariel Amir, Crackling Noise during Slow Relaxations in Crumpled Sheets, Physical Review Letters 130, 258201 (2023), DOI: https://doi.org/10.1103/PhysRevLett.130.258201 ；作者机构公开全文 https://smrlab.huji.ac.il/publications/crackling-noise-during-slow-relaxations-crumpled-sheets ，原PDF https://smrlab.huji.ac.il/sites/default/files/shmuel.rubinstein/files/amir_prl2023_crackling_noise_during_slow_relaxations_in_crumpled_sheets.pdf
+
+<a id="source-s256-shaker-oval-box-finger-lap-band-and-independent-lid-rim"></a>
+### 椭圆弯木围带的燕尾状搭指与独立套盖：用真实接缝及小钉组织精工盒
+
+**原始证据。** Tommy Hines, Executive Director of South Union Shaker Village (2021-07-14), Collections Spotlight: Shaker Boxes – Uncommon Craftsmanship, Liberty Hall Historic Site https://www.libertyhall.org/blog/collections-spotlight-shaker-boxes-uncommon-craftsmanship 。实际馆方馆藏研究说明及约1870年枫木盒正面和finger lap近图亲视：盖圈与盒身独立围带、侧面搭指弧谷、接近薄削的边缘和实际小钉，另正文核薄木带/底板及直搭口与指形搭口区别。馆方明确此类椭圆盒传统非Shaker独自发明；斜削、弧谷等依据原作者引Sprigg与Johnson。Enfield Shaker Museum，Oval Box Making Basics（2022），https://shakermuseum.org/event/oval-box-making-basics-2022/ ，馆方公开木匠Eric Pintar工作坊说明，独立围带铜钉固定与上、下板的木钉装配，套装按真实渐进尺寸；此为当代教学实例，不据一例泛化历史所有接点。The Huntington，Object Story: Oval Shaker Box，https://www.huntington.org/digital-classroom-resources/object-story-oval-shaker-box ，馆藏L2015.41.27（约1820–1840、松木枫木、有钉、黄饰面、六指图像说明）及套盒藏品记录 https://www.huntington.org/collections/mus-55355 （橄榄绿铜钉，标准渐进大小可套叠）。仅使用作者馆方原公开专业事实与形态观察，不下载受限馆藏图，不移用原图或独特物件纹样。
