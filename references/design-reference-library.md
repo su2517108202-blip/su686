@@ -773,6 +773,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：新设计或获准重设有人类日常通行的现实、历史或幻想建筑空景时，门扇、门洞、台阶、地坪与整体建筑体量容易同比例失真，尤其普通室内、地面大堂、高台入口、仪式性宏大建筑等场景。原设尺度未定或允许深化时可先建立人体尺度与可用构件尺寸链，再进行艺术构图。 → [成人通行尺度与门净空、踏步高宽的尺寸链分离建筑体量与人体尺度](#s227-human-scale-door-stair-functional-dimension-chain)
 - **适用场景**：原设允许手工软陈设、乡居、现代艺术空间、工坊或带旧衣再利用文化的室内使用手工抽圈布条绒毯（traditional rug hooking），希望有可辨的小环起伏、真实软厚表面、粗细色域及边缘组织，而不是平印布垫、逐结织毯或密排独立短毛。 → [抽圈布条绒毯以预织网底和连续布带圈列形成精工纹面](#s246-hooked-rug-continuous-strip-loops-through-woven-ground)
 - **适用场景**：原设允许古典室内软质墙饰、精工围屏或适合皮革饰面的陈设，需表现带暖金金属反光的独立皮质饰面、节制的彩绘与真实拼接支承，而非实金属浮雕墙或印刷仿金壁纸。 → [金革墙饰以皮底、银箔暖色透漆与后置彩绘的反光分区组织精工饰面](#s248-gilt-leather-silver-reflectance-yellow-varnish-selective-painted-fields)
+- **适用场景**：原设允许陶制壶杯、盏碗、瓶罐或现代陶艺陈设，需为真实器壁设计疏密不等、近似天然枝脉却并非矿石、笔绘叶片或裂纹的装饰；可用有限主色域形成高级细节和可辨器形，不把整件器物做成生长中的特效。 → [摩卡扩散陶饰以湿化妆土中的枝状色纹和环带留区组织器壁精工细节](#s250-mocha-diffusion-dendritic-slip-decoration-on-ceramic)
 
 <a id="route-b5"></a>
 ### B5｜特效资产和状态图
@@ -35440,6 +35441,26 @@ B 只须传原珠槽辨识点、木偶的醒前静止姿态、盆与能够贴合
 
 <!-- end:s249-footfall-heel-sole-subimpacts-distinct-from-step-count -->
 
+<a id="s250-mocha-diffusion-dendritic-slip-decoration-on-ceramic"></a>
+### 摩卡扩散陶饰以湿化妆土中的枝状色纹和环带留区组织器壁精工细节
+
+**何时选用。** 原设允许陶制壶杯、盏碗、瓶罐或现代陶艺陈设，需为真实器壁设计疏密不等、近似天然枝脉却并非矿石、笔绘叶片或裂纹的装饰；可用有限主色域形成高级细节和可辨器形，不把整件器物做成生长中的特效。
+
+**写法。** 专业技法：摩卡扩散陶饰（mocha diffusion / dendritic slip decoration）在已成立的陶坯湿化妆土表层形成分叉扩展的色纹，完成以后是固定在器壁上的真实饰面，不是独立立体枝条。先按器物用途定外形、口沿厚度、足部、把手与器壁真实连接，再选择本来可见的饰面及牵引环带：较大的化妆土主色域承接分枝主纹，窄色带或未装饰区控制口沿、底足和握持区的视觉比例；不要求所有样式都具环带。区别层级：陶胎提供实形与正常厚度，化妆土覆盖区提供连续基色，少数着色发端在该湿表层扩散出较宽而不规则的分支骨架，渐分成密而细的末端，主枝之间保留不同宽窄的基色负空间。枝纹可以有尖扇状或海藻状细枝，区别局部浓密重叠与较疏外缘，不能在每处重复完全相同的镜像树图，不以几何分割、裂缝切割或立体刻槽替代。暗色深浅可由实际枝纹面积和边缘细节组织，不将每条枝做成金属丝或发光线路。选择一类主要方向和尺度并与器壁曲率相容：原设宜用环状饰带时，宽主纹域围绕器身，细辅助带随同一器体的环绕高度连续；枝形附着在这一区域，不因换角度、旋转或反光移动而游走、重新随机出现。若选有透明釉的成品，釉面保有独立光泽而枝形在下方可辨，原设若明确采用其他合适的未覆透明釉的成品则维持实际表面，不自动增设玻璃外壳；釉下色纹、陶坯断面和破损处颜色按真实状态区分。可迁移实写：「〔原定器形、口足和握持结构〕以〔实际胎色〕陶体承托〔连续化妆土主色域〕，少量粗而不规则的〔深色枝根〕向域内分出密疏不等的细枝和尖簇，局部细边自然并合，较宽留基色区将主群分开；〔原有环带或留区〕随真实器壁延伸，固定细纹不随受光改位；〔实际选用透明釉或其他原定表面〕与色纹分层表现。枝纹是成品陶饰的二维色域，非立体生物、矿层、裂缝或附加光效。」只在原作需要生产过程时另外研究它的实际湿膜变化，不在普通成品静态垫图里加入滴落、增长动画。
+
+**原创例。** 虚构现代阁楼陶艺工作室中有一件供桌面放置短画笔的宽口陶筒，筒身略高过手掌，口沿及筒足实厚符合器物尺寸，主体外壁烟米灰化妆土，窄土褐上下环带不抢主体。一组墨棕不规则枝纹由下半较厚的几个发端扩展，左侧一簇疏长弧枝、中央一簇紧密细枝，右侧留出连通的大块暖浅底色；每组轮廓不复制，开叉粗细从根部向外逐级收细，局部呈褐墨聚色而不是刻线阴影。真实圆弧壁决定纹样的透视缩短，薄透明釉的柔和窗光跨过暗枝和浅底，口内及足端保留原定材色；陶筒放在原木工作台，体量、投影与可握持性正常。此为新构图，不复刻馆藏和任何实际图样。
+
+**反例。** 把枝状色纹画成有厚度的枝晶矿石、从器壁生出的花树雕刻、刻泥裂缝、复制的模板树叶或招式电纹，均不是此种饰面结构。绞胎的异色泥纹属于多色本体，叠浆浮雕依实际泥厚，不同印花填泥依重复印模和凹处填色，流淌彩釉另由既定釉层流势形成；不能以类似天然纹路或一层釉光混称。若原设是普通印刷贴花、青花笔绘或裂纹釉，保真实材料体系。
+
+**验收。** 完整器形、口足和把手等有效结构不被色纹吞没；远中景看见大色域、细枝纹组织与体量，近处能辨不重复的枝根到末端细化和基色间距；若有环带则固定随器身环绕，透明釉或其他指定表层的反光与色纹分别存在，转视角不重新扩散、不悬浮、不把枝纹做成刻蚀沟或材料裂口。
+
+**证据边界。** Shelburne Museum公开Pattern展览列馆藏1976-74.24，19世纪早期Staffordshire Potteries树枝纹杯，陶胎与化妆土，尺寸6×4¾×6英寸；原馆细部图可见黄褐主色地上不均一深褐树枝形簇，邻蓝色窄带和几何细边饰。馆方同时列同组机械车削纹、猫眼点饰、蚯蚓状线饰，说明mochaware这一广义类别不全是枝状扩散。陶艺家Robin Hopper发表于Pottery Making Illustrated 2016年5/6月刊的亲历工艺说明指出，着色液与仍湿润的化妆土接触可自然形成蕨状扩展，底层及色液状态会影响分枝是否过度漫流，并说明传统可覆透明釉、自己另有无需上釉的高烧成品。证据支持其色纹属于湿化妆土装饰过程的结果，不能从成品二维图片测出材料比例、具体动力学、釉层厚度、年代或食品接触安全性。不得将它当作真实制作配方、工艺参数、修复方法或实际安全保证，也不将所有摩卡陶器强定为某种配色、釉层或环带。仅作数字资产美术参考，原创例未实际生成，不复制馆藏图形。
+
+[出处与证据边界](#source-s250-mocha-diffusion-dendritic-slip-decoration-on-ceramic)（核查用）
+
+
+<!-- end:s250-mocha-diffusion-dendritic-slip-decoration-on-ceramic -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-omni-frame-reference-tail-flash"></a>
@@ -39668,3 +39689,8 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 同一步的鞋跟与前掌触地可各有声头：不要把两声写成多走一步
 
 **原始证据。** Luca Turchet (2016), Footstep sounds synthesis: Design, implementation, and evaluation of foot–floor interactions, surface materials, shoe types, and walkers’ features, Applied Acoustics 107:46–68, DOI https://doi.org/10.1016/j.apacoust.2015.05.013，作者公开原刊PDF https://www.lucaturchet.it/PUBLIC_DOWNLOADS/publications/journals/Footstep_sounds_synthesis.pdf，实际核Fig.1及3.1节、Fig.2(a–d)、3.2–3.3节，真实记录脚步包络与按鞋、足地动作和承面设计的合成激励区别。Fig.2含双脉冲和单脉冲、轻软较宽峰和擦动模型，非统一真实脚步数据。Cheng Wang等 (2016), Estimation of Temporal Gait Parameters Using a Wearable Microphone-Sensor-Based System, Sensors 16(12):2167，DOI https://doi.org/10.3390/s16122167；作者原刊全文 https://pmc.ncbi.nlm.nih.gov/articles/PMC5191146/，核第3.1节toe-on定义、第3.2节单步与子事件分段、第4节实验：15健康者，240序列1732步，鞋及地面等受控变化；近双脚拾音且由声音和特征人工标注，不将该准确率移用为普通电影听辨。全4560唯一ID检索鞋跟/脚跟-前掌/双声头/单步时序及相关中英文词8项，另逐读所有脚步、承面、近邻声头和剪辑已有条目，未见同一足步内接触声头与相邻步数的独立验收。未复制原音/图或私人材料。
+
+<a id="source-s250-mocha-diffusion-dendritic-slip-decoration-on-ceramic"></a>
+### 摩卡扩散陶饰以湿化妆土中的枝状色纹和环带留区组织器壁精工细节
+
+**原始证据。** Shelburne Museum, Pattern online exhibition, https://shelburnemuseum.org/online-exhibitions/pattern/ ，Mochaware Mug with Dendrite Decoration (detail), early 19th century, Staffordshire Potteries, object 1976-74.24；馆方实际原图及类别说明，含其他三种装饰对照。Robin Hopper, Mocha Diffusion, Pottery Making Illustrated, May/June 2016, https://ceramicartsnetwork.org/pottery-making-illustrated/pottery-making-illustrated-article/Mocha-Diffusion ，Mocha Method及作者亲历说明。正常公开原文与馆方局部图实际查看，只采外观构造原理，不转载原图或加工配方。
