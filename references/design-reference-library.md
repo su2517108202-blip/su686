@@ -608,6 +608,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：原设允许款彩（kuancai）工艺的木胎折屏、板式家具及固定硬质饰面，需要以暗漆留地与凹刻填彩表现精致具象图饰，且画面兼顾真实板件、活动缝及凹处色彩的材质区别；不是普通漆上绘画或所有漆面雕花的通用写法。 → [款彩漆面以连续暗漆留地、凹刻薄彩与反光差组织屏板图饰](#s238-kuancai-incised-painted-recesses-lacquer-ground)
 - **适用场景**：原设允许箱根寄木细工或借鉴其几何木作方法的匣盒、器具及局部家具饰面，需要读清细密重复几何纹样由真实异色木材组成，并在开启、换角度时区分表面贴饰与本体拼木；不要求所有木器使用此工艺。 → [箱根寄木细工以同一组木材拼合种板区分薄片贴饰与无垢本体的纹样截面](#s239-yosegi-composite-wood-block-veneer-versus-solid)
 - **适用场景**：原设允许手工灯具、机械时代室内、复古现代陈设或架空灯具选用有细屑纹理的半透复合云母饰片，需要在熄灯、受外光与点亮状态保持同一器物设计和细密质感；不把灯罩仅画成发光金色塑料、透明玻璃罩或彩玻铅格。 → [复合云母灯罩以连续薄片矿物色域和真实框边组织透光质感](#s244-laminated-mica-flake-shade-transmitted-fields)
+- **适用场景**：原文许可设计历史室内的精工椅具、轻质曲面家具或装饰物，需明确层压纸胎或其他成形纸质基体与木质承托的真实材料关系；要求完整家具比例、精致曲面与硬质漆饰，不因外观光滑便断言实体是木、金属或瓷。尤其适合已有磨损旧物的近景资产统一，不自动做旧。 → [漆饰层压纸胎家具以独立曲壳、木质承托与连续罩面区分真实构造](#s252-japanned-pasteboard-shell-and-wood-support-distinct-substrates)
 
 <a id="route-b4"></a>
 ### B4｜场景空间、内外景和材质
@@ -35502,6 +35503,25 @@ B 只须传原珠槽辨识点、木偶的醒前静止姿态、盆与能够贴合
 
 <!-- end:s251-relative-context-speech-rate-lexical-segmentation -->
 
+<a id="s252-japanned-pasteboard-shell-and-wood-support-distinct-substrates"></a>
+### 漆饰层压纸胎家具以独立曲壳、木质承托与连续罩面区分真实构造
+
+**适用。** 原文许可设计历史室内的精工椅具、轻质曲面家具或装饰物，需明确层压纸胎或其他成形纸质基体与木质承托的真实材料关系；要求完整家具比例、精致曲面与硬质漆饰，不因外观光滑便断言实体是木、金属或瓷。尤其适合已有磨损旧物的近景资产统一，不自动做旧。
+
+**写法。** 专业资产构造：成形层压纸胎与木支承的混合基体（japanned pasteboard and wood support）。先锁定家具用途、坐面尺度、靠背曲率、可辨边缘、坐框与腿的真实接合；选择本案确实需要的纸胎结构，不把家具全部纸化。以十九世纪英国馆藏所证实的混合构造为参考，纸胎靠背为压合后成形的相连曲面硬质片体，边缘有真实厚度和连续起伏；木腿、坐框及其连接承担既定结构功能，不用漆层或浮饰代替支承。纸胎壳与木构件可以覆同一套深色漆饰而具有整体光泽，实际基体仍不同；漆层、平整曲面、局部装饰和木支承分开写，完好面的纸片层界通常不应从罩面平白透出。若既定是成形纸浆而不是层压纸片，不假造层状截面。若原物已有损伤或情节需要查验材料，在真正缺口处可读压合纸层的短层界，不能把先前修复填料当成全部纸胎；对另研的木质支脚，露底或裂纹可另随木纹，只有选择此具体旧物的受损设定才用。可迁移实写：@〔一把经原稿许可精工的室内待客椅〕单人正常坐面高度和宽度，椅背为连贯微内曲的宽纸胎背板，上缘两处不等宽的浅弧过渡，背板向座后真实接入木座框，四条木腿与坐框有可辨整体承接；座垫为一块灰青织物低厚垫，腿部略收而不倾倒。背板和木框同覆深褐微黑的光润饰面，弯曲板面呈连续渐移高光；靠背侧缘、背面、坐框与腿的转接保留真实厚度，不把纸胎做成透明膜。靠背下部小范围平滑雅致纹饰与漆面融合，其余留净地；不复制馆藏花纹。若是已经确认的旧椅，可在一处原有背板侧缘缺损读到短浅相叠的纸层，木框一处已有磨耗另呈局部木纹，不能让全部背板变成条纹板或把两种基体同写成撕裂纸页。完整正面定装及侧背核对用同一形制、尺度、支承与部位状态，不强设破口；新椅全部完好则靠截面厚度和材质说明而非添加裂损确认构造。
+
+**验收。** 资产表明确靠背/曲壳、木座框、腿、软垫、漆饰的归属和接合，透视与比例一致，体量不因近景放大饰面而改变。不同角度同一表面高光可自然变化，但覆面位置和各部基体不变；壳板实际有厚度、不穿透背景，木支承不凭空缩失。已有损坏时，纸片压层与木质露底的纹理及位置有据，不把局部修补当原构造或在每一面重复裂口；无损版本不生成故意破损。当前只写资产而未实图时，仅检查文稿，不称家具实际承重经过验证。
+
+**边界。** Smithsonian保护人员van der Reyden与Williams（1986）原报告实际检查约1844年的Cooper-Hewitt馆藏椅：上部纸板、木腿及座框支承；纸板上的黑色涂层呈网状龟裂，木底部涂层裂纹平行木纹；Fig.2与损伤检查显示上缘缺损暴露纸芯层状结构，还含旧填补、再涂层，不能混作原纸胎。Fig.3是保护修补状态而非原始构造。V&A馆方历史综述指出纸塑一名同时包括纸浆与层叠纸，家具可有额外支承，不据一件推断所有家具。再据Met馆藏1999.50.10独立托盘确为黑色漆饰和彩绘描金纸胎，但无此椅木支承事实。用于虚构数字资产的分材组织、整体造型与受光，不是制造/保护工程配方，不保证真实承载强度，也不假定所有纸胎皆见裂纹。区别B s90拼接纸衣、wet-carton-keeps-hand-hole受潮软纸箱、s216蒸弯实木、s239寄木拼材截面、s181实藤编席的周缘锚接及s248皮底银箔漆饰：本条是成形结构纸胎与真实木托共享漆饰、仅可证部位露不同基体。最接近B s176脱胎夹纻雕塑采用脱芯漆浸布空壳及可选木内撑；本条是压纸片成形的实体靠背板与木腿、座框分担结构职责，异质基体共享连续罩面。B prop-repair-patch-vs-fresh-chip侧重旧补与新缺口的时间线；本条局部已有损伤仅辅助识别不同基体。
+
+**原创例。** 新设计的室内精工待客椅以屈曲不透明纸胎背板接入木质座框和四腿，二者外面同为平润深褐漆饰，靠背端有薄而真实的边厚；灰青软垫另属织物。仅在原设已有缺损的背板侧缘显示压纸层，木脚磨处另见木纹；新椅不造裂，椅形不改。
+
+**反例。** 把整把黑漆椅写成一种发亮塑料或金属，靠背、坐框与腿均无真实材料分界；或把层压纸胎做成软湿纸箱、裸露堆叠波纹纸与卷起木腿。用无底透明壳板或全身金线纹模拟结构，随镜头改变缺口位置。
+
+[出处与证据边界](#source-s252-japanned-pasteboard-shell-and-wood-support-distinct-substrates)（核查用）
+
+<!-- end:s252-japanned-pasteboard-shell-and-wood-support-distinct-substrates -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-omni-frame-reference-tail-flash"></a>
@@ -39745,3 +39765,8 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 短弱语音的词界取决于邻近语速关系：剪接对白时不要只独听关键词
 
 **原始证据。** Dilley LC, Pitt MA (2010), Altering Context Speech Rate Can Cause Words to Appear or Disappear, Psychol Sci 21:1664–1670，https://doi.org/10.1177/0956797610384743；原刊摘要 https://pubmed.ncbi.nlm.nih.gov/20876883/ 明确两项英语实验方向。Dilley LC, Morrill TH, Banzina E (2013), New tests of the distal speech rate effect: examining cross-linguistic generalization, Front Psychol 4:1002，https://doi.org/10.3389/fpsyg.2013.01002，https://pmc.ncbi.nlm.nih.gov/articles/PMC3875230/ 实核实验1方法、Fig.2、Table1、结果及讨论：原速83%长形式报告；Context Expanded与Target Compressed低于原速显著，反向条件不显著。Pitt MA, Szostak C, Dilley LC (2016), Rate dependent speech processing can be speech specific: Evidence from the perceptual disappearance of words under changes in context speech rate，https://doi.org/10.3758/s13414-015-0981-7，https://pubmed.ncbi.nlm.nih.gov/26392395/ 原始作者摘要三实验仅可理解语音前置产生对应作用，不泛化非语音节拍。
+
+<a id="source-s252-japanned-pasteboard-shell-and-wood-support-distinct-substrates"></a>
+### 漆饰层压纸胎家具以独立曲壳、木质承托与连续罩面区分真实构造
+
+**原始证据。** Dianne van der Reyden, Donald C. Williams (1986), The Technology and Conservation Treatment of a Nineteenth Century English “Papier-Mache” Chair，Smithsonian Conservation Analytical Laboratory原保护报告，AIC Wood Artifacts Group公开原PDF https://wag-aic.org/1986/vanderreyden86.pdf；原PDF SHA256 7c65c42dd7338b324e43bd3ed08815ca07d1c212bb7ec108407e2c7feb07fd03。实际核PDF第1页INTRODUCTION及TECHNOLOGY、第2页Fig.1、第5页Fig.2/3和第6页TREATMENT：纸板上体、木腿与坐框为不同基体，裂纹方向差异及原层压纸芯、旧填料/复涂区别。第五页实图亲视，Fig.2可见缺口局部纸层界，Fig.3为处理中纸层填补，不当同一原面。V&A官方馆方文章 The influence of East Asian lacquer on European furniture https://www.vam.ac.uk/articles/east-asian-lacquer-influence 核纸浆或贴叠多层纸、曲面、纸胎家具额外支承和木质椅腿的历史范围。Met馆藏Tray 1999.50.10 https://www.metmuseum.org/art/collection/search/209318 明确黑色漆饰、彩绘和描金纸胎托盘（材料记录），用于区别不同纸胎对象的造型和构造，非该椅具体材料证据。
