@@ -25,6 +25,13 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 
 **A｜改编与开场**
 
+**按实际问题可选的补充阅读**（不是新流程、固定命中或创作约束；无合适方法可自行创作）
+
+- 混合画风属性互相覆盖，整套定妆或实际局部需求发生冲突：[已选的混合画风有互相冲突的属性：先确定每种参考管哪一层](#s264-style-mix-attribute-source-conflict)；[一套服装从头到脚定完，再挑局部窗口](#s53-whole-outfit-then-insets)。
+- 真实场景支持、空间方向与连续行为发生疑问时：[实际场景参考与设定词不一致时：以已见承面核走位，缺失的剧情必要部件先停在设计问题](#s263-scene-reference-evidence-versus-design-required-support)；[世界方位、人物自身朝向和画面左右分开定，先确认在该机位看见的是什么](#s83-world-facing-screen-projection)；[整段编排先走通，再在同一动作进度上选各机位](#s102-uninterrupted-ensemble-action-coverage-on-one-timeline)。
+- 群体各自事务被打断，或原有行为习惯无法按原方式完成时：[群像被关键事件短暂打断后：分别接回仍未完成的原事务](#s264-interrupted-crowd-task-recovery)；[惯常表演受本场条件限制时：保留原触发，在已定动作中换一种可见节拍](#s265-constrained-habit-trigger-performance-expression)；[跨场安排表演强度，把最显著的情绪变化留给真实转折](#s153-arc-performance-intensity-reserved-for-turn)。
+- 原图位置可借但剧情状态已改变，或实际现场声变化需要可辨线索时：[只借圆灯的位置，不把参考图里的裂玻璃带进新景](#general-reference-lamp-position-not-damage)；[有规律的现场声漏掉一拍时，只靠原已建立的声音节律让缺席可听](#s71-missing-expected-diegetic-beat)；[风声接得上，不要每段重开一阵风](#general-continuous-wind-until-door-seals)。
+
 <a id="route-a1"></a>
 ### A1｜开头、悬念与揭晓顺序
 
@@ -232,6 +239,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：原设许可直发或近直发、发量足够的现代短波波头（blunt bob），希望保留简洁、有分量的外缘和自然圆润的后脑弧度，又不让齐剪下缘积成厚重外翘的三角形发块 → [内层渐层让短波波头后颈内收，表面仍整齐](#s146-internal-graduation-blunt-bob-nape)
 - **适用场景**：系统自身有可听的独立声线，可只被宿主听到或来自确定实体；用户需要设计声音，原文不必给它一张脸。 → [独立系统声的音色设计不依赖人形资产](#s154-system-voice-distinct-without-avatar)
 - **适用场景**：普通话为主要对白语言、角色尚需设计自然可辨的声音，人物之间声区和响度相近，单靠高低声或泛泛的“磁性、清亮”不能解释细微声线差异；也可以用于复核既有被许可的角色声音样本中相同字音的实际发音特点 → [咝擦音与后接元音起始过渡共同体现发音个性](#s162-sibilant-frication-and-vowel-transition-voice)
+- **适用场景**：创作者已选两种或以上可合法使用的画风参考或媒介，要求混合表现，但某项造型、光色、材质、空间或运动属性的要求彼此冲突，或者不同来源在同一表面覆盖，导致已确定的视觉方向无法落实。单一画风只剩泛化名称时优先查现有 B s103-look-definition-beyond-renderer-label。 → [已选的混合画风有互相冲突的属性：先确定每种参考管哪一层](#s264-style-mix-attribute-source-conflict)
 
 <a id="route-b2"></a>
 ### B2｜服装、饰纹和接触表情资产
@@ -1434,6 +1442,7 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：原稿有一人边走边持续讲话、多名听众同处现场且有应对关系；说话者绕行家具或沿多站位行进，相机无法由单一可行位置持续取得所需表演，需用有叙事价值的听者切出镜跨过局部取景空档，同时保留完整表演和原有空间进度。 → [移动独白的分区覆盖接力：用已听见内容的无声反应跨过真实取景空档](#s243-moving-speaker-coverage-relay-with-timed-listener-reactions)
 - **适用场景**：原案已确立宏大建筑、群落或整片空间，仅一小部分需要演员实际行走、出入及接触，其余是无需当场互动的延展景；需要在一个连续关系镜中交代真实行动与完整大空间，且使用固定观察位或已确认能补偿合成视点的制作方式。 → [镜内互补接景的实体行动窗口：固定观察位下把真人动作和缩尺扩景接成一体](#s245-complementary-mirror-composite-limits-live-action-corridor)
 - **适用场景**：原案需要体育场、环形议会席、剧场等已定空间内的大量远层观众，场内座席朝向随平面曲率变化，主角或关键近层反应仍需真实可读。可用于实际分层合成或数字群像预演，也可纯粹作为分镜组织表演的参考；仅当各席及其朝向在原场成立，不自添看台、群众数量或活动。 → [弧形看台的远层群像：按每席局部朝向选表演视角，不把整区人群平面复制](#s248-angle-indexed-seated-crowd-coverage-by-local-orientation)
+- **适用场景**：已有批准的真实场景资产，C需要组织坐、站、出入、共同操作或对视，然而生成的场景图未呈现设定词所说的某个家具、地标、通路或承面；或场景仍只有文字构想而没有已批准成图。此时需要辨明哪个观察证据存在，哪个只是推测，哪个若缺失会改变故事。不把它作为所有场面新增固定坐标/平面图流程。 → [实际场景参考与设定词不一致时：以已见承面核走位，缺失的剧情必要部件先停在设计问题](#s263-scene-reference-evidence-versus-design-required-support)
 
 <a id="route-c5"></a>
 ### C5｜转场、镜头交接与跨镜连续
@@ -2051,6 +2060,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：已有真实明确的操作或走位，原音或生成音轨虽能听出动作，却把材质说错或说得不清，且原素材允许合法重新拟音；特别适合泥地、落叶等动作节奏与材料细响容易互相遮掩的场面。原声已清楚时无需重配，不替原剧本创造额外接触。 → [拟音不必照搬实录：保实际动作的起伏节奏与接点，在同一次事件中补其材质微纹理](#s261-foley-action-envelope-material-texture-hybrid)
 - **适用场景**：原稿有稳定有调声源及已确定的连续渐强或渐弱，且听感起伏容易被误写成设备升降档、声源变速或另次动作。尤其有明确固定频率或独立声源状态证据的片内监听、电子鸣音与受控拟音；仅在这类声画关系需要澄清时使用。 → [固定频率的持续声逐渐增强时可能听似升调：先校准声量与实音高，不凭听感改写声源状态](#s262-dynamic-intensity-pitch-illusion-with-fixed-source-frequency)
 - **适用场景**：已选用动作匹配切镜，前后是同一次已开始的行动；观看意图是让切点不抢夺观众对该行为的注意，而非强调真实中止、结果、新地点或新事件。仅当这种观看问题实际存在时参考，不为使用技法新增切镜、动作或声音。 → [换机位不想抢持续动作的注意时：比较切后可见运动与原声条件](#s263-postcut-motion-audio-conditional-edit-awareness)
+- **适用场景**：场内群体原来各自在从事真实的事，某个按剧本已发生的消息、动静或关键时刻打断了其中一部分人的行动，后续依原设可能恢复原事务或仍处在注意/等待状态。与专门编排的仪式、同步口令和真实疏散区别，不为表演技巧而新增群众反应。 → [群像被关键事件短暂打断后：分别接回仍未完成的原事务](#s264-interrupted-crowd-task-recovery)
+- **适用场景**：同一角色的惯常行为及触发条件已经在剧本、角色设计或批准表演中成立，本场因实际已定座位、身体状态或场景条件无法重现该行为；C已确定主体行动和结果，并允许细化其表演幅度、气口与节拍。若原习惯的具体动作是身份、线索或剧情必须发生的证据，则不适用此法。 → [惯常表演受本场条件限制时：保留原触发，在已定动作中换一种可见节拍](#s265-constrained-habit-trigger-performance-expression)
 
 <a id="route-d2"></a>
 ### D2｜图/视频参考怎么分工：身份、外观、动作与机位
@@ -7445,7 +7456,7 @@ B 只须传原珠槽辨识点、木偶的醒前静止姿态、盆与能够贴合
 
 **适用。** 同一角色的完整定妆尚未成立，已有草稿却先做了数个互不相容的局部、孤立配饰或工艺图；无论实际交付布局是否允许独立细节参考，先解决整套造型。
 
-**写法。** 专业技法：先完成整套定妆，再从已定衣装交代同源细节；当实际布局或另有获准的辨物任务确需时，才提取局部特写。按人物身份、时代与实际着装用途确定主廓形和整体比例（肩线、腰线、衣长、下装长度），定下内外搭配与材质、主辅色关系，把从领口、肩袖、衣襟、腰部、下摆到裤裙与鞋口的连接、扣合及遮搭次序写清；既有头饰、配饰和鞋履也纳入同一套造型的结构及视觉重心。令视觉主图本身看清剪裁、色材、叠穿、真实构造、饰件连接和精工收边，不用小窗补救平庸或不完整的整体设计。若当前交付合同为一幅独立正脸身份肖像与三面服装主视图，正侧服装自颈根以下、背面从后发处表现，依其实际要求组织服装完整画幅及正对肖像，不另补碎小头像、细件格或材料样。若另外确有获准局部参考用途而主图不足辨识，才选择原位置本应看见且确实需要放大的构造，不强制任何固定板格或重复容易认出的部件。可迁移实写：以本角色已有身份、场合和造型依据，完成头至脚的完整穿着状态；主衣采用〔廓形、肩腰比例、衣长及主要裁线〕，以〔内外层长短、材质组织和主辅色〕形成统一层次，下装与〔鞋履及裤裙口的遮搭〕自然衔接；〔必要发饰、首饰、扣件〕依附在实际佩戴或连接位置。已有正、侧、背视图均沿用同一版造型。细工直接落在该定妆实际可见的〔具体侧别和结构位置〕，若已有或获准另做局部参考则取对应的同一部位，写明其〔缝线走向、包边、叠压、织纹或连接方式中实际存在的细节〕，主图与任何允许的放大参考均保持本体材质、色彩、纹样和部件对应关系；没有独立局部窗时无需额外建图，也不为窗口另设计衣服、鞋或饰品。
+**写法。** 专业技法：先完成整套定妆，再从已定衣装交代同源细节；当实际布局或另有获准的辨物任务确需时，才提取局部特写。按人物身份、时代与实际着装用途确定主廓形和整体比例（肩线、腰线、衣长、下装长度），定下内外搭配与材质、主辅色关系，把从领口、肩袖、衣襟、腰部、下摆到裤裙与鞋口的连接、扣合及遮搭次序写清；既有头饰、配饰和鞋履也纳入同一套造型的结构及视觉重心。令视觉主图本身看清剪裁、色材、叠穿、真实构造、饰件连接和精工收边，不用小窗补救平庸或不完整的整体设计。若当前交付合同为一幅独立正脸身份肖像与三面服装主视图，正侧服装自颈根以下、背面从后发处表现，依其实际要求组织服装完整画幅及正对肖像，不另补碎小头像、细件格或材料样。若另外确有获准局部参考用途而主图不足辨识，才选择原位置本应看见且确实需要放大的构造，不强制任何固定板格或重复容易认出的部件。可迁移实写：以本角色已有身份、场合和造型依据，完成头至脚的完整穿着状态；主衣采用〔廓形、肩腰比例、衣长及主要裁线〕，以〔内外层长短、材质组织和主辅色〕形成统一层次，下装与〔鞋履及裤裙口的遮搭〕自然衔接；〔必要发饰、首饰、扣件〕依附在实际佩戴或连接位置。已有正、侧、背视图均沿用同一版造型。细工直接落在该定妆实际可见的〔具体侧别和结构位置〕，若已有或获准另做局部参考则取对应的同一部位，写明其〔缝线走向、包边、叠压、织纹或连接方式中实际存在的细节〕，主图与任何允许的放大参考均保持本体材质、色彩、纹样和部件对应关系；没有独立局部窗时无需额外建图，也不为窗口另设计衣服、鞋或饰品。 对已认可定妆的静态局部派生图，先写当前需要辨认的图像边界与观察方向，再短写对应部位的真实可见身份特征。若完整衣装参考已经提供其余身份信息，不把画外鞋履、腰饰等全套描述重写为本图必须展现之物；实际需要近景露肤时保持同人已知肤色、年龄和真实痕迹。母图与相关已认可的脸部或局部参考按各自功能选用；某张派生图偏离定妆时，不拿偏差图作为下一张派生图唯一依据，回同一认可母图核对。如果现有合法原图的相应范围已经足够辨识，就不额外生成。如果例如局部腕口辨识图被拉成半身，先核是否同时要求了画外衣饰，而不是改变该角色的整套定妆；无额外局部用途不套用此法。
 
 **原创例。** 海事档案员定稿是短防水外套、窄内层、直筒长裤和包边短靴；服装主视图直接表现领内挡片和靴口接裤的遮搭；若另有明确的领件辨识任务且允许独立放大，再取同一挡片，不再各画一双新靴。
 
@@ -27438,13 +27449,17 @@ B 只须传原珠槽辨识点、木偶的醒前静止姿态、盆与能够贴合
 
 **适用。** 参考生视频中原型灯具破损，而当前场仍是完好状态。
 
-**写法。** 专业技法：相对布置参考与灯具损坏历史分离。照片只提供C已确认灯具数量、形状、门框锚点及各盏实际高度和相互间距（存在多盏时）；只在C明确当前完好（例如获批不同实例或已修的同一物件）时按批准完好状态表现，不继承裂纹。同物未修且原定有损则保原损伤；替换或修复按原案件处理。可迁移实写：图参只绑定［实际灯具数量、形状、安装高度、门框锚点及已有间距］，灯罩保持C批准的［完好/损坏状态］；完好例仅依原批准材质和连续边缘，参考旧裂纹不进入。镜头和灯光按本场C，不复制照片临时光源，也不从原两灯示例推定所有场面有两盏。
+**写法。** 专业技法：相对布置参考与灯具损坏历史分离。照片只提供C已确认灯具数量、形状、门框锚点及各盏实际高度和相互间距（存在多盏时）；只在C明确当前完好（例如获批不同实例或已修的同一物件）时按批准完好状态表现，不继承裂纹。同物未修且原定有损则保原损伤；替换或修复按原案件处理。可迁移实写：图参只绑定［实际灯具数量、形状、安装高度、门框锚点及已有间距］，灯罩保持C批准的［完好/损坏状态］；完好例仅依原批准材质和连续边缘，参考旧裂纹不进入。镜头和灯光按本场C，不复制照片临时光源，也不从原两灯示例推定所有场面有两盏。反向应用：同一物件当下已发生尚未修复、确有证据的不可逆缺损，而仍使用完好原型图作身份参考时，同样区分参考的未变材质、形制及辨识特征和当前实际状态。首个需看清且易被旧图覆盖的可见视角，说明原有缺损轮廓与残件实际位置、归属；只继承物件尚存的识别结构，不把完好图理解为修复。若当下看不到缺口则不穿透遮挡，留后续真实可见位置说明。旧持物、离手、交接、修复、替换只接真实已定事件，不重演已完成的变化。
 
-**验收。** 按实际C确认灯具数量、形状、位置和损坏史，完好状态下罩缘连续，无旧图裂纹，未修同物不无故完好。原两灯示范核两灯与门框关系，但不向其他场面强加灯具。
+**验收。** 按实际C确认灯具数量、形状、位置和损坏史，完好状态下罩缘连续，无旧图裂纹，未修同物不无故完好。原两灯示范核两灯与门框关系，但不向其他场面强加灯具。反向验收：同一关键物的未变身份锚、真实缺损与现有残件归属跨可见视角和段落一致；如确有修复或替换，按新事件结果验证；无回片不宣称已验证。
 
-**边界。** 仅用于已审分镜、本案例所列入口和模式；其他条件不得类推，不重写剧情或声源，未授权不调用付费服务。
+**边界。** 仅用于已审分镜、本案例所列入口和模式；其他条件不得类推，不重写剧情或声源，未授权不调用付费服务。反向应用仅针对已采用当前残态与完整旧图真实冲突，属于共同参考职责的延伸，不把台词、角色、场景或一般道具写成固定五项、每镜都重复；原作者所述一次恢复现象未经本次复现，不保证某模型或所有版本一定发生。
 
-**原始证据** 原卡同一稳定编号及其版本记录；本次仅重写专业技法，不新增验证结论。
+**原创例。** 原创未实拍：原方木印三道刻槽和一圈雕边仍可辨；批准剧情已崩掉一角，碎木落在原桌边。后镜将印章交给另一人，完整旧图只管原木质、三道槽和剩余雕边，实际缺角仍在，桌边碎木不随印章重拼。若背面挡住缺角，不穿透观看，后续首次看清位置接真实状态。
+
+**反例。** 完整旧图重新给原残印补齐四角，或为解释缺角而再次让已崩角的印章崩裂；若原剧情确已修复，不把过去残态强加给修复之后。
+
+**原始证据** 原卡同一稳定编号及其版本记录；本次仅重写专业技法，不新增验证结论。补充固定源码作者经验：老李 MIT f31e76a5995bb90893a93c06766ae005ce433a0c，short-drama-director/references/prop-grip-lock.md 第234–241行，作者复盘称完整旧图导致已碎道具回退；本次未获该成片、不复现。
 
 <!-- end:general-reference-lamp-position-not-damage -->
 
@@ -35886,6 +35901,78 @@ B 只须传原珠槽辨识点、木偶的醒前静止姿态、盆与能够贴合
 
 <!-- end:s263-postcut-motion-audio-conditional-edit-awareness -->
 
+<a id="s264-interrupted-crowd-task-recovery"></a>
+### 群像被关键事件短暂打断后：分别接回仍未完成的原事务
+
+**适用。** 场内群体原来各自在从事真实的事，某个按剧本已发生的消息、动静或关键时刻打断了其中一部分人的行动，后续依原设可能恢复原事务或仍处在注意/等待状态。与专门编排的仪式、同步口令和真实疏散区别，不为表演技巧而新增群众反应。
+
+**写法。** 从原稿、已确认的场面及环境中的实际行为选少数确需读清的次要事务，明确其原进度；不能据场地用途自动补新活动，原设无此信息且不承担剧情实质时留给自然环境演出。不为远景逐一编造手势、脸部或新资产。事件到来，只让实际可感知的群体按其位置、注意和是否受影响作出有意义的停顿或继续原事；没有原设全场静止就不硬造。事件的影响允许解除时，恢复的人从尚未完成的一小步接着做，其余仍看向事件、继续原事务或保持等待。通过手上物件和实际进度区分先后，群体不齐刷刷恢复，也不从相同起手重演。对真正必须持续惊恐、停工或撤离的人，只交真实状态；未决定恢复时留在未恢复。导演既定的段长、主体观看和原声不变，不为实现本法添加切镜或新声音。
+
+**原创例。** 原创未实拍：旧纸作坊办收件时，桌边本来分别有人压纸、把已封信件归档，有人在柜后核账。收到一条按剧情确会暂停日常工作的通知，近桌的人把尚未贴紧的封角停住，柜后听见的人抬眼，远处未听清者继续放已封信件。后来原剧情确认仍可正常收件，先前压纸者接着把原来的纸角按平，已经归档的信不被重新塞入一遍；账簿前的人还要等自己的确认，仍停在原页。主体的剧情回应仍居第一视觉层，背景只提供真实事务的节拍变化。
+
+**反例。** 消息前众人只摆无意义僵姿；一声消息后全场同时停笔、转头、齐叹，回到主角脸时人群消失；确认后又全员同时从原起手重新做完一项已完成的事。另一反例是原稿确要撤离，却为了“活群像”让人继续处理公务。
+
+**验收。** 观众一遍能认出主要事件；背景可见的原事务停点与恢复点不重演已完成部分。没有无因新增活动、同步动作或声响。原设其余人不知情、仍等待或仍害怕时，末态如实保留。没有实拍时只能核对叙事与送拍词，不能声称已经验证生成模型效果。
+
+**边界。** 与 C shared-stop-retains-separate-routes 的共享停止及独立路线、C s81-quiet-hall-retains-populated-zones 的人员在场、D general-crowd-no-unison-reaction 的非同步反应不同，新增判断是事件打断之后，哪些人真的可以继续原事务、各自从哪一未完点接回。A s69-spectacle-retains-interrupted-task-progress处理主线任务因果，C s80-comfort-resumed-shared-task-not-universal-smile处理真实安慰后共同事务恢复，可交叉参照，但本法只在C已确认群体事件与事务的前提下写D次要表演。不采用源文本固定“最多1–2人”“0.3~0.5秒”、全体高潮冻结、硬字数、每段一次等经验配额；不强制所有群体都停—恢复。不新增镜头、群演资产、对白或结果。原始出处为创作者实践说明，未取得其所称实拍素材，不作普遍运动/注意力实验结论。
+
+<!-- end:s264-interrupted-crowd-task-recovery -->
+
+<a id="s263-scene-reference-evidence-versus-design-required-support"></a>
+### 实际场景参考与设定词不一致时：以已见承面核走位，缺失的剧情必要部件先停在设计问题
+
+**适用。** 已有批准的真实场景资产，C需要组织坐、站、出入、共同操作或对视，然而生成的场景图未呈现设定词所说的某个家具、地标、通路或承面；或场景仍只有文字构想而没有已批准成图。此时需要辨明哪个观察证据存在，哪个只是推测，哪个若缺失会改变故事。不把它作为所有场面新增固定坐标/平面图流程。
+
+**写法。** 将剧情依赖项和视图可见证据区分：原故事规定某人坐下、某扇门能开、某处支撑确实承担重量，属于事件条件；参考图只告诉当前视角实际画出了什么，画面外是否有东西并不自动确定。看批准的场景主视图，对照会支持人物实际动作的家具、空地、门洞、台阶、扶手和围挡，必要时用已见固定地标及空间关系整理可用区域；俯视/反打中的方位需根据同一个世界重建，不沿屏幕左右机械转换。没有成图时可以依据已经确认的文字或平面图设想位置，但明确它是推测，不说“图里已经有”。不同视角遮挡时，记为当前不可见或待核，不等同于已确认不存在。 选择具体方案：如果不影响剧情、角色实际行为或原图锁定空间，可把纯装饰性或任选的位置改用画面已经明确可用的承面，例如果故事只需人物坐着谈话，既有长凳足可承担，不必仍写某张不存在的椅子；如果现有视图遮挡了需要辨认的物件，则依据另一张已批准的对应方向/已有布局说明核实，不在现有图中发明部件；如果原作或用户必须看到该部件、它支撑身份关系、道具作用或后续动作，而实际资产确缺失或矛盾，则保留真实原事件条件，标明场景参考需补足/核对，交负责美术的人判断；未经允许不补图、不重新付费、不借改站位删掉关键条件。 已有角色在场/未入场、真正坐站、朝向、持物及状态交接从原故事与已确认导演决策继承；在无需新观察位的场面，已有共同景与动作证据足以成立便不追加机位。画面实际固定、关键结构已选但未画出时，为了解决内容与资产冲突，可以调整参考或观察位置（若有已批准备选），而不能悄悄把一个缺失的道具写成“已看见”。
+
+**验收。** 核对关键站坐点、进出口、实际行走空间和每一处剧情依赖对象在批准资料中是否有足够证据；未见、推测、实际缺失三者分别说明。没有写错原有故事事实，不以资产误差覆盖用户锁定事实；若本场无图，标清仅依据什么文字推演，等有图才有资格宣称实际视觉一致。不因任何局部不符自动拒收、重出或新增素材。
+
+**原创例。** 原创未生成：夜间木作坊有掌柜与送货人对谈，设定文字写东墙边有矮方凳、西侧有长工作台。已批准主图明示工作台、南门、窗下长凳，但该视角东侧被梁柱遮住。原剧只说送货人坐在旁边倾听，没有指定凳样；可以在原工作台对面可见的长凳坐下，保持掌柜仍在工作台侧，与原来的来向和共同空间相符。若后段必须让送货人从东侧带暗格的矮凳取出契约，则不得因为主图未见而以长凳代替，先核已有东侧视图/布局，缺失需反馈B资产设计，保真剧情并说明待核。若无图时只能依据文字拟定东侧位置，不声称东凳已出现在批准参考之中。
+
+**反例。** 只根据设定词假定已批准场景图有高台，直接让人坐上空处；或者将原稿的必要暗格凳无声替换成长凳，后续剧情凭空开出暗格；也不能把画面一侧被遮挡解释为物件确定不存在，进而删除原故事部件。
+
+**边界。** 原仓 novel-staging/references/read-pass.md 中作者描述生成图与初始提示词不一致，未画出的高台被站位文字当真造成多段画面不一致；原作所提俯视推断、有图/无图区分是具体方法。该记录为作者的工程创作经验而非本次已重复生成，不能从它推导所有模型都会犯同一错，也不能把参考图覆盖故事事实当作授权。区别于B s83共同尺度、B path-specific-window-visibility 的设计方位、C s234-real-scale-previsualized-cut-allocates-feasible-specialty-coverage 的空间可拍性预演和C s81身体支撑连续。本条唯一增量是**成图证据和设定词冲突时，实际已见、视角未知、无图推演、必需缺失各类不同处理**，不重立站位规则，不要求多分段或固定世界坐标数值。不将故事需要变更、用户已锁定画面或原声重新安排给其他步骤。 原文只称以已见物体排站位及无图先推算；“已见、被遮挡未知、无图推演、确实缺失”四分处理属于本条原创编辑推导，并非作者已实证的四分类。
+
+<!-- end:s263-scene-reference-evidence-versus-design-required-support -->
+
+<a id="s264-style-mix-attribute-source-conflict"></a>
+### 已选的混合画风有互相冲突的属性：先确定每种参考管哪一层
+
+**适用。** 创作者已选两种或以上可合法使用的画风参考或媒介，要求混合表现，但某项造型、光色、材质、空间或运动属性的要求彼此冲突，或者不同来源在同一表面覆盖，导致已确定的视觉方向无法落实。单一画风只剩泛化名称时优先查现有 B s103-look-definition-beyond-renderer-label。
+
+**写法。** 保持已确认风格和作品对象不变，明确不同参考实际承担的可观察属性，例如形体比例与体积、轮廓边界、局部材质响应、环境空间或色光关系。对互相相容的不同属性，依实际画面区域分别指定来源与可见结果；同一属性确实冲突时，先核创作者原已选的主导要求，或者按有依据的角色层、环境层、材质区域、时间段分别适用；若原已指定过渡或局部混合，按其变化条件描述，不一律删另一种风格。完成后读一次去掉风格名称而保留已确认的具体视觉关系的文本，核对能否仍分清这些属性分别作用在哪里；这只是文本歧义检查，合法已批准参考仍可使用。不能把画面内原参考的角色身份、地点、具体构图自动附着全片。需要判断实际视觉漂移时只据已取得的图像比较，在相同对象、光照和参考条件下区分属性不符与随机差异，不以新增引擎名或更多提示词代替这一分配。
+
+**原创例。** 原创未生成：立体纸偶与淡墨山谷背景已被选为同一画面的两个媒介。人物外轮廓与折纸厚度由纸偶设计确定，转面时截面可见；背景山脊与云层按疏墨叠层表现，不要求画出实体纸墙。纸偶站在已定的石阶上，脚边真实承面有其既定投影；云雾层只改变背景边缘浓淡，不把墨纹绘入角色脸部。即使去掉泛化“高级水墨”一词，纸偶、石阶、墨背景三者的可见规则依然分明。
+
+**反例。** 同一纸偶脸部既要求完全无体积的平涂，又要求所有表面具有高反射的立体材质，没有分区或过渡理由，再叠加更多写实和卡通词；或者因墨背景设定在古亭旁，自动把古亭继承为每场场景。
+
+**验收。** 能指出各参考的具体贡献、适用边界以及冲突的处理依据；同一需要保持的属性没有相互抵消的指令。若无已产生且可查看的图像，只能核文本清楚与否，不宣告成片一致。
+
+**边界。** 不把单一画风拆成固定数量的轴，不强制某个属性只能有一个值、固定比例或固定语言。已确认混合画风本身允许不同层或时段过渡，不用文字检查代替真实作品效果；不自动生成或付费试图。不改动剧情、服化、场景或已认可参考；不承诺任何生成平台运行真实渲染引擎。与 B s103-look-definition-beyond-renderer-label 的单风格完整定义不同，本条只补多来源之间的属性冲突及对应分区。
+
+[出处与证据边界](#source-s264-style-mix-attribute-source-conflict)（核查用）
+
+<!-- end:s264-style-mix-attribute-source-conflict -->
+
+<a id="s265-constrained-habit-trigger-performance-expression"></a>
+### 惯常表演受本场条件限制时：保留原触发，在已定动作中换一种可见节拍
+
+**适用。** 同一角色的惯常行为及触发条件已经在剧本、角色设计或批准表演中成立，本场因实际已定座位、身体状态或场景条件无法重现该行为；C已确定主体行动和结果，并允许细化其表演幅度、气口与节拍。若原习惯的具体动作是身份、线索或剧情必须发生的证据，则不适用此法。
+
+**写法。** 找出原习惯从何种实际刺激出现、原本表达的意图是什么，以及本场限制为何使其无法照原样出现；以本镜已经确定的动作、视线目标、人物姿态和发声时序为可用范围，不另造行动或道具。在允许的表演细化范围内，选择已定动作的短暂迟滞、力度、姿态微变化或受限制而无法完成的原有反应，体现同一触发条件与实际意图；若保持原定不动才符合当场处境，则不强写替代动作。原作此时确有不同意图、能力条件或关系决断时，优先保其真实变化，不为了保持习惯改回以前的行为。凡需要改走位、主要肢体动作、实际道具、事件、对白或发声窗口，属于上游创作决策，不能靠本条在视频执行稿里改定稿。
+
+**原创例。** 原创未生成：原戏已建立车站调度员在被追问且需要核对证据时习惯先缓步检查表格再答；本镜已定他坐在狭窄值班台查看同一张排班夹内的表格，不能起身，答话时间已有明确余量。视频执行稿沿已定的手部复核动作，写他指尖沿表格原行移动，听完追问后在当前行停半拍继续核对，随后抬眼按原句回答；不补走动、撕纸、抖腿或新声响。同一谨慎复核的反应仍成立，已定坐姿、物件、话音及结果没有变化。
+
+**反例。** 角色正按原稿坐着无法行动，却因过去有踱步习惯而让他突然绕场；或者此处原已决定立即放下旧事，却为表现习惯强令他拖延回复。把所有焦虑替换成眨眼、吞咽、摩擦衣物的通用模板也不能证明人物一致。
+
+**验收。** 可分辨旧习惯的真实触发、本场不能照旧实行的限制，以及原已定表演中哪项可见节拍表现原意图；角色真正变化仍可成立，实际动作、对白归属、口型时间、场景物件与原结果不变。
+
+**边界。** 本条仅为已定分镜的表演执行方法，不新增角色表演档、固定频率或新动作。与 A adapt-inner-conflict-trace-habit 的编剧心理行为母题、B age-variants-share-early-personal-habit 的年龄身份关联，以及 D general-embarrassment-interrupted-habit 的单镜既有动作中断不同；不替代 C 的动作安排，也不将动作迹象当作真实心理诊断。原作锁定具体动作时必须遵守。原始经验和此例均不构成生成模型或真人表演的实测保证。
+
+[出处与证据边界](#source-s265-constrained-habit-trigger-performance-expression)（核查用）
+
+<!-- end:s265-constrained-habit-trigger-performance-expression -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-omni-frame-reference-tail-flash"></a>
@@ -40224,3 +40311,64 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 换机位不想抢持续动作的注意时：比较切后可见运动与原声条件
 
 **原始证据。** Tim J. Smith & Janet Yvonne Martin-Portugues Santacreu, Match-action: the role of motion and audio in creating global change blindness in film, Media Psychology 20(2), 317–348 (2017); DOI 10.1080/15213269.2016.1160789; 作者存档 https://eprints.bbk.ac.uk/id/eprint/14904/ （accepted manuscript pp. 12–17, 22–26）；作者亲自存入院校公开库；PDF 正常匿名下载、PDFKit提取亲读，原始研究数据未重算。
+
+<a id="source-s264-interrupted-crowd-task-recovery"></a>
+### 群像被关键事件短暂打断后：分别接回仍未完成的原事务
+
+**原始证据。** MIT; lixiaoxiao9888-create/manju-laoli-skill V9.5.25 fixed commit f31e76a5995bb90893a93c06766ae005ce433a0c. 创作者明确分辨背景事务、受打断时机和事件后的各自恢复；其示例秒数/全体停规则为内部习惯，不作为统一强制。未见来源所述实拍、无生成测试。 https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/f31e76a5995bb90893a93c06766ae005ce433a0c/short-drama-director/references/crowd-behavior-direction.md#L84-L123；https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/f31e76a5995bb90893a93c06766ae005ce433a0c/short-drama-director/references/acting-direction.md#L247-L253
+
+<a id="source-s53-whole-outfit-then-insets"></a>
+### 一套服装从头到脚定完，再挑局部窗口
+
+**原始证据。** 烁皓 Apache-2.0固定仓作者实践说明：https://github.com/eternityspring/shuohao-skills/blob/a87b18e36bcc05b08099872377224c4ee324818c/skills/character-refs/references/prompting.md#L20-L44；https://github.com/eternityspring/shuohao-skills/blob/a87b18e36bcc05b08099872377224c4ee324818c/skills/character-refs/references/prompting.md#L71-L100；https://github.com/eternityspring/shuohao-skills/blob/a87b18e36bcc05b08099872377224c4ee324818c/skills/character-refs/references/intake.md；https://github.com/eternityspring/shuohao-skills/blob/a87b18e36bcc05b08099872377224c4ee324818c/skills/character-refs/references/models.md。作者自述Qwen Image 2.1及内置GPT局部派生经验，包括首次细节图因完整衣装词导致8/8失败、露肤年龄、母图/邻近脸图参考分工；未见原输出或独立复现，不概括为所有模型固定规则。局部裁切、回共同母图与不额外生成的取舍为原创子方法，不改既有造型合同。
+
+<a id="source-s263-scene-reference-evidence-versus-design-required-support"></a>
+### 实际场景参考与设定词不一致时：以已见承面核走位，缺失的剧情必要部件先停在设计问题
+
+**原始证据。** 烁皓 Apache-2.0固定原著：https://github.com/eternityspring/shuohao-skills/blob/a87b18e36bcc05b08099872377224c4ee324818c/skills/novel-staging/references/read-pass.md#L3-L23；https://github.com/eternityspring/shuohao-skills/blob/a87b18e36bcc05b08099872377224c4ee324818c/skills/novel-staging/references/read-pass.md#L37-L41；https://github.com/eternityspring/shuohao-skills/blob/a87b18e36bcc05b08099872377224c4ee324818c/skills/novel-staging/references/staging-pass.md#L12-L21。作者自述高台未成图导致不同段落站位不一致；未取得原视频或独立复现。源文只规定依认图站位、无图按文字先推算，候选四分法为原创编辑方法，不能说源作者实证结论。
+
+<a id="source-general-reference-lamp-position-not-damage"></a>
+### 只借圆灯的位置，不把参考图里的裂玻璃带进新景
+
+**原始证据。** MIT; lixiaoxiao9888-create/manju-laoli-skill V9.5.25 fixed commit f31e76a5995bb90893a93c06766ae005ce433a0c. 源作者于§六描述完好原图引发已碎道具自动回退的复盘及跨段残态原则；来源为实践经验自述，未取得成片或复现，不能证明对所有模型成立。与原图权责、实际接触归属结合。 https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/f31e76a5995bb90893a93c06766ae005ce433a0c/short-drama-director/references/prop-grip-lock.md#L234-L241；https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/f31e76a5995bb90893a93c06766ae005ce433a0c/short-drama-director/references/prop-grip-lock.md#L40-L61；https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/f31e76a5995bb90893a93c06766ae005ce433a0c/short-drama-director/references/prop-grip-lock.md#L73-L110
+
+<a id="source-s264-style-mix-attribute-source-conflict"></a>
+### 已选的混合画风有互相冲突的属性：先确定每种参考管哪一层
+
+**原始证据。** - Toonflow：HBAI-Ltd/Toonflow-app 固定提交 51faf98863adbcdfce8058bd8cf01cc772f4f53f，[globalStyle.md L25–45](https://github.com/HBAI-Ltd/Toonflow-app/blob/51faf98863adbcdfce8058bd8cf01cc772f4f53f/packages/skills/workflow/references/globalStyle.md#L25-L45)，[L85–103](https://github.com/HBAI-Ltd/Toonflow-app/blob/51faf98863adbcdfce8058bd8cf01cc772f4f53f/packages/skills/workflow/references/globalStyle.md#L85-L103)，[L66–83](https://github.com/HBAI-Ltd/Toonflow-app/blob/51faf98863adbcdfce8058bd8cf01cc772f4f53f/packages/skills/workflow/references/globalStyle.md#L66-L83)（后者的因果解释不是实证穷尽，不沿用）；[MIT](https://github.com/HBAI-Ltd/Toonflow-app/blob/51faf98863adbcdfce8058bd8cf01cc772f4f53f/LICENSE)，Copyright (c) 2026 HBAI-Ltd。
+- Zenstory 同类独立实践：zenstory-ai/drama-skills 固定提交 9d591adbd668c9c3c542c15f4c943f12598ee4b1，[production-form-profiles.md](https://github.com/zenstory-ai/drama-skills/blob/9d591adbd668c9c3c542c15f4c943f12598ee4b1/skills/short-drama/references/production-form-profiles.md)；[MIT](https://github.com/zenstory-ai/drama-skills/blob/9d591adbd668c9c3c542c15f4c943f12598ee4b1/LICENSE)，Copyright (c) 2026 drama-skills contributors。
+- 两者均为专业创作方法参考，不是研究实证、模型性能验证或素材授权。原创重写、未生成。
+
+<a id="source-s265-constrained-habit-trigger-performance-expression"></a>
+### 惯常表演受本场条件限制时：保留原触发，在已定动作中换一种可见节拍
+
+**原始证据。** - Toonflow 固定提交 51faf98863adbcdfce8058bd8cf01cc772f4f53f，[actingAndMovement.md L99–115](https://github.com/HBAI-Ltd/Toonflow-app/blob/51faf98863adbcdfce8058bd8cf01cc772f4f53f/packages/skills/workflow/references/methods/actingAndMovement.md#L99-L115) 的表演触发与不同场合实现方法，[shotCraft.md L16–26](https://github.com/HBAI-Ltd/Toonflow-app/blob/51faf98863adbcdfce8058bd8cf01cc772f4f53f/packages/skills/v118workflow/references/knowledge/shotCraft.md#L16-L26) 的原有动作细化边界。[MIT](https://github.com/HBAI-Ltd/Toonflow-app/blob/51faf98863adbcdfce8058bd8cf01cc772f4f53f/LICENSE)，Copyright (c) 2026 HBAI-Ltd。
+- 仅从实践经验抽象出可选执行写法；原创文字例，未实际生成或拍摄，不能证明动作是某种心理状态的唯一表现。
+
+### 专业方法归纳的来源及许可说明
+
+公开专业实践归纳：Zenstory drama-skills（MIT，Copyright (c) 2026 drama-skills contributors）；[固定 LICENSE](https://github.com/zenstory-ai/drama-skills/blob/9d591adbd668c9c3c542c15f4c943f12598ee4b1/LICENSE)，[双轨出处](https://github.com/zenstory-ai/drama-skills/blob/9d591adbd668c9c3c542c15f4c943f12598ee4b1/skills/short-drama-develop/references/episode-architecture.md#L81-L85)。Toonflow（MIT，Copyright (c) 2026 HBAI-Ltd）；[固定 LICENSE](https://github.com/HBAI-Ltd/Toonflow-app/blob/51faf98863adbcdfce8058bd8cf01cc772f4f53f/LICENSE)，[常态与异常声出处](https://github.com/HBAI-Ltd/Toonflow-app/blob/51faf98863adbcdfce8058bd8cf01cc772f4f53f/packages/skills/v118workflow/references/knowledge/narrativeGenres.md#L167-L179)。老李 Short-Drama Director Suite（MIT，Copyright (c) 2026 Short-Drama Director Suite contributors）；[固定 LICENSE](https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/f31e76a5995bb90893a93c06766ae005ce433a0c/LICENSE)。仅原创方法转写与既有条目导航；原仓不等于实拍证据或第三方素材授权。
+
+烁皓 shuohao-skills（Apache-2.0）；[固定 LICENSE](https://github.com/eternityspring/shuohao-skills/blob/a87b18e36bcc05b08099872377224c4ee324818c/LICENSE)，[固定 NOTICE](https://github.com/eternityspring/shuohao-skills/blob/a87b18e36bcc05b08099872377224c4ee324818c/NOTICE)。
+
+原仓 NOTICE（署名及许可核对，不是创作方法）：
+
+    shuohao-skills
+    Copyright 2026 烁皓
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+        https://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
+
+    ---
+
+    The bundled sample story `skills/storycast/examples/渡口.txt` is an original
+    work written for this project and is covered by the same license.

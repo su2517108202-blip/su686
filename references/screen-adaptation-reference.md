@@ -10,6 +10,13 @@
 
 **场景目录**：开场悬念与信息何时揭 → A1；删并重复、铺垫回收、跨集承接 → A2；人物关系、台词或内心改成可见行动 → A3；多线结构、时空转换、集尾 → A4。读“适用场景”，按当前场的具体制作问题判断适用条件，不以单词开启，也不因题材相同而套用。
 
+**按实际问题可选的补充阅读**（不是新流程、固定命中或创作约束；无合适方法可自行创作）
+
+- 原作外部局势尚未解除，人物却暂时平静或需要处理私人代价：[责任不只是会开会：同一位负责人尽完职责才让人看见代价](#adapt-keeper-show-obligation-and-private-strain)；[类型升压后进入静场：把未解决的主问题交给人物戏](#s173-genre-escalation-unresolved-question-carried-through-quiet-scene)；[恐惧解除后的情绪先落实在角色恢复一项曾暂停的日常动作，不以提前欢呼代替确认](#s80-relief-after-completed-condition)；[安静的过渡段已有一个具体变化时，保住那个变化，不把它改成新的冲突](#s85-quiet-bridge-existing-change)；[静默不是停戏：先写有压力的动作，保留原稿没人出声的决定](#unspoken-movement-still-advances-choice)。
+- 悬疑中的常态、暂时功能恢复与真正解除不是同一事实：[伏笔该被认出却不能露答案：先把界限写成一次正常使用](#normal-use-before-exception)；[异象退了先看能用的东西恢复，别替原作宣告根因解除](#s56-end-with-restored-visibility-not-cured-cause)；[同一条警告已经解除了一部分，结尾留下仍然有效的另一项限制](#s77-partial-clearance-independent-restriction)。
+- 同一阻碍反复出现，改编只压缩不改变下次选择的重复；关系语境变化则查对话称谓：[只留试错中真正改变下一次动作的一拍](#keep-failure-that-changes-next-attempt)；[能力反复使用时，让代价逐次改变行动](#s54-plot-running-cost-in-changes)；[同一段关系在公开与私密场合使用不同称谓：区分临时话语边界与真实改口](#s263-contextual-address-stable-relationship)。
+- 同一已知事实不同人物说来太像时，先辨目标和策略，不为换声音改事实：[对白都在说同一事实时：互换发话人，检查各自想改变什么](#s264-dialogue-speaker-swap-tests-tactics-not-flavour)；[动作主导场的对白与行动各负其责，不因发声打断原交锋](#s159-action-led-conflict-dialogue-complementary-function)。
+
 <a id="route-a1"></a>
 ### A1｜开场、悬念与揭示
 
@@ -677,6 +684,8 @@
 - **适用场景**：原稿已有角色先作独立数量、时点或资源估计，再接收他人意见并形成最终判断；人物对接近原见的建议和远离原见的建议有不同接纳幅度，而外部证据未必支持坚持原见。适用于考察、谈判准备、生产安排、核账或知识型人物交涉；不把意见差别写成人格诊断。 → [建议偏离人物原判断时，把实际修正幅度和建议正确性分开](#s260-advice-distance-relative-adjustment-distinct-from-advice-accuracy)
 - **适用场景**：原稿有角色在实际目标不变、原方案仍具同样已知功能的情况下，得知或亲历该手段还有其他用途，随后对它满足当前某个具体目标的信心或选用偏好发生变化；适合工坊核验、任务分派、求学与工具选择等情节。若真实资源干扰、品质损失或多项目标同时重要，照实际写，不套固定的专用优先结论。 → [同一种手段被赋予额外用途后，保留人物对单项目标的评价变化与实际性能差别](#s261-multifinal-means-perceived-instrumentality-distinct-from-performance)
 - **适用场景**：原作中人物先前未采取一个确实较有利的机会，该机会现已失效，后来同类事务又出现一个较不诱人但仍有真实正面价值、且人物有权与有条件采用的机会；原作确写角色因旧机会比较而拒绝、迟疑或继续不行动。适合排练场、工坊、入职、求学、交通与任务安排等。若第二项本就无用、资源不足、受制于权限，照事实写，不套心理解释。 → [错过更有利的机会后仍不接住当前机会：把已经失效的比较项与现实可用收益分开](#s262-missed-superior-opportunity-inertia-distinct-from-current-value)
+- **适用场景**：同两个人的身份、关系与已知事实均未改变，原作确有第三方在场、公共礼仪或保密条件变化，使原本自然的称呼暂时不适用。用于家庭、师徒、职场与宫廷等存在公私语境的故事；不能仅凭两人亲近就虚构隐秘称谓。 → [同一段关系在公开与私密场合使用不同称谓：区分临时话语边界与真实改口](#s263-contextual-address-stable-relationship)
+- **适用场景**：原创或允许改写的多人对手戏中，人物关系、职责、知情范围和情节事实已确定，且场面实际需要不同的交互策略；草稿数句台词虽通顺，却疑似换人也不改变回应或下一步行动。仅在此类问题存在时参考；中性告知、共同回应及授权保留的台词不强求差异。 → [对白都在说同一事实时：互换发话人，检查各自想改变什么](#s264-dialogue-speaker-swap-tests-tactics-not-flavour)
 
 <a id="route-a4"></a>
 ### A4｜结构、时间、空间与结尾
@@ -14697,6 +14706,40 @@
 
 <!-- end:s262-missed-superior-opportunity-inertia-distinct-from-current-value -->
 
+<a id="s263-contextual-address-stable-relationship"></a>
+### 同一段关系在公开与私密场合使用不同称谓：区分临时话语边界与真实改口
+
+**适用。** 同两个人的身份、关系与已知事实均未改变，原作确有第三方在场、公共礼仪或保密条件变化，使原本自然的称呼暂时不适用。用于家庭、师徒、职场与宫廷等存在公私语境的故事；不能仅凭两人亲近就虚构隐秘称谓。
+
+**写法。** 先区分称呼者和被称者真实关系、谁在场、谁有权听到某层信息，以及角色确有的两种称呼。把本来就发生的第三方进出或场合改变当作触发，不把临时退回正式称谓写成关系决裂。公共场合沿用原设的礼仪或获准称呼及实际可听内容，私密条件真正恢复后才沿用原有自然叫法。若原作关系确已变化，以实际事件决定新称呼，不用语气或叫法替代角色选择。两段可在同一场连续对话发生，不需要新地点或镜头，也不要求两次一定都说称呼。人物语感仍连续，必要的尊称、锁定台词、身份秘密和各听者知情仍按原作。
+
+**原创例。** 原创未实拍：家族药铺的师傅与徒弟私下本是祖孙，二人早已有“爷爷”和“周先生”两种称呼。徒弟正询问一份旧药簿，掌柜带顾客进来，徒弟对同一人改用“周先生”，继续处理顾客能够知道的账目；顾客离开、按原设不应听见私话的掌柜也确已走远，才沿原有亲属叫法接问那份家书。两人的真实关系、药簿所在和其他人不知道的内容均未改变，这次临时称呼变化不表示祖孙闹僵。若他们的祖孙关系原已公开，则礼节改变可有可无，不需强写秘密。
+
+**反例。** 因有陌生人在门口就让未公开的亲密称呼传全场；回到独处后又凭空让徒弟一直冷称先生，推断已经决裂；或者每逢旁人出现都硬改叫法，虽无身份、礼制或剧情依据。
+
+**验收。** 不靠叙述解释，读者能区分称谓变体出现的现实语境和人物真实关系，知道哪些人实际听到了什么。关上称呼变化这一表达仍可从原行为判断原关系；没有新增关系事件、秘密甚至一套新口头禅。若两场语境没有改变称呼价值，就沿用原称谓。
+
+**边界。** 与既有 A relationship-action-before-new-address、s81-same-address-after-role-change 区分：这两条处理真实关系事件；与 public-title-shifts-physical-alignment 区分：后者处理公开阵营行动；与 adapt-switch-spoken-language-where-relationship-audience-changes 区分：后者主要转换语域/目标听者，本条是同一对人物、关系和对象均不变，只因在场第三方改变表达许可。已有 A adapt-loss-of-real-name-first-person-recovers 处理制度场合的公开编号与私人本人选择；本条限原有同一称说双方因第三人在场或礼仪转变而暂用另一称谓，身份归属和关系并未变化。A s155-partner-specific-referent-protect-recognition 所述换受话对象的共同指称背景另行参照。声音身份仍可参照 B s67-public-private-emphasis-same-voice。原作没有这些称谓、用户锁定用词、语境不允许时不制造差异。不固定四轴必须同时变化，不因情绪或性格推定人物必然改口；不强迫古装用现代语、不制作台账/门禁。属于编剧实践来源及原创场景类比，未以实拍或影视受众实验验证。
+
+<!-- end:s263-contextual-address-stable-relationship -->
+
+<a id="s264-dialogue-speaker-swap-tests-tactics-not-flavour"></a>
+### 对白都在说同一事实时：互换发话人，检查各自想改变什么
+
+**适用。** 原创或允许改写的多人对手戏中，人物关系、职责、知情范围和情节事实已确定，且场面实际需要不同的交互策略；草稿数句台词虽通顺，却疑似换人也不改变回应或下一步行动。仅在此类问题存在时参考；中性告知、共同回应及授权保留的台词不强求差异。
+
+**写法。** 先不改已经明确的事实，只问每位发话人此刻希望对方做什么、愿意承担什么、顾虑什么。区分说话动作（告知、请求、答应、设条件、试探、遮掩、安慰、留台阶等）和词汇语气；同一个行动也可以因既有关系、对象与共同知识而有不同限度。若两句看似同功能，在草稿副本里只交换发话人，不交换身份、信息、能力、许可或事实。试读原有受话人的回应：对方是否仍能合理地照样答复、是否会照样作出下一步选择、关系边界是否真的不变？如果场面本需两种不同策略却看不出差异，回到既有目标和关系调整发话行动或合并重复说明；如果差异只是其中一人无权执行，那么先修权限事实，不能单凭交换失效证明人物说话策略有深度。若原本的同质回应完全合理，不需要修。交换只是一项可选的本地草稿检验，不写入正式剧本、不要求另造反应回合。
+
+**验收。** 回读原版而不是交换版：已知事实、原有责任与既定因果均不变；确需区别的发话策略能从现场的受话人、后续回应或真实行动中读到，不只能靠作者标注动机。必要时比较同等权限下的两个角色，区分策略与身份限制。不是为所有台词逐句打分，也不需要固定数量的差异；未实拍时只判断文本可读性，不宣称观众实验效果。
+
+**原创例。** 原创同权限对照：两名轮班的值守员都有代班登记权，也都知道停机和经理不在。第三位同事请求临时离岗接孩子。阿宁此前受过这位同事一次照顾，愿主动替她承担临时看守；阿杰上月因口头换班被错记缺岗，此前已明确形成不先登记绝不先允诺的策略。这些关系和经历是本场之前已确立的事实。阿宁先说：“你先去，我替你守到六点。”同事把值守钥匙递给她，回答：“谢谢，我六点前回来。”阿杰看向空白的换班簿：“先写上接班人和时段，你别签成自己还在岗。”同事停下脚步，签完姓名和时段再走。两人都有权代班、登记；区别不是一个人没有资格开口，而是前者提供立即援手，后者要求留下共同凭据。若换发话人并保留原回应，整体接班、签字、离开仍可能成立；两人都有权代班，不能因此断言事件会改变。但阿杰先答应、同事随即递交钥匙，而直到阿宁随后提醒才签字，违背阿杰此前明确的先登记再允诺策略。核实原有回应是否暴露这种违背，而非把权限差或事件成败当作人物差异。若交换后连角色策略和受话人的回应都仍合理，承认该测试在此处未检出差异；只有场面确需区分策略时才返回角色既有目标重新拟词。若作者本就希望某人改变旧习，需要另由既有情势支撑，不据交换版强行改写。例中既定接班、签字、离开先后不改变。
+
+**反例。** 两人先后说“设备坏了，经理又不来”和“经理不来，设备还坏着”，除了加语气词、称谓和方言，没有推动新行动或关系变化。如果情节只需共同确认停机，则保留必要的一句或自然的共同回应即可；不要为追求个性捏造秘密、冲突、新身份或把温情戏全写成交易。
+
+**边界。** 原作逐字锁定的台词、口令、制度化告知、合诵、有意重复及真实的共同朴素回应不强制差异。不是音色/方言分类，不由身份刻板印象推断性格，也不凭一次话语认定真实人格。人物关系和动作后果可参照 A adapt-public-lines-carry-private-choice、parallel-dialogues-one-observable-disagreement、s51-two-listeners-different-stakes、s155-partner-specific-referent-protect-recognition、s159-action-led-conflict-dialogue-complementary-function、s240-communicator-act-inferred-trait-distinct-from-described-actor。此条独立增量只在可逆的发话人互换对照：检验原场必要的语言策略是否具有关系和行为上的区分；不把已有的语言功能、信息差或人格方法重新立名。
+
+<!-- end:s264-dialogue-speaker-swap-tests-tactics-not-flavour -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -18797,3 +18840,17 @@
 ### 错过更有利的机会后仍不接住当前机会：把已经失效的比较项与现实可用收益分开
 
 **原始证据。** Tykocinski, O. E., Pittman, T. S., & Tuttle, E. E. (1995). Inaction inertia: Foregoing future benefits as a result of an initial failure to act. JPSP 68(5), 793–803. DOI 10.1037/0022-3514.68.5.793，作者机构公开摘要 https://cris.bgu.ac.il/en/publications/inaction-inertia-foregoing-future-benefits-as-a-result-of-an-init/ 。Chen, J., Hui, L. S., Yu, T., Feldman, G., et al. (2020). Foregone Opportunities and Choosing Not to Act: Replications of Inaction Inertia Effect. Social Psychological and Personality Science. Online 2020-07-14, DOI 10.1177/1948550619900570; https://journals.sagepub.com/doi/10.1177/1948550619900570；作者预印本 https://mgto.org/wp-content/uploads/2021/04/Chen-et-al-2020-SPPS-inaction-inertia-replication-extension-preprint-final.pdf ，pp. 1,10,12–14, discussion。
+
+<a id="source-s263-contextual-address-stable-relationship"></a>
+### 同一段关系在公开与私密场合使用不同称谓：区分临时话语边界与真实改口
+
+**原始证据。** MIT; lixiaoxiao9888-create/manju-laoli-skill V9.5.25 fixed commit f31e76a5995bb90893a93c06766ae005ce433a0c. 创作者实践，静态规则中公开/私密及身份、关系、情绪、场合明确分列；2026年MIT源固定提交，人物声音卡为关联而非另套台账。未独立实拍或成片验证。 https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/f31e76a5995bb90893a93c06766ae005ce433a0c/sd-script-engine/references/dialogue-naturalization.md#L44-L83；https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/f31e76a5995bb90893a93c06766ae005ce433a0c/sd-script-engine/references/story-bible-and-ip.md#L120-L145
+
+<a id="source-s264-dialogue-speaker-swap-tests-tactics-not-flavour"></a>
+### 对白都在说同一事实时：互换发话人，检查各自想改变什么
+
+**原始证据。** 两份独立专业实践指南，不是受控观影实验：Zenstory drama-skills, dialogue-craft.md，固定9d591adbd668c9c3c542c15f4c943f12598ee4b1，L80–84 直接给对调检验，L1–16、L36–61 支持关系/目标/上下文；https://github.com/zenstory-ai/drama-skills/blob/9d591adbd668c9c3c542c15f4c943f12598ee4b1/skills/short-drama-write/references/dialogue-craft.md#L80-L84 ，MIT Copyright 2026 drama-skills contributors，原文件SHA256 5b650a6433316987af511d15232cc8fe232d6ac1bf5e7bdb8082754a27ca03ad。HBAI-Ltd Toonflow-app, workflow/references/methods/storyDevelopment.md，固定51faf98863adbcdfce8058bd8cf01cc772f4f53f，L82–97 人物不同办法、关系后果以及路人替说检验，https://github.com/HBAI-Ltd/Toonflow-app/blob/51faf98863adbcdfce8058bd8cf01cc772f4f53f/packages/skills/workflow/references/methods/storyDevelopment.md#L82-L97 ，MIT；正常公开固定提交Git源亲读。两源融合为一个方法，案例与表述原创，未复制原例或长段原词；MIT源许可和署名随证据保留。
+
+### 专业方法归纳的来源及许可说明
+
+公开专业实践归纳：Zenstory drama-skills（MIT，Copyright (c) 2026 drama-skills contributors）；[固定 LICENSE](https://github.com/zenstory-ai/drama-skills/blob/9d591adbd668c9c3c542c15f4c943f12598ee4b1/LICENSE)，[双轨出处](https://github.com/zenstory-ai/drama-skills/blob/9d591adbd668c9c3c542c15f4c943f12598ee4b1/skills/short-drama-develop/references/episode-architecture.md#L81-L85)。Toonflow（MIT，Copyright (c) 2026 HBAI-Ltd）；[固定 LICENSE](https://github.com/HBAI-Ltd/Toonflow-app/blob/51faf98863adbcdfce8058bd8cf01cc772f4f53f/LICENSE)，[常态与异常声出处](https://github.com/HBAI-Ltd/Toonflow-app/blob/51faf98863adbcdfce8058bd8cf01cc772f4f53f/packages/skills/v118workflow/references/knowledge/narrativeGenres.md#L167-L179)。老李 Short-Drama Director Suite（MIT，Copyright (c) 2026 Short-Drama Director Suite contributors）；[固定 LICENSE](https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/f31e76a5995bb90893a93c06766ae005ce433a0c/LICENSE)。仅原创方法转写与既有条目导航；原仓不等于实拍证据或第三方素材授权。
