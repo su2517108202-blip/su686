@@ -626,6 +626,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 
 - **适用场景**：已设定为带金属丝线型水印的手工帘纹纸，信笺、画稿或账页需要在平放和迎光时仍认得是同一张。 → [帘纹纸透光：用疏密线纹定位水印，分清纸纹和墨迹](#s268-laid-paper-wire-watermark-register)
 
+- **适用场景**：床盖、桌毯或门帘已设定为无衬的双色双层换面织物，需在局部翻折中辨认同一件织物的正反面。 → [双色双层换面织毯：翻起一角，让同一枝纹交换花地色](#s270-takana-double-weave-folded-corner)
+
 <a id="route-b4"></a>
 ### B4｜场景空间、内外景和材质
 
@@ -36104,6 +36106,23 @@ B 只须传原珠槽辨识点、木偶的醒前静止姿态、盆与能够贴合
 
 <!-- end:s269-color-change-through-consistent-occluded-motion -->
 
+<a id="s270-takana-double-weave-folded-corner"></a>
+### 双色双层换面织毯：翻起一角，让同一枝纹交换花地色
+
+**适用。** 床盖、桌毯或门帘已设定为无衬的双色双层换面织物，需在局部翻折中辨认同一件织物的正反面。
+
+**写法。** 专业技法：Täkänä 双层织物以两套经纬形成上下两层，在纹样轮廓处交换上下位置并相接，别处可留层间空隙；限定各层只用一种纱色时，正反两面对应的花地色互换。先在摊平的织毯上确定不对称纹样与布边、折线的相对位置，再将一角沿折线向正面内翻，反面纹样随折角的实际布面方向映射，而不是另贴一枚正向图案。可迁移实写：旧木柜上的无衬靛青与麦白织毯，右下角一枝麦白芦穗向角尖伸去，主梗以明显偏斜的角度穿过预定的斜折线，既不与折线平行也不垂直，折线外侧靠角尖的一段有一长一短两杈。右下角向毯心回搭，折脊外露处的靛青地麦白穗梗转入回搭三角片，三角片上呈麦白地靛青穗梗，沿折线反射后偏向毯心而不沿原梗直线折返，长短杈随折片一并转向；折片遮住其下的正面，包括部分梗段，不透出被遮纹样，布边在下层布面落下窄影。
+
+**验收。** 以布边、角尖和折线为标记，将折片按相反方向摊回原位，先核对两面可见的梗段和长短杈，不强求折叠状态下被遮梗段仍可见；摊回后两段主梗须在原折线处接成一支，分杈相对原梗的位置、长度和方向复原，不多出一枝；正反面仅交换对应区域的两种纱色，未翻区域与柜面不变，阴影由实际折片遮挡决定；折角有连续厚度和弯曲，纹样边界不另加装饰缝线。
+
+**原创例。** 原创未实拍：收拾旧居的人将桌毯右下角沿斜线往毯心掀回，原先朝角尖偏斜延伸的浅色长梗折返后成为深色且偏向另一侧，尾端长短杈随同布角回转，下方被压住的梗段不再可见；将角尖摊回桌角，长短杈重新落在原先朝外的一段梗上。
+
+**反例。** 全图做负片；斜折后在反面贴一枚仍朝原方向的完整芦穗，或把两层画成沿花缘张开的布袋。
+
+**边界。** 仅用于已明确为两种纱色各属一层、无衬且在纹缘交换层位的双层织物；不是普遍提花反面规则，也不替代 s78-jacquard-weave-costume 对衣料织组、浮长线、裁片与衬里的判断。实物翻角只揭示本已有的反面，不制造换色。不能凭一处折角断定织法、年代或产地；靛青麦白、芦穗、斜折构图及摊回检验均属原创设计推演。
+
+<!-- end:s270-takana-double-weave-folded-corner -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-omni-frame-reference-tail-flash"></a>
@@ -40538,3 +40557,8 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 同一运动物过遮挡后变色：让入挡与出挡的运动连续，变化才容易读成变色而非换物
 
 **原始证据。** Flombaum, J. I. & Scholl, B. J.（2006）A temporal same-object advantage in the tunnel effect: facilitated change detection for persisting objects. Journal of Experimental Psychology: Human Perception and Performance 32(4), 840–853. DOI 10.1037/0096-1523.32.4.840，PMID 16846283，PubMed作者摘要：https://pubmed.ncbi.nlm.nih.gov/16846283/ ；耶鲁作者全文实验1、2及图3、4：https://perception.yale.edu/papers/06-Flombaum-Scholl-JEPHPP.pdf#page=4 。
+
+<a id="source-s270-takana-double-weave-folded-corner"></a>
+### 双色双层换面织毯：翻起一角，让同一枝纹交换花地色
+
+**原始证据。** 芬兰国家博物馆 Täkänän arvoitus，馆藏库里卡织毯，说明双层织物于纹样处换位、其他区域可有层间空隙，实物红羊毛与白棉组合：https://suomenkansallismuseo.fi/esine/takanan-arvoitus/ 。芬兰手工艺博物馆 Craftstories，明确说明纹缘两层相接及双面同纹、色彩相反：https://craftstories.fi/project/takana/ 。芬兰手工艺博物馆馆藏 E0001/0740（Finna），实物描述两套经纬交织构成双层，几何纹而非本文芦穗：https://www.finna.fi/Record/skm.158567395662100?lng=fi 。
