@@ -1244,6 +1244,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 
 - **适用场景**：同一固定机位连续观察，多件外观相近的道具先后或同时完全隐入已有遮挡，短时间内又各自出现，观众需要继续跟住其中一件或一组。已知真实路线和归属，且剧情并不要求故意混淆。 → [几件相似物同时被挡：比较每个消失点附近会冒出哪一件](#s266-multiple-objects-occluded-competing-reappearance-locations)
 
+- **适用场景**：原稿明确同一运动物在经过实有遮挡期间改变颜色，观众需要察觉这一变化而不是猜测有另一件物品出现；已有真实路线及变色结果，遮挡两侧可以看到该物的运动。 → [同一运动物过遮挡后变色：让入挡与出挡的运动连续，变化才容易读成变色而非换物](#s269-color-change-through-consistent-occluded-motion)
+
 <a id="route-c4"></a>
 ### C4｜机位、空间站位和竖版取舍
 
@@ -36085,6 +36087,23 @@ B 只须传原珠槽辨识点、木偶的醒前静止姿态、盆与能够贴合
 
 <!-- end:s268-laid-paper-wire-watermark-register -->
 
+<a id="s269-color-change-through-consistent-occluded-motion"></a>
+### 同一运动物过遮挡后变色：让入挡与出挡的运动连续，变化才容易读成变色而非换物
+
+**适用。** 原稿明确同一运动物在经过实有遮挡期间改变颜色，观众需要察觉这一变化而不是猜测有另一件物品出现；已有真实路线及变色结果，遮挡两侧可以看到该物的运动。
+
+**写法。** 专业技法：借隧道效应保持运动物在遮挡两侧的连续感。先安排一个能在同一画幅读到来向、固定遮挡边界与出向的观察位置，确定进入前的旧颜色及真正退出的另一侧边。用原设轨迹与速度趋势推演应何时、何处再见该物；入挡时随真实遮挡边缘逐渐隐没，出挡从相应边缘逐渐露出，方向、尺度、未变化的轮廓及合理的时间间隔承接此前运动，只在再次可见时交代已经改变的颜色。若同期还有其他移动物，颜色变化不能串到另一个运动主体上，另查真实出口是否容易接错。可迁移实写：一枚蓝色圆片沿展台横向滑槽向右滑，进入原有浓色不透光罩壳；以已建立的滑行关系从右边罩沿露出同样直径的琥珀色圆片，仍顺着滑槽向右移动。既定取景保持槽、壳边、相对速度与完整露出时的颜色都可辨，背景另一枚圆片继续其早已确认的运动。不额外停顿给变色做提示，也不借罩壳掩饰新物从不相接的地方跳出。
+
+**验收。** 授权实片原速观看后分别询问“看到哪件物体”和“它什么发生了变化”，再依真实道具和路线记录核对；不把只答出“出现了琥珀色”视为认出原物变色。只做分镜时比较预计出口与实际出挡状态、遮挡边缘及两侧颜色可读性，不声称观众已经识别成功。
+
+**原创例。** 原创未实拍：科技展览的同一试验圆片由蓝变为琥珀色，在固定罩壳左边逐渐隐没、右边按原路线露出，新颜色沿原来轮廓持续滑动；另一枚圆片仍留在各自原轨，不凭空换位。
+
+**反例。** 入挡后漫无缘由多等一拍，随后切到高处突然出现另一枚颜色不同的圆片；或蓝圆片尚未进入罩壳就全屏闪变，观众不能判断改变的是它还是画面照明。
+
+**边界。** Flombaum与Scholl（2006）实验1用26名耶鲁本科生观察3至5组在灰色遮挡两侧往复的圆/方形物，比较连续运动、挡后多停1秒、重现高度偏移2.784视角度三条件；非遮挡段运动相同。图3、4及正文报告连续运动条件色变检出率高于时间、空间断开条件（配对检验p=.04、.01）；此处比较命中率，连续变化任务不能逐种条件可靠归属误报，非直接物体身份测试。实验2改为遮挡物移动且目标静止（25名），时间间隙与连续条件不显著（p=.92），因此不是越短越好。研究没有测试真实表面变色、人物运动、剪接或生成视频；实验时间与偏移量不是影视限值。只在原设的同一物和颜色变化已成立时参考。若剧情确有换物、停顿、绕路或迟至后来才能见到身份，保留真实事实和悬念；不能仅凭轨迹相接断定实体真的相同、推断隐蔽变色机制，或把灯光色偏当实际材质变色。与半透明遮挡续身份、对多件相似物比较竞争出口不同，本条关注已确认同一物的色变检出，不依赖添加辨色标记或另安排一次遮挡。
+
+<!-- end:s269-color-change-through-consistent-occluded-motion -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-omni-frame-reference-tail-flash"></a>
@@ -40514,3 +40533,8 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 帘纹纸透光：用疏密线纹定位水印，分清纸纹和墨迹
 
 **原始证据。** 芝加哥艺术博物馆 Museum Studies 17(1)，Pontormo 画稿纸张分析及图一、二，密帘线、疏链线与橡果枝水印共用茎线：https://www.artic.edu/files/ff1fff14-6019-4a67-b31c-ac10061d6aab/AIC_MuseumStudies_17-1_UPDF.pdf#page=49 。美国国家美术馆 Baroque Twists and Turns，Giovanni Grosso 画稿背衬遮蔽水印及链线定位：https://www.nga.gov/research/publications/facture-vol-7-change/baroque-twists-and-turns-material-evidence-and-network-makers-seventeenth-century-drawing-giovanni 。
+
+<a id="source-s269-color-change-through-consistent-occluded-motion"></a>
+### 同一运动物过遮挡后变色：让入挡与出挡的运动连续，变化才容易读成变色而非换物
+
+**原始证据。** Flombaum, J. I. & Scholl, B. J.（2006）A temporal same-object advantage in the tunnel effect: facilitated change detection for persisting objects. Journal of Experimental Psychology: Human Perception and Performance 32(4), 840–853. DOI 10.1037/0096-1523.32.4.840，PMID 16846283，PubMed作者摘要：https://pubmed.ncbi.nlm.nih.gov/16846283/ ；耶鲁作者全文实验1、2及图3、4：https://perception.yale.edu/papers/06-Flombaum-Scholl-JEPHPP.pdf#page=4 。
