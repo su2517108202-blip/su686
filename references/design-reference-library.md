@@ -1238,6 +1238,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 
 - **适用场景**：原有连续动作需要观众跟随施动者的在途目标，最后接触点会被真实物体暂挡，此刻不是要隐瞒目标、突然揭晓或故意误导。适用于安全日常表演及非现实武器的虚构造型表演；目标、结果、遮挡均从已定叙事取得。 → [动作已经启动却暂遮接点：先让观众从自然运动预期目标，再用真实结果确认](#s265-observed-goal-from-continuous-motion-before-occluded-contact)
 
+- **适用场景**：同一固定机位连续观察，多件外观相近的道具先后或同时完全隐入已有遮挡，短时间内又各自出现，观众需要继续跟住其中一件或一组。已知真实路线和归属，且剧情并不要求故意混淆。 → [几件相似物同时被挡：比较每个消失点附近会冒出哪一件](#s266-multiple-objects-occluded-competing-reappearance-locations)
+
 <a id="route-c4"></a>
 ### C4｜机位、空间站位和竖版取舍
 
@@ -36028,6 +36030,23 @@ B 只须传原珠槽辨识点、木偶的醒前静止姿态、盆与能够贴合
 
 <!-- end:s265-observed-goal-from-continuous-motion-before-occluded-contact -->
 
+<a id="s266-multiple-objects-occluded-competing-reappearance-locations"></a>
+### 几件相似物同时被挡：比较每个消失点附近会冒出哪一件
+
+**适用。** 同一固定机位连续观察，多件外观相近的道具先后或同时完全隐入已有遮挡，短时间内又各自出现，观众需要继续跟住其中一件或一组。已知真实路线和归属，且剧情并不要求故意混淆。
+
+**写法。** 专业技法：多目标追踪的遮挡前后位置核对。先在场地草图上按原案逐件连通真实路径，再在同一候选画幅上记下各件刚被完全遮住前的最后可见位置、重新露出时的最初位置。对每个消失点，比较它到本件和同期其他各件初露位置的画面距离；若别件出口更近或几乎等近，标出容易跟错的那一对，也要反过来查另一件。方向正确、遮挡物边缘清楚，仍可能接错对象。预演时比较可用的固定观察方向，优先选能拉开易混出口、减小本件画面断距且仍看清来去的一个，整段不换机位。不能兼顾就保留疑问，等原有后续证据，不能就近认定身份。可迁移实写：纸偶戏里两只相同的小舟沿两条平行水道相向而行，观众要跟住刚装过信的那只。桥面同时挡住两舟，送信舟从左入桥，空舟恰从左露头。若画面里两条水道挤成一线，空舟的船头几乎接上送信舟消失的船尾。开拍前试沿水道斜俯看，让两条水道在画幅左右分开，桥面仍完全挡住各舟一程；确认这次送信舟的出桥点在画面上比空舟的出桥点更靠近它自己的消失点，另一舟也核对。选定这一视角连续看到两舟驶离，船速、线路、桥宽和信件归属不变。若实际地形做不到，不挪舟迁就构图。
+
+**验收。** 按原速看完，先让未看路线图的人指出哪只舟送信，再问从哪里开始不确定；对照实际路线，不把猜中当作看清。可对比同一运动的不同固定视角，记录错跟发生在哪个出口。只有草图时只标混淆风险，不宣称已经改善观感。
+
+**原创例。** 原创未实拍：两只同样的纸舟逆向过桥。观众刚认出装信的那只，出桥时最先在原处附近冒头的却是空舟。预演改选能让两条水道分开的固定视角，不给船添色标，也不让空舟故意迟到。
+
+**反例。** 把距离最近的出口当作真实去向，让船在桥下换道；用突然切镜、补碰撞声或让桥面透出船影来替代位置核对。
+
+**边界。** Franconeri、Pylyshyn与Scholl（2012）研究屏幕多目标追踪。实验4a招募12名本科生，排除2人后，物体从遮挡区域中央、正常边缘、边缘之外重现，分块条件平均正确率依次为93.5%、87.8%、81.3%。研究用虚拟遮挡控制逐渐露出的局部线索。实验4b另有9人，将显示绕注视点弯曲，减少位移与离注视点远近的混淆，改为六个物体追三个，依次为79%、68%、60%。这支持重现距离影响该任务的追踪表现，不等于逐个辨认身份，也不证明观众总认最近者。逐对查出口、比较机位是创作推演，论文没有测试纸舟、影视观感或提出镜头阈值；更不允许仿照实验让实物从遮挡物中央穿出。区别于单体换角认路、半透明中追轮廓、交会声引起的碰撞错觉和伸手预期目标，本条只查固定连续画面中多件完全被挡后的对应歧义。
+
+<!-- end:s266-multiple-objects-occluded-competing-reappearance-locations -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-omni-frame-reference-tail-flash"></a>
@@ -40442,3 +40461,8 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 动作已经启动却暂遮接点：先让观众从自然运动预期目标，再用真实结果确认
 
 **原始证据。** Elsner C, Falck-Ytter T, Gredebäck G. Humans Anticipate the Goal of other People’s Point-Light Actions. Frontiers in Psychology 3:120 (2012). DOI 10.3389/fpsyg.2012.00120. 作者原期刊全文、Methods、Results、Figures 1–3：https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2012.00120/full；作者大学机构稿：https://uu.diva-portal.org/smash/get/diva2%3A562105/FULLTEXT01.pdf 。 原始研究方法、结果与图注核对；本条为原创转用，非电影剪辑条件复现，未转载原图、实验视频或受限文字。
+
+<a id="source-s266-multiple-objects-occluded-competing-reappearance-locations"></a>
+### 几件相似物同时被挡：比较每个消失点附近会冒出哪一件
+
+**原始证据。** Franconeri SL, Pylyshyn ZW, Scholl BJ. A simple proximity heuristic allows tracking of multiple objects through occlusion. Attention, Perception, & Psychophysics (2012). DOI 10.3758/s13414-011-0265-9。耶鲁大学作者公开稿 PDF 第9–10页，实验4a、4b及总讨论：https://perception.yale.edu/papers/12-Franconeri-EtAl-APP.pdf 。
