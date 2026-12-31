@@ -445,6 +445,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：人物未锁定的高档软衣或纺织道具需要两幅实布经窄织带形成真实连接，近景可读纱线组织、接缘厚薄及内外两面差别，而不只是给完整衣面叠加一条漂亮的纹带。适用原创服装、美术织袋等；不得改写已定接缝或承力、防护要求。 → [夹接织带用同一纬线织带与接合两侧布缘，形成一面微隆一面平顺的真实工艺界面](#s263-woven-joining-band-shared-weft-seam)
 - **适用场景**：角色的服装允许原创、衣身仍需柔软并从肩部或腰部自然悬垂，但设计上需要克制的下缘落势，不希望轻软外衣在常态图里呈无来由的蓬翘。原设允许此种隐藏构造，且衣料、承力处和使用场合相容时，可考虑以缝入内缘的柔性细链或离散小配重控制常态悬垂，而不是增厚所有布片。 → [柔质衣装的内藏下缘配重让衣身垂落稳定，而不把布边做成硬圈](#s265-weighted-hem-soft-drape-not-rigid-hoop)
 
+- **适用场景**：人物服装已有金线绣边，设定允许采用背面钉线绣，需看清一片绣边平放、弯折或翻出未衬背面时的区别。 → [金线如何随衣褶弯折：正面留凹点，背面收小环](#s267-underside-couching-hidden-loops)
+
 <a id="route-b3"></a>
 ### B3｜道具、屏幕、识别读数和尺寸
 
@@ -36047,6 +36049,23 @@ B 只须传原珠槽辨识点、木偶的醒前静止姿态、盆与能够贴合
 
 <!-- end:s266-multiple-objects-occluded-competing-reappearance-locations -->
 
+<a id="s267-underside-couching-hidden-loops"></a>
+### 金线如何随衣褶弯折：正面留凹点，背面收小环
+
+**适用。** 人物服装已有金线绣边，设定允许采用背面钉线绣，需看清一片绣边平放、弯折或翻出未衬背面时的区别。
+
+**写法。** 专业技法：背面钉线绣（underside couching）。把铺在衣片正面的金线和负责固定的麻线分开考虑。麻线从背面穿出，绕过金线后从同一针孔返回，收紧时把一小段金线牵到背面。正面可见金线在这些点微微陷下去，麻线不横露在金面上。沿相邻几行逐次错开落点，再反向错回，便能用凹点排出人字暗纹。金线在下沉处有了可弯的接点，衣片转折时让反光随布面朝向分段变化，不把整条绣边画成硬片。可迁移实写：剧团领唱的靛色披巾沿短边铺一带细金线。摊开时，横排金线里有两列细凹点斜向相迎，隔开一小段又重新起纹。披巾搭上左臂，肘外侧一小截迎光，垂向腕下的部分转暗，人字纹随褶收窄。巾角翻起露出无衬反面，只在对应针位看见麻线牵住的细小金线弯环，金面并没有翻印过去。
+
+**验收。** 对照同一巾角的正反细节，正面凹点与背面回环能逐处对上；再看自然垂搭的轮廓，绣边沿布褶起伏，暗处仍连得上原纹路。
+
+**原创例。** 原创未实拍：领唱收起披巾，手指捻起未衬的一角。正面细密的金带翻过去只剩间隔的小金弯和麻线，折回时才又亮成一带。
+
+**反例。** 在正面每个凹点画一道鲜红扣线，背面复制完整金带，披巾折下去时金带仍平直悬在袖外。
+
+**边界。** 这里只取金属铺线的做法。落点能帮助弯折，不代表衣片必沿人字纹折叠；有里衬时不透出背部针线，远景不放大针孔。若正面靠彩色固定针的疏密显出金底色阶，应另看渐晕钉金绣。披巾与光影是创作推演，不据此断定服装年代或文化归属。
+
+<!-- end:s267-underside-couching-hidden-loops -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-omni-frame-reference-tail-flash"></a>
@@ -40466,3 +40485,8 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 几件相似物同时被挡：比较每个消失点附近会冒出哪一件
 
 **原始证据。** Franconeri SL, Pylyshyn ZW, Scholl BJ. A simple proximity heuristic allows tracking of multiple objects through occlusion. Attention, Perception, & Psychophysics (2012). DOI 10.3758/s13414-011-0265-9。耶鲁大学作者公开稿 PDF 第9–10页，实验4a、4b及总讨论：https://perception.yale.edu/papers/12-Franconeri-EtAl-APP.pdf 。
+
+<a id="source-s267-underside-couching-hidden-loops"></a>
+### 金线如何随衣褶弯折：正面留凹点，背面收小环
+
+**原始证据。** Royal School of Needlework，RSN Stitch Bank，Underside couching，工艺说明与 Method 步骤一至三：https://rsnstitchbank.org/stitch/underside-couching 。对照 Or Nué (goldwork)：https://rsnstitchbank.org/stitch/or-nue-goldwork 。
