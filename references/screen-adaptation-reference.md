@@ -12280,9 +12280,9 @@
 
 **原创例。** 虚构站务员日初得知展览开放，计划去寻找特定年份的票样；失物事件是他当天真正的工作任务，与参观无关。两件事之间只有角色身份连贯，不必强配物件转手或同一操作的进度；原情节先完成失物归还，后再表现他在展厅实际搜寻。若原来还有临时闭馆的转折，则要继续保留这项阻碍及其真实后续选择。
 
-**验收。** 删除间隔场里所有无关的旧动机复述后，观众仍可分别说明角色白天为何处理失物、夜间为何去展厅；两个目标、执行行为与先后状态不混淆。返回的动作或原有对象足以指向开头具体目标，不是通用走路、发呆或任意停顿。若旧目标实际被放弃而后因新事实改变，则改编必须先交代改变的事实，不能把它写成无故持续。
+**验收。** 删除间隔场里所有无关的旧动机复述后，观众仍可分别说明角色白天为何处理失物、夜间为何去展厅；两个目标、执行行为与先后状态不混淆。返回的动作或原有对象足以指向开头具体目标，不是通用走路、发呆或任意停顿。若旧目标实际被放弃而后因新事实改变，则改编必须先交代改变的事实，不能把它写成无故持续。若旧目标的完成状态在间隔段尚未交代，而这一状态不参与当前独立任务的因果，可在首次自然读到该段后问读者此刻在等待哪件事的结果、为何发生眼下行动、旧目标是否已有完成证据；没有证据时应保留结果未知。若读者误答已完成，查是否改编误造了收尾暗示、丢失了后续仍有效的因果条件；不因误答而补造一段结果或强制中途提醒。
 
-**边界。** 与跨场接回仍在进行的同一事务不同，这里同一角色中途处理真正独立的另一目标；与未履约承诺约束新任务不同，旧目标并不需要决定中间行动；与改变原有完成路径不同，这里先后存在分别有意义的两项目标。没有原先目的和后来真实对应行动时，不为追求呼应新增道具、心愿或完成结果，不硬套固定间隔时长。实验只测文本理解，不能声称任何镜头长度或配景已经证实有效。
+**边界。** 与跨场接回仍在进行的同一事务不同，这里同一角色中途处理真正独立的另一目标；与未履约承诺约束新任务不同，旧目标并不需要决定中间行动；与改变原有完成路径不同，这里先后存在分别有意义的两项目标。没有原先目的和后来真实对应行动时，不为追求呼应新增道具、心愿或完成结果，不硬套固定间隔时长。实验只测文本理解，不能声称任何镜头长度或配景已经证实有效。间隔段目标焦点的转移不等于先前目标已实现、取消或被遗忘，尤其原文尚未说明结果时，不补写虚假的完成宣告。若旧结果或旧约定决定当前行动，则按原因果保留，不适用本条的独立间隔段删复述方式。旧目标重新进入叙事时仍须有原文实际对应行动。Linderholm 等（2004）研究的是英语文本词语再认反应时所反映的可及性，不是自然影视观感或人物自身记忆；新目标与中性条件错误率差异不显著，原研究未独立操纵旧目标各种完成状态。
 
 [出处与证据边界](#source-s140-backgrounded-goal-reactivated-by-purposeful-action)（核查用）
 
@@ -18173,7 +18173,7 @@
 <a id="source-s140-backgrounded-goal-reactivated-by-purposeful-action"></a>
 ### 让间隔情节后的具体行动重新唤起旧目标
 
-**原始证据** J. S. Huitema、S. Dopkins、C. M. Klin、J. L. Myers，《Connecting Goals and Actions During Reading》，Journal of Experimental Psychology: Learning, Memory, and Cognition 19(5), 1053–1060 (1993)，DOI 10.1037/0278-7393.19.5.1053，作者原始研究摘要 https://pubmed.ncbi.nlm.nih.gov/8409848/ ，实验1–3观察后来动作与早先背景化目标的一致性影响读时，实验3的间隔内容还包含另一目标；Tracy Linderholm、Morton Ann Gernsbacher、Paul van den Broek、Lana Neninde、Rachel R. W. Robertson、Brian Sundermier，《Suppression of Story Character Goals During Reading》，Discourse Processes 37(1), 67–78 (2004)，DOI 10.1207/s15326950dp3701_4，作者原刊稿 https://gernsbacherlab.org/wp-content/uploads/LabWebsiteUploads/3-Research/2-LanguageComprehension/Papers/Linderholm_Story_Character_Reading_DiscP_2004.pdf ，第69–73页的目标条件与探测词实验、第73–75页结果及讨论，旧目标的可及性会随新目标引入或原目标再提而变化。此处将文字叙事研究转为原稿已有目的与后续具体行动的改编原则，不作影视实测或固定因果保证；站务员例原创、未实拍。
+**原始证据** J. S. Huitema、S. Dopkins、C. M. Klin、J. L. Myers，《Connecting Goals and Actions During Reading》，Journal of Experimental Psychology: Learning, Memory, and Cognition 19(5), 1053–1060 (1993)，DOI 10.1037/0278-7393.19.5.1053，作者原始研究摘要 https://pubmed.ncbi.nlm.nih.gov/8409848/ ，实验1–3观察后来动作与早先背景化目标的一致性影响读时，实验3的间隔内容还包含另一目标；Tracy Linderholm、Morton Ann Gernsbacher、Paul van den Broek、Lana Neninde、Rachel R. W. Robertson、Brian Sundermier，《Suppression of Story Character Goals During Reading》，Discourse Processes 37(1), 67–78 (2004)，DOI 10.1207/s15326950dp3701_4，作者原刊稿 https://gernsbacherlab.org/wp-content/uploads/LabWebsiteUploads/3-Research/2-LanguageComprehension/Papers/Linderholm_Story_Character_Reading_DiscP_2004.pdf ，第69–73页的目标条件与探测词实验、第73–75页结果及讨论，旧目标的可及性会随新目标引入或原目标再提而变化。此处将文字叙事研究转为原稿已有目的与后续具体行动的改编原则，不作影视实测或固定因果保证；站务员例原创、未实拍。补核 Linderholm 等 (2004) 作者实验室原刊全文的 Method、Table 2、Discussion 与脚注（pp.71–76）；搜索索引公开PDF https://gernsbacherlab.org/wp-content/uploads/papers/Linderholm_Story_Character_Reading_DiscP_2004.pdf#page=3 （可读完整全文，作者站直连404，原链接照留）。110名英语本科生中26名未达预设每条件62%准确标准，84名进入分析；32篇三段实验文本（另16篇填充），首段建立旧目标、次段重提/新目标/中性。旧目标词验证平均初次714ms、重提713ms、新目标908ms、中性834ms；新目标与中性反应时差F₁(1,83)=28.15 p<.001、F₂(1,31)=20.86 p<.01，错误率10%和8%差异不显著。新与中性条件旧目标探针词出现次数相同，支持可及性抑制解释但不等于证明自然观众忘记、角色放弃或未回收的悬念一定被接受。作者讨论旧状态可含糊，实验未独立操纵各完成状态。首次开放复述检验旧结果是否被误以为完成，是本条间隔段原方法的原创辅助读演检查，非论文实测。
 
 <a id="source-s141-comic-same-act-judged-by-two-coexisting-norms"></a>
 ### 同一行为兼具礼仪冒犯和情境上的正当理由
