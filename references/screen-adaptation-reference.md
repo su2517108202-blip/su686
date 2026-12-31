@@ -844,6 +844,7 @@
 - **适用场景**：原文明确读档、复活、重置房间或系统轮回，并且只有部分身体、记忆、道具、任务或已消耗资格被恢复。 → [复活与重置：只恢复原设那一层状态](#system-a-respawn-what-restores-what-does-not)
 - **适用场景**：原文的系统计时任务、能力冷却或倒计时有明确起算、暂停、截止或再次可用条件，且影响事件先后。 → [限时任务：保真实起算、暂停与过期状态](#system-a-countdown-start-expire-not-montage-reset)
 - **适用场景**：全集事件与因果已大致清楚，但段落仅逐项完成到达、交代、交手结果等剧情任务，缺少该题材本来值得观看的表演、情绪、奇观、幽默或感官体验；或删并后留下事实正确却乏味的梗概。 → [必要场景也要有自身观看价值：并合剧情必达与值得拍的场面](#s170-needed-and-desired-scenes-converge)
+- **适用场景**：改编有明确整集目标时长，且声词与实际行动、观察、情绪反应、结果或留白争时间；同一题材可因本集观看目的不同而有不同声词负担。仅是创作起稿及试读参考，不能把各类型标签当成程序的硬门。 → [按本集观看目的给对白留时：先承诺故事变化，再以试读校准发声](#s265-episode-viewing-function-speech-time-budget)
 
 ## 影视改编案例正文
 
@@ -14740,6 +14741,23 @@
 
 <!-- end:s264-dialogue-speaker-swap-tests-tactics-not-flavour -->
 
+<a id="s265-episode-viewing-function-speech-time-budget"></a>
+### 按本集观看目的给对白留时：先承诺故事变化，再以试读校准发声
+
+**适用。** 改编有明确整集目标时长，且声词与实际行动、观察、情绪反应、结果或留白争时间；同一题材可因本集观看目的不同而有不同声词负担。仅是创作起稿及试读参考，不能把各类型标签当成程序的硬门。
+
+**写法。** 先判断这一集最值得观看的是哪一种体验及最终改变：行动兑现、知道新事实、争取选择、感情变化、节奏笑点，还是意境；不按整部作品题材直接定比例。以下比例是本创作工作室的试写软参考，以整集播放时长为分母，角色同时发声按时间并集估算，不是文字占比、强制上下限或外部统计最优值：①打斗、奇观、升级突破主导，30%–35%，话只承担行动目标、听者必须知道的条件或真正变化，给有因果的攻守与效果足够观看时间；②常规剧情推进，35%–45%，让谈话改变选择且以现场变化兑现；③强对手戏、揭秘、权谋、语言主导情感，45%–50%，保留必须听清的交锋、隐瞒与回应，不压掉人物沉默思考与态度变化；④设定较多的开篇，35%–40%，先用人物试用能力、失去资源、发现规则的实际后果或清晰空间证据教会观众，仅在必须说明时用简短台词或合宜的旁白、用户允许的画内文字；⑤悬疑、惊悚、观察、诗意或其他无声观察主导的集或混合集中相应部分可从20%–30%试；审讯揭秘则按对手戏。⑥肢体笑点从20%–30%试，语言机锋、误解和接话笑点主导可从40%–50%试，不能挪走实际回扣的反应。⑦浪漫或疗愈并不天然靠话，凝视、选择、陪伴和举动主导时可以明显低于对手戏区间。⑧古诗解读等明确的讲述型短片，角色对白可以接近零，必要讲述声单独按观众需要理解的内容试读，不套武戏总人声比例。混合集以各部分实际戏量加权或自主取舍，不为填固定格数平均切段。对白、旁白、心声、画外人声都按正常语速、情绪、气口试读，统计角色对白比例时不把其他声词混算，同时检查全部可听词句的实际时间并集（不逐声道加总），禁止将删去的解释挪给旁白来伪装降低对白；能同时发生的发声和动作时间只计一次，必须先听后做的动作另留时。发声比例不是观感本身：保剧情必要事实、关键原声及用户锁，再删观众已看懂或对听者没用的同义解释；不靠加速、卡字数、固定镜数/每招秒数达标。不因必要发声超参考而删因果。若试读挤没行动，重写本集的叙事经过，不只是把结果再念一遍；若语言本身就是好戏，允许适度偏离。
+
+**原创例。** 原创未实拍：同一架空作品两集都目标60秒。守灯人被潮雾困住的一集以寻找护岸缺口、协作堵漏及灯重新亮起为核心；角色有词对白软预算约18–21秒，决定先堵哪里、告知谁还能行动，其余让危险、行动来回及恢复的水面说话。后续一集调查谁开错闸，以双方掌握不同线索、相互核对并改变态度为核心；角色对白可先试约27–30秒，保真正改变怀疑的词及对方反应。如果原有关键事实需要多一句，或听懂之后必须等待某个动作，就按实际调整。
+
+**反例。** 两集都机械设25秒，说辞超出就搬给旁白、加速或让几个关键行动一触即结束；也把悬疑中的等待或肢体笑点无故填成对白。比例看似达标，却失去本集真正想看的经过。
+
+**验收。** 以自然试读和可观看的正文检查四件事：本集改变为什么发生；观众能否从行动或清晰必要言语得到证据；每句必要话是否真正有作用；主要行动或反应是否获得可理解的持续空间。分开记录角色对白和全部可听词句，仅在参考与实际相冲突时自主重写；不以碰到某比例而宣布合格，新成片观感须另验。
+
+**边界。** 上述前四个初始区间来自用户给出的创作参考，扩展集型区间是尝试布局建议，未经玄幻AI漫剧实际A/B证明。公开研究只是描述不同电影类型中现有人声/对话密度不同，并不提供这些数的最佳比例或短剧因果效应。字幕显示时与真实发声时间并非完全一致，英文每分钟词数也不能直接转换中文发声秒数；传统真人低预算微短剧对白高可能是制作成本条件，不是观赏性证据。用作第一步创作和试读，不指定镜位、表演流程、每镜时间或程序门禁；第三步按实际模型和情节规划，第四步保采用原声。
+
+<!-- end:s265-episode-viewing-function-speech-time-budget -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -18854,3 +18872,8 @@
 ### 专业方法归纳的来源及许可说明
 
 公开专业实践归纳：Zenstory drama-skills（MIT，Copyright (c) 2026 drama-skills contributors）；[固定 LICENSE](https://github.com/zenstory-ai/drama-skills/blob/9d591adbd668c9c3c542c15f4c943f12598ee4b1/LICENSE)，[双轨出处](https://github.com/zenstory-ai/drama-skills/blob/9d591adbd668c9c3c542c15f4c943f12598ee4b1/skills/short-drama-develop/references/episode-architecture.md#L81-L85)。Toonflow（MIT，Copyright (c) 2026 HBAI-Ltd）；[固定 LICENSE](https://github.com/HBAI-Ltd/Toonflow-app/blob/51faf98863adbcdfce8058bd8cf01cc772f4f53f/LICENSE)，[常态与异常声出处](https://github.com/HBAI-Ltd/Toonflow-app/blob/51faf98863adbcdfce8058bd8cf01cc772f4f53f/packages/skills/v118workflow/references/knowledge/narrativeGenres.md#L167-L179)。老李 Short-Drama Director Suite（MIT，Copyright (c) 2026 Short-Drama Director Suite contributors）；[固定 LICENSE](https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/f31e76a5995bb90893a93c06766ae005ce433a0c/LICENSE)。仅原创方法转写与既有条目导航；原仓不等于实拍证据或第三方素材授权。
+
+<a id="source-s265-episode-viewing-function-speech-time-budget"></a>
+### 按本集观看目的给对白留时：先承诺故事变化，再以试读校准发声
+
+**原始证据。** 公开证据（区分外部数据与作者试写建议）：Stephen Follows 2025-04-21，Has the way movies use dialogue changed? https://stephenfollows.com/p/has-the-way-movies-use-dialogue-changed ，实际61,517片字幕时间研究，1930年代至当时；类型差异及应用估计，L24、33–48、51–55、97–100（作者商业赞助的描述性分析（非同行评审实验）、字幕长度编辑、台词与歌曲可能混合，不能当真实声轨或最优值）；Lingabavan & Salway, University of Surrey CS-06-07, What Are They Talking About? Information Extraction from Film Dialogue, §3.1 Table 1 https://andrewsalway.work/wp-content/uploads/2020/02/cs-06-07-1.pdf ，每类10部共60片，跨整片平均英文字幕词/min：动作63、科幻62、惊悚68、剧情83、爱情86、喜剧97；不同统计单位，非时间占比，样本及目的限制。New Zealand Film Commission, Fresh Shorts Screenwriting Tips 2017 pp.2–3 https://www.nzfilm.co.nz/assets/resources/Fresh_Shorts_Screenwriting_Tips_New_-_2017_0.pdf ，主创采访与主办方实践指南：以行动与反应充分表达、初稿可自由写再修、集中人物问题和目标。Violaine Roussel, Global Media and China 2026, DOI 10.1177/20594364261440574，pp.12–13 https://journals.sagepub.com/doi/10.1177/20594364261440574 ，2024年5月至2025年6月70次行业访谈，实际记录超短时长写作经济与低预算偏对白、特写的限制，原文不证明最优观感；原研究CC BY-NC 4.0，此处仅转述方法事实并链接。仅原创融合及链接，不复制论文、影视剧本、受限数据或第三方素材；用户给出的数字为创作软参考，不作为可归因引文。
