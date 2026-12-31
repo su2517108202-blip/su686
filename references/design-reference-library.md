@@ -624,6 +624,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：原文许可设计历史室内的精工椅具、轻质曲面家具或装饰物，需明确层压纸胎或其他成形纸质基体与木质承托的真实材料关系；要求完整家具比例、精致曲面与硬质漆饰，不因外观光滑便断言实体是木、金属或瓷。尤其适合已有磨损旧物的近景资产统一，不自动做旧。 → [漆饰层压纸胎家具以独立曲壳、木质承托与连续罩面区分真实构造](#s252-japanned-pasteboard-shell-and-wood-support-distinct-substrates)
 - **适用场景**：原著需要外形完整、能开启取放的轻便木质收纳匣、文具盒、饰品盒或成组套盒，造型尚可设计且与年代/题材相容；希望用围壁转曲、真实接缝与精细紧固件形成简朴但高级的工艺感，而不是用浮雕宝石覆盖普通实心木盒。原物结构已锁定为铰链、旋扣或其他材质者不替换。 → [椭圆弯木围带的燕尾状搭指与独立套盖：用真实接缝及小钉组织精工盒](#s256-shaker-oval-box-finger-lap-band-and-independent-lid-rim)
 
+- **适用场景**：已设定为带金属丝线型水印的手工帘纹纸，信笺、画稿或账页需要在平放和迎光时仍认得是同一张。 → [帘纹纸透光：用疏密线纹定位水印，分清纸纹和墨迹](#s268-laid-paper-wire-watermark-register)
+
 <a id="route-b4"></a>
 ### B4｜场景空间、内外景和材质
 
@@ -36066,6 +36068,23 @@ B 只须传原珠槽辨识点、木偶的醒前静止姿态、盆与能够贴合
 
 <!-- end:s267-underside-couching-hidden-loops -->
 
+<a id="s268-laid-paper-wire-watermark-register"></a>
+### 帘纹纸透光：用疏密线纹定位水印，分清纸纹和墨迹
+
+**适用。** 已设定为带金属丝线型水印的手工帘纹纸，信笺、画稿或账页需要在平放和迎光时仍认得是同一张。
+
+**写法。** 专业技法：帘纹纸的透光对位。先用纸边与折口定方向，纸模的细密平行丝留下帘线，间距较大的横向交丝留下与之垂直的链线。把局部线型水印定位到这副疏密有别的底纹上：凸起的造型丝处纸层较薄，透光时图线比相邻纸面亮；墨迹另落在纸面，浓墨可以遮断亮纹。可迁移实写：旧乐谱右下缺一角，从缺口往左数第二条链线恰好穿过水印小梨的果柄。谱页平摊，先读到一道斜压过梨腰的深墨删线，纸面隐约有细横纹。纸页举到亮窗前，稀疏的纵线间透出梨的两弧，弧线到浓墨处隐去，墨线下方才接回梨底。那根果柄仍贴着原来那条纵线。
+
+**验收。** 将两幅设定按缺角与纸边对齐，果柄相对链线、梨腰相对墨线的位置不变；撤掉背光，水印对比减弱，深墨删线仍在。
+
+**原创例。** 原创未实拍：抄谱人把删过的曲页举向窗户，墨杠两端露出浅亮的梨肩，手指垫住页背，压在指影里的半边梨肩淡下去。
+
+**反例。** 将梨画成等浓度的灰章，举起时又挪到空白处，穿过浓墨的部分也亮得像灯丝。
+
+**边界。** 只处理这类纸模留下的线型水印，不外推到多层次明暗水印或印刷底纹。纸页可经裁切、旋转，图案不必完整或居中，也不必与链线共用一笔。裱背会削弱辨识，不能据图案独断年代、产地或真伪。乐谱、梨纹与遮光表现是创作推演。
+
+<!-- end:s268-laid-paper-wire-watermark-register -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-omni-frame-reference-tail-flash"></a>
@@ -40490,3 +40509,8 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 金线如何随衣褶弯折：正面留凹点，背面收小环
 
 **原始证据。** Royal School of Needlework，RSN Stitch Bank，Underside couching，工艺说明与 Method 步骤一至三：https://rsnstitchbank.org/stitch/underside-couching 。对照 Or Nué (goldwork)：https://rsnstitchbank.org/stitch/or-nue-goldwork 。
+
+<a id="source-s268-laid-paper-wire-watermark-register"></a>
+### 帘纹纸透光：用疏密线纹定位水印，分清纸纹和墨迹
+
+**原始证据。** 芝加哥艺术博物馆 Museum Studies 17(1)，Pontormo 画稿纸张分析及图一、二，密帘线、疏链线与橡果枝水印共用茎线：https://www.artic.edu/files/ff1fff14-6019-4a67-b31c-ac10061d6aab/AIC_MuseumStudies_17-1_UPDF.pdf#page=49 。美国国家美术馆 Baroque Twists and Turns，Giovanni Grosso 画稿背衬遮蔽水印及链线定位：https://www.nga.gov/research/publications/facture-vol-7-change/baroque-twists-and-turns-material-evidence-and-network-makers-seventeenth-century-drawing-giovanni 。
