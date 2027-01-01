@@ -14724,6 +14724,8 @@
 
 **边界。** 与既有 A relationship-action-before-new-address、s81-same-address-after-role-change 区分：这两条处理真实关系事件；与 public-title-shifts-physical-alignment 区分：后者处理公开阵营行动；与 adapt-switch-spoken-language-where-relationship-audience-changes 区分：后者主要转换语域/目标听者，本条是同一对人物、关系和对象均不变，只因在场第三方改变表达许可。已有 A adapt-loss-of-real-name-first-person-recovers 处理制度场合的公开编号与私人本人选择；本条限原有同一称说双方因第三人在场或礼仪转变而暂用另一称谓，身份归属和关系并未变化。A s155-partner-specific-referent-protect-recognition 所述换受话对象的共同指称背景另行参照。声音身份仍可参照 B s67-public-private-emphasis-same-voice。原作没有这些称谓、用户锁定用词、语境不允许时不制造差异。不固定四轴必须同时变化，不因情绪或性格推定人物必然改口；不强迫古装用现代语、不制作台账/门禁。属于编剧实践来源及原创场景类比，未以实拍或影视受众实验验证。
 
+[出处与证据边界](#source-s263-contextual-address-stable-relationship)（核查用）
+
 <!-- end:s263-contextual-address-stable-relationship -->
 
 <a id="s264-dialogue-speaker-swap-tests-tactics-not-flavour"></a>
@@ -14740,6 +14742,8 @@
 **反例。** 两人先后说“设备坏了，经理又不来”和“经理不来，设备还坏着”，除了加语气词、称谓和方言，没有推动新行动或关系变化。如果情节只需共同确认停机，则保留必要的一句或自然的共同回应即可；不要为追求个性捏造秘密、冲突、新身份或把温情戏全写成交易。
 
 **边界。** 原作逐字锁定的台词、口令、制度化告知、合诵、有意重复及真实的共同朴素回应不强制差异。不是音色/方言分类，不由身份刻板印象推断性格，也不凭一次话语认定真实人格。人物关系和动作后果可参照 A adapt-public-lines-carry-private-choice、parallel-dialogues-one-observable-disagreement、s51-two-listeners-different-stakes、s155-partner-specific-referent-protect-recognition、s159-action-led-conflict-dialogue-complementary-function、s240-communicator-act-inferred-trait-distinct-from-described-actor。此条独立增量只在可逆的发话人互换对照：检验原场必要的语言策略是否具有关系和行为上的区分；不把已有的语言功能、信息差或人格方法重新立名。
+
+[出处与证据边界](#source-s264-dialogue-speaker-swap-tests-tactics-not-flavour)（核查用）
 
 <!-- end:s264-dialogue-speaker-swap-tests-tactics-not-flavour -->
 
@@ -14758,6 +14762,8 @@
 
 **边界。** 上述前四个初始区间来自用户给出的创作参考，扩展集型区间是尝试布局建议，未经玄幻AI漫剧实际A/B证明。公开研究只是描述不同电影类型中现有人声/对话密度不同，并不提供这些数的最佳比例或短剧因果效应。字幕显示时与真实发声时间并非完全一致，英文每分钟词数也不能直接转换中文发声秒数；传统真人低预算微短剧对白高可能是制作成本条件，不是观赏性证据。用作第一步创作和试读，不指定镜位、表演流程、每镜时间或程序门禁；第三步按实际模型和情节规划，第四步保采用原声。
 
+[出处与证据边界](#source-s265-episode-viewing-function-speech-time-budget)（核查用）
+
 <!-- end:s265-episode-viewing-function-speech-time-budget -->
 
 <a id="s272-true-consequence-misattributed-credit-before-entrustment"></a>
@@ -14774,6 +14780,8 @@
 **反例。** 若直到交班之后才第一次听见饭哨，观众在交班时也只能猜；若只写婆婆会唤鸟，却不写这回鸟随她回来，另一种可能还不是这次的真因。若原设确实只有号角能召回群鸟，更不能另添饭哨硬造误判。
 
 **边界。** A 的 s229 处理既有信念使结论显得可信及推导能否成立，本法不要求预存偏见或当场纠错，必须把推导的反例先演成观众已知的事实。不同于 s49-evidence-disproved-by-return 的再次回证、s87-emotion-responds-to-believed-cause 的后揭真因与真实情绪、s188 的事前自我设障。照原稿保留谁能看到或听到什么、实际托付和后果；一次没做成不等于永远不会，认错功劳也不证明对方存心冒领。若局中人只是权衡可能性后决定冒险，不写成他确信只有这一种解释。
+
+[出处与证据边界](#source-s272-true-consequence-misattributed-credit-before-entrustment)（核查用）
 
 <!-- end:s272-true-consequence-misattributed-credit-before-entrustment -->
 
