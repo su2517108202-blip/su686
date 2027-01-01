@@ -1,8 +1,10 @@
 """Offline validation of editable specialty source (no network, no new live cases)."""
 import json
+import re
 import sys
 import tempfile
 import unittest
+from itertools import zip_longest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -92,6 +94,20 @@ class EditableSpecialtySourceTest(unittest.TestCase):
         _, count, sections = published_video(self.path, with_sections=True)
         with self.assertRaisesRegex(ValueError, "catalog/sections changed"):
             move_index(self.path, count, sections[:-1], rows=rows)
+
+    def test_editable_catalog_matches_published_v2_shards(self):
+        runtime = ROOT / "knowledge-runtime"
+        manifest = json.loads((runtime / "manifest-v2.json").read_text(encoding="utf-8"))
+        shards = sorted(name for name in manifest["files"] if re.fullmatch(r"F-[0-9]{4}\.json", name))
+        published = (row for name in shards for row in json.loads((runtime / name).read_bytes())["rows"])
+        pairs = zip_longest(load_catalog(runtime), published, fillvalue={})
+        for number, (source, record) in enumerate(pairs, 1):
+            expected = f"fx-{number:03d}"
+            self.assertEqual(source.get("id"), expected, CATALOG)
+            self.assertEqual(record.get("id"), expected, "V2")
+            self.assertEqual(source.keys(), record.keys(), expected)
+            for key in source:
+                self.assertEqual(source[key], record[key], f"{expected}/{key}")
 
     def test_current_repository_full_source_still_unchanged(self):
         runtime = ROOT / "knowledge-runtime"
