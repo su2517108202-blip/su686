@@ -159,6 +159,8 @@
 - **适用场景**：原著已明确某人物特定的找词困难、命名障碍，或已交代对应的失语经历，且同一场景有真实依据表明他认识某个物品、知道它的用途、能保持原作的具体工作技能或明确选择，却一时说不出该项名称 → [词语提取受阻不等于物品认知受损，保住角色表达意图](#s159-word-retrieval-difficulty-preserved-object-knowledge)
 - **适用场景**：原作或改编先建立鲜明的悬念、迫切任务或行动压力，尚未获得答案就进入相对安静的人物关系戏，若完全切离待决问题，观众容易觉得正在等待的戏突然停摆。 → [类型升压后进入静场：把未解决的主问题交给人物戏](#s173-genre-escalation-unresolved-question-carried-through-quiet-scene)
 
+- **适用场景**：原稿让观众先知道某个结果是谁或什么造成的，局中人只看见结果，认定另一人已经办成了事，因而把下一件要紧事也托给他。 → [结果是真的，功劳却认错了：让观众先看见另一条来路](#s272-true-consequence-misattributed-credit-before-entrustment)
+
 <a id="route-a2"></a>
 ### A2｜压缩、铺垫与承接
 
@@ -14758,6 +14760,23 @@
 
 <!-- end:s265-episode-viewing-function-speech-time-budget -->
 
+<a id="s272-true-consequence-misattributed-credit-before-entrustment"></a>
+### 结果是真的，功劳却认错了：让观众先看见另一条来路
+
+**适用。** 原稿让观众先知道某个结果是谁或什么造成的，局中人只看见结果，认定另一人已经办成了事，因而把下一件要紧事也托给他。
+
+**写法。** 专业技法：肯定后件的误推与观众先知。把“他若做成，便会有这个结果”写成局中人信得过的一条正向规律，别偷换成“只有他做成才有这个结果”。先让观众看清这一次他没做成，另一条路却已让结果发生。局中人错过的是来路，结果本身让他看个明白。让他把刚才那份功劳当成下一次托付的理由，最好下一次恰好缺了真正起作用的条件。悬念就从“谁做的”转成“这回他怎么办”。可迁移实写：戏班里，师父临去前台，吩咐徒弟：“照我教的叫一声，它就回笼坐好。”徒弟还没出声，猴子已跟着送饭的姑娘钻进笼里吃桃。师父从前台回来，见猴子坐在笼里，拍拍徒弟：“一声就能叫回来啦？今晚你带它上台。”姑娘提着空篮走了，徒弟接过牵绳，望向空篮。
+
+**验收。** 在交托落定处停下，不等揭底，观众能说清谁实际促成了结果、被托付者这次没做什么、托付者凭哪件真事认错了功劳，以及下一次为何令人捏把汗。删掉真正的成因，若只剩“也许不是他”，便丢了观众领先的那一步。
+
+**原创例。** 原创未实拍：山寨试选守夜人。老寨主把号角交给少年：“吹响这支角，坡上的守山鸟就会全飞回来。”他进帐议事，帐内迎宾鼓响，盖过了外面的动静。少年试了两口，角里只漏出细细的气声。坡后响起饲鸟婆婆的饭哨，群鸟一路跟着她的食车飞回栖架。鼓停，寨主出帐，满架的鸟正啄食：“一角就收齐了。今夜北坡归你。”他把夜巡的火把递来。少年接住，见婆婆把饭哨挂回颈上，赶车往南寨去了。
+
+**反例。** 若直到交班之后才第一次听见饭哨，观众在交班时也只能猜；若只写婆婆会唤鸟，却不写这回鸟随她回来，另一种可能还不是这次的真因。若原设确实只有号角能召回群鸟，更不能另添饭哨硬造误判。
+
+**边界。** A 的 s229 处理既有信念使结论显得可信及推导能否成立，本法不要求预存偏见或当场纠错，必须把推导的反例先演成观众已知的事实。不同于 s49-evidence-disproved-by-return 的再次回证、s87-emotion-responds-to-believed-cause 的后揭真因与真实情绪、s188 的事前自我设障。照原稿保留谁能看到或听到什么、实际托付和后果；一次没做成不等于永远不会，认错功劳也不证明对方存心冒领。若局中人只是权衡可能性后决定冒险，不写成他确信只有这一种解释。
+
+<!-- end:s272-true-consequence-misattributed-credit-before-entrustment -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-adapt-withheld-prior-cause-not-two-facts"></a>
@@ -18759,6 +18778,11 @@
 ### 转述别人的行为也会改变听者对转述者的印象：分清被述者特质、讲述选择与实际人格
 
 **原始证据。** Carlston, D. E., & Skowronski, J. J. (2005), Linking Versus Thinking: Evidence for the Different Associative and Attributional Bases of Spontaneous Trait Transference and Spontaneous Trait Inference, Journal of Personality and Social Psychology 89(6),884–898, DOI https://doi.org/10.1037/0022-3514.89.6.884；作者任职大学原刊PDF https://www.niu.edu/jskowronski/publications/CarlstonSkowronski2005.pdf，471737B，SHA256 1f49fb2b6a47a9192dc06257c851ab00bafe22387096c9ea86b6607fe68b50b5，PDF核全文15页，重点第892–894页实验3的参与者、回忆目标/警告操作及条件交互、Figure 4。Rougier, M., Heusler, L., & De Houwer, J. (2026，2025-09-28先行) Re-examining Spontaneous Trait Transference from an Attributional Perspective, Personality and Social Psychology Bulletin 52(10),3235–3250, DOI https://doi.org/10.1177/01461672251365982，出版索引 https://pubmed.ncbi.nlm.nih.gov/41015891/；作者实验室公开稿 https://liplab.be/onewebmedia/Rougier%20Heusler%20et%20al%20PSPB%20Spontaneous%20Trait%20Transference.pdf，842362B，SHA256 1b96bc8bc5d2515b0b5ba96c686dcc75a030d2729c1e855fb28ada0fa058a1dc，PDF提取68页，核读稿页29–34实验4、Figure 3及总讨论。全文证明特定实验条件下主观评分，不是现实人格或行为诊断；正文独立原创迁移。
+
+<a id="source-s272-true-consequence-misattributed-credit-before-entrustment"></a>
+### 结果是真的，功劳却认错了：让观众先看见另一条来路
+
+**原始证据。** 亚里士多德《诗学》第二十四章，S. H. Butcher 英译，MIT Internet Classics Archive：https://classics.mit.edu/Aristotle/poetics.3.3.html ，Part XXIV 第88至89行。原论谈荷马叙事如何借真实的后件，使听者误以为前件也真，并指出逆推不成立。这里把误推移给戏中人，反让观众提前看见另一成因；误认功劳、后续托付及两段短剧均为原创改编推演，不是原书案例、普遍心理定律或实测观众效果。
 
 ## 退库存档（不参与选用）
 
