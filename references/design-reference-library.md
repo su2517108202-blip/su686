@@ -447,6 +447,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 
 - **适用场景**：人物服装已有金线绣边，设定允许采用背面钉线绣，需看清一片绣边平放、弯折或翻出未衬背面时的区别。 → [金线如何随衣褶弯折：正面留凹点，背面收小环](#s267-underside-couching-hidden-loops)
 
+- **适用场景**：礼服已有一段密铺金线的绣边，近景要在同一金色里辨出重复小纹，又不宜加彩线描边或厚垫时。 → [意式钉金绣只在小纹样里省去固定针，让连续金线无垫微浮](#s275-italian-couching-uncouched-floating-motifs)
+
 <a id="route-b3"></a>
 ### B3｜道具、屏幕、识别读数和尺寸
 
@@ -36180,6 +36182,23 @@ B 只须传原珠槽辨识点、木偶的醒前静止姿态、盆与能够贴合
 
 <!-- end:s274-building-local-axis-orthographic-elevations-shared-corner -->
 
+<a id="s275-italian-couching-uncouched-floating-motifs"></a>
+### 意式钉金绣只在小纹样里省去固定针，让连续金线无垫微浮
+
+**适用。** 礼服已有一段密铺金线的绣边，近景要在同一金色里辨出重复小纹，又不宜加彩线描边或厚垫时。
+
+**写法。** 专业技法：意式钉金绣（Italian couching）省的是横跨金线的固定针，金线本身一行也不少。先定小纹的外形，再看每一行横穿纹样的那一小段有多长。金线成对平行铺满绣带，纹外用近金色细线错行钉牢，针位如砖缝；到纹边停钉，金线照直越过，过了另一边便恢复原来的针列。相邻几行没被压住的短段略高于四周，合起来才显出纹形。可迁移实写：深松绿礼服的翻袖上，一道窄金边里藏着一列小麦粒。金线沿袖口横排，每粒麦子竖立，尖端只留极短一截不钉，往中腹逐行放宽，再向下收尖。两粒之间仍看得见细密错开的短针。袖口侧迎窗光，麦腹浮出一小片柔亮，两端收进金底，周围不勾轮廓。
+
+**验收。** 放大任一粒的中腰，沿一对金线从左追到右，应依次看见短针压线、连续无针的一小段、短针重新压线。斜看只有浅起伏，下面没有垫芯。换个角度，麦粒可以不再亮，停针和复针的位置却仍能对上。
+
+**原创例。** 原创未实拍：裁衣师将两截袖样并排摊开。一截每行都省去同样长的一段，排出来像一排短栅条。另一截只缩短两头几行的空针跨度，金线走向与颜色一概不动，麦粒便有了尖头和饱满的腹部。
+
+**反例。** 把麦粒内部的金线抽掉，露出绿布，再沿外缘盘一圈粗金绳。远看也有一列麦粒，近看却是空心描边，找不到穿过麦腹的金线。
+
+**边界。** 只在小范围内省针，不把整片衣襟留成长浮线。钉线也可用对比色，本例取近金色以突出浅起伏。这里不靠渐晕钉金绣（or nué）的彩针覆盖比例塑造色阶，也不把金线牵到背面成环。若原设要求明显厚凸或已有指定工艺，另按原设处理。
+
+<!-- end:s275-italian-couching-uncouched-floating-motifs -->
+
 ## 出处与证据边界（核查附录，不在制作目录）
 
 <a id="source-omni-frame-reference-tail-flash"></a>
@@ -40634,3 +40653,8 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 建筑四向立面按本体轴正投影，用同一转角校准朝向与比例
 
 **原始证据。** SketchUp 官方 Viewing a Model，区分标准视向与投影方式，列出前后左右及 Iso，说明平行投影与比例：https://help.sketchup.com/en/sketchup/viewing-model 。SketchUp 官方 Viewing a Model in SketchUp Desktop Viewer，分别说明标准视图选择、Iso 的含义和投影选项：https://help.sketchup.com/en/sketchup-viewer/viewing-model-sketchup-desktop-viewer 。按本体墙面法线取景、共角配准及渡站尺寸是据此所作的几何推演与设计示例，不是软件自动对齐建筑的承诺。
+
+<a id="source-s275-italian-couching-uncouched-floating-motifs"></a>
+### 意式钉金绣只在小纹样里省去固定针，让连续金线无垫微浮
+
+**原始证据。** 英国皇家刺绣学院 RSN Stitch Bank，Italian couching（方法及辨识部分）：小范围省去固定针、金属线略抬且无需垫料，钉线可同色或对比色；并区分 Italian shading：https://rsnstitchbank.org/stitch/italian-couching 。同库 Or Nué (goldwork) 对照彩线钉绣成像及别称：https://rsnstitchbank.org/stitch/or-nue-goldwork 。翻袖麦粒的逐行跨度、光位与样片比较为原创设计推演。
