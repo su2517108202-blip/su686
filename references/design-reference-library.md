@@ -1549,6 +1549,8 @@ D｜[从已定分镜写提示词：相机、起落时间、特效证据](#route-
 - **适用场景**：原稿中的等待、检查、重复办理或一次连续操作必须保留真实动作时长与结果，同时导演希望调整观众观看中的时间流逝感。适用于内容及实际时长已经能成立、又有不同观察位可覆盖的连续动作；不用于靠省略情节或改变表演速度解决超时。 → [同一动作等长剪接的两种时间感：流逝更快并不等于被估计更短](#s257-edit-density-passage-speed-versus-duration-estimate)
 - **适用场景**：原稿已有多件相近的独立物品被细绳、导线、桥接条等真实连接，观众需要辨认单件总数、是否有一件缺失，或者角色从远处先作暂时数量判断。连接本身有剧情或实物依据，不为制造错觉新增结构。 → [物件由细线相连时，先分开视觉组数与实际件数](#s261-connected-object-number-estimation-versus-actual-inventory)
 
+- **适用场景**：人物当众不便流露情绪，观众却该从他眼前发生的事，读出这份平静底下可能藏着什么。 → [脸上没露声色，换掉中间一镜，观众还觉得他是在忍笑吗？](#s280-neutral-face-context-reattribution)
+
 <a id="route-c6"></a>
 ### C6｜表演、对白、群像、画内字和声音
 
@@ -25478,6 +25480,25 @@ B 只须传原珠槽辨识点、木偶的醒前静止姿态、盆与能够贴合
 
 <!-- end:s279-mirror-viewpoint-self-visibility -->
 
+<a id="s280-neutral-face-context-reattribution"></a>
+### 脸上没露声色，换掉中间一镜，观众还觉得他是在忍笑吗？
+
+**适用。** 人物当众不便流露情绪，观众却该从他眼前发生的事，读出这份平静底下可能藏着什么。
+
+**写法。** 专业技法：用库里肖夫式情境剪接试探观众对同一张脸的情绪归因。先把原稿拆成两句话：“他眼前发生了什么”要拍实，“他心里什么滋味”允许有不同读法。先交代两处位置，再让目光落稳；顺着视线切到他能看清的地方，让一个有分量的动作做完就回脸。前后脸取同一次持续注视的前后两段，按插镜经过的时间往后接，保留自然呼吸，别把同一次眨眼放两遍。先单看回脸，若已经明显笑开，就另选一条。可迁移实写：女儿头一次独自登台，父亲在侧幕替她守着道具。近景，他望向台口，嘴角平着。顺他目光，女儿谢完幕，一本正经地按着布老虎的脑袋，让它也给台下鞠了一躬。回父亲，嘴角还是平的。试剪时两段脸、切点、底声都不动，只把中间等长一镜换成女儿谢幕起身，布老虎的脑袋滚到脚边。再看这张脸，像在憋笑，还是替她捏了把汗？布老虎掉脑袋只用于对照，原稿没有这场事故就不剪进正片。
+
+**验收。** 两版分别给没看过的人，每人只看一版。先问“你觉得父亲这会儿怎么样，哪儿看出来的”，再问“画面里确实发生了什么”。分别记下对父亲的判断、对台上事件的复述和观众自己的感受。把“他的心情偏好还是偏坏”和“他具体在忍什么”分开记；若只听出好坏有别，就只报这一层。只说“老虎好笑”不算读出了父亲在忍笑。若两组都只说他没表情，先查能否看懂父女关系、目光落点和老虎那一下；仍读不出，就保留含混，或另拍原稿已有的回应，别把回应带来的效果记在插镜上。
+
+**原创例。** 原创未实拍：老船工站在岸边看徒弟第一次独自靠岸。切到船头，徒弟抛出的绳圈稳稳套住岸桩。回老船工，还是那张没什么表情的脸。观众可以觉得他松了口气。若下一场要说他已同意徒弟接班，得另拍他把值船簿上自己的名字划掉，写上徒弟的名字。
+
+**反例。** 切入父亲在侧幕后根本看不到的台底，露出一只手扯断了木偶线，再回父亲平静的脸，就说他早知道谁在捣鬼。观众看到的事被偷偷算到了父亲头上。
+
+**边界。** 这套剪法改变的是观众可能怎样解读人物，不能证明人物识破了骗局、作出了承诺，甚至不能保证观众觉得脸本身变了。若故意让观众比角色多知道一件事，就按旁观视角处理，不把插镜接成角色亲见。强烈的既有表演、台词、配乐都可能压过情境，不能指望随便换个物件就能让一张脸演出指定情绪。
+
+[出处与证据边界](#source-s280-neutral-face-context-reattribution)（核查用）
+
+<!-- end:s280-neutral-face-context-reattribution -->
+
 ## D｜视频提示词与模型参考绑定
 
 <a id="h3-ref2va-audio-roles"></a>
@@ -41170,3 +41191,8 @@ Google [Material Motion for Android，第 4 节](https://codelabs.developers.goo
 ### 镜里有她的脸，她却看不见自己：换到眼位揭开她在等什么
 
 **原始证据。** Marco Bertamini、Rebecca Lawson、Luke Jones、Madeline Winters，The Venus effect in real life and in photographs，Attention, Perception, & Psychophysics 72(7), 1948–1964 (2010)，PMID 20952791，https://pubmed.ncbi.nlm.nih.gov/20952791/ ，同一记录摘要 https://europepmc.org/article/MED/20952791 。摘要报告实验1有现场情境，实验1至4使用照片，实验5使用房间俯视任务。观察者容易判断镜旁人物能照见自己，即使观察者并未在镜中看到那张脸；不能说见脸是误判的必要条件。平面虚像和反射作图据 OpenStax，University Physics Volume 3 §2.1 https://openstax.org/books/university-physics-volume-3/pages/2-1-images-formed-by-plane-mirrors 。有限边框判定与等深中点是几何推演，双机分拍、试排数值、动作回应和审片办法为创作应用；研究未验证这些剪接会造成反转，也不测定戏中人物实际注意。
+
+<a id="source-s280-neutral-face-context-reattribution"></a>
+### 脸上没露声色，换掉中间一镜，观众还觉得他是在忍笑吗？
+
+**原始证据。** Daniel Barratt 等，Does the Kuleshov Effect Really Exist? Revisiting a Classic Film Experiment on Facial Expressions and Emotional Contexts，Perception 45(8), 847–874 (2016)，PMID 27056181，https://pubmed.ncbi.nlm.nih.gov/27056181/ ，出版页 https://journals.sagepub.com/doi/10.1177/0301006616638595 。原研究摘要：36人各看24组片段，六种条件下，与情境相符的情绪类别往往比其他单个选项更常被选；眼动未显示预期的条件间差异。不能据此规定观众必看嘴角或眼睛。另见 How Context Influences Our Perception of Emotional Faces: A Behavioral Study on the Kuleshov Effect (2017)，https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.01684/full 。以动态恐惧、快乐和中性情境比较，类别判断有趋同倾向，但效价和唤醒度两项均显著的仅恐惧条件。给定选项的任务不等于自由解读；近中性表演、同条取段、换镜试剪与开放提问是创作应用，两个案例均未经观众验证。 Bence Szaszkó 与 Mark Andrej Loebus (2026)，PMID 41815739，https://pubmed.ncbi.nlm.nih.gov/41815739/ 。32人先评静态情境图，再看动态中性脸并评级、五选一分类；脸的正负效价评分随情境偏移，具体情绪分类未检出情境效应。中间有显式评分，并非连续电影剪接；不能外推为连续剪接必然奏效或必然无效。
